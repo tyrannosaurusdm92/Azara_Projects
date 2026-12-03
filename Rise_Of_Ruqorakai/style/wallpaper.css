@@ -1,0 +1,2 @@
+:root{--bg-home:url('../assets/images/steampunk_wallpaper.jpg')}
+body{background-image:linear-gradient(180deg,rgba(5,8,9,.30),rgba(5,8,9,.58)),var(--bg-home),radial-gradient(circle at 20% 20%,#1e454c,#09151c 70%);background-position:center center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed}

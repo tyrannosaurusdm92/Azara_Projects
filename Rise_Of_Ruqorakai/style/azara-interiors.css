@@ -1,0 +1,17 @@
+#azaraRoom[hidden],#azaraRoomMenu[hidden]{display:none!important}
+#azaraRoom{position:fixed;inset:0;z-index:5000;display:flex;flex-direction:column;background:#09131b;color:#eee0c5;font:15px/1.4 system-ui,sans-serif}
+.azara-room-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:8px 17px;background:#162734;border-bottom:2px solid #c6a971;min-height:53px}
+.azara-room-head h2{font-size:18px;margin:0}.azara-room-head small{margin-left:auto;color:#e0c8a4}
+#azaraRoom button{background:#264558;color:#fff2da;border:1px solid #bc9a62;border-radius:7px;padding:8px 11px;cursor:pointer;font:inherit}
+#azaraRoom button:hover,#azaraRoom button:focus-visible{background:#41758a;outline:2px solid #f6ce82;outline-offset:1px}
+#azaraRoom button:disabled{opacity:.5;cursor:default}
+#azaraRoomDrawing{position:relative;flex:1;min-height:0;overflow:hidden;background:radial-gradient(#2f4043,#0a141c);text-align:center}
+#azaraRoomDrawing>svg{display:block;width:100%;height:100%;max-height:100%;margin:auto;touch-action:none;object-fit:contain}
+.azara-room-foot{padding:8px 15px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#162734;border-top:1px solid #a08356}
+#azaraRoomActions{display:flex;gap:8px;flex-wrap:wrap}#azaraRoomStatus{flex:1;min-width:240px}
+#azaraRoomMenu{position:absolute;right:1.5%;bottom:65px;width:min(490px,94vw);max-height:70%;overflow:auto;background:#142630;color:#f3e5c9;border:2px solid #ba985e;border-radius:12px;padding:16px;box-shadow:0 12px 40px #000b;z-index:2}
+#azaraRoomMenu h3{margin:0 0 7px}#azaraRoomMenu p{margin:5px 0 12px}
+#azaraRoomMenu .azara-choice{width:100%;margin:4px 0;text-align:left}
+#azaraRoomMenu .azara-offer{display:flex;align-items:center;gap:9px;justify-content:space-between;padding:8px 0;border-bottom:1px solid #546068}
+#azaraRoomMenu .azara-offer span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){.azara-room-head small{order:3;width:100%;margin:0}#azaraRoomMenu{max-height:50%;left:2%;right:2%;bottom:80px;width:auto}.azara-room-foot{font-size:13px}}

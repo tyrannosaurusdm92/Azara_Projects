@@ -1,0 +1,10 @@
+/* Source-backed selectors occupy existing fields and cells, preserving the original layout. */
+.stat select{width:70px;max-width:100%;padding:5px;margin-top:6px;font-size:21px;text-align:center;font-weight:900;border:1px solid #7391a0;border-radius:4px;background:#0b242b;color:#f9d797}
+.resource select{width:100%;padding:7px;border:1px solid #617f7b;border-radius:3px;background:#0b242b;color:#f6ead8}
+.datatable select,.datatable textarea[readonly],.datatable input[readonly],.field textarea[readonly],.field input[readonly]{background:#183139;color:#e6dec6}
+.datatable textarea[readonly],.field textarea[readonly]{resize:none;line-height:1.5}
+.condition-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:6px}
+.condition-controls select{min-width:0;width:100%;background:#112b32;color:#f1e4c9;border:1px solid #8d7754;border-radius:3px;padding:7px}
+.datatable td select[data-gear-equipped]{margin-bottom:5px;border-color:#b69867}
+.axis-score{display:block;width:83px;padding:6px;text-align:center;background:#153239;color:#f9d797;border:1px solid #617f7b;border-radius:4px;font-weight:900}
+@media(max-width:530px){.axis-score{width:70px}.condition-controls{grid-template-columns:1fr}}

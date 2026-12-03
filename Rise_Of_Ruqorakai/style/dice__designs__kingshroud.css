@@ -1,0 +1,5 @@
+/* Kingshroud: restrained, high-contrast fantasy dice design */
+.palette[data-design="kingshroud"]{
+  --die-base:#3a0020;--die-base2:#9d2d79;--die-ink:#ffffff;
+  --die-edge:#ff7bc2;--die-glow:#ffc1e4;
+}

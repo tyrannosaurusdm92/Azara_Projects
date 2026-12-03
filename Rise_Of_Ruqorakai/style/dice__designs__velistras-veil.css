@@ -1,0 +1,7 @@
+/* Velistra’s Veil: original fantasy palette, applied to every die size. */
+.palette[data-design="velistras-veil"]{
+  --die-base:#10253A;--die-base2:#1A5461;--die-ink:#F4FFF7;
+  --die-edge:#4ABBA9;--die-glow:#64B9BF;
+  --die-accent:#3FBD91;--die-accent2:#796DB3;
+  --die-pattern:aurora-ribbons;
+}

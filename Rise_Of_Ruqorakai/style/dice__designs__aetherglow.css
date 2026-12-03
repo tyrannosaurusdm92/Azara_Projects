@@ -1,0 +1,5 @@
+/* Aetherglow: restrained, high-contrast fantasy dice design */
+.palette[data-design="aetherglow"]{
+  --die-base:#02131b;--die-base2:#126778;--die-ink:#ffffff;
+  --die-edge:#00ffff;--die-glow:#9ffcff;
+}

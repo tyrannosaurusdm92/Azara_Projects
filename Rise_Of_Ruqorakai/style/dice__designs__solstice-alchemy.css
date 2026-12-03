@@ -1,0 +1,7 @@
+/* Solstice Alchemy: original fantasy palette, applied to every die size. */
+.palette[data-design="solstice-alchemy"]{
+  --die-base:#FFD12E;--die-base2:#F47745;--die-ink:#17100C;
+  --die-edge:#D96629;--die-glow:#FEBF4A;
+  --die-accent:#FFD12E;--die-accent2:#F47745;
+  --die-pattern:sunfire-swirl;
+}

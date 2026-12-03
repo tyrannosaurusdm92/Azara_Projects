@@ -1,0 +1,7 @@
+/* Astraveil Testament: original fantasy palette, applied to every die size. */
+.palette[data-design="astraveil"]{
+  --die-base:#120F2B;--die-base2:#30305A;--die-ink:#FFF6E5;
+  --die-edge:#897DB0;--die-glow:#7866B3;
+  --die-accent:#5F48A2;--die-accent2:#C27F9B;
+  --die-pattern:nebula-dust;
+}

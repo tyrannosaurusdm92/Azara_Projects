@@ -1,0 +1,5 @@
+/* Dragonheart: restrained, high-contrast fantasy dice design */
+.palette[data-design="dragonheart"]{
+  --die-base:#241039;--die-base2:#67438a;--die-ink:#ffffff;
+  --die-edge:#d6aef4;--die-glow:#ead6ff;
+}

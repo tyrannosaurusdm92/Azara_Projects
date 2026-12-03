@@ -1,0 +1,9 @@
+/* Pass 15 · supplied 3D dice integrated without modifying the original authored sheet. */
+.dice-reliquary{position:fixed;inset:3vh 3vw;width:min(1100px,94vw);height:min(760px,94vh);max-width:94vw;max-height:94vh;margin:auto;padding:0;color:#f7e8c7;background:linear-gradient(#152c3a,#0c1725);border:2px solid #be995d;border-radius:14px;box-shadow:0 20px 80px #000e;overflow:hidden}
+.dice-reliquary::backdrop{background:#000b;backdrop-filter:blur(3px)}
+.dice-reliquary-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 15px;border-bottom:1px solid #b69555}.dice-reliquary-head strong{font:700 1.06rem Georgia,serif}
+.dice-reliquary-stats{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:7px 15px;color:#dfede9;font-size:13px}
+#dice-equipped-name{font-weight:800;color:#f2ce80}#dice-current-note{flex:1;min-width:140px;text-align:right}
+#dice-reliquary-frame{display:block;width:100%;height:calc(100% - 158px);border:0;background:radial-gradient(ellipse at center,#33515a 0%,#162536 65%,#0a1522 100%)}
+.dice-reliquary-caption{font-size:11px;line-height:1.5;padding:7px 15px;margin:0;color:#e2d1b4;border-top:1px solid #3c5563}
+@media(max-width:650px){.dice-reliquary{inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0}.dice-reliquary-head{padding:8px}.dice-reliquary-stats{padding:6px 9px;font-size:12px}#dice-reliquary-frame{height:calc(100% - 176px)}.dice-reliquary-caption{font-size:10px;padding:5px 9px}}

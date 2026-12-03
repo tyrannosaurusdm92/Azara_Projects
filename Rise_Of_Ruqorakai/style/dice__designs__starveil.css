@@ -1,0 +1,5 @@
+/* Starveil: restrained, high-contrast fantasy dice design */
+.palette[data-design="starveil"]{
+  --die-base:#3b0702;--die-base2:#922e21;--die-ink:#ffffff;
+  --die-edge:#ff6b49;--die-glow:#ff9a78;
+}

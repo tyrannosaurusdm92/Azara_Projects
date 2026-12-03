@@ -1,0 +1,8 @@
+.rrq-inscription-dialog{box-sizing:border-box;width:min(820px,94vw);max-height:87vh;overflow:auto;background:#10242b;color:#f6ebd9;border:2px solid #ba9a63;border-radius:12px;padding:18px;box-shadow:0 20px 70px #000b}
+.rrq-inscription-dialog::backdrop{background:#02080bd9}
+.rrq-inscription-dialog>button{float:right;padding:8px 12px;margin:0 0 12px 12px}
+.rrq-inscription-dialog .rr32-panel{clear:both;padding:12px;border:1px solid #668d91;background:#132c34}
+.rrq-inscription-dialog .rr32-panel section{border-top:1px solid #5e7e7e;padding:12px 0;margin:12px 0}
+.rrq-inscription-dialog .rr32-plaque{display:flex;flex-wrap:wrap;gap:12px;padding:14px;background:#24353a;border:1px solid #ba9a63}
+.rrq-inscription-dialog .rr32-word{display:inline-flex;align-items:center;gap:2px}.rrq-inscription-dialog .rr32-glyph{width:38px;height:38px;object-fit:contain}
+.rrq-inscription-dialog .rr32-key{padding:10px;background:#17343a}.rrq-inscription-dialog button{cursor:pointer;margin:4px;padding:8px 12px}.rrq-inscription-dialog button:disabled{opacity:.48;cursor:not-allowed}.rrq-inscription-status{border-left:4px solid #ddb976;padding:10px;background:#293b3d}

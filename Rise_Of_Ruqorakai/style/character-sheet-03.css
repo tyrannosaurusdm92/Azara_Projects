@@ -1,0 +1,50 @@
+:root{--bg-home:url('../assets/images/steampunk_wallpaper.jpg')}
+
+/* BELAVADÓS CLASSICAL STEAMPUNK · VISUAL RETHEME ONLY (NO SHEET GRID DIMENSION CHANGES).
+   Original palette: rise-steampunk.css. Wallpaper: steampunk-background.css. */
+:root{--iron:#081116;--iron2:#172630;--deep:#0c1c25;--teal:#176b65;--cyan:#8de0dc;--brass:#c6a168;--copper:#f47745;--cream:#f3ead6;
+--navy:#081116;--navy2:#172630;--blue:#31545b;--gold:#c6a168;--gold2:#ffd12e;--paper:#f3ead6;--muted:#c0c9c7;--ink:#f3ead6;--line:#b69867;--green:#4eafa0;--red:#e78b74;--shadow:0 5px 0 #0007,0 16px 35px #0008;}
+html{background-color:#07090a}
+body{color:var(--cream);background-color:#07090a;background-image:linear-gradient(180deg,rgba(5,8,9,.30),rgba(5,8,9,.58)),var(--bg-home),radial-gradient(circle at 20% 20%,#1e454c,#09151c 70%);background-position:center center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed}
+.shell{background:rgba(12,28,37,.93);border-color:#765d36;outline-color:var(--brass);box-shadow:0 0 0 7px #153c4280,0 18px 75px #000c}
+.masthead{background:linear-gradient(135deg,#081116,#172e34 66%,#176b65);border-bottom-color:var(--brass)}.brand em{color:var(--gold2)}.brand-caption{color:#beddd9}
+.status{background:#24383a;color:#f5e5c2;border-bottom-color:var(--brass)}.save-status{color:#a0e1d3}
+.btn,button.btn{background:linear-gradient(#ffe5ae,#c6a168 57%,#846138);color:#1d1b16;border-color:#66502d;box-shadow:inset 0 1px #fff4d9,1px 2px #0008}
+.btn.secondary{background:linear-gradient(#367077,#234a51,#122e37);border-color:#ad9162;color:#f9edd7}.btn.danger{background:linear-gradient(#ffe1bf,#cf8359,#9b472f);border-color:#6d3226;color:#22150d}
+.module{background:linear-gradient(145deg,rgba(24,46,48,.98),rgba(12,28,37,.985));border-color:#ad8b5a;box-shadow:var(--shadow)}
+.module-hd{background:linear-gradient(105deg,#0a1920,#20484a 52%,#176b65 80%,#815a35);border-bottom-color:var(--brass)}.module-hd h2,.module-hd small{color:#fff0d3}
+.module-note{background:#393328;color:#eadbbf;border-bottom-color:#9b7f54}.module-body{color:#ecdfc7}.hint,.skilldetail,.schoolfocus,.covenant-note,.phase-help,.skill-total,.muted,.inline-help,.empty-callout,.module-body p,.field small{color:#c6d2cf}
+.subhead,.schoolname,.skillname,.axis-head strong,.field>label,.formlabel,.stat label,.resource label,.pronoun-forms b{color:#f6d7a0}
+.field input,.field select,.field textarea,.editable,.datatable input,.datatable select,.datatable textarea,.resource input,.axis-controls input[type=number],.stat input{background:#0b242b;color:#f6ead8;border-color:#617f7b;box-shadow:inset 1px 1px 3px #0008}
+.field input::placeholder,.field textarea::placeholder,.datatable input::placeholder{color:#acbdb8}.field input[readonly],.field select:disabled{background:#203439;color:#a8b9b6}
+.identity-summary,.distribution-summary,.covenant-result,.pronoun-preview,.class-summary{background:linear-gradient(125deg,#1b3b40,#142b31);border-color:#b49460;color:#f1e4c9}
+.identity-summary h3,.class-summary b,.distribution-summary>strong,.covenant-result h3,.pronoun-preview>b,.phase-name{color:#ffdb94}
+.identity-summary p,.class-summary .class-meta,.distribution-summary p,.covenant-result p,.covenant-result .overline,.covenant-result .profile-id{color:#d2d8cf}
+.summary-metrics>div,.stat,.derived-grid>div,.resource,.distribution-grid>span,.pronoun-forms>span,.tag,.phase-pill,.phase-legend span{background:#203b40;color:#e7dfc9;border-color:#856f4e}
+.summary-metrics b,.derived-grid b,.stat input,.distribution-grid b,.skillscore,.resource .resource-max,.schooltag{color:#f9d797}
+.summary-metrics span,.derived-grid span,.stat small,.distribution-grid small,.resource .resource-max,.field small{color:#c2d0ca}
+.stat{background:linear-gradient(#203d43,#142831)}.allocation{background:#1a4347;border-left-color:#77c8c2;color:#e0eeeb}.allocation.invalid{background:#523427;border-left-color:#f47745;color:#ffe3cc}
+.tablewrap{border-color:#8e7955}.datatable{background:#122a31;color:#f3ead6}.datatable th{background:#25474b;color:#ffe2a1}.datatable td{border-color:#4d665f;color:#e6dfcb}.datatable th{border-color:#8e7650}
+.table-empty,.empty-callout,.inline-help,.origin-help{background:#18343a;color:#d5e3dd;border-color:#5c908b}.row-remove{background:#542e2a;border-color:#bd6e59;color:#ffe2d7}
+.axis-card{background:#142e36;border-color:#55797b;border-left-color:#79c7cf}.axis-card.expression{background:#302b27;border-left-color:#d19e60}.axis-meta,.axis-question{color:#c6d5d1}.axis-endpoints .low{color:#f0a087}.axis-endpoints .high{color:#93ded0}
+.axis-controls input[type=range]::-webkit-slider-thumb{background:#ffd12e;border-color:#19434a}.axis-controls input[type=range]::-moz-range-thumb{background:#ffd12e;border-color:#19434a}
+.phase-legend span,.tag{color:#e5d2a3}.progress-track{background:#0c252c}.progress-track>span{background:linear-gradient(90deg,#176b65,#ffd12e)}
+.address-details{background:#132d33;border-color:#846f4c}.address-details summary{color:#f5d69a}.pronoun-forms>span{color:#fff0d9}
+#twoSpiritDialog{background:#132f33;color:#f6ead6;border-color:#ad8654}#twoSpiritDialog::backdrop{background:rgba(3,8,11,.85)}.culture-dialog-head{background:linear-gradient(95deg,#0c2027,#176b65)}.culture-dialog-body h2{color:#ffdc9b}.cultural-reference{color:#c9d3cd}
+footer{background:linear-gradient(95deg,#081116,#193e43,#176b65);border-top-color:#c6a168;color:#e8d7b7}footer b{color:#ffd12e}
+.floating-top{position:fixed;left:auto;right:20px;top:78px;bottom:auto;width:48px;height:48px;touch-action:none;user-select:none;cursor:grab;background:linear-gradient(145deg,#ffe6a9,#c49b5d 60%,#81522c);border:3px double #fff3c8;color:#09181b;box-shadow:0 6px 20px #000a;z-index:1205}
+.floating-top:active{cursor:grabbing}
+.sheet-flyout{position:fixed;left:0;top:0;z-index:1204;width:min(320px,calc(100vw - 20px));max-height:min(65vh,510px);overflow:auto;background:linear-gradient(155deg,#1b383c,#0d2129);border:2px solid #c6a168;border-radius:9px;padding:12px;box-shadow:0 14px 42px #000c;color:#f3ead6}
+.sheet-flyout[hidden]{display:none!important}.sheet-search-label{display:block;color:#ffdc9a;font-size:11px;font-weight:800;margin-bottom:6px}
+#sheetSearch{display:block;width:100%;padding:9px 10px;border:1px solid #8ab3aa;border-radius:4px;background:#092329;color:#f3ead6;font-size:12px}
+.sheet-menu-title{color:#ffd12e;border-bottom:1px solid #816946;margin:11px 0 6px;font:bold 11px/1.4 Georgia,serif;letter-spacing:.04em}
+.sheet-section-links,.sheet-search-results{display:grid;gap:5px}.sheet-flyout button{display:block;text-align:left;width:100%;padding:8px;border:1px solid #547b78;border-radius:5px;background:#1e4549;color:#f7e9ce;font-size:11px;cursor:pointer}
+.sheet-flyout button:hover,.sheet-flyout button:focus-visible{background:#316466;border-color:#ffd12e}.sheet-search-results button{border-color:#987f4e;background:#273c3c;overflow-wrap:anywhere}
+.sheet-search-results .none{font-size:11px;color:#f4c9a4;padding:8px}.sheet-flyout .context{display:block;color:#c3cfcb;font-size:10px;font-weight:400;margin-top:3px}
+.sheet-search-hit{outline:3px solid #ffd12e!important;outline-offset:3px;transition:outline-color .45s}
+#sheetChoiceDialog{width:min(500px,calc(100vw - 28px));max-height:85vh;border:3px solid #c6a168;border-radius:8px;background:#142e32;color:#f6ead6;padding:17px;box-shadow:0 24px 72px #000c}
+#sheetChoiceDialog::backdrop{background:#000b}#sheetChoiceDialog h2{color:#ffdc9b;margin:0 0 9px;font:bold 18px Georgia,serif}#sheetChoiceDialog input{display:block;width:100%;margin:9px 0;padding:9px;border:1px solid #8ab3aa;background:#081d22;color:#fff3dc;border-radius:4px}
+#sheetChoiceDialog .section-actions{justify-content:flex-end}
+@media(max-width:530px){.floating-top{top:165px;right:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+@media print{body{background:#fff!important;color:#222!important}.sheet-flyout,.floating-top,#sheetChoiceDialog{display:none!important}}

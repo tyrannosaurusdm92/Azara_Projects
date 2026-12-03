@@ -1,0 +1,39 @@
+/* Pass 9 — User-supplied Classical Belavadós V9 industrial visual language. */
+:root{--cl-iron:#0b181d;--cl-brass:#c6a168;--cl-teal:#176b65;--cl-copper:#f47745;--cl-cream:#f3ead6}
+#game-screen{background-image:linear-gradient(145deg,rgba(5,12,17,.9),rgba(10,31,34,.87)),radial-gradient(circle at 90% 12%,rgba(37,108,102,.4),transparent 46%);}
+.game-header,.game-nav,.game-sidebar,.stage,.panel{border-color:rgba(198,161,104,.42)}
+.game-header{background:linear-gradient(110deg,#07161d,#173538 68%,#2b3c35);border-bottom:2px solid var(--cl-brass)}
+.game-logo strong,.stage h2{font-family:Georgia,'Times New Roman',serif;letter-spacing:.025em}
+.nav-btn.active{border-left-color:var(--cl-copper);background:linear-gradient(95deg,rgba(23,107,101,.53),transparent)}
+.btn.primary{background:linear-gradient(130deg,#b58b4c,#dfbc78,#a86d38);border-color:#ecce98;color:#151d1e}
+.authored-sheet-note{border:1px solid #a68a63;background:linear-gradient(135deg,#0c242c,#214039);padding:16px;border-radius:10px;margin-bottom:12px;color:#f3ead6}
+.authored-sheet-note p{color:#d7d3bd;line-height:1.55}.authored-sheet-wrap{border:2px solid #ae8e5f;box-shadow:0 8px 28px #0008;background:#101f23;border-radius:8px;overflow:hidden}
+#authored-sheet-frame{display:block;border:0;width:100%;height:clamp(650px,76vh,1100px);background:#0a1d24}
+.authored-sheet-wrap.expanded{position:fixed;z-index:10000;inset:8px;border:4px solid #c6a168;border-radius:9px;box-shadow:0 30px 95px #000e}
+.authored-sheet-wrap.expanded #authored-sheet-frame{height:100%;width:100%}body.original-sheet-expanded{overflow:hidden}
+.cls-banner{border:2px solid #9e8052;border-radius:10px;padding:18px 20px;margin-bottom:13px;background:radial-gradient(circle at 93% 0%,#1f5651 0%,#0b232d 65%)}
+.cls-banner h3{font:700 clamp(1.25rem,2.4vw,2rem) Georgia,serif;color:#f6d79c;margin:6px 0}
+.cls-banner p{color:#c9d5cb;line-height:1.65;max-width:920px}
+.cls-transit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:0 0 14px}.cls-transit figure{margin:0;border:1px solid #9b8057;border-radius:9px;overflow:hidden;background:radial-gradient(circle,#2a5350,#11252c 70%)}.cls-transit img{width:100%;height:120px;object-fit:contain;padding:7px;display:block}.cls-transit figcaption{text-align:center;font:700 .85rem Georgia,serif;background:#1b3436;color:#edcd96;padding:7px}
+.cls-controls{display:flex;align-items:end;gap:9px;flex-wrap:wrap;border:1px solid #896d4e;padding:11px;background:#142e35;border-radius:9px 9px 0 0}
+.cls-controls .field{min-width:min(320px,100%);flex:1}.cls-controls .field select{width:100%;max-width:100%;min-height:42px;background:#0a2228;border:1px solid #7da4a0;border-radius:5px;color:#f3ead6;padding:8px}.cls-zoom{display:flex;gap:4px}.cls-zoom button{min-width:42px;min-height:42px;font-size:24px;font-weight:700;border:1px solid #bb9863;border-radius:5px;background:#193e43;color:#f8dda8;cursor:pointer}
+.cls-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(250px,.85fr);gap:0;border:1px solid #98774e;border-top:0;border-radius:0 0 10px 10px;overflow:hidden}
+.cls-map-cell{background:#0e1e25;min-width:0;padding:12px}.cls-map-head{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;color:#e9c885;font:700 .9rem Georgia,serif;margin-bottom:9px}.cls-map-head span{font:700 .67rem Arial,sans-serif;letter-spacing:.08em;color:#95bab5}
+#cls-svg{display:block;width:100%;aspect-ratio:1;border:5px double #9c7b52;border-radius:7px;cursor:grab;touch-action:none;background:#91a284;box-shadow:inset 0 0 0 3px #302e22;max-height:76vh}
+#cls-svg:active{cursor:grabbing}.cls-footprint{cursor:pointer;transition:stroke-width .16s}.cls-footprint:hover,.cls-footprint:focus,.cls-footprint.selected{fill:#ffe5aa!important;stroke:#832e1b!important;stroke-width:5!important;opacity:1!important;outline:none}
+.cls-tiny{font-size:.75rem;color:#acbfb8;margin:9px 2px;line-height:1.45}.cls-search{display:block;margin:10px 0}.cls-search input{display:block;margin-top:6px;width:100%;background:#091b20;color:#fff0d3;border:1px solid #6b9690;padding:10px;border-radius:5px;min-height:42px}
+.cls-results{display:grid;gap:4px;max-height:200px;overflow:auto}.cls-result,.cls-person{background:#15383b;color:#f0dfc5;border:1px solid #6e8b7e;border-radius:5px;padding:8px;text-align:left;cursor:pointer}.cls-result small{display:block;color:#b5cdc5;margin-top:3px;font-size:.72rem}.cls-result:hover,.cls-person:hover{background:#255d5b;border-color:#edc77a}
+.cls-detail{border-left:1px solid #977a55;background:linear-gradient(150deg,#183438,#0c2129);padding:13px;min-width:0;max-height:860px;overflow:auto}.cls-detail-header{font-size:.69rem;font-weight:800;letter-spacing:.09em;color:#e9ca95;border-bottom:1px solid #957d56;padding-bottom:10px}.cls-detail-header b{display:block;font:700 1.1rem Georgia,serif;color:#f4ead5;letter-spacing:0;margin:7px 0}.cls-info h3{font:700 1.3rem Georgia,serif;color:#f6ce88;margin:13px 0 6px}.cls-info h4{font:700 1rem Georgia,serif;color:#f1d5a2;margin:13px 0 6px}.cls-info p{color:#cbd4ca;font-size:.84rem;line-height:1.58}.cls-info summary{color:#f3d79c;cursor:pointer;padding:8px 3px;font-weight:700}.cls-room-list{display:grid;gap:5px;max-height:260px;overflow:auto;color:#cbd7ce;font-size:.75rem}.cls-room-list>div{padding:6px;border:1px solid #436563;border-radius:4px;background:#14333b}.cls-person-list{display:flex;gap:6px;flex-wrap:wrap}.cls-person{padding:7px;font-size:.77rem}
+@media(max-width:900px){.cls-grid{grid-template-columns:1fr}.cls-detail{border-left:0;border-top:1px solid #977a55;max-height:none}.cls-transit img{height:100px}}
+@media(max-width:530px){.cls-transit{grid-template-columns:repeat(2,minmax(0,1fr))}.cls-controls{align-items:stretch}.cls-controls>.btn{width:100%}.cls-zoom{justify-content:flex-end}.cls-banner{padding:14px}.cls-map-cell{padding:7px}.cls-map-head span{font-size:.6rem}#authored-sheet-frame{height:74vh;min-height:640px}}
+@media(prefers-reduced-motion:reduce){.cls-footprint{transition:none}}
+
+.creator-original-note{font-size:.83rem;color:#ead9bb;background:#1c3539;border:1px solid #b29467;padding:9px;margin-bottom:7px;border-radius:5px}.creator-original-frame{display:block;width:100%;height:570px;border:2px solid #b29467;border-radius:7px;background:#0d2028}@media(max-width:530px){.creator-original-frame{height:475px}}
+
+/* Close control remains visible above the original sheet when full-screen. */
+.authored-sheet-wrap{position:relative}
+.authored-sheet-close{display:none;position:absolute;top:10px;right:10px;z-index:5;border:2px solid #c6a168;border-radius:7px;background:#182f36;color:#f6ead6;font-weight:800;padding:9px 14px;min-height:44px;cursor:pointer}
+.authored-sheet-wrap.expanded .authored-sheet-close{display:block}
+
+/* Permanent atlas map: pin fills stay opaque; roof and pin are independent targets. */
+#cls-svg .building-art[data-id]>.roof,#cls-svg .building-art[data-id]>.grounds,#cls-svg .building-art[data-id]>.farm-plot{pointer-events:visiblePainted!important;cursor:pointer}#cls-svg .map-pin .pin-drop{pointer-events:visiblePainted!important;opacity:1!important;fill-opacity:1!important;stroke-opacity:1!important;stroke-width:1.5px}#cls-svg .map-pin:hover .pin-drop,#cls-svg .map-pin:focus-visible .pin-drop{stroke-width:2px}#cls-svg .map-pin.active .pin-drop{stroke-width:3px}#cls-svg .building-art.active>.roof{stroke:#ffd12e;stroke-width:2px}

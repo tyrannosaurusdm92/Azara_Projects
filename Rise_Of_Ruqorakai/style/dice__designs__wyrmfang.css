@@ -1,0 +1,5 @@
+/* Wyrmfang: restrained, high-contrast fantasy dice design */
+.palette[data-design="wyrmfang"]{
+  --die-base:#26310a;--die-base2:#537e27;--die-ink:#ffffff;
+  --die-edge:#cfff72;--die-glow:#dfff9a;
+}

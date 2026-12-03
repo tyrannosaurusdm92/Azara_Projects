@@ -1,0 +1,7 @@
+/* Faeribbon Reverie: original fantasy palette, applied to every die size. */
+.palette[data-design="faeribbon-reverie"]{
+  --die-base:#D8AED4;--die-base2:#B6DDD8;--die-ink:#281936;
+  --die-edge:#C49BCB;--die-glow:#E1B4D8;
+  --die-accent:#F2BDD3;--die-accent2:#A9C4E6;
+  --die-pattern:pastel-clouds;
+}

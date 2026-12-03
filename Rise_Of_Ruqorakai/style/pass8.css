@@ -1,0 +1,17 @@
+/* Pass 8 continuity archive and safe school study. */
+.branch-archive-section {margin-bottom:18px}
+.branch-grid,.practica-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.branch-slot,.practica-card{border:1px solid #658292;border-radius:7px;padding:13px;background:#142a3b;min-width:0}
+.branch-slot .branch-heading{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.branch-slot small,.practica-card small{color:#b2cbd2}
+.branch-corrupt{border-color:#a96f61}
+.branch-slot .field,.practica-card .field{margin-bottom:10px}
+.branch-slot input,.practica-card select{width:100%;max-width:100%;min-width:0}
+.branch-slot .inline-actions{display:flex;gap:6px;flex-wrap:wrap}
+.branch-slot button,.practica-card button{min-height:38px}
+.practica-panel{margin-top:18px}
+.practica-card p{line-height:1.55}
+#branch-archive-dialog{width:min(900px,calc(100vw - 24px));max-height:90vh;overflow-y:auto}
+#branch-archive-dialog .branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:720px){.branch-grid,.practica-grid,#branch-archive-dialog .branch-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.branch-slot,.practica-card{scroll-behavior:auto;transition:none}}

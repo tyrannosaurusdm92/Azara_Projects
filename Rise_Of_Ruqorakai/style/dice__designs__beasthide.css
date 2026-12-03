@@ -1,0 +1,5 @@
+/* Beasthide: restrained, high-contrast fantasy dice design */
+.palette[data-design="beasthide"]{
+  --die-base:#21140d;--die-base2:#79502e;--die-ink:#fff2df;
+  --die-edge:#b7875c;--die-glow:#d9b48e;
+}

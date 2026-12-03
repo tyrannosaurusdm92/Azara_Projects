@@ -1,0 +1,5 @@
+/* Relicforged: restrained, high-contrast fantasy dice design */
+.palette[data-design="relicforged"]{
+  --die-base:#311607;--die-base2:#874619;--die-ink:#fff6e9;
+  --die-edge:#e68b42;--die-glow:#ffc28d;
+}

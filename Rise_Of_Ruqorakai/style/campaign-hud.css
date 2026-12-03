@@ -1,0 +1,21 @@
+#rrNative{position:fixed;inset:0;z-index:20;pointer-events:none;min-height:0!important;background:none!important;color:var(--ink)}
+#rrNative>#start-screen{pointer-events:auto;position:absolute;inset:var(--hud-height,86px) 0 0;overflow:auto;min-height:0!important;z-index:20}
+#rrNative>#creator-screen,#rrNative>#game-screen{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(100%);pointer-events:none!important;min-height:0!important}
+#rrNative>dialog,#rrNative>dialog *{pointer-events:auto}#rrNative>#toast{pointer-events:none;z-index:5000;top:auto;bottom:18px}
+#rrCampaignBar{position:fixed;z-index:10000;left:50%;bottom:12px;transform:translateX(-50%);width:min(760px,96vw);background:#101e27;border:1px solid #c6a168;border-radius:8px;padding:8px;box-shadow:0 4px 25px #000b;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#f3ead6;font:13px system-ui}
+#rrCampaignBar[hidden]{display:none!important}#rrCampaignBar button,.rrViewportBar button{background:#273f45;color:#f3ead6;border:1px solid #c6a168;border-radius:4px;padding:7px 11px;cursor:pointer}#rrCampaignBar button:first-child{background:#c6a168;color:#081116;font-weight:bold}#rrCreationStatus{flex-basis:100%;font-size:12px;color:#f3dca6}
+#gameViewport{overflow:hidden;background:#081116!important;display:flex;flex-direction:column;isolation:isolate}
+#rrWorldFrame{display:block;width:100%;height:100%;border:0;background:#081116;flex:1;min-height:0}#rrWorldFrame[hidden]{display:none!important}
+.rrViewportBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:#0a1920;color:#e7d8b9;border-bottom:1px solid #967b52;padding:6px;font:12px system-ui;z-index:1}.rrViewportBar[hidden]{display:none!important}.rrViewportBar span{flex:1}
+#rrViewportNative{flex:1;min-height:0;overflow:auto;padding:12px;background:#0a1920;color:#e4e9e6}#rrViewportNative[hidden]{display:none!important}
+.rrPanelNative{margin:9px 0 0;padding:9px;border:1px solid #806c4a;background:#101f2c;color:#e4e9e6;border-radius:5px;overflow:auto;min-width:0}.rrPanelNative[hidden]{display:none!important}
+.rr-native-surface{--bg:#08111a;--panel:#101f2c;--panel2:#132837;--line:#284257;--gold:#d4bd7f;--gold2:#f3dda4;--sea:#7dc5be;--ink:#e4e9e6;--muted:#a3b2bb;--faint:#708998;--warn:#edaa8e;--success:#a4d5b2;--font-mono:Consolas,monospace;--font-serif:Georgia,serif;font-size:13px;line-height:1.45;color:var(--ink)}
+.rrPanelNative .tab-content,.rr-native-surface .tab-content{max-width:100%;min-width:0;width:100%}.rrPanelNative .data-card{overflow-wrap:anywhere}.rrPanelNative .sheet-block,.rrPanelNative .card-list{min-width:0}.rr-native-surface .tab-content[hidden]{display:none!important}
+.rr-native-surface .cls-map{max-width:100%}.rr-native-surface .cls-layout{grid-template-columns:minmax(0,1fr)!important}.rr-native-surface .btn{min-height:32px;padding:7px 10px}.rr-native-surface .stage{max-width:none}.rr-native-surface .landing{max-width:900px}
+.rr-native-surface dialog::backdrop{background:#000b}#rrNative>dialog{z-index:5000}#rrNative #dice-reliquary-dialog{pointer-events:auto}
+.rrHudNote{font-size:12px;color:#d1b880;margin:5px 0}.rrNativeActions{display:flex;flex-wrap:wrap;gap:5px}.rrNativeActions button{margin:2px}
+
+.rrPanelNative,#rrViewportNative{min-height:0!important;height:auto}
+
+/* Pass 33: isolated alignment quiz window, over the existing creation HUD. */
+#rrNative>#quiz-dialog{position:fixed;inset:0;margin:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;border:0;background:transparent;overflow:hidden;box-shadow:none;z-index:2147483000}#rrNative>#quiz-dialog::backdrop{background:rgba(3,9,13,.42);backdrop-filter:none}#rrAlignmentQuizFrame{display:block;width:100%;height:100%;border:0;background:transparent}#rrQuizCancel{position:absolute;right:12px;bottom:12px;padding:8px 12px;background:#233e42;color:#f3ead6;border:1px solid #c6a168;border-radius:5px;z-index:2}

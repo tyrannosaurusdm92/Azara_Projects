@@ -1,0 +1,5 @@
+/* Moonspire: restrained, high-contrast fantasy dice design */
+.palette[data-design="moonspire"]{
+  --die-base:#07102f;--die-base2:#142b6f;--die-ink:#ffffff;
+  --die-edge:#668cff;--die-glow:#9ab5ff;
+}

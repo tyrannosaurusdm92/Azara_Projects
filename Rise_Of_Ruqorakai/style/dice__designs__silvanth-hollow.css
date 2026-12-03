@@ -1,0 +1,7 @@
+/* Silvanth Hollow: original fantasy palette, applied to every die size. */
+.palette[data-design="silvanth-hollow"]{
+  --die-base:#162B21;--die-base2:#376348;--die-ink:#FFF8E2;
+  --die-edge:#6E9873;--die-glow:#719B69;
+  --die-accent:#82AB69;--die-accent2:#A2A06B;
+  --die-pattern:mosswood-veins;
+}

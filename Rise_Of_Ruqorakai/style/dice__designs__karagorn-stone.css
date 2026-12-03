@@ -1,0 +1,7 @@
+/* Karagorn Oathstone: original fantasy palette, applied to every die size. */
+.palette[data-design="karagorn-stone"]{
+  --die-base:#28343D;--die-base2:#586674;--die-ink:#FFFAEA;
+  --die-edge:#A0ADB5;--die-glow:#A5BAC8;
+  --die-accent:#8999A3;--die-accent2:#C2AA8C;
+  --die-pattern:granite-strata;
+}

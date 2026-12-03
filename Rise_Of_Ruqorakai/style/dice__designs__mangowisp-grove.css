@@ -1,0 +1,7 @@
+/* Mangowisp Grove: original fantasy palette, applied to every die size. */
+.palette[data-design="mangowisp-grove"]{
+  --die-base:#F0B95F;--die-base2:#EF8960;--die-ink:#282018;
+  --die-edge:#56956E;--die-glow:#F6C56B;
+  --die-accent:#9ECA5F;--die-accent2:#FA7F68;
+  --die-pattern:fruit-marble;
+}

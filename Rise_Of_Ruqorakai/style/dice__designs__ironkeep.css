@@ -1,0 +1,5 @@
+/* Ironkeep: restrained, high-contrast fantasy dice design */
+.palette[data-design="ironkeep"]{
+  --die-base:#3b2a00;--die-base2:#90610d;--die-ink:#fff7cf;
+  --die-edge:#ffd95a;--die-glow:#fff1a0;
+}

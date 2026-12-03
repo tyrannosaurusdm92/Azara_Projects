@@ -1,0 +1,7 @@
+/* Thalasyr’s Wake: original fantasy palette, applied to every die size. */
+.palette[data-design="thalasyrs-wake"]{
+  --die-base:#0C3447;--die-base2:#237181;--die-ink:#F5FEFF;
+  --die-edge:#71B3B6;--die-glow:#77B7B6;
+  --die-accent:#4FA3A3;--die-accent2:#AACCC2;
+  --die-pattern:tidal-currents;
+}

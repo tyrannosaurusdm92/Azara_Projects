@@ -1,0 +1,4 @@
+/* Pass 11 — title identity, one logo placement only. */
+.pass11-title-logo{display:block;width:min(228px,50vw);height:auto;max-height:158px;object-fit:contain;margin:10px auto 6px;filter:drop-shadow(0 8px 18px #020b12b0)}
+.start-screen .crest{display:none}
+@media(max-width:500px){.pass11-title-logo{width:min(158px,45vw);max-height:106px;margin:4px auto 5px}}

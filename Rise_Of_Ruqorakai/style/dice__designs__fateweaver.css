@@ -1,0 +1,5 @@
+/* Fateweaver: restrained, high-contrast fantasy dice design */
+.palette[data-design="fateweaver"]{
+  --die-base:#040607;--die-base2:#0b1215;--die-ink:#8ff7ff;
+  --die-edge:#00eaff;--die-glow:#62f6ff;--die-finish:black-accent;
+}

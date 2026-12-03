@@ -1,0 +1,7 @@
+/* Clockspire Oath: original fantasy palette, applied to every die size. */
+.palette[data-design="clockspire-oath"]{
+  --die-base:#241E1C;--die-base2:#5C4736;--die-ink:#FFF1C9;
+  --die-edge:#A47B50;--die-glow:#BA9A67;
+  --die-accent:#8D6543;--die-accent2:#D1A868;
+  --die-pattern:clockwork-etch;
+}

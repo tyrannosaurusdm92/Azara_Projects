@@ -1,0 +1,2 @@
+:focus-visible{outline:3px solid #ffe49a!important;outline-offset:3px}button,select,input{min-height:42px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

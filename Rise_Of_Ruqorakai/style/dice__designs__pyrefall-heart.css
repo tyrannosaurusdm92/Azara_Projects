@@ -1,0 +1,7 @@
+/* Pyrefall Heart: original fantasy palette, applied to every die size. */
+.palette[data-design="pyrefall-heart"]{
+  --die-base:#241317;--die-base2:#663022;--die-ink:#FFF1D5;
+  --die-edge:#E57945;--die-glow:#B64A32;
+  --die-accent:#D4512B;--die-accent2:#F09D45;
+  --die-pattern:magma-fissures;
+}
