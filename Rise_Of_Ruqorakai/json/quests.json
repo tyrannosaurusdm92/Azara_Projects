@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "quest-measured-river",
+      "title": "Measured River",
+      "type": "investigation",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "213 CE floodbank",
+      "hook": "Dam bracing fails; three groups offer incompatible repair plans.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Inspect the old plans with Nera",
+        "Ask workers about load",
+        "Accept survey office instruments under a public witness"
+      ],
+      "endings": [
+        "Publish measurements and fund a local repair",
+        "Allow an independently audited Dominion repair",
+        "Leave with the disputed evidence, then return with another engineer"
+      ],
+      "clueIds": [
+        "dam_report",
+        "worker_testimony"
+      ],
+      "responsibleFactionId": "faction-floodbank-assembly",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-measured-river-witnessed",
+        "quest-measured-river-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-passage-without-names",
+      "title": "Passage Without Names",
+      "type": "character",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "river crossing",
+      "hook": "A traveler needs passage but a new permit asks for a private name.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Negotiate anonymous transit",
+        "Request a lawful temporary pass",
+        "Seek an unregistered path with passenger consent"
+      ],
+      "endings": [
+        "Passenger reaches refuge",
+        "Passenger chooses to remain; protected identity preserved",
+        "Permit appeal begins with witness protection"
+      ],
+      "clueIds": [
+        "traveler_consent",
+        "registry_rule"
+      ],
+      "responsibleFactionId": "faction-independent-ferrymen",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-passage-without-names-witnessed",
+        "quest-passage-without-names-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-the-three-seals",
+      "title": "The Three Seals",
+      "type": "political",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "market registry",
+      "hook": "Three conflicting trade seals authorize the same shipment.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Assay all seals",
+        "Interview three signers",
+        "Invite a neutral clerk"
+      ],
+      "endings": [
+        "Expose a forgery",
+        "Prove an administrative error",
+        "Withdraw an accusation and repair trust"
+      ],
+      "clueIds": [
+        "seal_provenance",
+        "owner_consent"
+      ],
+      "responsibleFactionId": "faction-merchant-compact",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-the-three-seals-witnessed",
+        "quest-the-three-seals-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-sparks-beneath-the-rail",
+      "title": "Sparks Beneath the Rail",
+      "type": "engineering",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "rail undercroft",
+      "hook": "A rail fault may be sabotage, accident or a nesting creature.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Inspect damage",
+        "Evacuate workers",
+        "Study the scuttler nest without force"
+      ],
+      "endings": [
+        "Repair and relocate the nest",
+        "Close the line pending inquiry",
+        "Find a replacement route with the workers"
+      ],
+      "clueIds": [
+        "fault_pattern",
+        "nest_location"
+      ],
+      "responsibleFactionId": "faction-rail-ward-workers",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-sparks-beneath-the-rail-witnessed",
+        "quest-sparks-beneath-the-rail-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-name-on-the-wind",
+      "title": "Name on the Wind",
+      "type": "historical",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "archive depot",
+      "hook": "A displaced family asks who signed an old relocation list.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Compare witness accounts",
+        "Recover a document copy",
+        "Ask permission before sharing names"
+      ],
+      "endings": [
+        "Publish verified names with consent",
+        "Seal names but preserve testimony",
+        "Acknowledge the list is incomplete and continue investigating"
+      ],
+      "clueIds": [
+        "copy_status",
+        "witness_permission"
+      ],
+      "responsibleFactionId": "faction-testimony-circle",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-name-on-the-wind-witnessed",
+        "quest-name-on-the-wind-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-a-place-at-the-table",
+      "title": "A Place at the Table",
+      "type": "social",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "sanctuary house",
+      "hook": "A food shortage turns neighbors against newcomers.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Audit supplies",
+        "Negotiate shared stores",
+        "Find an alternate delivery route"
+      ],
+      "endings": [
+        "Proportionate rationing with consent",
+        "Emergency trade without a monopoly",
+        "Residents reject an unfair plan and design another"
+      ],
+      "clueIds": [
+        "store_count",
+        "household_needs"
+      ],
+      "responsibleFactionId": "faction-sanctuary-house",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-a-place-at-the-table-witnessed",
+        "quest-a-place-at-the-table-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-the-warrant-of-smoke",
+      "title": "The Warrant of Smoke",
+      "type": "main",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "border office",
+      "hook": "An exclusive transport charter gives an official power to block independent relief.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Document the charter",
+        "Petition for an exception",
+        "Build a lawful alternative route",
+        "Help the official inspect their own suppliers"
+      ],
+      "endings": [
+        "Limited charter revision",
+        "Local refusal triggers new logistics",
+        "Imperial route opens with independent oversight"
+      ],
+      "clueIds": [
+        "charter_clause",
+        "relief_need"
+      ],
+      "responsibleFactionId": "faction-iron-survey-office",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-the-warrant-of-smoke-witnessed",
+        "quest-the-warrant-of-smoke-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    },
+    {
+      "id": "quest-what-the-map-omits",
+      "title": "What the Map Omits",
+      "type": "main",
+      "era": "Classical, proposal for campaign beginning 213 CE",
+      "locationContext": "multi-province",
+      "hook": "The player finds contradictory route maps and survivor testimonies about previous conquests.",
+      "states": [
+        "unseen",
+        "offered",
+        "active",
+        "complicated",
+        "resolved",
+        "deferred"
+      ],
+      "approaches": [
+        "Survey safely",
+        "Interview separated witnesses",
+        "Publish uncertainty with evidence grades"
+      ],
+      "endings": [
+        "Responsible public history",
+        "Confidential witness network",
+        "Contested report remains open for later chapters"
+      ],
+      "clueIds": [
+        "zephonarai_record",
+        "route_uncertainty"
+      ],
+      "responsibleFactionId": "faction-testimony-circle",
+      "entryConditions": [
+        "Location reachable in living Belavadós before 276 CE",
+        "Player has an available lead or witnessed the scene"
+      ],
+      "failForward": "A failed check changes access, time, trust or danger and opens a new lead; it never erases essential evidence.",
+      "worldFlags": [
+        "quest-what-the-map-omits-witnessed",
+        "quest-what-the-map-omits-outcome"
+      ],
+      "alignmentPolicy": "Only authored voluntary decisions with documented circumstances may carry justified deltas; no quest reward translates to alignment.",
+      "consequenceScope": "Local outcomes persist; none prevents the canon destruction in 276 CE.",
+      "sourceStatus": "NEW_PROPOSED_QUEST_NOT_HISTORICAL_CANON"
+    }
+  ]
+}

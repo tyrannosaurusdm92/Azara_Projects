@@ -1,0 +1,1071 @@
+{
+  "schemaVersion": "1.1.0",
+  "records": [
+    {
+      "id": "armor-road-linen",
+      "name": "Road Linen",
+      "slot": "body",
+      "kind": "clothing",
+      "physicalAbsorb": 0,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 1,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 7,
+      "noise": 0,
+      "environmentProtection": "Dry quickly; no heat insulation.",
+      "specialEffect": "Dry quickly; no heat insulation.",
+      "repairMaterials": [
+        "linen"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 36,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 36,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-sealed-raincloak",
+      "name": "Sealed Raincloak",
+      "slot": "body",
+      "kind": "clothing",
+      "physicalAbsorb": 0,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 1
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 2,
+      "environmentProtection": "Water exposure -1 severity.",
+      "specialEffect": "Water exposure -1 severity.",
+      "repairMaterials": [
+        "waxed",
+        "cloth"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 67,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 67,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-ashweave-robe",
+      "name": "Ashweave Robe",
+      "slot": "body",
+      "kind": "robe",
+      "physicalAbsorb": 1,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 1,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "First fire hazard per scene -1 severity.",
+      "specialEffect": "First fire hazard per scene -1 severity.",
+      "repairMaterials": [
+        "woven",
+        "thread"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 67,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 67,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-quilted-fieldcoat",
+      "name": "Quilted Fieldcoat",
+      "slot": "body",
+      "kind": "padded",
+      "physicalAbsorb": 1,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 4,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 10,
+      "noise": 1,
+      "environmentProtection": "Breath cost +0.",
+      "specialEffect": "Breath cost +0.",
+      "repairMaterials": [
+        "layered",
+        "fabric"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 69,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 69,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-cured-hide-coat",
+      "name": "Cured Hide Coat",
+      "slot": "body",
+      "kind": "leather",
+      "physicalAbsorb": 2,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 5,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 11,
+      "noise": 1,
+      "environmentProtection": "Quiet in damp conditions.",
+      "specialEffect": "Quiet in damp conditions.",
+      "repairMaterials": [
+        "cured",
+        "hide"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 80,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 80,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-reedscale-vest",
+      "name": "Reedscale Vest",
+      "slot": "body",
+      "kind": "scale",
+      "physicalAbsorb": 2,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 6,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 12,
+      "noise": 2,
+      "environmentProtection": "One contact from behind ignores 1 absorb.",
+      "specialEffect": "One contact from behind ignores 1 absorb.",
+      "repairMaterials": [
+        "wood",
+        "scale"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 111,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 111,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-harbor-rivetcoat",
+      "name": "Harbor Rivetcoat",
+      "slot": "body",
+      "kind": "brigandine",
+      "physicalAbsorb": 3,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 8,
+      "breathSurchargePerBeat": 2,
+      "mobilityPressure": 1,
+      "durabilityMax": 14,
+      "noise": 2,
+      "environmentProtection": "Open seams can be targeted by precision.",
+      "specialEffect": "Open seams can be targeted by precision.",
+      "repairMaterials": [
+        "riveted",
+        "plate",
+        "and",
+        "cloth"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 113,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 113,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-chainwater-hauberk",
+      "name": "Chainwater Hauberk",
+      "slot": "body",
+      "kind": "mail",
+      "physicalAbsorb": 3,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 9,
+      "breathSurchargePerBeat": 2,
+      "mobilityPressure": 1,
+      "durabilityMax": 15,
+      "noise": 3,
+      "environmentProtection": "Heat and cold hazards +1 severity without underlayer.",
+      "specialEffect": "Heat and cold hazards +1 severity without underlayer.",
+      "repairMaterials": [
+        "iron",
+        "rings"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 124,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 124,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-fossil-lamellar",
+      "name": "Fossil Lamellar",
+      "slot": "body",
+      "kind": "lamellar",
+      "physicalAbsorb": 3,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 8,
+      "breathSurchargePerBeat": 2,
+      "mobilityPressure": 1,
+      "durabilityMax": 14,
+      "noise": 2,
+      "environmentProtection": "Repairs require matching cord and plates.",
+      "specialEffect": "Repairs require matching cord and plates.",
+      "repairMaterials": [
+        "laced",
+        "ceramic",
+        "plates"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 133,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 133,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-ironheart-cuirass",
+      "name": "Ironheart Cuirass",
+      "slot": "body",
+      "kind": "plate",
+      "physicalAbsorb": 4,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 12,
+      "breathSurchargePerBeat": 3,
+      "mobilityPressure": 1,
+      "durabilityMax": 18,
+      "noise": 3,
+      "environmentProtection": "Climb pressure +2; no ideology assigned to user.",
+      "specialEffect": "Climb pressure +2; no ideology assigned to user.",
+      "repairMaterials": [
+        "shaped",
+        "steel"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "uncommon",
+      "valueCopper": 177,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 177,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-floodwork-suit",
+      "name": "Floodwork Suit",
+      "slot": "body",
+      "kind": "specialist",
+      "physicalAbsorb": 2,
+      "magicWard": 2,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 1
+      },
+      "mass": 9,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 1,
+      "durabilityMax": 15,
+      "noise": 2,
+      "environmentProtection": "Water exposure -2; heat exposure +1.",
+      "specialEffect": "Water exposure -2; heat exposure +1.",
+      "repairMaterials": [
+        "sealed",
+        "canvas"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "uncommon",
+      "valueCopper": 164,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 164,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-witness-mantle",
+      "name": "Witness Mantle",
+      "slot": "body",
+      "kind": "ceremonial",
+      "physicalAbsorb": 1,
+      "magicWard": 2,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 3,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 9,
+      "noise": 0,
+      "environmentProtection": "One protected document ignores rain.",
+      "specialEffect": "One protected document ignores rain.",
+      "repairMaterials": [
+        "treated",
+        "silk"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 98,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 98,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-moonwell-mantle",
+      "name": "Moonwell Mantle",
+      "slot": "body",
+      "kind": "magical",
+      "physicalAbsorb": 1,
+      "magicWard": 3,
+      "elementalResistance": {
+        "heat": 1,
+        "wet": 0
+      },
+      "mass": 4,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 10,
+      "noise": 1,
+      "environmentProtection": "One hostile ward loses 1 impact once per scene.",
+      "specialEffect": "One hostile ward loses 1 impact once per scene.",
+      "repairMaterials": [
+        "enchanted",
+        "wool"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "rare",
+      "valueCopper": 129,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 129,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-gatewatch-helm",
+      "name": "Gatewatch Helm",
+      "slot": "helmet",
+      "kind": "helmet",
+      "physicalAbsorb": 2,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 3,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 9,
+      "noise": 1,
+      "environmentProtection": "Prevents first stunned condition from falling debris.",
+      "specialEffect": "Prevents first stunned condition from falling debris.",
+      "repairMaterials": [
+        "iron",
+        "leather"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 58,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 58,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-farview-hood",
+      "name": "Farview Hood",
+      "slot": "helmet",
+      "kind": "helmet",
+      "physicalAbsorb": 1,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Awareness +1 edge in heavy glare, no combat bonus.",
+      "specialEffect": "Awareness +1 edge in heavy glare, no combat bonus.",
+      "repairMaterials": [
+        "layered",
+        "cloth"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 67,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 67,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-portwork-gauntlets",
+      "name": "Portwork Gauntlets",
+      "slot": "hands",
+      "kind": "hands",
+      "physicalAbsorb": 1,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Handling hot rigging +1 tool edge.",
+      "specialEffect": "Handling hot rigging +1 tool edge.",
+      "repairMaterials": [
+        "leather",
+        "iron"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 47,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 47,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-moorland-greaves",
+      "name": "Moorland Greaves",
+      "slot": "legs",
+      "kind": "legs",
+      "physicalAbsorb": 2,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 3,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 9,
+      "noise": 1,
+      "environmentProtection": "Mud travel pressure -1.",
+      "specialEffect": "Mud travel pressure -1.",
+      "repairMaterials": [
+        "leather",
+        "plates"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 58,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 58,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-harbor-boots",
+      "name": "Harbor Boots",
+      "slot": "feet",
+      "kind": "feet",
+      "physicalAbsorb": 1,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Wet deck footwork +1 prep.",
+      "specialEffect": "Wet deck footwork +1 prep.",
+      "repairMaterials": [
+        "rubberized",
+        "leather"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 47,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 47,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-oathbound-shield",
+      "name": "Oathbound Shield",
+      "slot": "shield",
+      "kind": "shield",
+      "physicalAbsorb": 2,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 5,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 11,
+      "noise": 2,
+      "environmentProtection": "Brace absorbs an additional 1 at Breath cost 2.",
+      "specialEffect": "Brace absorbs an additional 1 at Breath cost 2.",
+      "repairMaterials": [
+        "wood",
+        "iron"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 100,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 100,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-quayside-buckler",
+      "name": "Quayside Buckler",
+      "slot": "shield",
+      "kind": "shield",
+      "physicalAbsorb": 1,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Parry preparation +1 when paired with a light blade.",
+      "specialEffect": "Parry preparation +1 when paired with a light blade.",
+      "repairMaterials": [
+        "steel"
+      ],
+      "craftStation": "workbench for physical pieces; witnessed ward site for magical pieces",
+      "rarity": "common",
+      "valueCopper": 47,
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 47,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-windwoven-travelcoat",
+      "name": "Windwoven Travelcoat",
+      "slot": "body",
+      "kind": "light",
+      "physicalAbsorb": 0,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 1,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Breathable travel clothing, modest shelter bonus.",
+      "specialEffect": "Breathable travel clothing, modest shelter bonus.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 28,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A01",
+      "valueMinorUnits": 28,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-reed-quilt-workcoat",
+      "name": "Reed-Quilt Workcoat",
+      "slot": "body",
+      "kind": "light",
+      "physicalAbsorb": 1,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Cushions workshop debris; dry before storage.",
+      "specialEffect": "Cushions workshop debris; dry before storage.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 57,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A02",
+      "valueMinorUnits": 57,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-canal-scale-apron",
+      "name": "Canal Scale Apron",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 2,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 1
+      },
+      "mass": 4,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Workwear for wet machinery; heavy when soaked.",
+      "specialEffect": "Workwear for wet machinery; heavy when soaked.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 89,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A08",
+      "valueMinorUnits": 89,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-laced-ridgeshell",
+      "name": "Laced Ridgeshell",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 2,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 4,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Broken ceramic plates can be replaced at a forge.",
+      "specialEffect": "Broken ceramic plates can be replaced at a forge.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 89,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A09",
+      "valueMinorUnits": 89,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-riveted-rivercoat",
+      "name": "Riveted Rivercoat",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 3,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 5,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 1,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Discrete plates protect in confined travel.",
+      "specialEffect": "Discrete plates protect in confined travel.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 118,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A13",
+      "valueMinorUnits": 118,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-waveguard-coppercoat",
+      "name": "Waveguard Coppercoat",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 3,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 6,
+      "breathSurchargePerBeat": 2,
+      "mobilityPressure": 1,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Tarnish requires maintenance after seawater immersion.",
+      "specialEffect": "Tarnish requires maintenance after seawater immersion.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 121,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A16",
+      "valueMinorUnits": 121,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-moonroot-cloak",
+      "name": "Moonroot Cloak",
+      "slot": "body",
+      "kind": "light",
+      "physicalAbsorb": 1,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Nature trained users may use it as a one-edge tool, but magic rank remains necessary.",
+      "specialEffect": "Nature trained users may use it as a one-edge tool, but magic rank remains necessary.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 77,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A26",
+      "valueMinorUnits": 77,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-cloudfiber-mantle",
+      "name": "Cloudfiber Mantle",
+      "slot": "body",
+      "kind": "light",
+      "physicalAbsorb": 0,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 1,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Provides a short wind shelter when anchored; not invisibility.",
+      "specialEffect": "Provides a short wind shelter when anchored; not invisibility.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 48,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A27",
+      "valueMinorUnits": 48,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-moonthread-wrap",
+      "name": "Moonthread Wrap",
+      "slot": "body",
+      "kind": "light",
+      "physicalAbsorb": 0,
+      "magicWard": 2,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 1,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Reflects dim moonlight; ward effect requires active enchantment.",
+      "specialEffect": "Reflects dim moonlight; ward effect requires active enchantment.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 68,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A30",
+      "valueMinorUnits": 68,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-brineglaze-scales",
+      "name": "Brineglaze Scales",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 2,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 1
+      },
+      "mass": 4,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 1,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Protect against spray; a chemical hazard still demands real precautions.",
+      "specialEffect": "Protect against spray; a chemical hazard still demands real precautions.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 109,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A32",
+      "valueMinorUnits": 109,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-stormproof-fieldvest",
+      "name": "Stormproof Fieldvest",
+      "slot": "body",
+      "kind": "light",
+      "physicalAbsorb": 1,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 1
+      },
+      "mass": 2,
+      "breathSurchargePerBeat": 0,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Protects from rain but not immersion.",
+      "specialEffect": "Protects from rain but not immersion.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 57,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A42",
+      "valueMinorUnits": 57,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-prism-lattice-jacket",
+      "name": "Prism-Lattice Jacket",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 2,
+      "magicWard": 1,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 4,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 1,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Fine prism seams scatter magical glare, requiring careful cleaning.",
+      "specialEffect": "Fine prism seams scatter magical glare, requiring careful cleaning.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 109,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A44",
+      "valueMinorUnits": 109,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-furnaceguard-plate",
+      "name": "Furnaceguard Plate",
+      "slot": "body",
+      "kind": "heavy",
+      "physicalAbsorb": 4,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 1,
+        "wet": 0
+      },
+      "mass": 8,
+      "breathSurchargePerBeat": 3,
+      "mobilityPressure": 2,
+      "durabilityMax": 8,
+      "noise": 2,
+      "environmentProtection": "Protective industrial plate; restricts sustained travel and needs recovery.",
+      "specialEffect": "Protective industrial plate; restricts sustained travel and needs recovery.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 153,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A50",
+      "valueMinorUnits": 153,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-hearthwood-shellcoat",
+      "name": "Hearthwood Shellcoat",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 3,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 6,
+      "breathSurchargePerBeat": 2,
+      "mobilityPressure": 1,
+      "durabilityMax": 8,
+      "noise": 1,
+      "environmentProtection": "Hard lamination repaired at a woodworking bench.",
+      "specialEffect": "Hard lamination repaired at a woodworking bench.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 121,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A33",
+      "valueMinorUnits": 121,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "armor-adapt-dewhardened-tunic",
+      "name": "Dewhardened Tunic",
+      "slot": "body",
+      "kind": "medium",
+      "physicalAbsorb": 2,
+      "magicWard": 0,
+      "elementalResistance": {
+        "heat": 0,
+        "wet": 0
+      },
+      "mass": 3,
+      "breathSurchargePerBeat": 1,
+      "mobilityPressure": 0,
+      "durabilityMax": 8,
+      "noise": 0,
+      "environmentProtection": "Treated fibers tolerate splash but can stiffen in cold.",
+      "specialEffect": "Treated fibers tolerate splash but can stiffen in cold.",
+      "repairMaterials": [
+        "cloth",
+        "workshop fittings"
+      ],
+      "craftStation": "workbench; magical ward requires real school rank and witnessed channel",
+      "rarity": "uncommon",
+      "valueCopper": 86,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "A45",
+      "valueMinorUnits": 86,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    }
+  ]
+}

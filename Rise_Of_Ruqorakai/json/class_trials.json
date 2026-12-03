@@ -1,0 +1,523 @@
+{
+  "schemaVersion": "1.1.0",
+  "records": [
+    {
+      "id": "trial-storm-magistrate",
+      "classId": "class-storm-magistrate",
+      "name": "The Tribunal Without a Crown",
+      "hook": "determine whether a Dominion officer's lawful-looking demand is just; try blocking, bow cover, weapon-and-ward, mind-reading cues and a storm ward before choosing your response.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-storm-magistrate-steelborn",
+            "class-storm-magistrate-wildshot",
+            "class-storm-magistrate-spellsword",
+            "class-storm-magistrate-psionist",
+            "class-storm-magistrate-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-passage-warden",
+      "classId": "class-passage-warden",
+      "name": "A Name Forgotten",
+      "hook": "escort an unidentified deceased person's kin, recover the proper remembrance, and oppose the exploitation of remains; each of five methods can aid the procession.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-passage-warden-steelborn",
+            "class-passage-warden-wildshot",
+            "class-passage-warden-spellsword",
+            "class-passage-warden-psionist",
+            "class-passage-warden-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-rootkeeper",
+      "classId": "class-rootkeeper",
+      "name": "The Blighted Granary",
+      "hook": "investigate a failing harvest and defend food supplies without destroying the forest that keeps the soil alive.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-rootkeeper-steelborn",
+            "class-rootkeeper-wildshot",
+            "class-rootkeeper-spellsword",
+            "class-rootkeeper-psionist",
+            "class-rootkeeper-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-tidewarden",
+      "classId": "class-tidewarden",
+      "name": "The Harbor That Would Not Drain",
+      "hook": "choose which waterfront to rescue while balancing tides, transport, ecology and an approaching squall.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-tidewarden-steelborn",
+            "class-tidewarden-wildshot",
+            "class-tidewarden-spellsword",
+            "class-tidewarden-psionist",
+            "class-tidewarden-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-forge-architect",
+      "classId": "class-forge-architect",
+      "name": "The Fault in the Pressure Works",
+      "hook": "test five approaches to a dangerous engine and decide whether a military contractor should receive the repaired design.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-forge-architect-steelborn",
+            "class-forge-architect-wildshot",
+            "class-forge-architect-spellsword",
+            "class-forge-architect-psionist",
+            "class-forge-architect-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-civic-harmonist",
+      "classId": "class-civic-harmonist",
+      "name": "A City Divided",
+      "hook": "resolve a civic clash between laborers and officers, with options for defense, mediation, evacuation and dissent.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-civic-harmonist-steelborn",
+            "class-civic-harmonist-wildshot",
+            "class-civic-harmonist-spellsword",
+            "class-civic-harmonist-psionist",
+            "class-civic-harmonist-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-battlebrand",
+      "classId": "class-battlebrand",
+      "name": "The Duel That Became a Riot",
+      "hook": "prove courage by restraining a stronger foe and protecting the people caught nearby.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-battlebrand-steelborn",
+            "class-battlebrand-wildshot",
+            "class-battlebrand-spellsword",
+            "class-battlebrand-psionist",
+            "class-battlebrand-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-breathkeeper",
+      "classId": "class-breathkeeper",
+      "name": "A Breath Amid Smoke",
+      "hook": "evacuate a packed workshop through five different solutions, earning skill by effective rescue rather than forced combat.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-breathkeeper-steelborn",
+            "class-breathkeeper-wildshot",
+            "class-breathkeeper-spellsword",
+            "class-breathkeeper-psionist",
+            "class-breathkeeper-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-astral-strategist",
+      "classId": "class-astral-strategist",
+      "name": "The Wrong Map",
+      "hook": "independently test five interpretations of suspicious troop movements and choose whether to expose a fabricated military threat.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-astral-strategist-steelborn",
+            "class-astral-strategist-wildshot",
+            "class-astral-strategist-spellsword",
+            "class-astral-strategist-psionist",
+            "class-astral-strategist-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-hearthwarden",
+      "classId": "class-hearthwarden",
+      "name": "The Winter Stores",
+      "hook": "rescue a household's dwindling supplies without abandoning nearby strangers and reveal who engineered the shortfall.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-hearthwarden-steelborn",
+            "class-hearthwarden-wildshot",
+            "class-hearthwarden-spellsword",
+            "class-hearthwarden-psionist",
+            "class-hearthwarden-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-crossing-guide",
+      "classId": "class-crossing-guide",
+      "name": "The Broken Bridge",
+      "hook": "get a mixed caravan across a failing route, through combat, engineering, pathfinding or aid.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-crossing-guide-steelborn",
+            "class-crossing-guide-wildshot",
+            "class-crossing-guide-spellsword",
+            "class-crossing-guide-psionist",
+            "class-crossing-guide-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-fatewright",
+      "classId": "class-fatewright",
+      "name": "The Promise That Cannot Be Kept",
+      "hook": "help a divided community choose which commitments to preserve while refusing a prophecy of guaranteed success.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-fatewright-steelborn",
+            "class-fatewright-wildshot",
+            "class-fatewright-spellsword",
+            "class-fatewright-psionist",
+            "class-fatewright-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-moonwood-sentinel",
+      "classId": "class-moonwood-sentinel",
+      "name": "The Hunters' Divide",
+      "hook": "choose between protecting threatened animals, feeding a village and preventing illegal logging; every approach demands tradeoffs.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Only when instructor and tradition exist in this year; deity physically appearing is never presumed.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-moonwood-sentinel-steelborn",
+            "class-moonwood-sentinel-wildshot",
+            "class-moonwood-sentinel-spellsword",
+            "class-moonwood-sentinel-psionist",
+            "class-moonwood-sentinel-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    },
+    {
+      "id": "trial-thorned-reclaimer",
+      "classId": "class-thorned-reclaimer",
+      "name": "The Exile's Hourglass",
+      "hook": "Compare the obligations of a necromantic hospice and memorial community, ensure consent in any reclamation, and protect a living person.",
+      "setting": "historically appropriate named Belavadós settlement or location of a qualifying mentor, chosen only from available 163-site index; never a newly canonized site",
+      "yearRules": "Must occur before 276 CE. At 213 CE use before-fall Anubriosh story unless a canon-backed fall flag explicitly exists.",
+      "steps": [
+        {
+          "step": "OBSERVE",
+          "requirements": "Ask NPC about an exemplar, their domain, an actual material problem and expected costs; no payment or devotion required."
+        },
+        {
+          "step": "SAMPLE",
+          "requirements": "Temporary preview of any two or all five roles; select accessible text options; sample ranks/perks never overwrite existing build.",
+          "samplePathIds": [
+            "class-thorned-reclaimer-steelborn",
+            "class-thorned-reclaimer-wildshot",
+            "class-thorned-reclaimer-spellsword",
+            "class-thorned-reclaimer-psionist",
+            "class-thorned-reclaimer-etherist"
+          ]
+        },
+        {
+          "step": "DECIDE",
+          "requirements": "Resolve the domain dilemma using a chosen technique, mundane skill, dialogue, observation or withdrawal. Success / partial success / failure generate distinct follow-up evidence, not a morality label."
+        }
+      ],
+      "outcomes": [
+        "accept and begin exactly one chosen path at rank 1",
+        "accept tradition but defer role activation",
+        "decline with no skill/perk loss",
+        "partial/failure unlocks a remedial hands-on mentor scene"
+      ],
+      "retirementQuest": "Unbinding of Practice: observe, safely demonstrate, preview refunds, confirm dormant path(s), retain ranks/inventory/schools/memories and provide reactivation quest.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_CLASS_TRIAL_ADAPTED_TO_RISE"
+    }
+  ]
+}

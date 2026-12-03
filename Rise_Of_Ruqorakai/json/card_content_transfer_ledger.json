@@ -1,0 +1,485 @@
+{
+  "schemaVersion": "1.1.0",
+  "sourceTitle": "Aza’ra / Belavadós Original World Folklore & Card-Adventure Design Compendium",
+  "sourceSha256": "76368c1505d86bcd2483ee13a00c9fe4fae5241cc6cd962ef78bd3cc5c226063",
+  "useRestriction": "CONTENT IDEAS ONLY: weapons/armor/consumables/gear/spell themes/original creatures; no class, alignment, Confluence, scenes or PvP rules transferred.",
+  "transferCount": 68,
+  "transfers": [
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-windwoven-travelcoat",
+      "sourceReference": "A01",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-reed-quilt-workcoat",
+      "sourceReference": "A02",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-canal-scale-apron",
+      "sourceReference": "A08",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-laced-ridgeshell",
+      "sourceReference": "A09",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-riveted-rivercoat",
+      "sourceReference": "A13",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-waveguard-coppercoat",
+      "sourceReference": "A16",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-moonroot-cloak",
+      "sourceReference": "A26",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-cloudfiber-mantle",
+      "sourceReference": "A27",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-moonthread-wrap",
+      "sourceReference": "A30",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-brineglaze-scales",
+      "sourceReference": "A32",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-stormproof-fieldvest",
+      "sourceReference": "A42",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-prism-lattice-jacket",
+      "sourceReference": "A44",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-furnaceguard-plate",
+      "sourceReference": "A50",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-hearthwood-shellcoat",
+      "sourceReference": "A33",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "armor",
+      "newId": "armor-adapt-dewhardened-tunic",
+      "sourceReference": "A45",
+      "sourceUse": "Material/coverage concept only; first-hit Guard and Cinder currency rejected; foundation absorb, ward, durability and Breath used.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-stonefin-lantern-toad",
+      "sourceReference": "E009",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-bog-whistling-river-maw",
+      "sourceReference": "E010",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-cloudsnout-dusk-owl",
+      "sourceReference": "E007",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-glassback-mist-jackal",
+      "sourceReference": "E012",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-sunspotted-gale-finch",
+      "sourceReference": "E021",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-copperthorn-stone-ram",
+      "sourceReference": "E025",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-brine-tongued-estuary-runner",
+      "sourceReference": "E026",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-amberjaw-frost-elk",
+      "sourceReference": "E029",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-stormtail-kestrel",
+      "sourceReference": "E035",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-silt-crowned-shell-guardian",
+      "sourceReference": "E040",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-ironfeather-cave-beetle",
+      "sourceReference": "E041",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "creature",
+      "newId": "creature-adapt-deepcurrent-reed-drake",
+      "sourceReference": "E050",
+      "sourceUse": "Name/ecology motif only; card HP/Guard/ring threat, rewards and forced battle discarded.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-witness-sanctuary",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-farewell-current",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-mirror-of-many-exits",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-rootline-mercy",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-pressure-sheath",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-witnessed-calibration",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-flux-diverter",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-living-tether",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-mourned-seam",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-quiet-dreamgate",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "spell",
+      "newId": "spell-adapt-cinder-clause",
+      "sourceReference": "Section 07 generic support/pressure motif",
+      "sourceUse": "New explicitly school-bound spell with rank/Aether/current/matchup and consent; not the source card action.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "consumable",
+      "newId": "mixture-adapt-copper-lichen-salve",
+      "sourceReference": "P01.1",
+      "sourceUse": "Card consumable purpose rerated to Vitality, Focus and hands-on crafting; fictional ingredients and copper.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "consumable",
+      "newId": "mixture-adapt-foamseal-field-wrap",
+      "sourceReference": "P02.1",
+      "sourceUse": "Card consumable purpose rerated to Vitality, Focus and hands-on crafting; fictional ingredients and copper.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "consumable",
+      "newId": "mixture-adapt-amber-sap-cooling-balm",
+      "sourceReference": "P01.2",
+      "sourceUse": "Card consumable purpose rerated to Vitality, Focus and hands-on crafting; fictional ingredients and copper.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "consumable",
+      "newId": "mixture-adapt-siltstone-handwash",
+      "sourceReference": "P03",
+      "sourceUse": "Card consumable purpose rerated to Vitality, Focus and hands-on crafting; fictional ingredients and copper.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "consumable",
+      "newId": "mixture-adapt-echo-shell-grounding-tincture",
+      "sourceReference": "P01.3",
+      "sourceUse": "Card consumable purpose rerated to Vitality, Focus and hands-on crafting; fictional ingredients and copper.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "consumable",
+      "newId": "mixture-adapt-reedweave-splint-kit",
+      "sourceReference": "P02",
+      "sourceUse": "Card consumable purpose rerated to Vitality, Focus and hands-on crafting; fictional ingredients and copper.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-mosshelter-lens",
+      "sourceReference": "G001.1",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-frostwake-grounding-lens",
+      "sourceReference": "G001.3",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-saltglass-ward-shard",
+      "sourceReference": "G001",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-stormcut-signal-prism",
+      "sourceReference": "G001.4",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-rootfiber-harness",
+      "sourceReference": "Section 12",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-copper-survey-weight",
+      "sourceReference": "Section 12",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-veilglass-memorial-dish",
+      "sourceReference": "Section 12",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "gear",
+      "newId": "item-adapt-reedboat-repair-pack",
+      "sourceReference": "Section 12",
+      "sourceUse": "Single practical utility within tool edge cap; no card-hand, ring, free technique or Cinder.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-sicklehook-guardblade",
+      "sourceReference": "W001",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-passward-shortblade",
+      "sourceReference": "W002",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-warden-curvesaber",
+      "sourceReference": "W003",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-rivet-splitter",
+      "sourceReference": "W017",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-twin-prong-workknife",
+      "sourceReference": "W018",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-ridge-poleblade",
+      "sourceReference": "W023",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-ferry-signal-javelin",
+      "sourceReference": "W043",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-stonecord-sling",
+      "sourceReference": "W036",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-riverbank-thrower",
+      "sourceReference": "W034",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-stormline-composite-bow",
+      "sourceReference": "W038",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-tether-cast-bolas",
+      "sourceReference": "W035",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-harbor-crossbow",
+      "sourceReference": "W041",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-ironworks-guardpole",
+      "sourceReference": "W047",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-dockside-billhook",
+      "sourceReference": "W049",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-canal-fender-mace",
+      "sourceReference": "W052",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    },
+    {
+      "kind": "weapon",
+      "newId": "weapon-adapt-waveshield-spear",
+      "sourceReference": "W044",
+      "sourceUse": "Weapon silhouette and practical equipment niche only; converted to Rise weapon impact, Breath, handling, copper, techniques and durability.",
+      "implementationStatus": "ADAPTED_NEW_GAME_DESIGN; not world canon"
+    }
+  ]
+}

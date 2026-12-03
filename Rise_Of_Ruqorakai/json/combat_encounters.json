@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "enc-dam-watch",
+      "scene": "Floodbank inspection",
+      "opponents": [
+        "creature-latchroot-colony"
+      ],
+      "hazardPressure": 6,
+      "safeAlternatives": [
+        "engineering isolate power",
+        "nature calm roots"
+      ],
+      "expectedResourceBand": "beginning: breath 8-15, aether 0-14",
+      "visibleSign": "Disturbed braces and living roots have reached a moving floodgate.",
+      "sensoryDescription": "The rail hums under wet timber. The roots hold to the mechanism while the bank loosens.",
+      "stakes": "Keep the floodbank passable without destroying the colony or claiming an unverified charter.",
+      "clue": "dam_brace_pattern",
+      "fallbackClue": "dam_second_joint",
+      "outcomeClue": "dam_report",
+      "worldFlag": "dam_route_stable",
+      "success": "The power is isolated and the colony has a safe route away from the moving braces. The floodbank is stable.",
+      "failure": "The first adjustment catches; a second damaged joint is exposed. Another method remains available.",
+      "methods": [
+        {
+          "id": "engineering",
+          "label": "Isolate power and mend the brace",
+          "facet": "reason",
+          "skill": "engineering",
+          "pressure": 6,
+          "summary": "A practical repair; the roots need an undisturbed exit."
+        },
+        {
+          "id": "nature",
+          "label": "Loosen the roots and redirect growth",
+          "facet": "attunement",
+          "school": "nature",
+          "minimumRank": 1,
+          "pressure": 6,
+          "summary": "Requires training in the Nature school; preserves the living colony."
+        }
+      ],
+      "combatCreatureId": "creature-latchroot-colony",
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "eraWindow": [
+        1,
+        275
+      ],
+      "locationContext": "Proposed field assignment near the current settlement; its precise site is not an attested map location.",
+      "exitOptions": [
+        "defer without a roll",
+        "refer to a local team after unsuccessful approaches"
+      ],
+      "fallback": "A failed comparison reveals another lead; no mandatory truth is erased."
+    },
+    {
+      "id": "enc-rail-yard",
+      "scene": "Rail-yard disagreement",
+      "opponents": [
+        "npc-sela-khor"
+      ],
+      "hazardPressure": 7,
+      "safeAlternatives": [
+        "negotiation with records",
+        "engineering demonstrate defect"
+      ],
+      "expectedResourceBand": "beginning or middle; no mandatory violence",
+      "visibleSign": "A rail foreperson guards an unstable junction and refuses an unverified repair.",
+      "sensoryDescription": "Metal ticks with heat. A crew keeps distance while Sela Khor watches for credible evidence.",
+      "stakes": "Prevent a disputed repair from harming workers; do not assign guilt from rumor.",
+      "clue": "rail_fault_witness",
+      "fallbackClue": "rail_second_measurement",
+      "outcomeClue": "fault_pattern",
+      "worldFlag": "rail_agreement",
+      "success": "A witnessed fault report lets the foreperson order a safe pause and supervised repair.",
+      "failure": "The first account is incomplete. A fresh measurement offers a second, public route.",
+      "methods": [
+        {
+          "id": "negotiation",
+          "label": "Present records and negotiate a pause",
+          "facet": "presence",
+          "skill": "negotiation",
+          "pressure": 7,
+          "summary": "A witnessed report can shift the foreperson’s understanding."
+        },
+        {
+          "id": "engineering",
+          "label": "Demonstrate the defect safely",
+          "facet": "reason",
+          "skill": "engineering",
+          "pressure": 7,
+          "summary": "Measure the junction in front of the crew."
+        }
+      ],
+      "npcId": "npc-sela-khor",
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "eraWindow": [
+        1,
+        275
+      ],
+      "locationContext": "Proposed field assignment near the current settlement; its precise site is not an attested map location.",
+      "exitOptions": [
+        "defer without a roll",
+        "refer to a local team after unsuccessful approaches"
+      ],
+      "fallback": "A failed comparison reveals another lead; no mandatory truth is erased."
+    },
+    {
+      "id": "enc-watch-shade",
+      "scene": "Dock witness echo",
+      "opponents": [
+        "creature-night-harbor-shade"
+      ],
+      "hazardPressure": 8,
+      "safeAlternatives": [
+        "inquiry corroborate timetable",
+        "spirit quiet passage"
+      ],
+      "expectedResourceBand": "middle; weapon-only approach cannot solve testimony",
+      "visibleSign": "An echo repeats one departure at the old docks without answering questions.",
+      "sensoryDescription": "The tide returns each phrase to the same piling. A timetable has been stored nearby.",
+      "stakes": "Contextualize a memory without mistaking it for a living witness or proof of its own origin.",
+      "clue": "dock_timetable",
+      "fallbackClue": "dock_missing_page",
+      "outcomeClue": "dock_departure_context",
+      "worldFlag": "dock_echo_contextualized",
+      "success": "Independent timing and a quiet passage give the echo context. Its memory is recorded as a qualified lead, not historical proof.",
+      "failure": "The echo repeats without confirming the missing detail. A separate page can be sought.",
+      "methods": [
+        {
+          "id": "inquiry",
+          "label": "Compare the timetable and the echo",
+          "facet": "reason",
+          "skill": "inquiry",
+          "pressure": 8,
+          "summary": "Corroboration checks the record without relying on physical impact."
+        },
+        {
+          "id": "spirit",
+          "label": "Guide a quiet Spirit passage",
+          "facet": "attunement",
+          "school": "spirit",
+          "minimumRank": 1,
+          "pressure": 8,
+          "summary": "Requires Spirit training; never presumes the echo is a soul."
+        }
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "eraWindow": [
+        1,
+        275
+      ],
+      "locationContext": "Proposed field assignment near the current settlement; its precise site is not an attested map location.",
+      "exitOptions": [
+        "defer without a roll",
+        "refer to a local team after unsuccessful approaches"
+      ],
+      "fallback": "A failed comparison reveals another lead; no mandatory truth is erased."
+    },
+    {
+      "id": "enc-storm-route",
+      "scene": "Sky-route hazard",
+      "opponents": [
+        "creature-stormwreath-serpent"
+      ],
+      "hazardPressure": 9,
+      "safeAlternatives": [
+        "navigation read wind",
+        "elemental grounding"
+      ],
+      "expectedResourceBand": "middle; retreat always available",
+      "visibleSign": "Static knots around a narrow sky-route; a serpent follows the pressure gradient.",
+      "sensoryDescription": "The air thins over a sheltered edge. The animal circles the current instead of the travelers.",
+      "stakes": "Create a grounded passage and give the animal an exit; withdrawal remains possible.",
+      "clue": "storm_gradient",
+      "fallbackClue": "storm_sheltered_ledge",
+      "outcomeClue": "storm_route_notes",
+      "worldFlag": "storm_passage_grounded",
+      "success": "The route is grounded and the serpent leaves through the open gradient. A safe crossing is documented.",
+      "failure": "The wind shifts before the route holds; a sheltered ledge shows another possible line.",
+      "methods": [
+        {
+          "id": "navigation",
+          "label": "Read wind and choose a sheltered line",
+          "facet": "awareness",
+          "skill": "navigation",
+          "pressure": 9,
+          "summary": "A mundane route remains available to every build."
+        },
+        {
+          "id": "elemental",
+          "label": "Ground the static with Elemental practice",
+          "facet": "attunement",
+          "school": "elemental",
+          "minimumRank": 1,
+          "pressure": 9,
+          "summary": "Requires Elemental training; the animal can retreat."
+        }
+      ],
+      "combatCreatureId": "creature-stormwreath-serpent",
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "eraWindow": [
+        1,
+        275
+      ],
+      "locationContext": "Proposed field assignment near the current settlement; its precise site is not an attested map location.",
+      "exitOptions": [
+        "defer without a roll",
+        "refer to a local team after unsuccessful approaches"
+      ],
+      "fallback": "A failed comparison reveals another lead; no mandatory truth is erased."
+    },
+    {
+      "id": "enc-ward-practice",
+      "scene": "Countercurrent practice yard",
+      "opponents": [
+        "creature-ward-practice-simulacrum"
+      ],
+      "hazardPressure": 7,
+      "safeAlternatives": [
+        "isolate practice apparatus",
+        "record the casting cycle"
+      ],
+      "expectedResourceBand": "trained school and at least two Aether for counterspell; optional",
+      "visibleSign": "A marked sediment trough and a charged practice simulacrum display their three remaining casts.",
+      "sensoryDescription": "The practice yard contains a bounded animated teaching shell, a sediment trough and a visible exit. The shell telegraphs Silt Lance; it is not a living opponent.",
+      "stakes": "Test a counterspell or isolate the apparatus. A missed defense can cost Vitality; withdrawal is always available.",
+      "clue": "ward_practice_visible",
+      "fallbackClue": "ward_practice_release_lead",
+      "outcomeClue": "ward_practice_report",
+      "worldFlag": "ward_practice_resolved",
+      "success": "The practice mechanism is safely isolated and its limited casting cycle is recorded.",
+      "failure": "The first comparison fails; the release control remains visible.",
+      "methods": [
+        {
+          "id": "engineering",
+          "label": "Isolate the training mechanism",
+          "facet": "reason",
+          "skill": "engineering",
+          "pressure": 7,
+          "summary": "Disconnect the proposed practice fixture."
+        },
+        {
+          "id": "inquiry",
+          "label": "Record and verify the visible casting cycle",
+          "facet": "reason",
+          "skill": "inquiry",
+          "pressure": 7,
+          "summary": "Document the bounded apparatus instead of fighting."
+        }
+      ],
+      "combatCreatureId": "creature-ward-practice-simulacrum",
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "eraWindow": [
+        213,
+        275
+      ],
+      "locationContext": "Proposed optional practice yard near the current settlement; not an attested historical location.",
+      "exitOptions": [
+        "defer without a roll",
+        "refer to local team"
+      ],
+      "fallback": "The training mechanism can be left safely."
+    }
+  ]
+}

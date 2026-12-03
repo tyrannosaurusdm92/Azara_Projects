@@ -1,0 +1,651 @@
+{
+  "schemaVersion": "1.0.0",
+  "schools": [
+    {
+      "id": "holy",
+      "name": "Holy Magic",
+      "canonicalFocus": "Restoration, banishment, sacred or moonlit radiance",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Ruqore",
+        "Sokhivar",
+        "Hathruna",
+        "Ishtanora",
+        "Oskar'enlil",
+        "Nefarokir (funerary rites only)",
+        "Valsera",
+        "Selkhanis"
+      ],
+      "strongAgainst": [
+        "infernal",
+        "blood"
+      ],
+      "weakAgainst": [
+        "necromancy",
+        "chaos"
+      ],
+      "interpretivePrincipleProposed": "Consent-led sanctuary; rescue before judgment.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "Protection is a public promise whose beneficiary must be able to refuse it.",
+      "origin": "Domain-linked sanctuary and healing traditions; no single temple owns the school.",
+      "castingMethod": "Mark a safe boundary, name its beneficiary and channel measured lunar radiance.",
+      "trainingChallenge": "Stabilize a shelter while a hostile authority questions entry, then explain the limits of the ward.",
+      "passive": "At rank 4, a correctly prepared refuge gains one free point of shelter preparation; at rank 12, stable healing wards take one fewer setup beat.",
+      "offense": "Refusal of Ash attacks a hostile anchor; never targets a person merely for their faith.",
+      "defense": "Hearthline and Shared Threshold prevent a finite amount of harm.",
+      "utilityAndExploration": "Oathlamp checks a document, opening investigation without mind reading.",
+      "healing": "Moonwell Reprieve restores 5 Vitality immediately plus one Regenerating pulse; wounds need Care.",
+      "summoning": "No default summoned servant; a sanctuary can call willing witnesses in a quest.",
+      "ritual": "Shared Threshold protects three evacuees for three beats and requires the caster to remain.",
+      "curseAndEnchantment": "Protective etching only; coerced blessings create social harm, not automatic corruption.",
+      "signatureCondition": "protected",
+      "resistance": "Strong counterplay against active Infernal/Blood defenses only; weak versus Necromancy/Chaos as sourced.",
+      "synergy": "Care restores actual recovery; Spirit can guide a consenting person without forced passage.",
+      "equipment": "sanctuary thread and portable shelter mark",
+      "consequence": "A failed public promise can damage trust independently of the magic roll."
+    },
+    {
+      "id": "spirit",
+      "name": "Spirit Magic",
+      "canonicalFocus": "Soul-binding, life resonance, purity and transcendence",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Nefarokir",
+        "Sokhivar",
+        "Valsera",
+        "Eirzunet-Eirna",
+        "Thalunesh",
+        "Nephthysra",
+        "Anubriosh"
+      ],
+      "strongAgainst": [
+        "chaos",
+        "dream"
+      ],
+      "weakAgainst": [
+        "blood",
+        "arcane"
+      ],
+      "interpretivePrincipleProposed": "Rightful passage is different from coercive possession.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "A person or presence owns their own passage and memories.",
+      "origin": "Civic funerary and breath-linked practices with deity connections, not compulsory worship.",
+      "castingMethod": "Align breath, witness and a removable tether; never claim a soul as fuel.",
+      "trainingChallenge": "Hear an uncertain echo, verify it and offer a freely accepted exit.",
+      "passive": "Rank 4 senses a disturbed threshold during a deliberate survey; rank 12 grants +1 preparation for consensual unbinding.",
+      "offense": "Unbinding Current weakens an imposed tether rather than farming death.",
+      "defense": "Anchor of Return prevents one forced displacement or possession.",
+      "utilityAndExploration": "Echo Witness yields tagged uncertain testimony.",
+      "healing": "Breath Thread restores 3 Vitality immediately plus one Regenerating pulse to a consenting subject.",
+      "summoning": "A willing presence may answer one question; its absence cannot be rerolled.",
+      "ritual": "Quiet Ferry closes one threshold, never resurrects.",
+      "curseAndEnchantment": "A spirit mirror can store a witness-approved echo, not a person.",
+      "signatureCondition": "unbound",
+      "resistance": "Resolve for sentient thresholds; false names cannot impersonate a living person.",
+      "synergy": "Care assists recovery; Dream can contextualize symbolic memory.",
+      "equipment": "spirit mirror and removable tether",
+      "consequence": "Coercion creates a visible strain/corruption event only when the act is actually committed."
+    },
+    {
+      "id": "illusion",
+      "name": "Illusion Magic",
+      "canonicalFocus": "Deception, false forms, perception shifts, bounded mental effects",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Thalunesh",
+        "Thalunesh-Lyeuth",
+        "Sigrananna",
+        "Raeshkul-Elysh",
+        "Nephthysra",
+        "Oskar'enlil-Tyrom",
+        "Setrimir"
+      ],
+      "strongAgainst": [
+        "arcane",
+        "necromancy"
+      ],
+      "weakAgainst": [
+        "nature",
+        "elemental"
+      ],
+      "interpretivePrincipleProposed": "Images influence interpretation; they do not rewrite stored testimony.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "Perception can be altered, but evidence survives independent corroboration.",
+      "origin": "Theatrical, psionic and identity-linked domain associations.",
+      "castingMethod": "Arrange light, sound and a target’s expectations within a bounded field.",
+      "trainingChallenge": "Design a harmless decoy, disclose it afterward and compare two witnesses.",
+      "passive": "Rank 4 gains +1 preparation when building a decoy from surveyed sightlines; rank 12 can identify a repeating image source.",
+      "offense": "Untrue Chorus redirects attention rather than applying raw damage.",
+      "defense": "Borrowed Angle raises hostile targeting pressure for one beat.",
+      "utilityAndExploration": "Painted Door masks a doorway or reveals a concealed edge by contrast.",
+      "healing": "No direct Vitality restoration; reduce panic exposure with consent and a safe exit.",
+      "summoning": "Images are not autonomous people and cannot carry gear.",
+      "ritual": "Open Curtain lets witnesses compare conflicting observations.",
+      "curseAndEnchantment": "A prism can hide one object briefly; involuntary memory alteration is outside the school.",
+      "signatureCondition": "confused",
+      "resistance": "A second independent observer or physical contact breaks common effects.",
+      "synergy": "Inquiry verifies apparent facts; Dream compares symbolic impressions.",
+      "equipment": "surveyed prism and nonreflective veil",
+      "consequence": "False testimony is an Honor event only if a player intentionally exploits it."
+    },
+    {
+      "id": "nature",
+      "name": "Nature Magic",
+      "canonicalFocus": "Plant manipulation, bestial summoning, growth and decay",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Hathruna",
+        "Bastveig",
+        "Sigrananna",
+        "Ishtanora",
+        "Iskareth",
+        "Thoryn-Rahek (disease limits)"
+      ],
+      "strongAgainst": [
+        "arcane",
+        "blood"
+      ],
+      "weakAgainst": [
+        "infernal",
+        "illusion"
+      ],
+      "interpretivePrincipleProposed": "Living ecosystems require recovery time and consent for sentient beings.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "The caster is a participant in an ecosystem, not its owner.",
+      "origin": "Cultivation, water, animal kinship and ecological boundary traditions.",
+      "castingMethod": "Guide existing roots, fungal networks and available moisture.",
+      "trainingChallenge": "Restore a damaged crossing without taking a nesting place from another creature.",
+      "passive": "Rank 4 recognizes one local sign of habitat stress; rank 12 a tended site recovers one hazard severity after rest.",
+      "offense": "Fungal Accord slows pursuit and Thornward controls lanes, with limited damage.",
+      "defense": "Thornward gives a finite barrier and safe escape time.",
+      "utilityAndExploration": "Rootbridge creates a near-range living crossing that later needs care.",
+      "healing": "Mendleaf reduces bleeding one step and restores 4 Vitality.",
+      "summoning": "Invite a locally willing animal or plant colony; no permanent domination.",
+      "ritual": "Canopy Covenant stabilizes a grove for one day with water and stewardship.",
+      "curseAndEnchantment": "Living armor can resist weather but dies without maintenance.",
+      "signatureCondition": "slowed",
+      "resistance": "Sterile/dry surfaces break a fungal link; fire can destroy roots with ecological cost.",
+      "synergy": "Fieldcraft and Bonding add genuine ecological preparation.",
+      "equipment": "living cutting and moisture cup",
+      "consequence": "Overharvest can harm a habitat and its residents; no morality from simply using Nature."
+    },
+    {
+      "id": "elemental",
+      "name": "Elemental Magic",
+      "canonicalFocus": "Fire, water, air and earth manipulation",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Bastveig",
+        "Ruqore",
+        "Sokhivar",
+        "Marduthor",
+        "Enkirael",
+        "Horundar",
+        "Valkhamesh"
+      ],
+      "strongAgainst": [
+        "blood",
+        "necromancy"
+      ],
+      "weakAgainst": [
+        "spirit",
+        "chaos"
+      ],
+      "interpretivePrincipleProposed": "Energy is moved through a medium; absence of a medium costs +1 Aether.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "A medium is moved or transformed under measurable limits.",
+      "origin": "Storm, forge, wind and earth domain-linked craft.",
+      "castingMethod": "Ground energy through existing earth, water, heat or air; missing medium incurs cost.",
+      "trainingChallenge": "Signal a rescue without directing heat at a crowded building.",
+      "passive": "Rank 4 recognizes active ground/water medium; rank 12 can redirect one minor hazard once per scene.",
+      "offense": "Silt Lance contacts one target; Kiln Break damages a machine joint.",
+      "defense": "Raincut absorbs 3 heat impact with water present.",
+      "utilityAndExploration": "Windward Signal marks a route; Stonewake Route supplies temporary footings.",
+      "healing": "No direct Vitality restoration; cooling or shelter prevents continuing hazard.",
+      "summoning": "A shaped current has finite duration, not an obedient elemental person.",
+      "ritual": "Stonewake Route needs a prior safe survey.",
+      "curseAndEnchantment": "Grounding groove adds Shock only after decisive contact and Aether cost.",
+      "signatureCondition": "burning",
+      "resistance": "Shelter, lack of medium and insulation matter more than ancestry.",
+      "synergy": "Engineering can make a safer conductor; Navigation reads prevailing wind.",
+      "equipment": "grounded rod with replaceable contact",
+      "consequence": "Misrouted heat has an explicit bystander risk before casting."
+    },
+    {
+      "id": "arcane",
+      "name": "Arcane Magic",
+      "canonicalFocus": "Pure mana, control, force, enchantment and divination",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Marduthor",
+        "Setrimir",
+        "Wenaskozid",
+        "Raeshkul",
+        "Selkhanis",
+        "Nebyrr",
+        "Anubaldir"
+      ],
+      "strongAgainst": [
+        "infernal",
+        "illusion"
+      ],
+      "weakAgainst": [
+        "dream",
+        "spirit"
+      ],
+      "interpretivePrincipleProposed": "Measured structures bind force to verifiable conditions.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "Repeatability and witnessed measurement constrain power.",
+      "origin": "Tool-making, inscriptions, force and protective foresight associations.",
+      "castingMethod": "Construct a measured relation between target, geometry and anchor.",
+      "trainingChallenge": "Audit an apparently correct diagram by testing its failure condition.",
+      "passive": "Rank 4 reads one active anchor’s boundary; rank 12 can keep a stable minor seal between scenes at cost 1 Aether.",
+      "offense": "Measured Push applies force and displacement, not an unlimited blast.",
+      "defense": "Mark of Closure seals one opening.",
+      "utilityAndExploration": "Counterweight Script reveals a likely load failure.",
+      "healing": "No direct Vitality restoration; support safe rescue and care equipment.",
+      "summoning": "A device may execute one specified instruction, not become a free NPC.",
+      "ritual": "Living Diagram coordinates three functioning anchors.",
+      "curseAndEnchantment": "A finite item etching requires craft, energy and repair.",
+      "signatureCondition": "silenced",
+      "resistance": "Unmeasured inputs increase pressure; an exposed anchor may be physically broken.",
+      "synergy": "Engineering creates genuine preparation; Illusion can test perception of a model.",
+      "equipment": "calibrated staff, marked glass and measuring line",
+      "consequence": "A false safety certificate can change Honor and public trust if signed."
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos Magic",
+      "canonicalFocus": "Randomized effects, entropy and disruption",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Eirzunet-Eirna",
+        "Anubriosh",
+        "Vulkiris",
+        "Thalunesh",
+        "Asethyr",
+        "Oskar'enlil-Tyrom",
+        "Freyseth"
+      ],
+      "strongAgainst": [
+        "holy",
+        "elemental"
+      ],
+      "weakAgainst": [
+        "spirit",
+        "blood"
+      ],
+      "interpretivePrincipleProposed": "Instability changes the route of an effect, not a surprise second damage roll.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "Uncertainty is acknowledged, bounded and disclosed before committing others.",
+      "origin": "Wild-magic, chance and subversion domain links.",
+      "castingMethod": "Perturb an already unstable transition, choosing the acceptable risk class first.",
+      "trainingChallenge": "Reverse a disrupted machine without treating a worker as expendable.",
+      "passive": "Rank 4 can predict which one of two risk classes is currently possible; rank 12 may redirect one unstable pulse at +1 Exposure.",
+      "offense": "Tilt of Chance redirects an existing projectile; not a free extra strike.",
+      "defense": "Scatterward fragments one single-target spell.",
+      "utilityAndExploration": "Unfixed Gate requires two surveyed safe exits.",
+      "healing": "No direct Vitality restoration; remove a dangerous source.",
+      "summoning": "A change of probability is not a summoned creature.",
+      "ritual": "Reversal Ledger restores a documented stable state, not destroyed matter.",
+      "curseAndEnchantment": "A shunt plate can absorb one instability, then needs repair.",
+      "signatureCondition": "offbalance",
+      "resistance": "Grounding and documented stable records constrain a chaos effect.",
+      "synergy": "Engineering reveals stable baselines; Spirit can protect a threshold.",
+      "equipment": "shunt plate and witnessed log",
+      "consequence": "Unbounded experimentation causes Exposure, not automatic moral change."
+    },
+    {
+      "id": "blood",
+      "name": "Blood Magic",
+      "canonicalFocus": "Vitality exchange, parasitic energy and healing",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Sokhivar",
+        "Hathruna",
+        "Iskareth",
+        "Thoryn-Rahek",
+        "Freyseth",
+        "Eirzunet",
+        "Anubriosh"
+      ],
+      "strongAgainst": [
+        "spirit",
+        "illusion"
+      ],
+      "weakAgainst": [
+        "holy",
+        "nature"
+      ],
+      "interpretivePrincipleProposed": "Ethical self-sacrifice and coerced extraction have different consequences.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "Vitality belongs to its holder; sharing it requires specific consent.",
+      "origin": "Healing and sacrificial domain links with distinct ethical histories.",
+      "castingMethod": "Use sterile self-source or a freely consenting source; log every transfer.",
+      "trainingChallenge": "Stabilize an ally without exploiting a desperate offer of life force.",
+      "passive": "Rank 4 recognizes a person’s current safe transfer limit; rank 12 can lower one bleeding severity before a practiced exchange.",
+      "offense": "Pulse Spur harms a living target with circulation; constructs resist.",
+      "defense": "Consent Scar absorbs finite impact for a willing partner.",
+      "utilityAndExploration": "A pulse can locate a survivor if consent and physical link exist.",
+      "healing": "Red Exchange costs caster 2 Vitality to restore 4; Vein Quiet controls bleeding.",
+      "summoning": "No automatic parasitic familiar; any bound partner can revoke consent.",
+      "ritual": "Shared Heartbeat costs caster 3 Vitality for short stabilization.",
+      "curseAndEnchantment": "Blood-bound etching cannot be activated by stolen samples in default rules.",
+      "signatureCondition": "bleeding",
+      "resistance": "Nonliving targets and clean covered wounds impede offensive use.",
+      "synergy": "Care establishes diagnosis; Holy or Spirit offers alternate recovery.",
+      "equipment": "sterile vessel and transferable consent marker",
+      "consequence": "Taking blood without informed consent is a contextual serious action, not a school membership penalty."
+    },
+    {
+      "id": "necromancy",
+      "name": "Necromancy",
+      "canonicalFocus": "Decay, death magic and contested animation",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Eirzunet",
+        "Anubriosh",
+        "Eirzunet-Eirna",
+        "Thoryn-Rahek",
+        "Nefarokir (protective opposition)"
+      ],
+      "strongAgainst": [
+        "holy",
+        "arcane"
+      ],
+      "weakAgainst": [
+        "infernal",
+        "elemental"
+      ],
+      "interpretivePrincipleProposed": "Autonomous mourners are people; remains are not disposable materials.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "The dead, their remains and living mourners have distinct claims.",
+      "origin": "Decay craft and funerary opposition traditions in the source.",
+      "castingMethod": "Read decay patterns or bind an existing animation anchor for a finite task.",
+      "trainingChallenge": "Protect a burial from exploitation while gathering evidence.",
+      "passive": "Rank 4 notices one disrupted burial seal; rank 12 can prepare a protective rest ward.",
+      "offense": "Remainder Pulse damages animated shells; Unmake Borrowed Bone releases an unwilling body.",
+      "defense": "Gravebound Rest bars forced animation of one site.",
+      "utilityAndExploration": "Last Shape reads damage pattern, never an unwitnessed memory.",
+      "healing": "No free restoration of death; Care or a second school treats living wounds.",
+      "summoning": "Animation of remains requires specific authored ownership, consent and historical gate; base spells contain no coerced servant.",
+      "ritual": "Witness of Ash preserves names through living witnesses.",
+      "curseAndEnchantment": "Decay etching shortens item life unless maintained; never turns corpses into crafting fuel by default.",
+      "signatureCondition": "weakened",
+      "resistance": "Fresh stone and stable funerary wards resist decay.",
+      "synergy": "Spirit handles consented passage; Care helps survivors; Inquiry verifies deaths.",
+      "equipment": "funerary seal and noninvasive probe",
+      "consequence": "Misusing remains can cause separate private, institutional and alignment events."
+    },
+    {
+      "id": "dream",
+      "name": "Dream Magic",
+      "canonicalFocus": "Sleep, vision and bounded psyche alteration",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Raeshkul-Elysh",
+        "Raeshkul",
+        "Sokhivar",
+        "Valsera",
+        "Selkhanis",
+        "Nephthysra",
+        "Thalunesh-Lyeuth"
+      ],
+      "strongAgainst": [
+        "necromancy",
+        "infernal"
+      ],
+      "weakAgainst": [
+        "arcane",
+        "chaos"
+      ],
+      "interpretivePrincipleProposed": "Dreams reveal perspectives and uncertain evidence, not guaranteed futures.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "A vision is a hypothesis to compare with waking evidence.",
+      "origin": "Dream, prophecy and emotional resonance domain associations.",
+      "castingMethod": "Enter a consensual bounded sleep or symbolic focus with a clear exit.",
+      "trainingChallenge": "Help a witness distinguish a remembered fact from a frightening metaphor.",
+      "passive": "Rank 4 identifies one recurring dream symbol as ambiguous; rank 12 can maintain a calm exit cue.",
+      "offense": "Drowsing Veil slows an already fatigued hostile target.",
+      "defense": "Soft Interval prevents one fear-driven escalation without control.",
+      "utilityAndExploration": "Night Map proposes one route clue marked uncertain.",
+      "healing": "Wake the Witness restores 3 Vitality after nightmare with consent.",
+      "summoning": "Dream figures are representations and cannot testify as independent real people.",
+      "ritual": "Seven Doors compares possible testimonies but creates no proof.",
+      "curseAndEnchantment": "A sleep lamp guides voluntary rest; forced nightmares are authored coercive acts.",
+      "signatureCondition": "slowed",
+      "resistance": "Rested prepared targets, waking evidence and boundaries counter effects.",
+      "synergy": "Inquiry tests dream clues; Spirit checks whether a presence is independent.",
+      "equipment": "sleep lamp and exit signal",
+      "consequence": "Treating a dream as proof can harm an innocent person even when casting succeeds."
+    },
+    {
+      "id": "infernal",
+      "name": "Infernal Magic",
+      "canonicalFocus": "Corruption, torment, fire, destruction and bargains",
+      "domainLinkedDeitiesNotAutomaticEndorsements": [
+        "Freyseth",
+        "Eirzunet",
+        "Anubriosh",
+        "Nebyrr",
+        "Thoryn-Rahek"
+      ],
+      "strongAgainst": [
+        "nature",
+        "chaos"
+      ],
+      "weakAgainst": [
+        "holy",
+        "dream"
+      ],
+      "interpretivePrincipleProposed": "Written bargains bind the consenting parties only; exile is not proof of infernal nature.",
+      "rankMin": 0,
+      "rankMax": 20,
+      "focusTierFormula": "min(5, floor(rank/4))",
+      "training": "Gain 2 marks from distinct consequential scenes to increase a rank by one, with a witnessed demonstration every fourth rank; no books.",
+      "practiceModes": [
+        "mentor demonstration",
+        "safe field experiment",
+        "observed emergency",
+        "ethical choice",
+        "environmental discovery"
+      ],
+      "passiveAtRanks": {
+        "4": "One practice-specific situational preparation option",
+        "8": "Hold one small ward between scenes at a cost of 1 Aether per scene",
+        "12": "Create a witnessed joint-school ritual",
+        "16": "Reduce the Aether cost of one mastered utility spell by 1 (minimum 1)",
+        "20": "Optional personal capstone trial; no automatic immortality or bound soul"
+      },
+      "weakness": "Overreaching a target beyond trained rank adds 2 to pressure and 1 Exposure; environmental or ethical risk is scene-specific.",
+      "philosophy": "Power offered through a bargain must expose its price and permit accountable dissolution.",
+      "origin": "Forbidden pact and punitive-binding domain links; exile alone is not infernal.",
+      "castingMethod": "Bind a small heat or force effect to a witnessed, intelligible clause.",
+      "trainingChallenge": "Expose a predatory offer and write a consent-respecting exit.",
+      "passive": "Rank 4 can detect a missing defined term; rank 12 can mark one hidden cost before signing.",
+      "offense": "Clause of Cinders hurts one hostile object; Kiln of Remorse destroys an anchor.",
+      "defense": "Price Mirror blocks one coerced signature.",
+      "utilityAndExploration": "Soot Warrant checks an invocation’s actual agreed scope.",
+      "healing": "No direct Vitality restoration; may stop an ongoing harmful clause.",
+      "summoning": "Any entity remains a person or independent agent; default school has no automatic obedient minion.",
+      "ritual": "Unclosed Bargain dissolves a pact only with consent and restitution.",
+      "curseAndEnchantment": "Unpaid Clause grants a benefit and explicit Exposure cost.",
+      "signatureCondition": "burning",
+      "resistance": "Water, broken anchors and lawful termination of a real clause counter effects.",
+      "synergy": "Negotiation checks terms; Holy offers shelter to affected people.",
+      "equipment": "witnessed clause ring and cooling cup",
+      "consequence": "Coercive clauses carry narrative and alignment evidence; transparent terms may be ethical."
+    }
+  ],
+  "interaction": "Directional attacker-versus-defender table; strong lowers defender resistance by 1, weak raises by 1; never apply to healing an ally or nonhostile exploration."
+}

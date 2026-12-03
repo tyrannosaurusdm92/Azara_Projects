@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.1.0",
+  "records": [
+    {
+      "id": "class-storm-magistrate",
+      "name": "Storm Magistrate",
+      "deityId": "ruqore",
+      "deityName": "Ruqore",
+      "archetypeIndex": 1,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Holy, Elemental, Arcane. This is the cultural game archetype of Ruqore, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "holy",
+        "elemental",
+        "arcane"
+      ],
+      "classPathIds": [
+        "class-storm-magistrate-steelborn",
+        "class-storm-magistrate-wildshot",
+        "class-storm-magistrate-spellsword",
+        "class-storm-magistrate-psionist",
+        "class-storm-magistrate-etherist"
+      ],
+      "trialId": "trial-storm-magistrate",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-passage-warden",
+      "name": "Passage Warden",
+      "deityId": "nefarokir",
+      "deityName": "Nefarokir",
+      "archetypeIndex": 2,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Spirit, protective Holy; anti-Necromancy warding only. This is the cultural game archetype of Nefarokir, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "spirit",
+        "holy"
+      ],
+      "classPathIds": [
+        "class-passage-warden-steelborn",
+        "class-passage-warden-wildshot",
+        "class-passage-warden-spellsword",
+        "class-passage-warden-psionist",
+        "class-passage-warden-etherist"
+      ],
+      "trialId": "trial-passage-warden",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-rootkeeper",
+      "name": "Rootkeeper",
+      "deityId": "hathruna",
+      "deityName": "Hathruna",
+      "archetypeIndex": 3,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Nature, restorative Holy; living Blood rites with consent. This is the cultural game archetype of Hathruna, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "nature",
+        "holy",
+        "blood"
+      ],
+      "classPathIds": [
+        "class-rootkeeper-steelborn",
+        "class-rootkeeper-wildshot",
+        "class-rootkeeper-spellsword",
+        "class-rootkeeper-psionist",
+        "class-rootkeeper-etherist"
+      ],
+      "trialId": "trial-rootkeeper",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-tidewarden",
+      "name": "Tidewarden",
+      "deityId": "bastveig",
+      "deityName": "Bastveig",
+      "archetypeIndex": 4,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Elemental, Nature. This is the cultural game archetype of Bastveig, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "elemental",
+        "nature"
+      ],
+      "classPathIds": [
+        "class-tidewarden-steelborn",
+        "class-tidewarden-wildshot",
+        "class-tidewarden-spellsword",
+        "class-tidewarden-psionist",
+        "class-tidewarden-etherist"
+      ],
+      "trialId": "trial-tidewarden",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-forge-architect",
+      "name": "Forge Architect",
+      "deityId": "marduthor",
+      "deityName": "Marduthor",
+      "archetypeIndex": 5,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Arcane, Elemental. This is the cultural game archetype of Marduthor, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "arcane",
+        "elemental"
+      ],
+      "classPathIds": [
+        "class-forge-architect-steelborn",
+        "class-forge-architect-wildshot",
+        "class-forge-architect-spellsword",
+        "class-forge-architect-psionist",
+        "class-forge-architect-etherist"
+      ],
+      "trialId": "trial-forge-architect",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-civic-harmonist",
+      "name": "Civic Harmonist",
+      "deityId": "oskar-enlil",
+      "deityName": "Oskar'enlil",
+      "archetypeIndex": 6,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Holy, Spirit, Arcane. This is the cultural game archetype of Oskar'enlil, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "holy",
+        "spirit",
+        "arcane"
+      ],
+      "classPathIds": [
+        "class-civic-harmonist-steelborn",
+        "class-civic-harmonist-wildshot",
+        "class-civic-harmonist-spellsword",
+        "class-civic-harmonist-psionist",
+        "class-civic-harmonist-etherist"
+      ],
+      "trialId": "trial-civic-harmonist",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-battlebrand",
+      "name": "Battlebrand",
+      "deityId": "enkirael",
+      "deityName": "Enkirael",
+      "archetypeIndex": 7,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Elemental, Chaos pressure. This is the cultural game archetype of Enkirael, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "elemental",
+        "chaos"
+      ],
+      "classPathIds": [
+        "class-battlebrand-steelborn",
+        "class-battlebrand-wildshot",
+        "class-battlebrand-spellsword",
+        "class-battlebrand-psionist",
+        "class-battlebrand-etherist"
+      ],
+      "trialId": "trial-battlebrand",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-breathkeeper",
+      "name": "Breathkeeper",
+      "deityId": "sokhivar",
+      "deityName": "Sokhivar",
+      "archetypeIndex": 8,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Holy, Spirit, Elemental, Dream. This is the cultural game archetype of Sokhivar, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "holy",
+        "spirit",
+        "elemental",
+        "dream"
+      ],
+      "classPathIds": [
+        "class-breathkeeper-steelborn",
+        "class-breathkeeper-wildshot",
+        "class-breathkeeper-spellsword",
+        "class-breathkeeper-psionist",
+        "class-breathkeeper-etherist"
+      ],
+      "trialId": "trial-breathkeeper",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-astral-strategist",
+      "name": "Astral Strategist",
+      "deityId": "raeshkul",
+      "deityName": "Raeshkul",
+      "archetypeIndex": 9,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Arcane, Dream, Illusion counterplay. This is the cultural game archetype of Raeshkul, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "arcane",
+        "dream",
+        "illusion"
+      ],
+      "classPathIds": [
+        "class-astral-strategist-steelborn",
+        "class-astral-strategist-wildshot",
+        "class-astral-strategist-spellsword",
+        "class-astral-strategist-psionist",
+        "class-astral-strategist-etherist"
+      ],
+      "trialId": "trial-astral-strategist",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-hearthwarden",
+      "name": "Hearthwarden",
+      "deityId": "ishtanora",
+      "deityName": "Ishtanora",
+      "archetypeIndex": 10,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Holy sanctuary, Nature. This is the cultural game archetype of Ishtanora, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "holy",
+        "nature"
+      ],
+      "classPathIds": [
+        "class-hearthwarden-steelborn",
+        "class-hearthwarden-wildshot",
+        "class-hearthwarden-spellsword",
+        "class-hearthwarden-psionist",
+        "class-hearthwarden-etherist"
+      ],
+      "trialId": "trial-hearthwarden",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-crossing-guide",
+      "name": "Crossing Guide",
+      "deityId": "horundar",
+      "deityName": "Horundar",
+      "archetypeIndex": 11,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Elemental, Nature travel contexts. This is the cultural game archetype of Horundar, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "elemental",
+        "nature"
+      ],
+      "classPathIds": [
+        "class-crossing-guide-steelborn",
+        "class-crossing-guide-wildshot",
+        "class-crossing-guide-spellsword",
+        "class-crossing-guide-psionist",
+        "class-crossing-guide-etherist"
+      ],
+      "trialId": "trial-crossing-guide",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-fatewright",
+      "name": "Fatewright",
+      "deityId": "selkhanis",
+      "deityName": "Selkhanis",
+      "archetypeIndex": 12,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Arcane time/destiny, restorative Holy, Dream. This is the cultural game archetype of Selkhanis, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "arcane",
+        "holy",
+        "dream"
+      ],
+      "classPathIds": [
+        "class-fatewright-steelborn",
+        "class-fatewright-wildshot",
+        "class-fatewright-spellsword",
+        "class-fatewright-psionist",
+        "class-fatewright-etherist"
+      ],
+      "trialId": "trial-fatewright",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-moonwood-sentinel",
+      "name": "Moonwood Sentinel",
+      "deityId": "sigrananna",
+      "deityName": "Sigrananna",
+      "archetypeIndex": 13,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Nature, Illusion. This is the cultural game archetype of Sigrananna, not a claim that divine standing remains Primary or Secondary in every era.",
+      "domainSchoolAffinities": [
+        "nature",
+        "illusion"
+      ],
+      "classPathIds": [
+        "class-moonwood-sentinel-steelborn",
+        "class-moonwood-sentinel-wildshot",
+        "class-moonwood-sentinel-spellsword",
+        "class-moonwood-sentinel-psionist",
+        "class-moonwood-sentinel-etherist"
+      ],
+      "trialId": "trial-moonwood-sentinel",
+      "availability": {
+        "mainCampaign": "available when a qualified living mentor or historically evidenced tradition is present",
+        "birthGate": "honor 65–213 CE availability; no direct appearance by later-born deity",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    },
+    {
+      "id": "class-thorned-reclaimer",
+      "name": "Thorned Reclaimer",
+      "deityId": "anubriosh",
+      "deityName": "Anubriosh",
+      "archetypeIndex": 14,
+      "classIdentity": "Deity-domain-inspired learned tradition; not compulsory worship, moral alignment, divine favor or exclusive spell ownership.",
+      "domainDescription": "Necromancy (PRIMARY SPECIALTY, including death-energy healing and reclamation), Spirit (thresholds and souls), Blood (vitality transfer and restoration), Infernal (an OPTIONAL mechanical descriptor for post-fall coercive curse rites, not proof Anubriosh is literally infernal). His BEFORE-FALL techniques are Chaos and Spirit/Death thresholds, not necromancy. Etherist and Spellsword remain the main magical expressions; Steelborn, Wildshot and Psionist apply the same domains to close protection, ranged pressure or psionic perception without becoming obligatory full casters. This archetype creates no twelfth school.",
+      "domainSchoolAffinities": [
+        "chaos",
+        "spirit"
+      ],
+      "classPathIds": [
+        "class-thorned-reclaimer-steelborn",
+        "class-thorned-reclaimer-wildshot",
+        "class-thorned-reclaimer-spellsword",
+        "class-thorned-reclaimer-psionist",
+        "class-thorned-reclaimer-etherist"
+      ],
+      "trialId": "trial-thorned-reclaimer",
+      "availability": {
+        "mainCampaign": "pre-fall threshold practice only",
+        "birthGate": "Anubriosh post-fall techniques require event flag; no fixed date is invented",
+        "requiresWorship": false,
+        "requiresBooks": false
+      },
+      "schoolLock": false,
+      "moralLock": false,
+      "classProgression": "Five separate 0–20 path ranks, independently learned and optionally retired; schools remain separate 0–20.",
+      "sourceStatus": "SCHOOL_DISCIPLINES_EXPLICIT_CLASS_SPEC; mechanics integrated into existing Rise engine"
+    }
+  ]
+}

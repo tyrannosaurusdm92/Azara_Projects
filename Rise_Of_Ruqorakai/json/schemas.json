@@ -1,0 +1,769 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rise-of-ruqorakai.example/schemas.json",
+  "$defs": {
+    "axisScores": {
+      "type": "object",
+      "required": [
+        "altruism",
+        "lawfulness",
+        "cooperation",
+        "honor",
+        "mercy",
+        "transformation",
+        "autonomy",
+        "restraint"
+      ],
+      "properties": {
+        "altruism": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "lawfulness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "cooperation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "honor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "mercy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "transformation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "autonomy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        },
+        "restraint": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        }
+      },
+      "additionalProperties": false
+    },
+    "facetScores": {
+      "type": "object",
+      "required": [
+        "might",
+        "finesse",
+        "vigor",
+        "awareness",
+        "reason",
+        "resolve",
+        "presence",
+        "attunement"
+      ],
+      "properties": {
+        "might": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "finesse": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "vigor": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "awareness": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "reason": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "resolve": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "presence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "attunement": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        }
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": [
+        "id",
+        "axis",
+        "scenario",
+        "choices"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "axis": {
+          "enum": [
+            "altruism",
+            "lawfulness",
+            "cooperation",
+            "honor",
+            "mercy",
+            "transformation",
+            "autonomy",
+            "restraint"
+          ]
+        },
+        "scenario": {
+          "type": "string",
+          "minLength": 20
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "text",
+              "units"
+            ]
+          }
+        }
+      }
+    },
+    "spell": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "schoolId",
+        "description",
+        "requiredSchoolRank",
+        "aetherCost",
+        "range",
+        "duration",
+        "area",
+        "targets",
+        "effectKind",
+        "impact",
+        "conditionId",
+        "resistance",
+        "countermeasure",
+        "upgrade",
+        "combatUse",
+        "explorationUse",
+        "limitations",
+        "sourceStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^spell-"
+        },
+        "schoolId": {
+          "enum": [
+            "holy",
+            "spirit",
+            "illusion",
+            "nature",
+            "elemental",
+            "arcane",
+            "chaos",
+            "blood",
+            "necromancy",
+            "dream",
+            "infernal"
+          ]
+        },
+        "requiredSchoolRank": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "aetherCost": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "impact": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "range": {
+          "enum": [
+            "near",
+            "reach",
+            "distant",
+            "scene"
+          ]
+        }
+      }
+    },
+    "weapon": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "category",
+        "impact",
+        "speed",
+        "reach",
+        "mass",
+        "durabilityMax",
+        "handling",
+        "valueCopper",
+        "compatibleEnhancements"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^weapon-"
+        },
+        "impact": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "speed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "mass": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reach": {
+          "enum": [
+            "near",
+            "reach",
+            "distant",
+            "scene"
+          ]
+        },
+        "durabilityMax": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "armor": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "slot",
+        "kind",
+        "physicalAbsorb",
+        "magicWard",
+        "mass",
+        "breathSurchargePerBeat",
+        "durabilityMax"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^armor-"
+        },
+        "physicalAbsorb": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "magicWard": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "mass": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "required": [
+        "id",
+        "application",
+        "severityRange",
+        "duration",
+        "mechanicalEffect",
+        "stacking",
+        "resistance",
+        "removal",
+        "recovery",
+        "interactions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "severityRange": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "quest": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "type",
+        "states",
+        "approaches",
+        "endings",
+        "clueIds",
+        "responsibleFactionId",
+        "worldFlags",
+        "alignmentPolicy",
+        "sourceStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^quest-"
+        },
+        "states": {
+          "type": "array",
+          "minItems": 5
+        },
+        "approaches": {
+          "type": "array",
+          "minItems": 2
+        },
+        "endings": {
+          "type": "array",
+          "minItems": 2
+        }
+      }
+    },
+    "creature": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "habitat",
+        "behavior",
+        "ability",
+        "counterplay",
+        "pressure",
+        "physicalAbsorb",
+        "vitality",
+        "retreatAtVitality",
+        "sourceStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^creature-"
+        },
+        "pressure": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 13
+        },
+        "vitality": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "npc": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "factionId",
+        "motivation",
+        "trust",
+        "knowledgeIds",
+        "memory",
+        "combatPolicy",
+        "sourceStatus"
+      ]
+    },
+    "item": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "category",
+        "mass",
+        "stackLimit",
+        "rarity",
+        "condition",
+        "sourceStatus"
+      ]
+    },
+    "mixture": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "ingredients",
+        "potency",
+        "effect",
+        "duration",
+        "application",
+        "countermeasure",
+        "sourceStatus"
+      ]
+    },
+    "skill": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "defaultFacet",
+        "startingRank",
+        "maxRank"
+      ]
+    },
+    "school": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "canonicalFocus",
+        "strongAgainst",
+        "weakAgainst",
+        "rankMin",
+        "rankMax",
+        "training"
+      ]
+    },
+    "encounter": {
+      "type": "object",
+      "required": [
+        "id",
+        "scene",
+        "opponents",
+        "hazardPressure",
+        "safeAlternatives"
+      ]
+    },
+    "alignmentEvent": {
+      "type": "object",
+      "required": [
+        "eventId",
+        "sceneId",
+        "decision",
+        "context",
+        "voluntary",
+        "requestedDeltas",
+        "actualDeltas",
+        "oldScores",
+        "newScores",
+        "oldBands",
+        "newBands",
+        "oldProfileId",
+        "newProfileId",
+        "causalFingerprint"
+      ],
+      "properties": {
+        "oldScores": {
+          "$ref": "#/$defs/axisScores"
+        },
+        "newScores": {
+          "$ref": "#/$defs/axisScores"
+        }
+      }
+    },
+    "character": {
+      "type": "object",
+      "required": [
+        "characterId",
+        "name",
+        "facets",
+        "skills",
+        "schools",
+        "alignment",
+        "worldYearCE",
+        "locationId",
+        "inventoryInstances",
+        "questStates",
+        "classState"
+      ],
+      "properties": {
+        "facets": {
+          "$ref": "#/$defs/facetScores"
+        },
+        "alignment": {
+          "$ref": "#/$defs/axisScores"
+        },
+        "worldYearCE": {
+          "type": "integer"
+        },
+        "classState": {
+          "$ref": "#/$defs/classState"
+        }
+      }
+    },
+    "classState": {
+      "type": "object",
+      "required": [
+        "characterLevel",
+        "characterXP",
+        "unspentGeneralPerks",
+        "learnedClassIds",
+        "paths",
+        "completedPracticeEventIds"
+      ],
+      "properties": {
+        "characterLevel": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "characterXP": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unspentGeneralPerks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unspentSpecialistPerks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "learnedClassIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^class-"
+          }
+        },
+        "paths": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "rank": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 20
+              },
+              "active": {
+                "type": "boolean"
+              },
+              "purchasedPerkAbilityIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "completedPracticeEventIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "selectedDeityArchetypeIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 2,
+          "items": {
+            "type": "string",
+            "enum": [
+              "class-storm-magistrate",
+              "class-passage-warden",
+              "class-rootkeeper",
+              "class-tidewarden",
+              "class-forge-architect",
+              "class-civic-harmonist",
+              "class-battlebrand",
+              "class-breathkeeper",
+              "class-astral-strategist",
+              "class-hearthwarden",
+              "class-crossing-guide",
+              "class-fatewright",
+              "class-moonwood-sentinel",
+              "class-thorned-reclaimer"
+            ]
+          },
+          "description": "Distinct concurrently selected class IDs, independent of learnedClassIds and faith. Legacy schema may omit; game migrates on activation."
+        }
+      }
+    },
+    "class": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "deityId",
+        "domainSchoolAffinities",
+        "classPathIds",
+        "trialId"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^class-"
+        },
+        "name": {
+          "type": "string"
+        },
+        "deityId": {
+          "type": "string"
+        },
+        "classPathIds": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "string"
+          }
+        },
+        "domainSchoolAffinities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "classPath": {
+      "type": "object",
+      "required": [
+        "id",
+        "classId",
+        "role",
+        "milestones"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "classId": {
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "Steelborn",
+            "Wildshot",
+            "Spellsword",
+            "Psionist",
+            "Etherist"
+          ]
+        },
+        "milestones": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5
+        }
+      }
+    },
+    "classAbility": {
+      "type": "object",
+      "required": [
+        "abilityId",
+        "classId",
+        "pathId",
+        "rank",
+        "resourceCost"
+      ],
+      "properties": {
+        "abilityId": {
+          "type": "string"
+        },
+        "classId": {
+          "type": "string"
+        },
+        "pathId": {
+          "type": "string"
+        },
+        "rank": {
+          "enum": [
+            1,
+            5,
+            10,
+            15,
+            20
+          ]
+        },
+        "resourceCost": {
+          "type": "object"
+        }
+      }
+    },
+    "classTrial": {
+      "type": "object",
+      "required": [
+        "id",
+        "classId",
+        "steps"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "classId": {
+          "type": "string"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 3
+        }
+      }
+    },
+    "classFeature": {
+      "type": "object",
+      "required": [
+        "id",
+        "classId",
+        "gate"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "classId": {
+          "type": "string"
+        },
+        "gate": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "title": "Belavadós – proposed 28-province placement",
+  "status": "non-canonical proposed placements; canonical names/capitals/governments",
+  "source": "https://raw.githubusercontent.com/tyrannosaurusdm92/Azara_Projects/main/TTRPG/json/named_provinces_source.json",
+  "base_reference_image": "Lush Fantasy Continent and Archipelagos.png",
+  "surface_area_km2": 11708007,
+  "area_approx_sq_mi": 4520487,
+  "island_policy": "All detached islands are provisionally governed by the nearest or named maritime province; coastlines and boundaries are cartographic concepts, not survey lines.",
+  "provinces": [
+    {
+      "number": 1,
+      "province": "Aelvanyr",
+      "placement_proposal": "Southern emerald forest",
+      "capital_from_source": "Drakesylva",
+      "government_from_source": "Participatory Democracy",
+      "map_pin_px": {
+        "x": 839,
+        "y": 889
+      },
+      "map_pin_normalized": {
+        "x": 0.698,
+        "y": 0.67914
+      }
+    },
+    {
+      "number": 2,
+      "province": "Aelwynora",
+      "placement_proposal": "Northern ancient forest",
+      "capital_from_source": "Elarithen",
+      "government_from_source": "Consensus Democracy",
+      "map_pin_px": {
+        "x": 906,
+        "y": 198
+      },
+      "map_pin_normalized": {
+        "x": 0.75374,
+        "y": 0.15126
+      }
+    },
+    {
+      "number": 3,
+      "province": "Astraevos",
+      "placement_proposal": "Eastern starwatch heights",
+      "capital_from_source": "Vaelunthir",
+      "government_from_source": "Noocracy",
+      "map_pin_px": {
+        "x": 1038,
+        "y": 366
+      },
+      "map_pin_normalized": {
+        "x": 0.86356,
+        "y": 0.2796
+      }
+    },
+    {
+      "number": 4,
+      "province": "Bravelyn",
+      "placement_proposal": "Southwestern heartland plains",
+      "capital_from_source": "Loxvire",
+      "government_from_source": "Federal Republic",
+      "map_pin_px": {
+        "x": 640,
+        "y": 888
+      },
+      "map_pin_normalized": {
+        "x": 0.53245,
+        "y": 0.67838
+      }
+    },
+    {
+      "number": 5,
+      "province": "Valerune",
+      "placement_proposal": "Far-southern golden coast",
+      "capital_from_source": "Cindervale Coast",
+      "government_from_source": null,
+      "map_pin_px": {
+        "x": 754,
+        "y": 1184
+      },
+      "map_pin_normalized": {
+        "x": 0.62729,
+        "y": 0.90451
+      }
+    },
+    {
+      "number": 6,
+      "province": "Drakmorren",
+      "placement_proposal": "Snowcrown mountains",
+      "capital_from_source": "Grimvald",
+      "government_from_source": "Oligarchy",
+      "map_pin_px": {
+        "x": 1061,
+        "y": 126
+      },
+      "map_pin_normalized": {
+        "x": 0.8827,
+        "y": 0.09626
+      }
+    },
+    {
+      "number": 7,
+      "province": "Marrowynd",
+      "placement_proposal": "Western pirate straits",
+      "capital_from_source": "Stormharrow",
+      "government_from_source": "Pirate Compact",
+      "map_pin_px": {
+        "x": 243,
+        "y": 506
+      },
+      "map_pin_normalized": {
+        "x": 0.20216,
+        "y": 0.38655
+      }
+    },
+    {
+      "number": 8,
+      "province": "Nalvessir",
+      "placement_proposal": "Eastern marshlands",
+      "capital_from_source": "Greenmire",
+      "government_from_source": "Parliamentary Marsh Council",
+      "map_pin_px": {
+        "x": 999,
+        "y": 624
+      },
+      "map_pin_normalized": {
+        "x": 0.83111,
+        "y": 0.4767
+      }
+    },
+    {
+      "number": 9,
+      "province": "Eldermere",
+      "placement_proposal": "Central lake country",
+      "capital_from_source": "Sylvanreach",
+      "government_from_source": "Cooperative Commonwealth",
+      "map_pin_px": {
+        "x": 850,
+        "y": 571
+      },
+      "map_pin_normalized": {
+        "x": 0.70715,
+        "y": 0.43621
+      }
+    },
+    {
+      "number": 10,
+      "province": "Falthrakar",
+      "placement_proposal": "Central fortress highlands",
+      "capital_from_source": "Nellvaris",
+      "government_from_source": "Military Regency",
+      "map_pin_px": {
+        "x": 665,
+        "y": 770
+      },
+      "map_pin_normalized": {
+        "x": 0.55324,
+        "y": 0.58824
+      }
+    },
+    {
+      "number": 11,
+      "province": "Gruddirynn",
+      "placement_proposal": "Western rocky hinterland",
+      "capital_from_source": "Sleakitika",
+      "government_from_source": "Council Republic",
+      "map_pin_px": {
+        "x": 526,
+        "y": 670
+      },
+      "map_pin_normalized": {
+        "x": 0.4376,
+        "y": 0.51184
+      }
+    },
+    {
+      "number": 12,
+      "province": "Earrorim",
+      "placement_proposal": "Western league islands",
+      "capital_from_source": "Glattonica",
+      "government_from_source": "City-State League",
+      "map_pin_px": {
+        "x": 336,
+        "y": 603
+      },
+      "map_pin_normalized": {
+        "x": 0.27953,
+        "y": 0.46066
+      }
+    },
+    {
+      "number": 13,
+      "province": "Jor’maelis",
+      "placement_proposal": "Southeastern forest protectorate",
+      "capital_from_source": "Mossirueth",
+      "government_from_source": "Protectorate",
+      "map_pin_px": {
+        "x": 979,
+        "y": 952
+      },
+      "map_pin_normalized": {
+        "x": 0.81448,
+        "y": 0.72727
+      }
+    },
+    {
+      "number": 14,
+      "province": "Kaelvorrin",
+      "placement_proposal": "Central trade crossroads",
+      "capital_from_source": "Dunvyr",
+      "government_from_source": "Meritocracy",
+      "map_pin_px": {
+        "x": 684,
+        "y": 609
+      },
+      "map_pin_normalized": {
+        "x": 0.56905,
+        "y": 0.46524
+      }
+    },
+    {
+      "number": 15,
+      "province": "Kharvathen",
+      "placement_proposal": "Eastern noble foothills",
+      "capital_from_source": "Kharzund",
+      "government_from_source": "Feudal Compact",
+      "map_pin_px": {
+        "x": 1050,
+        "y": 481
+      },
+      "map_pin_normalized": {
+        "x": 0.87354,
+        "y": 0.36746
+      }
+    },
+    {
+      "number": 16,
+      "province": "Khorvaak",
+      "placement_proposal": "Northwestern mountain headland",
+      "capital_from_source": "Vorathûn",
+      "government_from_source": "Tribal Confederation",
+      "map_pin_px": {
+        "x": 192,
+        "y": 350
+      },
+      "map_pin_normalized": {
+        "x": 0.15973,
+        "y": 0.26738
+      }
+    },
+    {
+      "number": 17,
+      "province": "Lun’tharavé",
+      "placement_proposal": "Far-southwestern island diarchy",
+      "capital_from_source": "Auralisthra",
+      "government_from_source": "Diarchy",
+      "map_pin_px": {
+        "x": 241,
+        "y": 1031
+      },
+      "map_pin_normalized": {
+        "x": 0.2005,
+        "y": 0.78762
+      }
+    },
+    {
+      "number": 18,
+      "province": "Iazethas",
+      "placement_proposal": "Western merchant island",
+      "capital_from_source": "Mostrerah",
+      "government_from_source": "Plutocracy",
+      "map_pin_px": {
+        "x": 393,
+        "y": 413
+      },
+      "map_pin_normalized": {
+        "x": 0.32696,
+        "y": 0.31551
+      }
+    },
+    {
+      "number": 19,
+      "province": "El'dravire Riverrealm",
+      "placement_proposal": "Great river and floodplains",
+      "capital_from_source": "Lorangriel",
+      "government_from_source": "Parliamentary Democracy",
+      "map_pin_px": {
+        "x": 898,
+        "y": 734
+      },
+      "map_pin_normalized": {
+        "x": 0.74709,
+        "y": 0.56073
+      }
+    },
+    {
+      "number": 20,
+      "province": "Pelvoryn",
+      "placement_proposal": "Inner strait coastal estates",
+      "capital_from_source": "Belynthar",
+      "government_from_source": "Aristocracy",
+      "map_pin_px": {
+        "x": 528,
+        "y": 471
+      },
+      "map_pin_normalized": {
+        "x": 0.43927,
+        "y": 0.35982
+      }
+    },
+    {
+      "number": 21,
+      "province": "Sylvavéryn",
+      "placement_proposal": "Northeastern sacred forests",
+      "capital_from_source": "Vaelthyros",
+      "government_from_source": "Theocracy",
+      "map_pin_px": {
+        "x": 868,
+        "y": 345
+      },
+      "map_pin_normalized": {
+        "x": 0.72213,
+        "y": 0.26356
+      }
+    },
+    {
+      "number": 22,
+      "province": "Thalryss",
+      "placement_proposal": "Western maritime archipelago",
+      "capital_from_source": "Skulltide Expanse",
+      "government_from_source": "Maritime Regency",
+      "map_pin_px": {
+        "x": 327,
+        "y": 790
+      },
+      "map_pin_normalized": {
+        "x": 0.27205,
+        "y": 0.60351
+      }
+    },
+    {
+      "number": 23,
+      "province": "Vaelmyrith",
+      "placement_proposal": "Northwestern scholarly peninsula",
+      "capital_from_source": "Eldryssar",
+      "government_from_source": "Noocracy",
+      "map_pin_px": {
+        "x": 589,
+        "y": 296
+      },
+      "map_pin_normalized": {
+        "x": 0.49002,
+        "y": 0.22613
+      }
+    },
+    {
+      "number": 24,
+      "province": "Zal’tharuun",
+      "placement_proposal": "Southern western frontier",
+      "capital_from_source": "Sszaruun",
+      "government_from_source": "Oligarchy",
+      "map_pin_px": {
+        "x": 561,
+        "y": 994
+      },
+      "map_pin_normalized": {
+        "x": 0.46672,
+        "y": 0.75936
+      }
+    },
+    {
+      "number": 25,
+      "province": "Virelport",
+      "placement_proposal": "Inner-gulf trading port",
+      "capital_from_source": "Bronzewake",
+      "government_from_source": "Merchant Republic",
+      "map_pin_px": {
+        "x": 625,
+        "y": 372
+      },
+      "map_pin_normalized": {
+        "x": 0.51997,
+        "y": 0.28419
+      }
+    },
+    {
+      "number": 26,
+      "province": "Vuelmora",
+      "placement_proposal": "Southeast green coast",
+      "capital_from_source": "Hyselva",
+      "government_from_source": "Council Republic",
+      "map_pin_px": {
+        "x": 955,
+        "y": 1104
+      },
+      "map_pin_normalized": {
+        "x": 0.79451,
+        "y": 0.84339
+      }
+    },
+    {
+      "number": 27,
+      "province": "Ceulrithan",
+      "placement_proposal": "Southern woodland sanctuaries",
+      "capital_from_source": "Gildri",
+      "government_from_source": "Confessional State",
+      "map_pin_px": {
+        "x": 818,
+        "y": 1054
+      },
+      "map_pin_normalized": {
+        "x": 0.68053,
+        "y": 0.80519
+      }
+    },
+    {
+      "number": 28,
+      "province": "Zharvokh",
+      "placement_proposal": "Northeastern iron ridge",
+      "capital_from_source": "Karag-Thûl",
+      "government_from_source": "Military Regency",
+      "map_pin_px": {
+        "x": 1073,
+        "y": 245
+      },
+      "map_pin_normalized": {
+        "x": 0.89268,
+        "y": 0.18717
+      }
+    }
+  ]
+}

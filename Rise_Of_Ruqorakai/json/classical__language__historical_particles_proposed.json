@@ -1,0 +1,353 @@
+[
+  {
+    "id": "SUBJ",
+    "meaning": "subject/agent marker",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "rahaena",
+      "ancient": "rahena",
+      "archaic": "raena",
+      "classical": "rana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "OBJ",
+    "meaning": "marked object marker",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "kehaena",
+      "ancient": "kehena",
+      "archaic": "keena",
+      "classical": "kena"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "DAT",
+    "meaning": "recipient/beneficiary",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "nahaena",
+      "ancient": "nahena",
+      "archaic": "naena",
+      "classical": "nana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "LOC",
+    "meaning": "static location",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "lohaena",
+      "ancient": "lohena",
+      "archaic": "loena",
+      "classical": "lona"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "GOAL",
+    "meaning": "movement toward goal",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "yuhaena",
+      "ancient": "yuhena",
+      "archaic": "yuena",
+      "classical": "yuna"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "SOURCE",
+    "meaning": "movement away from origin",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "muhaena",
+      "ancient": "muhena",
+      "archaic": "muena",
+      "classical": "muna"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "TAM_PAST",
+    "meaning": "past/completion",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "sahaena",
+      "ancient": "sahena",
+      "archaic": "saena",
+      "classical": "sana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "TAM_PRESENT",
+    "meaning": "present/ongoing",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "nihaena",
+      "ancient": "nihena",
+      "archaic": "niena",
+      "classical": "nina"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "TAM_FUTURE",
+    "meaning": "future/expected",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "yehaena",
+      "ancient": "yehena",
+      "archaic": "yeena",
+      "classical": "yena"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "ASPECT_PROGRESSIVE",
+    "meaning": "progressive action",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "miohaena",
+      "ancient": "miohena",
+      "archaic": "mioena",
+      "classical": "miona"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "ASPECT_COMPLETED",
+    "meaning": "resulting state",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "teahaena",
+      "ancient": "teahena",
+      "archaic": "teaena",
+      "classical": "teana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "NEG",
+    "meaning": "negation",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "nohaena",
+      "ancient": "nohena",
+      "archaic": "noena",
+      "classical": "nona"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "TOPIC",
+    "meaning": "topic/contrast",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "arohaena",
+      "ancient": "arohena",
+      "archaic": "aroena",
+      "classical": "arona"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "FOCUS",
+    "meaning": "focus",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "ehahaena",
+      "ancient": "ehahena",
+      "archaic": "ehaena",
+      "classical": "ehana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "QUESTION",
+    "meaning": "yes-no question",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "ihahaena",
+      "ancient": "ihahena",
+      "archaic": "ihaena",
+      "classical": "ihana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "PLURAL",
+    "meaning": "plural group",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "nehaena",
+      "ancient": "nehena",
+      "archaic": "neena",
+      "classical": "nena"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "DUAL",
+    "meaning": "exactly two referents",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "niyahaena",
+      "ancient": "niyahena",
+      "archaic": "niyaena",
+      "classical": "niyana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "INCLUSIVE",
+    "meaning": "inclusive we",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "yahaena",
+      "ancient": "yahena",
+      "archaic": "yaena",
+      "classical": "yana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "EXCLUSIVE",
+    "meaning": "exclusive we",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "yohaena",
+      "ancient": "yohena",
+      "archaic": "yoena",
+      "classical": "yona"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "POSSESSION_ALIENABLE",
+    "meaning": "alienable ownership",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "aehaena",
+      "ancient": "aehena",
+      "archaic": "aeena",
+      "classical": "aena"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "POSSESSION_INALIENABLE",
+    "meaning": "inalienable belonging",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "oihaena",
+      "ancient": "oihena",
+      "archaic": "oiena",
+      "classical": "oina"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "DEMONSTRATIVE_NEAR",
+    "meaning": "near demonstrative",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "neihaena",
+      "ancient": "neihena",
+      "archaic": "neiena",
+      "classical": "neina"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "DEMONSTRATIVE_FAR",
+    "meaning": "distant demonstrative",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "raihaena",
+      "ancient": "raihena",
+      "archaic": "raiena",
+      "classical": "raina"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "COORDINATOR",
+    "meaning": "connects constituents",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "amahaena",
+      "ancient": "amahena",
+      "archaic": "amaena",
+      "classical": "amana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "EVIDENTIAL_DIRECT",
+    "meaning": "direct evidence",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "hihaena",
+      "ancient": "hihena",
+      "archaic": "hiena",
+      "classical": "hina"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "EVIDENTIAL_REPORTED",
+    "meaning": "reported information",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "shahaena",
+      "ancient": "shahena",
+      "archaic": "shaena",
+      "classical": "shana"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  },
+  {
+    "id": "HONORIFIC",
+    "meaning": "polite/ritual register",
+    "partOfSpeech": "particle",
+    "forms": {
+      "proto": "arihaena",
+      "ancient": "arihena",
+      "archaic": "ariena",
+      "classical": "arina"
+    },
+    "status": "proposed reconstructed lexical form, NOT approved as canon",
+    "source": "AWS/json/azaraan-rules/historical-dictionary.json"
+  }
+]

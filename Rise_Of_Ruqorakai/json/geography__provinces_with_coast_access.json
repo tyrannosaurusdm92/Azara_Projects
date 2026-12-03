@@ -1,0 +1,362 @@
+[
+  {
+    "provinceName": "Aelvanyr",
+    "provinceId": "province-aelvanyr",
+    "atlasNumber": 1,
+    "capitalSettlementId": "aelvanyr-drakesylva",
+    "capitalName": "Drakesylva",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-aelvanyr"
+    ]
+  },
+  {
+    "provinceName": "Aelwynora",
+    "provinceId": "province-aelwynora",
+    "atlasNumber": 2,
+    "capitalSettlementId": "aelwynora-elarithen",
+    "capitalName": "Elarithen",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-aelwynora"
+    ]
+  },
+  {
+    "provinceName": "Astraevos",
+    "provinceId": "province-astraevos",
+    "atlasNumber": 3,
+    "capitalSettlementId": "astraevos-vaelunthir",
+    "capitalName": "Vaelunthir",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-astraevos"
+    ]
+  },
+  {
+    "provinceName": "Bravelyn",
+    "provinceId": "province-bravelyn",
+    "atlasNumber": 4,
+    "capitalSettlementId": "bravelyn-loxvire",
+    "capitalName": "Loxvire",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-bravelyn"
+    ]
+  },
+  {
+    "provinceName": "Ceulrithan",
+    "provinceId": "province-ceulrithan",
+    "atlasNumber": 27,
+    "capitalSettlementId": "ceulrithan-gildri",
+    "capitalName": "Gildri",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-ceulrithan"
+    ]
+  },
+  {
+    "provinceName": "Drakmorren",
+    "provinceId": "province-drakmorren",
+    "atlasNumber": 6,
+    "capitalSettlementId": "drakmorren-grimvald",
+    "capitalName": "Grimvald",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-drakmorren"
+    ]
+  },
+  {
+    "provinceName": "Earrorim",
+    "provinceId": "province-earrorim",
+    "atlasNumber": 12,
+    "capitalSettlementId": "earrorim-glattonica",
+    "capitalName": "Glattonica",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-earrorim"
+    ]
+  },
+  {
+    "provinceName": "El'dravire Riverrealm",
+    "provinceId": "province-el-dravire-riverrealm",
+    "atlasNumber": 19,
+    "capitalSettlementId": "el-dravire-riverrealm-lorangriel",
+    "capitalName": "Lorangriel",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-el-dravire-riverrealm"
+    ]
+  },
+  {
+    "provinceName": "Eldermere",
+    "provinceId": "province-eldermere",
+    "atlasNumber": 9,
+    "capitalSettlementId": "eldermere-sylvanreach",
+    "capitalName": "Sylvanreach",
+    "coastalAccessProposed": false,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-eldermere"
+    ]
+  },
+  {
+    "provinceName": "Falthrakar",
+    "provinceId": "province-falthrakar",
+    "atlasNumber": 10,
+    "capitalSettlementId": "falthrakar-nellvaris",
+    "capitalName": "Nellvaris",
+    "coastalAccessProposed": false,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": []
+  },
+  {
+    "provinceName": "Gruddirynn",
+    "provinceId": "province-gruddirynn",
+    "atlasNumber": 11,
+    "capitalSettlementId": "gruddirynn-sleakitika",
+    "capitalName": "Sleakitika",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-gruddirynn"
+    ]
+  },
+  {
+    "provinceName": "Iazethas",
+    "provinceId": "province-iazethas",
+    "atlasNumber": 18,
+    "capitalSettlementId": "iazethas-mostrerah",
+    "capitalName": "Mostrerah",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-iazethas"
+    ]
+  },
+  {
+    "provinceName": "Jor’maelis",
+    "provinceId": "province-jormaelis",
+    "atlasNumber": 13,
+    "capitalSettlementId": "jormaelis-mossirueth",
+    "capitalName": "Mossirueth",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-jor-maelis"
+    ]
+  },
+  {
+    "provinceName": "Kaelvorrin",
+    "provinceId": "province-kaelvorrin",
+    "atlasNumber": 14,
+    "capitalSettlementId": "kaelvorrin-dunvyr",
+    "capitalName": "Dunvyr",
+    "coastalAccessProposed": false,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 5,
+    "underwaterSettlementIds": []
+  },
+  {
+    "provinceName": "Kharvathen",
+    "provinceId": "province-kharvathen",
+    "atlasNumber": 15,
+    "capitalSettlementId": "kharvathen-kharzund",
+    "capitalName": "Kharzund",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-kharvathen"
+    ]
+  },
+  {
+    "provinceName": "Khorvaak",
+    "provinceId": "province-khorvaak",
+    "atlasNumber": 16,
+    "capitalSettlementId": "khorvaak-vorathun",
+    "capitalName": "Vorathûn",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 5,
+    "underwaterSettlementIds": [
+      "underwater-khorvaak"
+    ]
+  },
+  {
+    "provinceName": "Lun’tharavé",
+    "provinceId": "province-luntharave",
+    "atlasNumber": 17,
+    "capitalSettlementId": "luntharave-auralisthra",
+    "capitalName": "Auralisthra",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-lun-tharav"
+    ]
+  },
+  {
+    "provinceName": "Marrowynd",
+    "provinceId": "province-marrowynd",
+    "atlasNumber": 7,
+    "capitalSettlementId": "marrowynd-stormharrow",
+    "capitalName": "Stormharrow",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-marrowynd"
+    ]
+  },
+  {
+    "provinceName": "Nalvessir",
+    "provinceId": "province-nalvessir",
+    "atlasNumber": 8,
+    "capitalSettlementId": "nalvessir-greenmire",
+    "capitalName": "Greenmire",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-nalvessir"
+    ]
+  },
+  {
+    "provinceName": "Pelvoryn",
+    "provinceId": "province-pelvoryn",
+    "atlasNumber": 20,
+    "capitalSettlementId": "pelvoryn-belynthar",
+    "capitalName": "Belynthar",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-pelvoryn"
+    ]
+  },
+  {
+    "provinceName": "Sylvavéryn",
+    "provinceId": "province-sylvaveryn",
+    "atlasNumber": 21,
+    "capitalSettlementId": "sylvaveryn-vaelthyros",
+    "capitalName": "Vaelthyros",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-sylvav-ryn"
+    ]
+  },
+  {
+    "provinceName": "Thalryss",
+    "provinceId": "province-thalryss",
+    "atlasNumber": 22,
+    "capitalSettlementId": "thalryss-skulltide-expanse",
+    "capitalName": "Skulltide Expanse",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-thalryss"
+    ]
+  },
+  {
+    "provinceName": "Vaelmyrith",
+    "provinceId": "province-vaelmyrith",
+    "atlasNumber": 23,
+    "capitalSettlementId": "vaelmyrith-eldryssar",
+    "capitalName": "Eldryssar",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 5,
+    "underwaterSettlementIds": [
+      "underwater-vaelmyrith"
+    ]
+  },
+  {
+    "provinceName": "Valerune",
+    "provinceId": "province-valerune",
+    "atlasNumber": 5,
+    "capitalSettlementId": "marrowynd-cindervale-coast",
+    "capitalName": "Cindervale Coast",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 5,
+    "underwaterSettlementIds": [
+      "underwater-valerune"
+    ]
+  },
+  {
+    "provinceName": "Virelport",
+    "provinceId": "province-virelport",
+    "atlasNumber": 25,
+    "capitalSettlementId": "virelport-bronzewake",
+    "capitalName": "Bronzewake",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": true,
+    "surfaceSettlementCount": 5,
+    "underwaterSettlementIds": [
+      "underwater-virelport"
+    ]
+  },
+  {
+    "provinceName": "Vuelmora",
+    "provinceId": "province-vuelmora",
+    "atlasNumber": 26,
+    "capitalSettlementId": "vuelmora-hyselva",
+    "capitalName": "Hyselva",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-vuelmora"
+    ]
+  },
+  {
+    "provinceName": "Zal’tharuun",
+    "provinceId": "province-zaltharuun",
+    "atlasNumber": 24,
+    "capitalSettlementId": "zaltharuun-sszaruun",
+    "capitalName": "Sszaruun",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-zal-tharuun"
+    ]
+  },
+  {
+    "provinceName": "Zharvokh",
+    "provinceId": "province-zharvokh",
+    "atlasNumber": 28,
+    "capitalSettlementId": "zharvokh-karag-thul",
+    "capitalName": "Karag-Thûl",
+    "coastalAccessProposed": true,
+    "islandGroupProposed": false,
+    "surfaceSettlementCount": 6,
+    "underwaterSettlementIds": [
+      "underwater-zharvokh"
+    ]
+  }
+]

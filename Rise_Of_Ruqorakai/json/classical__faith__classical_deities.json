@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ruqore",
+    "name": "Ruqore",
+    "classicalStanding": "Primary",
+    "domains": "Sky authority, thunder, kingship and cosmic law",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "nefarokir",
+    "name": "Nefarokir",
+    "classicalStanding": "Primary",
+    "domains": "Death, ancestors, passage and spirit memory",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "hathruna",
+    "name": "Hathruna",
+    "classicalStanding": "Primary",
+    "domains": "Fertility, agriculture, fungi and rebirth",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "bastveig",
+    "name": "Bastveig",
+    "classicalStanding": "Primary",
+    "domains": "Oceanic renewal, storms, tides and reefs",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "marduthor",
+    "name": "Marduthor",
+    "classicalStanding": "Primary",
+    "domains": "Creation, invention, sacred speech and metalwork",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "oskar-enlil",
+    "name": "Oskar'enlil",
+    "classicalStanding": "Tertiary",
+    "domains": "Protection, civic harmony and self-determination",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "enkirael",
+    "name": "Enkirael",
+    "classicalStanding": "Secondary",
+    "domains": "Courage, combat and survival",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "sokhivar",
+    "name": "Sokhivar",
+    "classicalStanding": "Secondary",
+    "domains": "Healing, breath, aether winds and prophecy",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "anubriosh",
+    "name": "Anubriosh",
+    "classicalStanding": "Secondary",
+    "domains": "Communication, travel, trade and thresholds",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "raeshkul",
+    "name": "Raeshkul",
+    "classicalStanding": "Secondary",
+    "domains": "Strategy, probability, psionic insight and astral memory",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "ishtanora",
+    "name": "Ishtanora",
+    "classicalStanding": "Tertiary",
+    "domains": "Hearths, households and harvest stores",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "horundar",
+    "name": "Horundar",
+    "classicalStanding": "Secondary",
+    "domains": "Navigation, opportunity and ocean crossings",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "selkhanis",
+    "name": "Selkhanis",
+    "classicalStanding": "Tertiary",
+    "domains": "Destiny, shared endurance and restoration",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "thalunesh",
+    "name": "Thalunesh",
+    "classicalStanding": "Demigod",
+    "domains": "Shapeshifting, threshold trickery and wandering",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "valkhamesh",
+    "name": "Valkhamesh",
+    "classicalStanding": "Demigod",
+    "domains": "Heroic competition, storm prestige and glory",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "setrimir",
+    "name": "Setrimir",
+    "classicalStanding": "Demigod",
+    "domains": "Invention, awakened tools and artificial life",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "valsera",
+    "name": "Valsera",
+    "classicalStanding": "Demigod",
+    "domains": "Refer to complete pantheon canon for specific domains",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "nephthysra",
+    "name": "Nephthysra",
+    "classicalStanding": "Demigod",
+    "domains": "Love, attraction, beauty and empathy",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "eirzunet-eirna",
+    "name": "Eirzunet-Eirna",
+    "classicalStanding": "Demigod",
+    "domains": "Oaths, twilight secrecy and hidden truth",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "eirzunet",
+    "name": "Eirzunet",
+    "classicalStanding": "Exiled",
+    "domains": "Necromancy, shadow magic and transformation",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "freyseth",
+    "name": "Freyseth",
+    "classicalStanding": "Exiled",
+    "domains": "Crossroads, sworn pacts and fate",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "nebyrr",
+    "name": "Nebyrr",
+    "classicalStanding": "Exiled",
+    "domains": "Written law, agreements and inheritance",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "oskar-enlil-tyrom",
+    "name": "Oskar'enlil-Tyrom",
+    "classicalStanding": "Exiled",
+    "domains": "Hidden resistance and precise sabotage",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "sigrananna",
+    "name": "Sigrananna",
+    "classicalStanding": "Tertiary",
+    "domains": "Moonlit forests, hunting and vigilance",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "thoryn-rahek",
+    "name": "Thoryn-Rahek",
+    "classicalStanding": "Exiled",
+    "domains": "Famine, disease and biological survival",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "vulkiris",
+    "name": "Vulkiris",
+    "classicalStanding": "Tertiary",
+    "domains": "Rebellion and revolutionary momentum",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "wenaskozid",
+    "name": "Wenaskozid",
+    "classicalStanding": "Tertiary",
+    "domains": "Craft mastery and enchanted tools",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "anubaldir",
+    "name": "Anubaldir",
+    "classicalStanding": "Exiled",
+    "domains": "Prophecy, resilience, duty and endurance",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "asethyr",
+    "name": "Asethyr",
+    "classicalStanding": "Exiled",
+    "domains": "Fortune, joyful freedom and revelry",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "iskareth",
+    "name": "Iskareth",
+    "classicalStanding": "Exiled",
+    "domains": "Pleasure, instinctive vitality and kinship",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "thalunesh-lyeuth",
+    "name": "Thalunesh-Lyeuth",
+    "classicalStanding": "Exiled",
+    "domains": "Illusion, creative identity and altered awareness",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  },
+  {
+    "id": "raeshkul-elysh",
+    "name": "Raeshkul-Elysh",
+    "classicalStanding": "Exiled",
+    "domains": "Dreams, nightmares and psychic insight",
+    "alignments": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "alignmentState": "unscored until attributed to evidenced actions",
+    "profileStatus": "from canonical pantheon Classical roster",
+    "source": "TTRPG/js/azara_pantheon_data.js",
+    "rule": "No deity diminished before Traditional era; Exiled is not diminished or powerless."
+  }
+]

@@ -1,0 +1,633 @@
+{
+  "source": "Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11.zip/species_physical_registry.json",
+  "people": {
+    "Dril'thar": {
+      "name": "Dril'thar",
+      "base": "Small to modestly sized amphibious people, usually about one to four feet tall, with sinewy limbs, damp protective skin, webbed hands and feet, and often a powerful prehensile tail. Sensory fins or frills can frame the head. Large reflective eyes, color-shifting patterns, and luminous markings permit both speech and visual expression. They can move upright or on four limbs; moisture is essential to their health.",
+      "forms": [
+        {
+          "name": "Grassland",
+          "description": "Light sky blue, pale tan or sun-washed gold surfaces adapted to open wet meadows. Legs remain strong for leaping and traversing shallow water."
+        },
+        {
+          "name": "Lush Forest",
+          "description": "Moss green, bark brown and lichen gray coloring; fine rootlike patterns help bodies blend into shaded wet woodland."
+        },
+        {
+          "name": "Marsh",
+          "description": "Peat brown, slate gray and murky green mottling, often with a denser protective skin coating for stagnant wetlands."
+        },
+        {
+          "name": "Rainforest",
+          "description": "Vivid emerald, sapphire or violet skins carrying bright bioluminescent rainlike markings and pronounced sensory frills."
+        },
+        {
+          "name": "Ocean",
+          "description": "Ocean lineages may be slightly larger, with elongated swimming profiles, reflective seafoam or deep blue skin, and strong tails."
+        },
+        {
+          "name": "Reef",
+          "description": "Brilliant reds, turquoise, luminous pink and textured coral-like patterning; fins and webbing support reef-water movement."
+        }
+      ],
+      "details": [
+        "Small to modestly sized amphibious people",
+        "usually about one to four feet tall",
+        "with sinewy limbs",
+        "damp protective skin",
+        "webbed hands and feet",
+        "and often a powerful prehensile tail",
+        "Sensory fins or frills can frame the head",
+        "Large reflective eyes",
+        "color-shifting patterns",
+        "and luminous markings permit both speech and visual expression",
+        "They can move upright or on four limbs",
+        "moisture is essential to their health"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Kaluseban": {
+      "name": "Kaluseban",
+      "base": "Tall, slender, graceful magic-dependent humanoids with features that vary markedly among bloodlines. Skin may range from pale ivory through earth green and brown to deep sapphire. Eyes glow faintly in the color of their affinity, while fine hair can shimmer or float in dense ambient magic. Appearance should communicate personal lineage, not a single uniform skin color.",
+      "forms": [
+        {
+          "name": "Psionic",
+          "description": "psionic light in the eyes or temple markings can be an individual appearance cue."
+        },
+        {
+          "name": "Swamp",
+          "description": "Wetland greens and browns with reed-like markings are characteristic possible looks. The historic text describes woodland and marsh-linked ancestors, but not every detail of this current label."
+        },
+        {
+          "name": "Arcane",
+          "description": "Luminous pale or violet skin and shifting magical markings are among the approved options for an arcane lineage."
+        },
+        {
+          "name": "Dark",
+          "description": "Low-light, shadow-touched coloring and dim luminescence can occur in this bloodline."
+        },
+        {
+          "name": "Stone",
+          "description": "Source describes granite, sandstone and muted moonstone coloration, crystalline highlights, and markings reminiscent of stone inscriptions."
+        },
+        {
+          "name": "Oceanic",
+          "description": "Pearlescent aquamarine or tide-blue color and water-adapted accents are approved visual options."
+        }
+      ],
+      "details": [
+        "graceful magic-dependent humanoids with features that vary markedly among bloodlines",
+        "Skin may range from pale ivory through earth green and brown to deep sapphire",
+        "Eyes glow faintly in the color of their affinity",
+        "while fine hair can shimmer or float in dense ambient magic",
+        "Appearance should communicate personal lineage",
+        "not a single uniform skin color"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Azrahai": {
+      "name": "Azrahai",
+      "base": "Original Aza'ran draconic people whose living anatomy includes scales, a powerful tail, clawed hands, facial ridges and, where appropriate to lineage, wings. Bodies range from heavy mineral-armored to long and streamlined. Ancient records call these same people Azh’raim; their modern name is Azrahai.",
+      "forms": [
+        {
+          "name": "Noitzideq",
+          "description": "Tall with layered green or blue-green scales, gold and dark speckles, feather-edged aerodynamic wings, and a muscular tail."
+        },
+        {
+          "name": "Saelftum",
+          "description": "Massive, volcanic-adapted build with charcoal or black scales, amber and red accents, broad wings, horns and molten-looking fissures."
+        },
+        {
+          "name": "Jazwed",
+          "description": "Coarse red-green iridescent scales, crystal clusters, dense muscular frame and shorter gliding wings adapted to heat."
+        },
+        {
+          "name": "Khoalaros",
+          "description": "Long aquatic body with dark reflective scales, bioluminescent veins, webbed extremities, dorsal fins and swimming-capable wings and tail."
+        },
+        {
+          "name": "Gauksneth",
+          "description": "Pale sand-colored crystalline scales, slim limbs and long sail-like wings suited to arid terrain."
+        },
+        {
+          "name": "Tuorszom",
+          "description": "Gray, brown and black layered scales with mineral streaks, protective plates, and broad climbing hands and feet."
+        },
+        {
+          "name": "Taudinax",
+          "description": "Dark iridescent scales, semi-translucent patches, silent wings, elongated fingers and a flexible tail."
+        },
+        {
+          "name": "Gouxelq",
+          "description": "Deep blue metallic scales, crystal protrusions on shoulders and knuckles, heavy frame and broad flight wings."
+        },
+        {
+          "name": "Vautaces",
+          "description": "Smooth ruby-red and cream scales with radiant crystal edging, long fingers, elegant wings and fine facial ridges."
+        }
+      ],
+      "details": [
+        "Original Aza'ran draconic people whose living anatomy includes scales",
+        "a powerful tail",
+        "clawed hands",
+        "facial ridges and",
+        "where appropriate to lineage",
+        "Bodies range from heavy mineral-armored to long and streamlined",
+        "Ancient records call these same people Azh’raim"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Panolima": {
+      "name": "Panolima",
+      "base": "People whose bodies visibly reflect one of five elemental affinities, rather than a separate generic Elementaris species. Some are solid as stone, some carry ember patterns, others appear fluid, airy or illuminated by magical energy. Their silhouettes and voices may change with the environment; none of those forms should be mistaken for a separate current species.",
+      "forms": [
+        {
+          "name": "Earth",
+          "description": "Bark or stone textured skin, mosslike hair, weighty build, earthy fissures and a deep resonant voice."
+        },
+        {
+          "name": "Fire",
+          "description": "Glowing ember veins, heatlike shimmer and hair that can suggest flame; specific color and physiology vary."
+        },
+        {
+          "name": "Water",
+          "description": "Fluid, reflective skin and flowing hair or limbs that resemble currents; water effects need not imply constant liquid anatomy."
+        },
+        {
+          "name": "Air",
+          "description": "Light, wind-swept features and shifting translucency, with clothing or hair that seems moved by unseen breezes."
+        },
+        {
+          "name": "Aether",
+          "description": "Luminous magical auras, irregular light patterns and other non-elemental arcane features."
+        }
+      ],
+      "details": [
+        "People whose bodies visibly reflect one of five elemental affinities",
+        "rather than a separate generic Elementaris species",
+        "Some are solid as stone",
+        "some carry ember patterns",
+        "others appear fluid",
+        "airy or illuminated by magical energy",
+        "Their silhouettes and voices may change with the environment",
+        "none of those forms should be mistaken for a separate current species"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Jaspey": {
+      "name": "Jaspey",
+      "base": "Jaspey are a very tiny, intelligent raccoon–fungus hybrid people of Aza'ra, not humanoids. Their anatomy is distinctly raccoonlike: small four-legged bodies, rounded ears, pointed muzzles, dexterous little forepaws, dark facial masks, and ringed, expressive tails. Living fungi grow as an integral part of their bodies, appearing as mushroom caps, mycelial textures, mosslike growths, and spore-bearing patches rather than as hats or costumes. Every Jaspey possesses natural spore-based magic. They are instinctively gifted at stealth, nimble theft and scavenging, and restorative fungal healing. Mosscap, Gloomtail, and Rotcap are the three established forms of this same non-humanoid people.",
+      "forms": [
+        {
+          "name": "Mosscap",
+          "description": "A very tiny raccoon–fungus creature with the species’ low four-legged raccoon body, dexterous forepaws, masked face and ringed tail. A soft moss-textured fungal crown and green-brown mushroom growths emerge naturally from the head, shoulders or back; fine healing spores may drift from these growths."
+        },
+        {
+          "name": "Gloomtail",
+          "description": "A very tiny raccoon–fungus creature with the species’ low four-legged raccoon body, masked face and grasping forepaws. Its expressive ringed tail bears shadow-adapted fungal growth or low-light markings; dark spores suit its natural stealth and misdirection."
+        },
+        {
+          "name": "Rotcap",
+          "description": "A very tiny raccoon–fungus creature with the species’ low four-legged raccoon body, masked face, dexterous forepaws and ringed tail. Dark mushroom caps, earthy mycelium and decay-associated fungal patterning are living anatomy; its spores retain the Jaspey people’s natural capacity for healing."
+        }
+      ],
+      "details": [
+        "Very tiny quadrupedal raccoon body",
+        "Dark facial mask and pointed muzzle",
+        "Grasping dexterous forepaws",
+        "Furry ringed expressive tail",
+        "Living symbiotic fungal mushroom caps",
+        "Mycelial textures and spore-bearing patches",
+        "Rounded raccoon ears",
+        "Biologically innate healing spores",
+        "Spore-based concealment and misdirection"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "Author clarification 2026-11-22",
+      "anatomy": "Non-humanoid, very tiny, four-legged raccoon–fungus hybrid; capable of brief hind-leg rearing and dexterous paw use.",
+      "innate_magic": {
+        "type": "Natural fungal-spore magic",
+        "origin": "Innate biological magic present in all Jaspey; expressed through living fungal growth and released spores.",
+        "applications": [
+          "Restorative and healing spores",
+          "Stealth and concealment through spores",
+          "Misdirection and distraction through spores"
+        ],
+        "notes": "Applications describe natural aptitudes, not additional named spells or numerical game mechanics."
+      },
+      "natural_aptitudes": [
+        "Stealth",
+        "Thievery and nimble pilfering",
+        "Foraging and scavenging",
+        "Healing and restorative care"
+      ],
+      "visual_design_rules": {
+        "required": [
+          "Very tiny scale compared with most playable peoples",
+          "Clearly raccoonlike animal proportions and facial mask",
+          "Natural living fungal anatomy",
+          "Fur, grasping paws and a ringed tail",
+          "Three forms retained: Mosscap, Gloomtail and Rotcap"
+        ],
+        "forbidden": [
+          "Humanoid proportions or humanlike faces",
+          "Full-time upright human gait",
+          "Mushroom hat as substitute for biological fungus",
+          "Human body with raccoon ears or tail"
+        ]
+      }
+    },
+    "Deorbasun": {
+      "name": "Deorbasun",
+      "base": "Tall to towering magical shapeshifters, sometimes feline or beastlike, whose physiques vary from muscular to lithe. Fur, scales or earth-toned skin, reflective eyes, wings, tails or other animal features vary according to the individual's soul bond. No single default animal form applies to every member.",
+      "forms": [
+        {
+          "name": "Open Soul-Animal",
+          "description": "This is an open choice, not a preset wolf, cat or bird subtype. Record the person’s initial appearance and update markings or silhouette only after the true soul bond is established."
+        }
+      ],
+      "details": [
+        "Tall to towering magical shapeshifters",
+        "sometimes feline or beastlike",
+        "whose physiques vary from muscular to lithe",
+        "scales or earth-toned skin",
+        "reflective eyes",
+        "tails or other animal features vary according to the individual's soul bond"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Gandirosha": {
+      "name": "Gandirosha",
+      "base": "Wiry or lithe agile figures, roughly three to six feet tall in the detailed source, with softly luminous skin and shifting freckle-like or sigil markings. Hair can range from honey and copper to chestnut, jade and gold. Eyes may glow subtly when magic is active; layered clothes and charms suit travel and performance.",
+      "forms": [],
+      "details": [
+        "Wiry or lithe agile figures",
+        "roughly three to six feet tall in the detailed source",
+        "with softly luminous skin and shifting freckle-like or sigil markings",
+        "Hair can range from honey and copper to chestnut",
+        "jade and gold",
+        "Eyes may glow subtly when magic is active",
+        "layered clothes and charms suit travel and performance"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Gwynis": {
+      "name": "Gwynis",
+      "base": "Dream-born people with forms ranging from tall, shadow-touched silhouettes to luminous figures with weightless hair and shifting auroral features. Their eyes may appear to perceive several layers of reality. Intangibility and visual fluidity vary with magic and should not be assigned as a compulsory permanent body type.",
+      "forms": [],
+      "details": [
+        "Dream-born people with forms ranging from tall",
+        "shadow-touched silhouettes to luminous figures with weightless hair and shifting auroral features",
+        "Their eyes may appear to perceive several layers of reality",
+        "Intangibility and visual fluidity vary with magic and should not be assigned as a compulsory permanent body type"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Geisamahi": {
+      "name": "Geisamahi",
+      "base": "Small, upright, ferret- or stoatlike people with compact wiry bodies, elongated muzzles, expressive eyes, twitching whiskers and opposable thumbs. Fur may be brown, russet, orange, snow white or patterned. Their movement is nimble and acrobatic, and they often carry small belts and handmade tools.",
+      "forms": [],
+      "details": [
+        "ferret- or stoatlike people with compact wiry bodies",
+        "elongated muzzles",
+        "expressive eyes",
+        "twitching whiskers and opposable thumbs",
+        "Fur may be brown",
+        "snow white or patterned",
+        "Their movement is nimble and acrobatic",
+        "and they often carry small belts and handmade tools"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Tamhiogal": {
+      "name": "Tamhiogal",
+      "base": "Amphibious aquatic people with dramatic betta-fish coloration: brilliant blues, violets, teals, reds and shifting iridescence. On land they have scaled humanoid legs and arms, bioluminescent jellyfish-like hair, reflective eyes and scales at the face and neck. In water, gills, webbing, dorsal fins and a long caudal fin become prominent. They need hydration and tidal energy.",
+      "forms": [],
+      "details": [
+        "Amphibious aquatic people with dramatic betta-fish coloration: brilliant blues",
+        "reds and shifting iridescence",
+        "On land they have scaled humanoid legs and arms",
+        "bioluminescent jellyfish-like hair",
+        "reflective eyes and scales at the face and neck",
+        "dorsal fins and a long caudal fin become prominent",
+        "They need hydration and tidal energy"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Aburata": {
+      "name": "Aburata",
+      "base": "Infernal magical beings with a humanoid and a quadrupedal equine-inspired form. Humanoid skin can resemble obsidian, molten iron or violet stone, marked by ember veins and living sigils. Curved or bladelike horns, fire-bright or voidlike eyes, varied hair and a prehensile tail distinguish individuals. The equine form adds a muscular horse-like trunk and hooved legs.",
+      "forms": [],
+      "details": [
+        "Infernal magical beings with a humanoid and a quadrupedal equine-inspired form",
+        "Humanoid skin can resemble obsidian",
+        "molten iron or violet stone",
+        "marked by ember veins and living sigils",
+        "Curved or bladelike horns",
+        "fire-bright or voidlike eyes",
+        "varied hair and a prehensile tail distinguish individuals",
+        "The equine form adds a muscular horse-like trunk and hooved legs"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Volsarii": {
+      "name": "Volsarii",
+      "base": "Ethereal four-armed people with elongated ear horns, sensitive antennae, iridescent skin and luminous or nebula-like eyes. Hair can look like liquid light, drifting mist or fine feathers. They pass through several lives in service to Nyxarion; during the final life they develop wings. No fixed number of lives is established.",
+      "forms": [],
+      "details": [
+        "Ethereal four-armed people with elongated ear horns",
+        "sensitive antennae",
+        "iridescent skin and luminous or nebula-like eyes",
+        "Hair can look like liquid light",
+        "drifting mist or fine feathers",
+        "They pass through several lives in service to Nyxarion",
+        "during the final life they develop wings",
+        "No fixed number of lives is established"
+      ],
+      "parents": [],
+      "status": "strict JSON species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Zirramunis": {
+      "name": "Zirramunis",
+      "base": "Compact, densely muscled humanoids with thick bones, strong forearms, calloused hands and skin ranging from granite gray and earth brown to ember-red. Their eyes shine in jewel-like shades. All genders may wear decorated beards, rings and braids as family or achievement records. The source does not name separate biological subtypes.",
+      "forms": [],
+      "details": [
+        "densely muscled humanoids with thick bones",
+        "strong forearms",
+        "calloused hands and skin ranging from granite gray and earth brown to ember-red",
+        "Their eyes shine in jewel-like shades",
+        "All genders may wear decorated beards",
+        "rings and braids as family or achievement records"
+      ],
+      "parents": [],
+      "status": "current MMORPG race document, approval relative to strict JSON pending",
+      "approved": "author approved 2026-10-11"
+    },
+    "Garuraqets": {
+      "name": "Garuraqets",
+      "base": "Fine-boned, slender, magic-dependent winged people with iridescent skin in lilac, silver, mint and pale blue. Luminous hair may carry petals or glimmers. Their wings can resemble butterfly, dragonfly, leaves or living light; these are documented variations in wing morphology, not four separately approved species.",
+      "forms": [
+        {
+          "name": "Butterfly-winged",
+          "description": "Broad patterned wing membranes; source-documented wing morphology, not a separate species."
+        },
+        {
+          "name": "Dragonfly-winged",
+          "description": "Fine transparent wings with a slender veined structure; source-documented morphology."
+        },
+        {
+          "name": "Leafwoven-winged",
+          "description": "Leaflike wing outlines and botanical texturing; source-documented morphology."
+        },
+        {
+          "name": "Bioluminescent-winged",
+          "description": "Wings patterned with active light; source-documented morphology."
+        }
+      ],
+      "details": [
+        "Fine-boned",
+        "magic-dependent winged people with iridescent skin in lilac",
+        "mint and pale blue",
+        "Luminous hair may carry petals or glimmers",
+        "Their wings can resemble butterfly",
+        "leaves or living light",
+        "these are documented variations in wing morphology",
+        "not four separately approved species"
+      ],
+      "parents": [],
+      "status": "current MMORPG race document, approval relative to strict JSON pending",
+      "approved": "author approved 2026-10-11"
+    },
+    "Iamhazira": {
+      "name": "Iamhazira",
+      "base": "Very tall, heavily muscled people built for endurance. Skin ranges from charcoal gray and ochre to muted green, with scars or war paint carrying personal histories. Tusks may bear rings or carvings. Eyes often resemble embers or dark steel, hair is thick and braided, and ears are elongated or battle-nicked. No current source supplies an approved biological bloodline list.",
+      "forms": [],
+      "details": [
+        "heavily muscled people built for endurance",
+        "Skin ranges from charcoal gray and ochre to muted green",
+        "with scars or war paint carrying personal histories",
+        "Tusks may bear rings or carvings",
+        "Eyes often resemble embers or dark steel",
+        "hair is thick and braided",
+        "and ears are elongated or battle-nicked",
+        "No current source supplies an approved biological bloodline list"
+      ],
+      "parents": [],
+      "status": "current MMORPG race document, approval relative to strict JSON pending",
+      "approved": "author approved 2026-10-11"
+    },
+    "Kalus’aan": {
+      "name": "Kalus’aan",
+      "base": "Documented Aza’raan and Kaluseban mixed-ancestry community. Their Aza’raan cranial ridges, slender limbs, silver, blue, or green eyes and copper-to-auburn hair may mingle with Kaluseban color shifts, luminous marks, mineral textures, water-adapted accents, or forest and shadow features. The six documented Kalus’aan expressions are Arcane, Starborne, Wildroot, Tideborn, Stonebound, and Umbral; they are not six separate species. Appearance differs with the family and the particular Kaluseban bloodline.",
+      "forms": [
+        {
+          "name": "Arcane",
+          "description": "Gold, ivory or violet glow with shifting magical markings on skin and fingers."
+        },
+        {
+          "name": "Starborne",
+          "description": "Pale blue, silver or amethyst tones with star-like reflections in the eyes."
+        },
+        {
+          "name": "Wildroot",
+          "description": "Earthy barklike patterns, vine motifs and green-brown skin variation."
+        },
+        {
+          "name": "Tideborn",
+          "description": "Pearl-blue or aquamarine skin, subtle webbing and currentlike hair."
+        },
+        {
+          "name": "Stonebound",
+          "description": "Granite or sandstone skin accents, mineral shimmer and etched patterns."
+        },
+        {
+          "name": "Umbral",
+          "description": "Dark skin with phosphorescent veins or shadowlike symbols."
+        }
+      ],
+      "details": [
+        "Documented Aza’raan and Kaluseban mixed-ancestry community",
+        "Their Aza’raan cranial ridges",
+        "slender limbs",
+        "or green eyes and copper-to-auburn hair may mingle with Kaluseban color shifts",
+        "luminous marks",
+        "mineral textures",
+        "water-adapted accents",
+        "or forest and shadow features",
+        "The six documented Kalus’aan expressions are Arcane",
+        "Stonebound",
+        "and Umbral",
+        "they are not six separate species",
+        "Appearance differs with the family and the particular Kaluseban bloodline"
+      ],
+      "parents": [
+        "Aza’raan",
+        "Kaluseban"
+      ],
+      "status": "documented mixed ancestry, not separate approved species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Kalusogal": {
+      "name": "Kalusogal",
+      "base": "A documented Tamhiogal and Tideborn Kaluseban mixed community. Land forms retain smooth scaled cheeks and limbs, glowing eyes and kelplike bioluminescent hair. Aquatic forms show a streamlined tail fin, elbow and spine fins, and richly colored blue, crimson and violet scales. The two parental ancestries account for variation without requiring an invented separate bloodline list. This is Tamhiogal and Kaluseban ancestry, not an Aza’raan heritage or a separate founding species.",
+      "forms": [],
+      "details": [
+        "A documented Tamhiogal and Tideborn Kaluseban mixed community",
+        "Land forms retain smooth scaled cheeks and limbs",
+        "glowing eyes and kelplike bioluminescent hair",
+        "Aquatic forms show a streamlined tail fin",
+        "elbow and spine fins",
+        "and richly colored blue",
+        "crimson and violet scales",
+        "The two parental ancestries account for variation without requiring an invented separate bloodline list",
+        "This is Tamhiogal and Kaluseban ancestry",
+        "not an Aza’raan heritage or a separate founding species"
+      ],
+      "parents": [
+        "Tamhiogal",
+        "Kaluseban"
+      ],
+      "status": "documented mixed ancestry, not separate approved species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Aza’zira": {
+      "name": "Aza’zira",
+      "base": "Documented Aza’raan and Iamhazira mixed-ancestry community. Individuals blend Aza’raan facial proportions, psionic markings, and reflective eyes with Iamhazira height, powerful musculature, endurance traits, braids, strong jaw structure, and sometimes tusk features. Complexion may extend beyond the unmixed pale-to-lightly-tanned baseline where that parental lineage is visible. Individuals may retain copper or auburn hair, or express their Iamhazira family’s tones and scar or ornament customs.",
+      "forms": [],
+      "details": [
+        "Documented Aza’raan and Iamhazira mixed-ancestry community",
+        "Individuals blend Aza’raan facial proportions",
+        "psionic markings",
+        "and reflective eyes with Iamhazira height",
+        "powerful musculature",
+        "endurance traits",
+        "strong jaw structure",
+        "and sometimes tusk features",
+        "Complexion may extend beyond the unmixed pale-to-lightly-tanned baseline where that parental lineage is visible",
+        "Individuals may retain copper or auburn hair",
+        "or express their Iamhazira family’s tones and scar or ornament customs"
+      ],
+      "parents": [
+        "Aza’raan",
+        "Iamhazira"
+      ],
+      "status": "documented mixed ancestry, not separate approved species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Aza’raan": {
+      "name": "Aza’raan",
+      "base": "Aza'raans are generally tall and relatively slender, with graceful long limbs, softly pointed and curved ears, and the softened paired V-shaped brow ridges inherited from Uxrowoiye ancestors. Their complexion is very, very pale through lightly tanned, broadly comparable in range to fair and lightly tanned complexions found in Italian, Slavic, and Balkan populations. The standard unmixed appearance is not bronze, copper-skinned, or amber-skinned. Hair is most often copper, red-copper, auburn, or dark auburn, sometimes brown, and only rarely black or blonde. Silver, blue, and green eyes are very common, occasionally dual-toned or subtly reflective in moonlight. Faint freckles, lightly luminous focus markings, and understated wave-like ritual designs remain possible personal traits. More varied coloring, features, textures, builds, and animal-like or magical traits can arise through recorded Kaluseban, Deorbasun, Zirramunis, Iamhazira, or Gandirosha heritage, without rewriting the usual appearance of unmixed Aza'raans.",
+      "forms": [],
+      "details": [
+        "Aza'raans are generally tall and relatively slender",
+        "with graceful long limbs",
+        "softly pointed and curved ears",
+        "and the softened paired V-shaped brow ridges inherited from Uxrowoiye ancestors",
+        "Their complexion is very",
+        "very pale through lightly tanned",
+        "broadly comparable in range to fair and lightly tanned complexions found in Italian",
+        "and Balkan populations",
+        "The standard unmixed appearance is not bronze",
+        "copper-skinned",
+        "or amber-skinned",
+        "Hair is most often copper",
+        "red-copper",
+        "or dark auburn"
+      ],
+      "parents": [],
+      "status": "established Aza’raan people in race document, outside strict JSON",
+      "approved": "author approved 2026-10-11"
+    },
+    "Aza’raan with Deorbasun ancestry": {
+      "name": "Aza’raan with Deorbasun ancestry",
+      "base": "An Aza’raan descendant of a Deorbasun family may keep pale-to-lightly-tanned Aza’raan skin and auburn or copper hair while expressing more pronounced reflective eyes, feline or other soul-animal hints, a heavier mane, unusual ear contours, tail, fur patches, claw-like nails, or rare wing features. The Deorbasun soul-animal bond is individually expressed and cannot be assigned a standard animal or fixed bloodline by appearance alone. No separate canonical community name has been established.",
+      "forms": [],
+      "details": [
+        "feline or other soul-animal hints",
+        "a heavier mane",
+        "unusual ear contours",
+        "fur patches",
+        "claw-like nails",
+        "or rare wing features",
+        "No separate canonical community name has been established"
+      ],
+      "parents": [
+        "Aza’raan",
+        "Deorbasun"
+      ],
+      "status": "Aza’raan mixed-heritage appearance, not a separate species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Aza’raan with Zirramunis ancestry": {
+      "name": "Aza’raan with Zirramunis ancestry",
+      "base": "These descendants may be shorter or more densely built than a typical Aza’raan, with strong forearms, compact musculature, prominent bone structure, mineral-glinting eyes, stone-colored accent markings, and thick hair or beard growth. Copper and dark auburn hair and the silver, blue, or green Aza’raan eye spectrum can persist, with jeweled or metallic notes from Zirramunis heritage. No distinct mixed-species name or special fixed subtype is confirmed.",
+      "forms": [],
+      "details": [
+        "These descendants may be shorter or more densely built than a typical Aza’raan",
+        "with strong forearms",
+        "compact musculature",
+        "prominent bone structure",
+        "mineral-glinting eyes",
+        "stone-colored accent markings",
+        "and thick hair or beard growth",
+        "Copper and dark auburn hair and the silver",
+        "or green Aza’raan eye spectrum can persist",
+        "with jeweled or metallic notes from Zirramunis heritage",
+        "No distinct mixed-species name or special fixed subtype is confirmed"
+      ],
+      "parents": [
+        "Aza’raan",
+        "Zirramunis"
+      ],
+      "status": "Aza’raan mixed-heritage appearance, not a separate species",
+      "approved": "author approved 2026-10-11"
+    },
+    "Aza’raan with Gandirosha ancestry": {
+      "name": "Aza’raan with Gandirosha ancestry",
+      "base": "These descendants can retain the typical pale or lightly tanned Aza’raan complexion, copper or auburn hair and silver, blue, or green eyes, while expressing greater agility, a more compact or lithe build, freckles that resemble luminous sigils, more mobile facial expression, or colorful hair highlights associated with Gandirosha ancestry. These are variable family traits, not a separate named species or mandatory personality features.",
+      "forms": [],
+      "details": [
+        "These descendants can retain the typical pale or lightly tanned Aza’raan complexion",
+        "copper or auburn hair and silver",
+        "or green eyes",
+        "while expressing greater agility",
+        "a more compact or lithe build",
+        "freckles that resemble luminous sigils",
+        "more mobile facial expression",
+        "or colorful hair highlights associated with Gandirosha ancestry",
+        "These are variable family traits",
+        "not a separate named species or mandatory personality features"
+      ],
+      "parents": [
+        "Aza’raan",
+        "Gandirosha"
+      ],
+      "status": "Aza’raan mixed-heritage appearance, not a separate species",
+      "approved": "author approved 2026-10-11"
+    }
+  },
+  "year": 213,
+  "campaign": "Rise of Ruqorakai"
+}

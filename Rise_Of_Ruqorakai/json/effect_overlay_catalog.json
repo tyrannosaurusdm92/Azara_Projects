@@ -1,0 +1,1056 @@
+{
+  "schema": "ruqorakai-effect-overlay-catalog-v1",
+  "assets": [
+    {
+      "id": "pixel-spell-arcane-bolt",
+      "name": "Arcane Bolt",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-arcane-bolt.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Arcane_Bolt.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 5,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-black-and-white-ray",
+      "name": "Black And White Ray",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-black-and-white-ray.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Black_And_White_Ray.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 8
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-black-and-white-sparks",
+      "name": "Black And White Sparks",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-black-and-white-sparks.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Black_And_White_Sparks.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-bolt-of-purity",
+      "name": "Bolt Of Purity",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-bolt-of-purity.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Bolt_Of_Purity.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-darkness-bolt",
+      "name": "Darkness Bolt",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-darkness-bolt.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Darkness_Bolt.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 4,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-darkness-orb",
+      "name": "Darkness Orb",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-darkness-orb.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Darkness_Orb.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-fireball",
+      "name": "Fireball",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-fireball.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Fireball.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-firebomb",
+      "name": "Firebomb",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-firebomb.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Firebomb.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 1,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-ice-lance",
+      "name": "Ice Lance",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-ice-lance.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Ice_Lance.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 4
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-light-bolt",
+      "name": "Light Bolt",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-light-bolt.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Light_Bolt.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 2,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-magic-orb",
+      "name": "Magic Orb",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-magic-orb.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Magic_Orb.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-magic-ray",
+      "name": "Magic Ray",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-magic-ray.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Magic_Ray.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 8
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-magic-sparks",
+      "name": "Magic Sparks",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-magic-sparks.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Magic_Sparks.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 5,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-pixelart-shield",
+      "name": "Pixelart Shield",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-pixelart-shield.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Pixelart_Shield.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 1,
+        "row": 1,
+        "total_frames": 54
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-plant-missle",
+      "name": "Plant Missle",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-plant-missle.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Plant_Missle.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-pure-bolt-2",
+      "name": "Pure Bolt 2",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-pure-bolt-2.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Pure_Bolt_2.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-rock-sling",
+      "name": "Rock Sling",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-rock-sling.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Rock_Sling.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 1
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-splash",
+      "name": "Splash",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-splash.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Splash.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 4,
+        "row": 1,
+        "total_frames": 24
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-water-blast",
+      "name": "Water Blast",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-water-blast.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Water_Blast.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 2,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-water-bolt",
+      "name": "Water Bolt",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-water-bolt.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Water_Bolt.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 5,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-water-orb",
+      "name": "Water Orb",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-water-orb.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Water_Orb.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "pixel-spell-wind-bolt",
+      "name": "Wind Bolt",
+      "kind": "spell_effect",
+      "file": "assets/images/effect_overlays/open/pixel_spells/pixel-spell-wind-bolt.png",
+      "creator": "DevWizard",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/pixel-art-spells",
+      "original_file": "assets/images/open_source/pixel_art_spells/Wind_Bolt.png",
+      "representative_frame": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "column": 0,
+        "row": 0,
+        "total_frames": 6
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-10-weaponhit",
+      "name": "10 weaponhit",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-10-weaponhit.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/10_weaponhit_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 0,
+        "row": 3,
+        "total_frames": 36
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-11-fire",
+      "name": "11 fire",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-11-fire.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/11_fire_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 1,
+        "row": 3,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-12-nebula",
+      "name": "12 nebula",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-12-nebula.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/12_nebula_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 6,
+        "row": 4,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-13-vortex",
+      "name": "13 vortex",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-13-vortex.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/13_vortex_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 3,
+        "row": 1,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-14-phantom",
+      "name": "14 phantom",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-14-phantom.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/14_phantom_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 2,
+        "row": 3,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-15-loading",
+      "name": "15 loading",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-15-loading.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/15_loading_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 6,
+        "row": 10,
+        "total_frames": 121
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-16-sunburn",
+      "name": "16 sunburn",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-16-sunburn.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/16_sunburn_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 1,
+        "row": 1,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-17-felspell",
+      "name": "17 felspell",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-17-felspell.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/17_felspell_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 6,
+        "row": 4,
+        "total_frames": 100
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-18-midnight",
+      "name": "18 midnight",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-18-midnight.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/18_midnight_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 7,
+        "row": 6,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-19-freezing",
+      "name": "19 freezing",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-19-freezing.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/19_freezing_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 1,
+        "row": 8,
+        "total_frames": 100
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-1-magicspell",
+      "name": "1 magicspell",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-1-magicspell.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/1_magicspell_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 8,
+        "row": 3,
+        "total_frames": 81
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-20-magicbubbles",
+      "name": "20 magicbubbles",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-20-magicbubbles.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/20_magicbubbles_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 0,
+        "row": 6,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-2-magic8",
+      "name": "2 magic8",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-2-magic8.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/2_magic8_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 1,
+        "row": 6,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-3-bluefire",
+      "name": "3 bluefire",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-3-bluefire.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/3_bluefire_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 6,
+        "row": 6,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-4-casting",
+      "name": "4 casting",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-4-casting.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/4_casting_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 2,
+        "row": 1,
+        "total_frames": 81
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-5-magickahit",
+      "name": "5 magickahit",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-5-magickahit.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/5_magickahit_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 5,
+        "row": 2,
+        "total_frames": 49
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-6-flamelash",
+      "name": "6 flamelash",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-6-flamelash.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/6_flamelash_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 5,
+        "row": 2,
+        "total_frames": 49
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-7-firespin",
+      "name": "7 firespin",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-7-firespin.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/7_firespin_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 5,
+        "row": 3,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-8-protectioncircle",
+      "name": "8 protectioncircle",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-8-protectioncircle.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/8_protectioncircle_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 5,
+        "row": 1,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "free-fx-9-brightfire",
+      "name": "9 brightfire",
+      "kind": "spell_or_ability_effect",
+      "file": "assets/images/effect_overlays/open/free_pixel_effects/free-fx-9-brightfire.png",
+      "creator": "CodeManu",
+      "license": "CC0",
+      "source_url": "https://opengameart.org/content/free-pixel-effects-pack",
+      "original_file": "assets/images/open_source/free_pixel_effects/9_brightfire_spritesheet.png",
+      "representative_frame": {
+        "frame_width": 100,
+        "frame_height": 100,
+        "column": 5,
+        "row": 6,
+        "total_frames": 64
+      },
+      "note": "One representative frame is used by the avatar preview; the complete source animation sheet is included."
+    },
+    {
+      "id": "user-sfx-electro",
+      "name": "Electro",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-electro.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/Electro.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-fireball",
+      "name": "Fireball",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-fireball.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/Fireball.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-frosthit",
+      "name": "FrostHit",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-frosthit.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/FrostHit.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-forcecircle",
+      "name": "ForceCircle",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-forcecircle.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/ForceCircle.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-holycircle",
+      "name": "HolyCircle",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-holycircle.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/HolyCircle.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-mindslash",
+      "name": "MindSlash",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-mindslash.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/MindSlash.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-darkness-spell",
+      "name": "Darkness spell",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-darkness-spell.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/Darkness_spell.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-windhit",
+      "name": "WindHit",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-windhit.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/WindHit.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-water",
+      "name": "WATER",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-water.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/WATER.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "user-sfx-spark-explosion",
+      "name": "Spark Explosion",
+      "kind": "user_supplied_effect",
+      "file": "assets/images/effect_overlays/user_sfx/user-sfx-spark-explosion.png",
+      "creator": "User-provided images_sfx.zip",
+      "license": "Unverified: source archive supplied by user with no license metadata",
+      "source_url": "",
+      "original_file": "assets/images/user_provided_sfx/Spark_Explosion.png",
+      "note": "Derived overlay is downscaled from the supplied image; its source license is not established."
+    },
+    {
+      "id": "generated-magic-etched-return-ring",
+      "name": "Etched Return Ring",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-etched-return-ring.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 1,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-guarded-margin-medallion",
+      "name": "Guarded Margin Medallion",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-guarded-margin-medallion.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 2,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-tidemark-charm",
+      "name": "Tidemark Charm",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-tidemark-charm.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 3,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-moonlit-lens",
+      "name": "Moonlit Lens",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-moonlit-lens.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 4,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-witness-shard",
+      "name": "Witness Shard",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-witness-shard.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 5,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-ferry-key",
+      "name": "Ferry Key",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-ferry-key.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 6,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-stillwater-draught",
+      "name": "Stillwater Draught",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-stillwater-draught.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 7,
+        "layout": "3x3"
+      }
+    },
+    {
+      "id": "generated-magic-moonlit-spellbook",
+      "name": "Moonlit Spellbook",
+      "kind": "magical_item_sprite",
+      "file": "assets/images/effect_overlays/generated/magical_items/generated-magic-moonlit-spellbook.png",
+      "creator": "Generated for the Ruqorakai avatar package on 2026-11-22",
+      "license": "Original generated artwork for this package",
+      "source_url": "",
+      "original_file": "assets/images/generated_assets/magical_items_atlas.png",
+      "representative_frame": {
+        "cell": 8,
+        "layout": "3x3"
+      }
+    }
+  ],
+  "fitted_layer_atlases": [
+    {
+      "category": "items",
+      "file": "assets/images/avatar_fitted/items.png",
+      "entries": 24,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "spells",
+      "file": "assets/images/avatar_fitted/spells.png",
+      "entries": 123,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "psionics",
+      "file": "assets/images/avatar_fitted/psionics.png",
+      "entries": 242,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "racial",
+      "file": "assets/images/avatar_fitted/racial.png",
+      "entries": 150,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "class",
+      "file": "assets/images/avatar_fitted/class.png",
+      "entries": 350,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "relics",
+      "file": "assets/images/avatar_fitted/relics.png",
+      "entries": 6,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "potions",
+      "file": "assets/images/avatar_fitted/potions.png",
+      "entries": 38,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "forms",
+      "file": "assets/images/avatar_fitted/forms.png",
+      "entries": 35,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "archery",
+      "file": "assets/images/avatar_fitted/archery.png",
+      "entries": 12,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    },
+    {
+      "category": "techniques",
+      "file": "assets/images/avatar_fitted/techniques.png",
+      "entries": 40,
+      "license_status": "original procedural concept art",
+      "placement": "source pose; wearer region and layering are defined by script/js/avatar_fit.js"
+    }
+  ],
+  "gear_runtime": "json/race_equipment_runtime.json"
+}

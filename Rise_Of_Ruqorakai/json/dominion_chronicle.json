@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "NEW_FICTION_NOT_CANON",
+  "historicalAnchors": {
+    "riseCE": 65,
+    "destructionCE": 276
+  },
+  "story": "Iron Dominion at its height; ends-justify-means experimentation; player may join, oppose or remain independent",
+  "apprenticeEasterEgg": {
+    "knownName": "Hris'maa",
+    "identity": "intentionally never disclosed"
+  },
+  "stages": [
+    {
+      "id": "mandate",
+      "title": "The Iron Commission",
+      "year": 213,
+      "setting": "A public hall beneath a rail viaduct",
+      "text": "Beneath the copper lamps, a Dominion survey officer spreads a precise map over a table still wet with river spray. At the far end, ferry-workers protest the toll marks already etched into its margin. The Iron Council's agents are confident: standardized transport, unified science, fewer local vetoes. A clerk asks for your signature while the people whose homes lie in the route look on.",
+      "note": "At its height, Ruqorakai offers real capabilities while arguing that the ends justify almost any means.",
+      "choices": [
+        {
+          "id": "enter",
+          "label": "Enter Dominion service as an observing specialist",
+          "detail": "Access to instruments, but the office will treat your presence as public support.",
+          "stance": "join",
+          "rep": {
+            "faction-iron-survey-office": 1,
+            "faction-independent-ferrymen": -1
+          },
+          "axes": {
+            "cooperation": 45,
+            "autonomy": -35
+          },
+          "reason": "You publicly accepted responsibility inside an imposed survey structure despite local objections.",
+          "witness": "Survey clerk and ferrymen",
+          "result": "A badge is pressed into your hand. The office grants supervised access; the ferrymen make a note of your face.",
+          "clue": "dominion-charter-access",
+          "practice": "engineering"
+        },
+        {
+          "id": "refuse",
+          "label": "Refuse the charter and stand with the ferrymen",
+          "detail": "A public position makes the people at the crossing more willing to speak.",
+          "stance": "oppose",
+          "rep": {
+            "faction-iron-survey-office": -1,
+            "faction-independent-ferrymen": 1
+          },
+          "axes": {
+            "autonomy": 65,
+            "cooperation": 35
+          },
+          "reason": "You publicly defended the crossing households against an unsigned monopoly.",
+          "witness": "Survey clerk and ferrymen",
+          "result": "A worker passes you a ledger of old tolls. The officer does not forget the refusal.",
+          "clue": "dominion-toll-ledger",
+          "practice": "negotiation"
+        },
+        {
+          "id": "audit",
+          "label": "Demand an independent public audit before choosing a side",
+          "detail": "Keep a conditional distance from both camps and obtain copies for review.",
+          "stance": "independent",
+          "rep": {
+            "faction-floodbank-assembly": 1
+          },
+          "axes": {
+            "honor": 45,
+            "restraint": 40
+          },
+          "reason": "You insisted on publicly verifiable evidence before accepting a consequential contract.",
+          "witness": "Floodbank observers and survey clerk",
+          "result": "A copy is placed under your seal. You are not trusted by either side yet, but neither can claim your signature.",
+          "clue": "dominion-audit-copy",
+          "practice": "inquiry"
+        }
+      ]
+    },
+    {
+      "id": "crossing",
+      "title": "A Useful Machine",
+      "year": 213,
+      "setting": "Dam gates and the floodbank settlement",
+      "text": "A pressure regulator built by Dominion engineers could keep a failing crossing open. It also links its toll mechanism to a central account. Families would have an easier winter; families unable to pay might lose the road. The floodbank's measurements are incomplete, but an old worker offers to show you the fracture line before the office installs the regulator.",
+      "note": "This scene draws its dilemma from the existing Measured River investigation; it is a new playable branch, not a canonical treaty.",
+      "choices": [
+        {
+          "id": "install",
+          "label": "Approve installation with the published safety findings",
+          "detail": "The bridge may stabilize now; monopoly terms remain disputed.",
+          "rep": {
+            "faction-iron-survey-office": 1,
+            "faction-floodbank-assembly": -1
+          },
+          "axes": {
+            "transformation": 60,
+            "restraint": -30
+          },
+          "reason": "You prioritized immediate infrastructure gains despite unresolved monopoly risks.",
+          "witness": "Survey officer and floodbank assembly",
+          "result": "The braces begin to take weight. The toll register is carried away before all households have seen it.",
+          "clue": "dominion-brace-record",
+          "practice": "engineering"
+        },
+        {
+          "id": "repair",
+          "label": "Organize local repair without surrendering toll rights",
+          "detail": "Requires shared labor; reject the easy central control.",
+          "rep": {
+            "faction-floodbank-assembly": 1,
+            "faction-independent-ferrymen": 1
+          },
+          "axes": {
+            "cooperation": 70,
+            "autonomy": 55
+          },
+          "reason": "You organized a difficult community repair to preserve local control of the crossing.",
+          "witness": "Floodbank workers and ferry crews",
+          "result": "Hands gather around a rough plan. The work takes longer, but the toll slate remains in public view.",
+          "clue": "dominion-workers-account",
+          "practice": "fieldcraft"
+        },
+        {
+          "id": "publish",
+          "label": "Publish the fracture measurements and delay any contract",
+          "detail": "Neither faction owns the facts while independent checks continue.",
+          "rep": {
+            "faction-testimony-circle": 1
+          },
+          "axes": {
+            "honor": 75,
+            "restraint": 45
+          },
+          "reason": "You exposed incomplete engineering evidence before an irreversible infrastructure decision.",
+          "witness": "Public hearing",
+          "result": "Copies travel in opposite directions. The delay angers impatient travelers, but no one can bury the measurements quietly.",
+          "clue": "dominion-public-measurements",
+          "practice": "inquiry"
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "title": "The Ward of Necessary Costs",
+      "year": 214,
+      "setting": "Dominion experimental annex, access by invitation or witness",
+      "text": "Inside a white-tiled ward a prototype isolator hums. Its inventor insists the trials will improve shelter and transport across provinces. Through a half-open door, a technician says that frightened volunteers were promised a safe exit, but a superior has struck that clause from the final order. The machine is functioning. Its consent records are not.",
+      "note": "The experimental annex is proposed story fiction. The exact technology of the 276 CE weapon remains unknown.",
+      "choices": [
+        {
+          "id": "authorize",
+          "label": "Permit the tests to proceed under the revised order",
+          "detail": "You accept the uncertain harm as a cost of accelerating discovery.",
+          "rep": {
+            "faction-iron-survey-office": 1,
+            "faction-sanctuary-house": -1
+          },
+          "axes": {
+            "mercy": -85,
+            "restraint": -90
+          },
+          "reason": "You knowingly allowed a consequential experiment after promised withdrawal safeguards were removed.",
+          "witness": "Technicians and subjects",
+          "result": "A steel door locks. Even the satisfied supervisor looks away when the first volunteer asks for the old agreement.",
+          "clue": "dominion-test-schedule",
+          "practice": "engineering"
+        },
+        {
+          "id": "halt",
+          "label": "Stop the trials and escort volunteers outside",
+          "detail": "Protect people now, potentially destroying experimental continuity.",
+          "rep": {
+            "faction-sanctuary-house": 1,
+            "faction-iron-survey-office": -1
+          },
+          "axes": {
+            "mercy": 95,
+            "autonomy": 65
+          },
+          "reason": "You interrupted a harmful experiment to preserve the volunteers’ right to withdraw.",
+          "witness": "Subjects and annex staff",
+          "result": "The technicians argue; the doors are opened. The machine continues to hum behind you without a human subject.",
+          "clue": "dominion-withdrawal-testimony",
+          "practice": "care"
+        },
+        {
+          "id": "safeguards",
+          "label": "Insist on independent consent and a halt protocol",
+          "detail": "Seek a scientifically useful trial without treating volunteers as expendable.",
+          "rep": {
+            "faction-testimony-circle": 1,
+            "faction-sanctuary-house": 1
+          },
+          "axes": {
+            "restraint": 90,
+            "honor": 50
+          },
+          "reason": "You required verifiable consent, an independent witness, and a working emergency halt before proceeding.",
+          "witness": "Subjects, technician and independent witness",
+          "result": "The supervisor signs the rejected clause back into the order. Several volunteers still choose to leave; the trial must respect that.",
+          "clue": "dominion-halt-protocol",
+          "practice": "inquiry"
+        }
+      ]
+    },
+    {
+      "id": "whisper",
+      "title": "A Name in the Margin",
+      "year": 214,
+      "setting": "Night shift outside the instruction hall",
+      "text": "Lampglass rattles in the wind. Two apprentices emerge from a closed lecture, arguing so softly you catch only fragments. One says, ‘The teachers had no answer.’ The other whispers a name: Hris'maa. On the abandoned chalkboard there is a question mark where a definitive explanation ought to be. No one tells you who the name belongs to, and no answer follows.",
+      "note": "An intentionally unresolved whisper. No identity, origin, allegiance or fate is disclosed.",
+      "choices": [
+        {
+          "id": "note",
+          "label": "Write down only the name and the unanswered question",
+          "detail": "Avoid filling an uncertain record with speculation.",
+          "rep": {},
+          "axes": {
+            "restraint": 35
+          },
+          "reason": "You knowingly chose to preserve the limits of incomplete evidence instead of claiming certainty.",
+          "witness": "Private notebook; no public witness",
+          "result": "Your notebook now contains a single name: Hris'maa. The rest of the page stays blank.",
+          "clue": "dominion-whisper-hrismaa",
+          "practice": "inquiry"
+        },
+        {
+          "id": "ask",
+          "label": "Ask the departing class why the teachers fell silent",
+          "detail": "You may hear a rumor, but not an answer.",
+          "rep": {},
+          "axes": {},
+          "reason": "",
+          "witness": "",
+          "result": "They glance at the closed door. “Someone asks questions the lessons cannot hold,” one says, and neither will elaborate.",
+          "clue": "dominion-whisper-hrismaa",
+          "practice": "negotiation"
+        },
+        {
+          "id": "leave",
+          "label": "Leave the question untouched and continue to the machinery",
+          "detail": "You learn the name in passing and choose not to pursue the whisper.",
+          "rep": {},
+          "axes": {},
+          "reason": "",
+          "witness": "",
+          "result": "The name, Hris'maa, remains in memory as the doors close. There is nothing more to learn here.",
+          "clue": "dominion-whisper-hrismaa",
+          "practice": "fieldcraft"
+        }
+      ]
+    },
+    {
+      "id": "conduit",
+      "title": "The Conduit and the Open Vent",
+      "year": 214,
+      "setting": "Service tunnels beneath an experimental rail spur",
+      "text": "An active conduit crosses a narrow maintenance tunnel. Red marks indicate rising pressure; a maintenance tablet warns: ‘Relieve trapped heat through the open vent before sealing a return line.’ An apprentice has left three procedures on a slate, but the main label has been wiped away. The tunnel is deserted and the machinery may be left untouched.",
+      "note": "Practical, untimed engineering puzzle. The safe procedure is stated in the inspected tablet; an error is remembered and never rerolled.",
+      "puzzle": true,
+      "choices": [
+        {
+          "id": "vent",
+          "label": "Open the relief vent, then isolate the return line",
+          "detail": "Matches the written safety sequence; contains pressure before any isolation.",
+          "rep": {
+            "faction-rail-ward-workers": 1
+          },
+          "axes": {
+            "restraint": 65
+          },
+          "reason": "You followed a clearly documented protective sequence to reduce risk to workers and travelers.",
+          "witness": "A returning rail-ward technician",
+          "result": "The red needles settle. The technician writes down the successful procedure with your name and the date.",
+          "clue": "dominion-pressure-record",
+          "practice": "engineering"
+        },
+        {
+          "id": "seal",
+          "label": "Seal the hot return line before opening the vent",
+          "detail": "Reverses the written sequence. The gauge warns of trapped heat.",
+          "wrong": true,
+          "exposure": 1,
+          "result": "The gauge snaps red. You retreat before the seal locks; the mistake costs time and an Exposure point, but the tablet remains legible."
+        },
+        {
+          "id": "throttle",
+          "label": "Increase the drive until the needle stabilizes",
+          "detail": "The tablet gives no basis for this approach; it raises system pressure.",
+          "wrong": true,
+          "exposure": 1,
+          "result": "The metal shudders. You shut the throttle before anyone is caught in the tunnel. The reading confirms that more force was not the answer."
+        },
+        {
+          "id": "retreat",
+          "label": "Leave the tunnel and ask workers to isolate it",
+          "detail": "A nontechnical way to protect people; no test is required.",
+          "rep": {
+            "faction-rail-ward-workers": 1
+          },
+          "axes": {
+            "cooperation": 55,
+            "restraint": 45
+          },
+          "reason": "You voluntarily stopped unsafe work and deferred to trained workers rather than force an unknown device.",
+          "witness": "Rail-ward crew",
+          "result": "The ward closes the spur and records the isolation procedure. No one is made to enter the tunnel alone.",
+          "clue": "dominion-pressure-record",
+          "practice": "negotiation"
+        }
+      ]
+    },
+    {
+      "id": "dispatch",
+      "title": "The Unredacted Dispatch",
+      "year": 215,
+      "setting": "A quiet copying room at the edge of the railway",
+      "text": "Three carbon copies of the annex ledger sit beside a sealed courier bag. The pages are valuable to the Dominion, to the communities harmed by its experiments, and to people who would weaponize the measurements themselves. A courier can attempt to carry a copy beyond the continent, but no one can promise that any copy will survive history.",
+      "note": "Records can be entrusted, sealed or compromised; the outcome remains contingent, not a new fixed historical fact.",
+      "choices": [
+        {
+          "id": "send",
+          "label": "Send a complete, witnessed record outside the continent",
+          "detail": "Protect testimony at the risk of disclosing dangerous knowledge.",
+          "rep": {
+            "faction-testimony-circle": 1
+          },
+          "axes": {
+            "honor": 75,
+            "cooperation": 45
+          },
+          "reason": "You risked personal safety to preserve honest testimony and permit external scrutiny.",
+          "witness": "Courier and testimony witnesses",
+          "result": "The courier signs for the sealed copy. You do not know whether it will reach a destination.",
+          "clue": "dominion-outbound-copy",
+          "practice": "inquiry"
+        },
+        {
+          "id": "protect",
+          "label": "Redact the hazardous procedures and distribute testimony",
+          "detail": "Preserve names and harm reports without circulating potentially exploitable methods.",
+          "rep": {
+            "faction-sanctuary-house": 1,
+            "faction-testimony-circle": 1
+          },
+          "axes": {
+            "mercy": 55,
+            "restraint": 65
+          },
+          "reason": "You safeguarded vulnerable witnesses while limiting the spread of dangerous operational details.",
+          "witness": "Sanctuary archivist and testimony circle",
+          "result": "The identities are protected; the accounts remain readable. One copy leaves without technical instructions.",
+          "clue": "dominion-redacted-copy",
+          "practice": "care"
+        },
+        {
+          "id": "handover",
+          "label": "Return the records to the Iron Survey Office",
+          "detail": "The office may improve safety, or may bury its own mistakes.",
+          "rep": {
+            "faction-iron-survey-office": 1,
+            "faction-testimony-circle": -1
+          },
+          "axes": {
+            "autonomy": -45,
+            "lawfulness": 45
+          },
+          "reason": "You placed consequential evidence back under centralized authority rather than independent custody.",
+          "witness": "Survey registrar",
+          "result": "A registrar accepts the papers and locks the drawer. Whether anyone beyond the office reads them is unknown.",
+          "clue": "dominion-office-receipt",
+          "practice": "negotiation"
+        }
+      ]
+    },
+    {
+      "id": "reckoning",
+      "title": "Who Directs the Future?",
+      "year": 215,
+      "setting": "Council-facing hearing, local assemblies, and disputed roads",
+      "text": "At a public hearing the Dominion argues that a controlled continent can develop faster than a fragmented one. Opponents display a register of projects whose beneficiaries were never asked. Even supporters admit that some inventions have saved lives. The chamber demands to know whether you will help wield this power, resist its expansion, or impose public limits from outside both camps.",
+      "note": "Choose the position you will carry into the final account. This is a player branch, not a claim about an attested council session.",
+      "choices": [
+        {
+          "id": "join",
+          "label": "Commit to reforming the Dominion from inside",
+          "detail": "Accept an institutional role while keeping your earlier evidence.",
+          "stance": "join",
+          "rep": {
+            "faction-iron-survey-office": 1
+          },
+          "axes": {
+            "lawfulness": 45,
+            "transformation": 40
+          },
+          "reason": "You chose a binding institutional role in the hope that reform could restrain existing power.",
+          "witness": "Public council-facing hearing",
+          "result": "Your name appears on the office rolls. Access is promised; so are expectations of obedience.",
+          "clue": "dominion-internal-mandate",
+          "practice": "negotiation"
+        },
+        {
+          "id": "oppose",
+          "label": "Join the opposition and obstruct coercive expansion",
+          "detail": "Publicly place local autonomy ahead of the unified project.",
+          "stance": "oppose",
+          "rep": {
+            "faction-independent-ferrymen": 1,
+            "faction-iron-survey-office": -1
+          },
+          "axes": {
+            "autonomy": 75,
+            "cooperation": 40
+          },
+          "reason": "You allied publicly with communities resisting imposed authority and lost official access.",
+          "witness": "Crowd and ferrymen",
+          "result": "The witness benches rise with you. Dominion officers fold their plans without pretending they have forgotten.",
+          "clue": "dominion-independent-petition",
+          "practice": "fieldcraft"
+        },
+        {
+          "id": "third",
+          "label": "Remain independent and demand transparent, revocable treaties",
+          "detail": "Neither join nor destroy the laboratories; require public consent and restraint.",
+          "stance": "independent",
+          "rep": {
+            "faction-floodbank-assembly": 1,
+            "faction-testimony-circle": 1
+          },
+          "axes": {
+            "restraint": 65,
+            "honor": 55
+          },
+          "reason": "You pushed for enforceable public oversight rather than automatic loyalty or indiscriminate sabotage.",
+          "witness": "Public assembly",
+          "result": "The hearing records your conditions. No side can honestly call them a full endorsement.",
+          "clue": "dominion-revocable-treaty",
+          "practice": "inquiry"
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "title": "The Last Defensible Choice",
+      "year": 215,
+      "setting": "An evacuation register and the final private review",
+      "text": "You cannot see the future from this room. What you can see are names on a crossing register, households exposed by the experiments, and a machine that some people still insist will solve every problem. Your final immediate decision is smaller than a continent: which duty will you carry past this day? The historical record will later outlive this moment in terrible ways.",
+      "note": "After this choice the story closes in an authored 276 CE epilogue. The continent’s destruction is fixed; your personal survival is not invented.",
+      "choices": [
+        {
+          "id": "people",
+          "label": "Organize shelter routes for the people in the records",
+          "detail": "You may save individuals now, without knowing the catastrophe decades ahead.",
+          "legacy": "people",
+          "rep": {
+            "faction-sanctuary-house": 1
+          },
+          "axes": {
+            "mercy": 95,
+            "cooperation": 45
+          },
+          "reason": "You chose immediate, concrete protection for vulnerable households over political advantage.",
+          "witness": "Evacuation volunteers and affected households",
+          "result": "Names are checked against blankets and route markers. One family at a time, the register becomes a plan.",
+          "clue": "dominion-shelter-register",
+          "practice": "care"
+        },
+        {
+          "id": "record",
+          "label": "Preserve the full history of the choices made here",
+          "detail": "Protect the testimony without claiming to prevent a future catastrophe.",
+          "legacy": "record",
+          "rep": {
+            "faction-testimony-circle": 1
+          },
+          "axes": {
+            "honor": 70,
+            "restraint": 40
+          },
+          "reason": "You undertook the risk of preserving evidence for those who might come after.",
+          "witness": "Independent archivists",
+          "result": "The accounts are sealed and cross-referenced; their ultimate fate remains unknown.",
+          "clue": "dominion-memory-register",
+          "practice": "inquiry"
+        },
+        {
+          "id": "machine",
+          "label": "Stay with the engineers and demand a final safety review",
+          "detail": "Face the institution or oppose it from close range; test the claim that progress must be unchecked.",
+          "legacy": "machine",
+          "rep": {
+            "faction-rail-ward-workers": 1
+          },
+          "axes": {
+            "transformation": 35,
+            "restraint": 55
+          },
+          "reason": "You committed to reviewing hazardous engineering despite the personal and political cost.",
+          "witness": "Rail-ward mechanics",
+          "result": "You begin a review that will not be finished in one night. The machine continues to stand behind its iron doors.",
+          "clue": "dominion-safety-review",
+          "practice": "engineering"
+        }
+      ]
+    }
+  ]
+}
