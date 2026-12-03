@@ -1,0 +1,12 @@
+# Integrated equipment studio
+The edited standalone HTML is absorbed into index.html as a template; style/studio.css and script/js/studio.js contain the extracted styles and logic. The shadow root isolates IDs and styles from the rest of the HUD. The existing Character Sheet markup, forms, scripts, CSS and canvas are unchanged except that the old avatar dialog is removed and the existing Equip & Customize button opens the replacement studio.
+
+The Directional Integrated package supersedes the older Forms and Gender atlases. Both contain the same 54 lineages and 372 bestiary creatures; retain directional sprites, exact presentation variants, aquatic variants and canonical bestiary forms. No duplicate older artwork is loaded.
+
+In character setup, select a catalog entry and explicitly add it to starting inventory or learn it, then equip it. Owned/learned-only toggle and direct drop tray support dragging. Storage slots do not count as equipped combat gear. Appearance controls choose visible equipped armor/weapons independently of gameplay slots. Forms follow the selected character ancestry or Nature-linked class and one soul form. Existing owned/learned entries migrate on first use; no initial gear is granted.
+
+Main game integration: window.RuqorakaiEquipment.getCombatLoadout() returns canonical source records for equipped non-storage gear and abilities. Listen for ror:combat-loadout-change on the top window; setContext({ownedIds: [...], unlockedIds: [...], minorUnits: "0", stats: {...}, setup:false}) locks local acquisition and syncs authoritative inventory. setOwnedItem/setLearnedAbility are trusted host grants. The supplied HUD is not the combat engine, so attacks, damage, resource expenditure, requirements and loot must be resolved by the engine using these records. No synthetic combat system or automatic damage was invented.
+
+The HUD's existing attack, defend, cast, psionics, ranged attack, item use and class ability requests now carry a loadout property. Existing RuqorakaiAvatar.getState() callers receive gameplay equipment, with appearanceEquipment kept separate and equipmentSlots exposing the complete slot map.
+
+Validation: JavaScript syntax checked; browser component test with a mock character bridge passed opening, 24 equipment + 6 storage slots, acquisition, compatibility assignment, combat record export, independent visible gear toggle, and close. Full nested-frame browser navigation was blocked by the environment's browser policy; end-to-end file and asset rendering remain unverified.

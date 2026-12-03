@@ -1,0 +1,436 @@
+RISE OF RUQORAKAI — PLAYER CHRONICLE / CHARACTER SHEET / AVATAR STUDIO
+DEFAULT HUD CSS DIMENSIONS AND COMPLETE RESIZING REFERENCE
+===============================================================================
+Source of dimensions: Rise_of_Ruqorakai_Standalone_HUD_Shell(2).html
+Scope authority: Ruqorakai_Player_Chronicle_Complete_UI_and_Identifier_Reference(3).txt
+Method: static source inspection; original files unchanged. All sizes are CSS pixels
+unless otherwise indicated. No live browser measurements or inferred missing CSS.
+
+SCOPE
+The two dedicated HUD windows for the reference are #hud-player-chronicle and
+#hud-character. The latter includes Pixel Avatar Studio in the same window.
+All 12 Chronicle tabs, nine sheet jump targets and 13 avatar categories are covered
+by their parent window geometry. Independent game panels (Quest Ledger, Inventory,
+Classes & Magic, Character Status, Game Chronicle, Living World, global Settings,
+etc.) are excluded: they are not the actual Chronicle tabs/menus even where they
+have related labels or links. The Dice equipment shortcut is present inside the
+character HUD but its external panel is outside the supplied text reference.
+Shared shell rules are included only as they affect the scoped windows.
+
+IMPORTANT SOURCE LIMITATION
+The supplied HUD is a standalone routing shell, not the integrated Chronicle
+package. Its window CSS is real, but the internal Chronicle pages, editor/detail
+popups, sheet navigation flyout, and full avatar dialog are not implemented here.
+The attached text identifies those components without their CSS declaration values.
+Their exact independent dimensions cannot be recovered from these two files.
+Do not confuse shell search IDs and classes with those of the integrated package.
+
+01 | DEFAULT WINDOW GEOMETRY
+===============================================================================
+Player Chronicle — #hud-player-chronicle / data-panel="player-chronicle"
+  data-default-route="chronicle:today"
+  data-base-width="570"; data-base-height="0"
+  inline style: --panel-w:570px
+  width: min(570px, calc(100vw - 20px))
+  height: auto (content-dependent; no explicit initial height)
+  min-width: min(270px, calc(100vw - 20px)); min-height: 150px
+  max-height: min(calc(100dvh - var(--hud-height) - 18px), 720px)
+  trigger: .game-slot[data-slot="5"][data-open-panel="player-chronicle"]
+  Number 5 keyboard shortcut; initially hidden.
+
+Character Sheet & Avatar Studio — #hud-character / data-panel="character"
+  data-default-route="chronicle:character"
+  data-base-width="600"; data-base-height="0"
+  inline style: --panel-w:600px;height:min(76dvh,710px)
+  width: min(600px, calc(100vw - 20px))
+  height: min(76dvh, 710px), additionally constrained by shared min/max-height
+  min-width: min(270px, calc(100vw - 20px)); min-height: 150px
+  max-height: min(calc(100dvh - var(--hud-height) - 18px), 720px)
+  trigger: .hud-tab[data-open-panel="character"] (also Chronicle view button)
+  initially hidden. Avatar Studio has no separate HUD window, width or height.
+  Note: data-base-height=0 is not the rendered height; inline CSS is authoritative.
+
+Both windows:
+  position:absolute; left:10px; top:calc(var(--hud-height) + 10px)
+  --scale:1; z-index:30 (JS brings opened/interacted windows forward)
+  display:grid; grid-template-rows:auto minmax(0,1fr)
+  border:3px double; outline:1px; border-radius:7px
+  box-sizing:border-box (global); overflow:visible (resize handles extend outside)
+  Body scrolls independently; header remains above it. There is no CSS max-width
+  property: the initial width expression and JS boundary fitting constrain width.
+  Saved geometry overrides initial inline sizing when rememberLayout is enabled.
+
+02 | CHRONICLE TAB / MENU LAYOUT CROSSWALK
+===============================================================================
+All 12 original tabs are represented by a single 3-column HUD button grid:
+  Field desk          chronicle:today
+  Character Sheet     data-open-panel="character" (opens separate HUD window)
+  Quests & tasks      chronicle:quests
+  Journal & notes     chronicle:journal
+  Clues & memories    chronicle:evidence
+  Calendar            chronicle:calendar
+  Checklists          chronicle:lists
+  Known world         chronicle:world
+  Chronicle           chronicle:timeline (HUD label Chronicle timeline)
+  Pinned              chronicle:pinned
+  Archive             chronicle:archive
+  Settings            chronicle:settings (HUD label Chronicle settings)
+No tab has an independent HUD resize handle, separate width/height or CSS page
+in this standalone HTML. Routes require an adapter.
+
+Chronicle sections inside #hud-player-chronicle (top to bottom):
+  Journal & notes: #chronicle-search full-width; 2-column grid (2 buttons).
+  Quick capture: 2-column grid (6 buttons); chronicle-records readout.
+  Chronicle views: 3-column grid (12 buttons, four rows).
+  Record workspace: #draft-title full-width; #draft-body rows=4, full-width,
+    min-height 72px, vertical native resize; 2-column grid (2 buttons); readout.
+  Feedback: full-width readout, .panel-feedback.
+The draft workspace is shell-only, not the original #editor or #recordForm.
+
+03 | CHARACTER SHEET / AVATAR STUDIO LAYOUT CROSSWALK
+===============================================================================
+Character Sheet section: description, #sheet-search, 3-column grid of nine
+jump buttons (three rows), character-sheet readout, 2-column action grid.
+Jump targets: identity, addressing, covenant, facets, skills, health, magic,
+inventory, story. Actions: Open complete sheet; New Blank Sheet.
+
+Pixel Avatar Studio section:
+  .avatar-layout = 100px preview column + minmax(0,1fr) controls column.
+  Column gap: 10px. Controls column grid gap: 8px; align-content:start.
+  .avatar-preview = width:100%; aspect-ratio:4/5; 1px dashed border;
+    4px border-radius; nominal outer box 100 x 125px at scale 1.
+    At viewport width <=570px: column 80px, nominal box 80 x 100px.
+    This is an empty DIV, not the integrated sprite canvas.
+  Equip & Customize / Clear preview / Export character & avatar: 2-column grid.
+  #avatar-search full-width; 13 category buttons in 3-column grid (five rows):
+  appearance, armor, weapons, items, relics, spells, psionics, racial, class,
+  forms, potions, archery, techniques. avatar-catalog readout follows.
+  Dice equipment section: one button, same .btn style; external panel excluded.
+  Feedback readout follows the sections.
+
+04 | SHARED CONTENT SIZES AT DEFAULT SCALE 1
+===============================================================================
+  Base font: 700 13px/1.4 Verdana,Arial,sans-serif; controls inherit font.
+  Header: min-height 42px; columns 26px / minmax(0,1fr) / auto;
+    gap 8px; padding 5px vertical / 8px horizontal; bottom border 2px.
+  Title: 800 14px/1.25 Georgia; ellipsis, no wrap. Icon: 19px.
+  Header actions: gap 4px; buttons minimum 30 x 30px, font 19px,
+    horizontal padding 5px. All these header measurements use --scale.
+  Body: padding 12px (8px at <=570px); min-height:0; overflow:auto;
+    scrollbar-gutter:stable; overscroll-behavior:contain.
+  Content wrapper: zoom:var(--scale); min-width:0.
+  Section: grid gap 9px; bottom margin 10px; padding 10px; border 1px;
+    radius 5px. Heading font 14px/1.3; bottom padding 4px, border 1px.
+  Description: 12px/1.45, margin 0. Grid gap:7px.
+  .cols-2 / .cols-3: repeat(2 or 3,minmax(0,1fr)); no mobile collapse rule.
+  .btn: min-height 32px; padding 7px 9px; font-size 12px; word wrapping.
+  .field: grid gap 5px; 12px label; input/select/textarea width 100%,
+    min-width 0, padding 7px, border 1px, radius 3px. No fixed input height.
+  .field textarea: min-height 72px; resize:vertical; no specified max-height.
+  .readout: padding 9px; border 1px; radius 4px; font 12px; wraps long words.
+  .panel-feedback: margin-top 8px; font 11px.
+  Global buttons: border 1px; radius 4px; focus outline 3px offset 2px.
+
+05 | RESIZE HANDLES, DRAGGING AND SCALING
+===============================================================================
+All eight handles are present on both scoped windows. Each is an absolute span
+.resize-handle.resize-DIRECTION with data-resize="DIRECTION", aria-hidden=true.
+  N/S: 8px high; left/right inset 10px; top/bottom offset -4px; ns-resize.
+  E/W: 8px wide; top/bottom inset 10px; right/left offset -4px; ew-resize.
+  NE/NW/SW: 16 x 16px; offsets -4px at their corners.
+  SE: 22 x 22px; right:0; bottom:0; diagonal grip background.
+  NE/SW cursor nesw-resize; NW/SE cursor nwse-resize. All z-index:6;
+    touch-action:none. Handle sizes themselves are not scaled by --scale.
+  Drag handle: .hud-panel-head[data-drag-handle]; cursor:grab; touch-action:none.
+  Lock: .panels-locked hides handles and changes header cursor to default.
+
+Runtime geometry (getBounds): B = #gameShell bounding box; top = ceil(actual
+HUD header height)+4. JS sets --hud-height to measured header height in px.
+  Drag: left clamped to [6, B.width - width - 6]; top clamped to
+    [B.top, B.height - height - 6]. Drag does not rescale contents.
+  Runtime minimum width = min(270, B.width - 12).
+  Runtime minimum height = min(150, B.height - B.top - 6).
+  East changes width, South changes height; West changes left and width keeping
+    right edge anchored; North changes top and height keeping bottom anchored.
+  Corners combine the respective horizontal and vertical calculations.
+  Resizing sets inline width/height/left/top in CSS px.
+  wr = newWidth/startWidth; hr = newHeight/startHeight.
+  N/S ratio=hr; E/W ratio=wr; corner ratio=sqrt(wr*hr).
+  --scale = clamp(startScale * ratio, 0.58, 2.2), i.e. 58% to 220%.
+  Scale compounds from each pointer-down snapshot, not data-base-width/height.
+  Header grid, title, icons, gaps and controls scale via calc(). Entire body
+    content wrapper uses CSS zoom (fonts, cards, controls, spacing and preview).
+  Outer panel border/radius, body padding and resize handles remain unscaled.
+  Pointer capture supports mouse/touch/pen; only primary button accepted;
+    pointerdown on interactive controls excluded from dragging/resizing.
+  Pointerup, pointercancel and lostpointercapture finish and save geometry.
+
+06 | RESPONSIVE AND ACCESSIBILITY BEHAVIOR
+===============================================================================
+  #gameShell: 100vw x 100dvh, overflow:hidden; header top safe-area padding.
+  Initial --topbar-height:clamp(35px,5.2vh,52px);
+  --subbar-height:clamp(33px,4.6vh,44px); --hud-height initially their sum.
+  Actual header height is measured and applied at initialization, preference
+    changes, window resize, and ResizeObserver of .hud-header.
+  <=1100px: subbar becomes 76px tall; rows 31px 31px; slot trigger 29x28px,
+    font 15px. <=570px: topbar 45px; subbar 106px (rows 31px 31px 28px);
+    body padding 8px and avatar preview column 80px. These header changes
+    alter the available vertical space for both windows.
+  .hud-hidden hides subbar, increasing available height after measurement.
+  .accessible-large: .btn min-height 42px and font 14px; .field font 14px.
+  .onehand: header action buttons min-width 42px (fixed override).
+  .labels-hidden hides .description (can reduce content-based height).
+  .accessible-motionless and prefers-reduced-motion disable transitions and
+    animations. These preferences do not set a different resize scale.
+
+07 | SAVED LAYOUT, FITTING, LOCKING, RESET
+===============================================================================
+  Storage: localStorage key rise-of-ruqorakai-hud-shell-v1.
+  Default rememberLayout=true; locked=false; layout={}; scale=1.
+  Saved entries keyed player-chronicle and character, each {left,top,width,
+    height,scale}; finite values restored as inline px, scale clamped.
+  Fit on open, preference changes, header ResizeObserver, and window resize.
+  fit() caps current width at B.width-12 and height at B.height-B.top-6;
+    repositions within margins. It only shrinks geometry when required, not
+    automatically restores it on viewport expansion. It does not recompute zoom.
+  Lock prevents user drag/resize but does not stop viewport fitting.
+  Pin keeps a window open when opening another; it does not lock geometry.
+  Opening raises z-index; clicking a window also raises it. Escape closes last
+    active window. Header close hides window without clearing geometry.
+  Restore HUD defaults clears layout, removes width/height/left/top/--scale,
+    restores original inline height (character min(76dvh,710px); Chronicle auto),
+    unlocks windows and refits. The initial --panel-w remains intact.
+  With rememberLayout=false, storage writes empty layout and applySaved skips;
+    current inline dimensions remain until reset/reload or further fitting.
+
+Implementation caveats (as written, not corrected):
+  The CSS max-height (720px and viewport allowance) remains in effect even when
+    JS requests a larger inline height. On very small viewports CSS minimum sizes
+    can override JS fit limits. The scaling algorithm uses requested w/h before
+    CSS constraints, so actual rendered height and zoom may diverge near limits.
+  resizeBase is declared from data-base-width/height but is not used in move().
+  No keyboard edge-resize mechanism is implemented; native textarea resizing is
+    separate from the panel's eight pointer handles. No browser test performed.
+
+08 | INTEGRATED CHRONICLE COMPONENTS NOT AVAILABLE IN HUD CSS
+===============================================================================
+The reference identifies these actual package components, distinct from the HUD:
+  #editor / #recordForm / #editorFields; #detail / #detailBody; #contextForm.
+  #characterSheetPanel / #characterSheetFrame: embedded independent sheet DOM.
+  #sheetMenuBubble / #sheetNavigation / #sheetSearch / #sheetSearchResults /
+    #sheetSectionLinks: draggable bubble and flyout; reference identifies
+    setupSheetMenu, setPos, positionMenu, toggleMenu and window resize listener.
+    Exact position clamping, dimensions and drag implementation not supplied.
+  #avatarEquipDialog / .avatar-dialog-layout / .avatar-left / .avatar-right /
+    .avatar-dialog-head / .avatar-editor-scroll / #avatarEquipTabs /
+    #avatarAppearance / #avatarItems / #avatarPagination.
+  Known intrinsic dimensions: #avatarPreviewCanvas and #avatarEquipPreviewCanvas
+    each 64x80 canvas pixels; #avatarRaceSpritePicker 60x60 canvas pixels.
+    These are backing-store dimensions, not CSS rendered sizes. The reference
+    also states 25px sprite gutter and 24 catalog entries per page, neither of
+    which is a HUD window sizing rule. Record links/related selects size=5;
+    sheet appearance reference textarea rows=3. These are HTML attributes.
+  Reference chapter 18 lists responsive selector breakpoints for the original
+    package, not full declaration values: Chronicle 850px, 550px, character-tab
+    layout/frame 600px; embedded sheet 960px,780px,530px,700px,650px.
+  No actual editor/detail/avatar dialog CSS widths, heights, grid dimensions,
+    independent scaling limits or resize handles are specified in the two inputs.
+  The original integrated archive would be required to extract those values.
+
+09 | EXACT HUD CSS SOURCE EXTRACTS (SCOPED SELECTORS)
+===============================================================================
+The following rules are copied from the HUD, with line breaks added. Colors and
+other non-size declarations in the selected rules are retained for fidelity.
+
+*{box-sizing:border-box}
+
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--iron);font:700 13px/1.4 Verdana,Arial,sans-serif;color:var(--cream)}
+
+[hidden]{display:none!important}
+
+button,input,textarea,select{font:inherit}
+
+button{cursor:pointer;touch-action:manipulation}
+
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+
+#gameShell{position:relative;isolation:isolate;width:100vw;height:100dvh;overflow:hidden;background:linear-gradient(135deg,#081116,#172e34 66%,#176b65);user-select:none}
+
+.hud-header{position:absolute;inset:0 0 auto;z-index:9;padding-top:env(safe-area-inset-top,0px)}
+
+.hud-topbar{height:var(--topbar-height);display:flex;align-items:center;gap:clamp(3px,.65vw,10px);padding:4px clamp(6px,1vw,14px);overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#b69867 #10252b;touch-action:pan-x}
+
+.hud-tab{height:calc(var(--topbar-height) - 10px);flex:0 0 auto;white-space:nowrap;font-size:clamp(10px,.95vw,15px);padding:0 clamp(8px,1vw,14px);line-height:1}
+
+.tab-symbol{margin-right:4px}
+
+.hud-subbar{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content max-content minmax(0,1fr);align-items:center;gap:clamp(4px,1vw,16px);height:var(--subbar-height);padding:3px clamp(8px,1.2vw,22px);overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+
+.hud-sound,.hud-control-toggle,.pause-button,.game-slot{flex:0 0 auto;display:grid;place-items:center;width:clamp(26px,2.2vw,36px);height:calc(var(--subbar-height) - 10px);max-height:36px;padding:0;font-size:clamp(13px,1.35vw,20px);line-height:1}
+
+.game-slot{width:clamp(26px,2.35vw,43px);font-size:clamp(12px,1.2vw,19px)}
+
+button{background:var(--brass-button);color:#1d1b16;border:1px solid #66502d;border-radius:4px;box-shadow:inset 0 1px #fff4d9,1px 2px #0008;font-weight:800;text-shadow:none}
+
+.hud-panel{position:absolute;top:calc(var(--hud-height) + 10px);left:10px;width:min(var(--panel-w,560px),calc(100vw - 20px));max-height:min(calc(100dvh - var(--hud-height) - 18px),720px);min-width:min(270px,calc(100vw - 20px));min-height:150px;z-index:30;display:grid;grid-template-rows:auto minmax(0,1fr);border:3px double #c6a168;outline:1px solid #765d36;border-radius:7px;box-shadow:0 5px 0 #0007,0 16px 35px #0008;overflow:visible;background:linear-gradient(#08111666,#081116aa),var(--wallpaper) center/cover;--scale:1}
+
+.hud-panel.is-pinned{outline:2px solid var(--cyan)}
+
+.hud-panel-head{display:grid;grid-template-columns:calc(26px * var(--scale)) minmax(0,1fr) auto;min-height:calc(42px * var(--scale));gap:calc(8px * var(--scale));padding:calc(5px * var(--scale)) calc(8px * var(--scale));align-items:center;background:var(--module-heading);border-bottom:2px solid var(--brass);border-radius:4px 4px 0 0;cursor:grab;touch-action:none;color:#fff0cc}
+
+.hud-panel-head strong{font:800 calc(14px * var(--scale))/1.25 Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.hud-panel-icon{font-size:calc(19px * var(--scale))}
+
+.hud-panel-actions{display:flex;gap:calc(4px * var(--scale))}
+
+.hud-panel-icon-btn{min-height:calc(30px * var(--scale));min-width:calc(30px * var(--scale));font-size:calc(19px * var(--scale));padding:0 calc(5px * var(--scale))}
+
+.hud-panel-body{padding:12px;min-height:0;overflow:auto;scrollbar-gutter:stable;scrollbar-color:#b69867 #10252b;overscroll-behavior:contain;background:transparent;user-select:text;border-radius:0 0 4px 4px}
+
+.panel-scale-content{zoom:var(--scale);min-width:0}
+
+.section{display:grid;gap:9px;margin:0 0 10px;padding:10px;border:1px solid #ad9162;border-radius:5px;background:linear-gradient(145deg,#183030dc,#0c1c25e8);box-shadow:inset 0 1px #ffffff0c}
+
+.section h3{margin:0;font:800 14px/1.3 Georgia,serif;color:#f6d7a0;border-bottom:1px solid #816946;padding-bottom:4px;letter-spacing:.02em}
+
+.description{font-size:12px;line-height:1.45;font-weight:500;color:#c6d2cf;margin:0}
+
+.grid{display:grid;gap:7px}
+
+.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+.btn{min-height:32px;padding:7px 9px;font-size:12px;overflow-wrap:anywhere}
+
+.readout,.stat-grid>div{padding:9px;background:linear-gradient(125deg,#1b3b40,#142b31);border:1px solid #856f4e;border-radius:4px;color:#f1e4c9;font-size:12px;overflow-wrap:anywhere}
+
+.panel-feedback{margin-top:8px;font-size:11px}
+
+.field{display:grid;gap:5px;font-size:12px;color:#f6d7a0}
+
+.field :is(input,textarea,select){width:100%;min-width:0;background:#0b242b;color:#f6ead8;border:1px solid #617f7b;border-radius:3px;box-shadow:inset 1px 1px 3px #0008;padding:7px}
+
+.field textarea{resize:vertical;min-height:72px}
+
+.avatar-layout{display:grid;grid-template-columns:100px minmax(0,1fr);gap:10px}
+
+.avatar-preview{width:100%;aspect-ratio:4/5;background:transparent;border:1px dashed #ad9162;border-radius:4px}
+
+.avatar-layout>div:last-child{display:grid;gap:8px;align-content:start}
+
+.resize-handle{position:absolute;z-index:6;touch-action:none}
+
+.resize-n,.resize-s{height:8px;left:10px;right:10px;cursor:ns-resize}
+
+.resize-n{top:-4px}
+
+.resize-s{bottom:-4px}
+
+.resize-e,.resize-w{width:8px;top:10px;bottom:10px;cursor:ew-resize}
+
+.resize-e{right:-4px}
+
+.resize-w{left:-4px}
+
+.resize-ne,.resize-nw,.resize-se,.resize-sw{width:16px;height:16px}
+
+.resize-ne{top:-4px;right:-4px;cursor:nesw-resize}
+
+.resize-nw{top:-4px;left:-4px;cursor:nwse-resize}
+
+.resize-sw{bottom:-4px;left:-4px;cursor:nesw-resize}
+
+.resize-se{right:0;bottom:0;width:22px;height:22px;cursor:nwse-resize;background:linear-gradient(135deg,transparent 46%,#c6a168 47% 51%,transparent 52% 65%,#c6a168 66% 70%,transparent 71%)}
+
+.panels-locked .resize-handle{display:none}
+
+.panels-locked .hud-panel-head{cursor:default}
+
+.hud-hidden .hud-subbar{display:none}
+
+.accessible-large .btn{min-height:42px;font-size:14px}
+
+.accessible-large .field,.accessible-large .check{font-size:14px}
+
+.accessible-motionless *{animation:none!important;transition:none!important}
+
+.labels-hidden .description{display:none}
+
+.onehand .hud-panel-actions button{min-width:42px}
+
+Relevant :root dimensions (verbatim declarations):
+--topbar-height:clamp(35px,5.2vh,52px);
+--subbar-height:clamp(33px,4.6vh,44px);
+--hud-height:calc(var(--topbar-height) + var(--subbar-height));
+
+Relevant responsive rules (copied from the original media blocks):
+
+@media(max-width:1100px){
+
+.hud-subbar{grid-template-columns:max-content minmax(0,1fr) max-content;grid-template-rows:31px 31px;height:76px;gap:5px 7px;overflow:hidden;padding:4px 7px}
+
+.quickbar{grid-column:2;grid-row:1;justify-self:stretch;justify-content:flex-start;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+
+.hud-subbar :is(.game-slot,.hud-sound,.hud-control-toggle,.pause-button){height:28px;width:29px;font-size:15px}
+
+}
+
+@media(max-width:570px){
+
+.hud-topbar{height:45px}
+
+.hud-subbar{grid-template-columns:max-content minmax(0,1fr) max-content;grid-template-rows:31px 31px 28px;height:106px}
+
+.hud-panel-body{padding:8px}
+
+.avatar-layout{grid-template-columns:80px minmax(0,1fr)}
+
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+10 | EXACT JAVASCRIPT RESIZE / GEOMETRY SOURCE EXTRACTS
+===============================================================================
+These are shared original functions, applied to the two scoped panels through
+panels.values(). Extracts are for reference, not a standalone executable script.
+
+const clamp=(v,lo,hi)=>Math.min(Math.max(v,lo),Math.max(lo,hi));
+
+function load(){try{let d=JSON.parse(localStorage.getItem(key)||'{}');prefs={...defaults,...d.prefs};layout=d.layout&&typeof d.layout==='object'?d.layout:{};draft={...draft,...d.draft};volume=[0,.35,1].includes(d.volume)?d.volume:1;mode=d.mode==='joystick'?'joystick':'arrows';visible=d.visible!==false;locked=!!d.locked;}catch(e){}}
+
+function save(){try{localStorage.setItem(key,JSON.stringify({prefs,layout:prefs.rememberLayout?layout:{},draft,volume,mode,visible,locked}));}catch(e){}}
+
+function refreshHeader(){root.style.setProperty('--hud-height',Math.ceil($('.hud-header').getBoundingClientRect().height)+'px');}
+
+function getBounds(){const r=root.getBoundingClientRect();return {width:r.width,height:r.height,top:Math.ceil($('.hud-header').getBoundingClientRect().height)+4};}
+
+function fit(p){if(p.hidden)return;const b=getBounds(),r=p.getBoundingClientRect();const w=Math.min(r.width,b.width-12),h=Math.min(r.height,b.height-b.top-6);p.style.left=clamp(r.left,6,b.width-w-6)+'px';p.style.top=clamp(r.top,b.top,b.height-h-6)+'px';if(r.width>w)p.style.width=w+'px';if(r.height>h)p.style.height=h+'px';}
+
+function applySaved(p){if(!prefs.rememberLayout)return;const s=layout[p.dataset.panel];if(!s)return;for(const k of ['width','height','left','top'])if(Number.isFinite(s[k]))p.style[k]=s[k]+'px';if(Number.isFinite(s.scale))p.style.setProperty('--scale',clamp(s.scale,.58,2.2));fit(p);}
+
+function openPanel(name,{toggle=false}={}){const p=panels.get(name);if(!p)return false;if(toggle&&!p.hidden){closePanel(name);return true;}for(const [other,n] of panels)if(other!==name&&!n.classList.contains('is-pinned')&&!n.hidden)closePanel(other);p.hidden=false;p.classList.add('is-open');p.style.zIndex=String(++highest);lastPanel=name;applySaved(p);fit(p);syncPanels();emit('panel',{name,open:true,route:p.dataset.defaultRoute||null});return true;}
+
+function closePanel(name){const p=panels.get(name);if(!p)return false;p.hidden=true;p.classList.remove('is-open');if(lastPanel===name){lastPanel=[...panels].filter(([,v])=>!v.hidden).sort((a,b)=>Number(b[1].style.zIndex)-Number(a[1].style.zIndex))[0]?.[0]||null;}syncPanels();emit('panel',{name,open:false});return true;}
+
+function updatePrefs(){const map={largeTargets:'accessible-large',contrast:'accessible-contrast',reducedMotion:'accessible-motionless',oneHanded:'onehand',labels:'labels-hidden',subbar:'hud-hidden',lowStimulation:'low-stimulation'};for(const [k,c] of Object.entries(map))root.classList.toggle(c,['labels','subbar'].includes(k)?!prefs[k]:!!prefs[k]);for(const el of $$('[data-pref]'))el.checked=!!prefs[el.dataset.pref];refreshHeader();for(const p of panels.values())fit(p);save();emit('preferences',{preferences:clone(prefs)});try{adapter?.setPreferences?.(clone(prefs));}catch(e){}}
+
+function lock(){locked=!locked;root.classList.toggle('panels-locked',locked);$('#lockPanels').setAttribute('aria-pressed',String(locked));save();notify(locked?'Window layout locked':'Window layout unlocked');}
+
+for(const p of panels.values()){p.dataset.initialHeight=p.style.height;const resizeBase={w:Number(p.dataset.baseWidth)||560,h:Number(p.dataset.baseHeight)||0};let start=null;
+
+function begin(e,edge,target){if(locked||e.button!==0||e.target.closest('button,input,select,textarea,a'))return;const r=p.getBoundingClientRect(),bound=getBounds();start={x:e.clientX,y:e.clientY,r,edge,bound,scale:parseFloat(getComputedStyle(p).getPropertyValue('--scale'))||1,id:e.pointerId};p.style.zIndex=String(++highest);lastPanel=p.dataset.panel;target.setPointerCapture?.(e.pointerId);e.preventDefault();}
+
+function move(e){if(!start||start.id!==e.pointerId)return;const {r,edge,bound}=start,dx=e.clientX-start.x,dy=e.clientY-start.y;let l=r.left,t=r.top,w=r.width,h=r.height;const minW=Math.min(270,bound.width-12),minH=Math.min(150,bound.height-bound.top-6);if(edge==='drag'){l=clamp(l+dx,6,bound.width-w-6);t=clamp(t+dy,bound.top,bound.height-h-6);}else{if(edge.includes('e'))w=clamp(w+dx,minW,bound.width-l-6);if(edge.includes('s'))h=clamp(h+dy,minH,bound.height-t-6);if(edge.includes('w')){l=clamp(l+dx,6,r.right-minW);w=r.right-l;}if(edge.includes('n')){t=clamp(t+dy,bound.top,r.bottom-minH);h=r.bottom-t;}p.style.width=w+'px';p.style.height=h+'px';const wr=w/r.width,hr=h/r.height;let ratio=edge.length===1?(edge==='n'||edge==='s'?hr:wr):Math.sqrt(wr*hr);p.style.setProperty('--scale',clamp(start.scale*ratio,.58,2.2));}p.style.left=l+'px';p.style.top=t+'px';}
+
+function finish(e){if(!start||start.id!==e.pointerId)return;const r=p.getBoundingClientRect();layout[p.dataset.panel]={left:r.left,top:r.top,width:r.width,height:r.height,scale:parseFloat(getComputedStyle(p).getPropertyValue('--scale'))||1};start=null;save();}
+
+for(const target of [$('[data-drag-handle]',p),...$$('[data-resize]',p)]){target.addEventListener('pointerdown',e=>begin(e,target.dataset.resize||'drag',target));target.addEventListener('pointermove',move);target.addEventListener('pointerup',finish);target.addEventListener('pointercancel',finish);target.addEventListener('lostpointercapture',finish);}p.addEventListener('pointerdown',()=>{p.style.zIndex=String(++highest);lastPanel=p.dataset.panel;});}
+
+load();root.classList.toggle('panels-locked',locked);$('#lockPanels').setAttribute('aria-pressed',String(locked));$('#draft-title').value=draft.title;$('#draft-body').value=draft.body;updatePrefs();audio(volume);updateSteering();new ResizeObserver(()=>{refreshHeader();for(const p of panels.values())fit(p);}).observe($('.hud-header'));window.addEventListener('resize',()=>{refreshHeader();for(const p of panels.values())fit(p);});
+
+Reset case (exact original switch branch):
+case'restore-defaults':if(!confirm('Restore default HUD preferences and window geometry?'))break;prefs={...defaults};layout={};locked=false;root.classList.remove('panels-locked');$('#lockPanels').setAttribute('aria-pressed','false');for(const p of panels.values()){for(const k of ['width','height','left','top'])p.style.removeProperty(k);if(p.dataset.initialHeight)p.style.height=p.dataset.initialHeight;p.style.removeProperty('--scale');}mode='arrows';visible=true;updatePrefs();updateSteering();audio(1);notify('HUD defaults restored.',b?.closest('.hud-panel'));break;
+
+END OF SCOPED REFERENCE

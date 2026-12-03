@@ -1,0 +1,265 @@
+AZA'RAAN WEAPON VISUAL IMPLEMENTATION BIBLE
+Generator-facing design specification
+Version 1.0
+
+PURPOSE
+Use this document as the persistent visual-design specification for generating Aza'raan weapon assets. Treat every instruction as a positive implementation requirement. Build the described forms, surface treatments, ornament, materials, proportions, and energy language directly into the generated design. Do not substitute generic fantasy weapon styling, modern tactical styling, or clean undecorated props.
+
+The designs should feel like manufactured objects from a coherent Aza'ran material culture: functional mechanisms enriched with hand-worked metal, engraved ornament, carved grips, carefully fitted wood, and contained Totoafi-powered technology. They should look used, serviceable, and physically constructed—not like smooth, weightless magic props.
+
+CANONICAL TECHNOLOGY AND MATERIAL LANGUAGE
+
+1. Totoafi and Dothwebia
+- Totoafi is the naturally occurring, mineable Aza'ran element that supplies the actual finite energy for Thundercoil weapons and powered engines.
+- Dothwebia is a separate reflective, silvery liquid-metal element. It is the coupling medium, not the fuel.
+- A direct Thundercoil-style sealed cell has distinct Totoafi and Dothwebia chambers. When governed coupling is active, the two produce the visible phenomenon called liquid lightning. At rest, the chambers remain separate.
+- Show this as engineered containment: a protected cell, visible chamber boundaries, metal retaining collars, fine conduits, insulated housings, and deliberate seals. Do not depict the weapon as being powered by blood, souls, divine anatomy, or an endlessly replenishing magical crystal.
+- The visual energy effect should be contained and directional: luminous blue-cyan or turquoise-white current, branching in narrow controlled paths through channels or within a transparent protective vessel. Avoid uncontrolled lightning wrapping randomly around the entire weapon.
+
+2. Aza'ran construction vocabulary
+- Main metals: aged bronze, warm brass, darkened iron, blued or blackened steel, and selective bright silver-metal accents for Dothwebia-associated components.
+- Metalwork: hand-engraved scrollwork, fine chased lines, recessed ornamental panels, punched borders, riveted plates, raised filigree, engraved maker's marks, and shaped end caps. Ornament should follow the geometry of the object rather than sit on top as random decoration.
+- Wood: dark walnut, reddish brown hardwood, honey-brown carved hardwood, and occasional polished lighter wood. Show grain, subtle wear, fitted seams, and carved grip panels.
+- Leather and cord: dark brown leather wraps, stitched binding, braided cord, and practical retention straps. Keep them subordinate to the metal and wood.
+- Stone or crystal: use sparingly as a protected Totoafi-bearing or indicator element. It should be seated in a metal cage or collar, never appear as an unsupported decorative spike unless a particular design calls for it.
+- Finishes: mix polished highlights with patina, dark recesses, edge wear, and small handling marks. The result should feel handcrafted and mechanically credible.
+- Ornament density should vary by component. Put the richest engraving on receiver plates, guards, collars, limbs, and pommels; leave working edges, string paths, trigger openings, and moving interfaces legible.
+
+3. Liquid-lightning visual treatment
+- The signature effect is a narrow, controlled current with branching filaments inside a channel, along a protected conductor, or within a sealed transparent chamber.
+- Use cyan, turquoise, icy blue, and restrained white-hot highlights. A subtle glow may spill onto adjacent metal, but the weapon's silhouette and craftsmanship must remain visible.
+- The energy should communicate finite stored charge. Show a cell, chamber, indicator, or replaceable sealed cartridge where appropriate.
+- Never imply that a weapon fires indefinitely. The cell is a limited resource; visual indicators may show charge state or a dimming chamber.
+
+4. Silhouette and asset presentation
+- Preserve a clear readable silhouette at gameplay scale. Ornament must not obscure the weapon's primary function.
+- Generate full-object views with all extremities visible, neutral uncluttered background, three-quarter view where possible, and enough lighting to read engraving, grain, metal finish, and mechanical structure.
+- For production sheets, include a clean side profile and a three-quarter hero view. Keep proportions, grip location, barrel/limb length, guard shape, and cell placement consistent between views.
+- Do not add labels, captions, logos, modern safety markings, contemporary polymer furniture, rails, optics, or tactical accessories unless explicitly requested by the game's setting.
+- Avoid direct one-to-one reproduction of any commercial or historical object. Use the construction language below to create original Aza'ran forms.
+
+WEAPON IMPLEMENTATION DIRECTIVES
+
+A. CINDERGLASS POCKET PISTOL
+Identity: compact, single-handed, low-pulse precision Thundercoil sidearm.
+
+Form and proportions:
+- Make a compact pistol with a short, narrow forward emitter/barrel and a substantial hand-fitted grip.
+- The body should feel like a small precision instrument: dense metal receiver, carefully joined upper and lower sections, a distinct trigger guard, visible trigger, and a compact hammer or ignition-like control detail if it suits the silhouette.
+- Keep the front end narrow and point-like. The discharge is a single focused trace, not a broad muzzle blast.
+
+Surface and ornament:
+- Use warm engraved brass or bronze receiver plates over a dark steel structural core.
+- Add fine scroll engraving and shallow chased borders to the receiver sides. The engraving should be crisp and relatively delicate, appropriate to a pocket-sized precision object.
+- Use a dark reddish-brown polished hardwood grip with visible grain and subtle shaping for the fingers. Add small brass pins or a restrained grip medallion.
+- Include a small, protected Totoafi/Dothwebia cell integrated into the body or grip-frame junction. Use a silver-toned chamber collar and a narrow cyan status glow.
+- The muzzle and working bore should remain dark steel and mechanically readable.
+
+Visual personality:
+- Elegant, compact, precise, and valuable without being ostentatious.
+- Avoid oversized crystals, long barrels, bulky stocks, or excessive ornament that makes it resemble a ceremonial hand cannon.
+
+B. QUAYLINE SERVICE HANDGUN
+Identity: dependable medium-load sidearm; more robust and serviceable than the pocket pistol.
+
+Form and proportions:
+- Use a longer, more substantial handgun silhouette with a clearly defined barrel, receiver, trigger guard, and curved grip.
+- Give the forward assembly more visual weight than the pocket pistol. The design should suggest a reliable working tool rather than a delicate duelling ornament.
+- Include a practical hammer/actuator detail and a visible seam or access plate that implies maintainable internal components.
+
+Surface and ornament:
+- Combine dark blued steel with engraved bronze or brass side plates.
+- Use restrained engraved scrollwork on the receiver, with a more pronounced border around the side plate and small mechanical fasteners.
+- Fit a dark polished hardwood grip with a smooth curved profile and visible grain.
+- Add a protected, replaceable sealed cell with a narrow liquid-lightning indicator. Make the cell's containment clear without exposing loose liquid or unprotected energy.
+- Use a few silver-toned details around the coupling chamber to distinguish the Dothwebia-associated components.
+
+Visual personality:
+- A practical, well-made service weapon with enough ornament to identify its Aza'ran origin.
+- Do not make it a modern semi-automatic pistol or a generic futuristic blaster.
+
+C. STORMLINE NEEDLE RIFLE
+Identity: two-handed, long-range precision Thundercoil rifle.
+
+Form and proportions:
+- Create a long, slender rifle with a stable shoulder stock, a long narrow forward barrel/emitter, and a clearly aligned sighting axis.
+- The stock should be carved hardwood, with a cheek-rest contour and a comfortable shoulder end. Keep the body balanced and not excessively bulky.
+- Use a long precision conductor or barrel assembly with visible segmented metal collars and a carefully finished muzzle.
+- Include a compact sealed power cell near the receiver, protected from impact and visually connected to the forward conductor by a fine channel.
+- The design should read as a deliberate, slow, aimed instrument rather than a rapid-fire weapon.
+
+Surface and ornament:
+- Use dark walnut or reddish hardwood for the stock, with restrained carved borders and fine grain.
+- Apply engraved brass/bronze receiver plates, small chased lines, and dark steel mechanical parts.
+- Add subtle engraved calibration marks or maker's marks on non-moving surfaces; keep them fictional and decorative rather than modern measurement labels.
+- The cell should emit a concentrated blue-cyan glow, not a large crystal flare.
+
+Visual personality:
+- Long, precise, disciplined, and finely engineered.
+- Preserve a clean line from stock through receiver to muzzle. Do not add a large scatter barrel, broad fan muzzle, or bulky fantasy spikes.
+
+D. BREAKWATER FANCASTER
+Identity: short-range cone projector that releases a broad controlled fan of liquid lightning.
+
+Form and proportions:
+- Design a heavy, compact, two-handed or braced projector with a broad forward emitter assembly.
+- The muzzle should have a distinctive flared, multi-channel or slotted outlet that visually explains a 60-degree fan. Keep the channels integrated into a single coherent housing.
+- Give the body a robust receiver, protective hand area, and a substantial rear grip or stock-like brace.
+- Include a visible sealed cell and a reinforced conductor path to the fan outlet.
+- The silhouette must be clearly different from a conventional long-barrel rifle.
+
+Surface and ornament:
+- Use dark steel for the structural body, with bronze/brass reinforcement bands and engraved plates.
+- Put heavier decorative metalwork around the emitter collar and receiver edges: chased borders, small rivets, raised filigree, and recessed panels.
+- Add dark wood or leather grip surfaces where hands brace the weapon.
+- The outlet channels may glow cyan along their inner edges when active. Keep the glow confined to the channels.
+- Use small silver-metal components around the sealed coupling chamber.
+
+Visual personality:
+- Industrial, powerful, and carefully controlled. It should look capable of producing a shaped fan, not a conventional projectile.
+- Do not make it a shotgun with ordinary open barrels, a flamethrower, or a handheld lightning wand.
+
+E. FOUR-SPUR CLINGMINE
+Identity: small expendable anchored field-pulse pod with four outward anchoring arms.
+
+Form and proportions:
+- Build a compact central pod, roughly spherical or faceted, with four distinct deployable arms arranged around its body.
+- Each arm should terminate in a pointed fictional anchoring foot designed to bite into a compatible surface. The arms must be visibly separate and symmetrical enough to read clearly at a glance.
+- The central body should contain a protected luminous Totoafi chamber and a distinct metal containment collar. The cell is inside the pod, not an exposed free-floating gem.
+- Include a clear front/top orientation and a central pulse aperture or ring.
+- The pod should look throwable and portable, not like a large stationary mine or a walking robot.
+
+Surface and ornament:
+- Use aged bronze/brass arms with dark steel joints, small rivets, and engraved lines along the arm surfaces.
+- Give the central housing a darker metal shell with ornamental bands and a few recessed decorative panels.
+- The crystal-like energy element should be vivid cyan/turquoise, faceted, and caged by bronze prongs or a collar. Fine blue filaments can be visible inside it.
+- Add subtle mechanical articulation at each arm root to communicate deployment.
+- Keep the four-spur arrangement unmistakable. Do not add extra legs, wheels, a face, or autonomous creature-like features.
+
+Visual personality:
+- A compact, ornate but functional Aza'ran device: part precision instrument, part field tool.
+- The field pulse occurs once; the exhausted device should not look like a reusable turret or continuously firing machine.
+
+F. VANTAGE COILBLADE
+Identity: elegant melee blade with a physical mode and a single powered edge mode.
+
+Form and proportions:
+- Create a straight, single-edged or subtly tapered sword with a strong central blade silhouette and a clearly defined hilt.
+- Use a long, narrow steel blade with a crisp edge, a central fuller or shallow channel where appropriate, and a balanced point.
+- The hilt should have a sculpted guard with swept or shaped quillons, a fitted grip, and a substantial pommel.
+- Integrate a protected conductor along the blade's base or within a narrow fuller. It should not obscure the cutting edge.
+- The Totoafi/Dothwebia cell should be small and protected in the guard, grip base, or pommel. Make its position visually plausible and mechanically integrated.
+
+Surface and ornament:
+- Keep the blade primarily polished or satin steel with subtle etched lines, not covered in heavy decoration.
+- Apply rich bronze/brass metalwork to the guard, collar, and pommel. Add fine engraved scrolls, chased borders, and raised detailing.
+- Use a dark carved hardwood or wrapped grip with subtle texture and metal end fittings.
+- When powered, show a narrow cyan current running along the protected conductor and just kissing the blade edge. In physical mode, the glow is absent.
+
+Visual personality:
+- Noble, precise, and combat-ready, with craftsmanship concentrated around the hilt.
+- Avoid oversized fantasy blades, excessive spikes, glowing full-length solid energy blades, or a second blade.
+
+G. WHISPERPIN COILDAGGER
+Identity: small, quiet-handling utility dagger with optional powered contact.
+
+Form and proportions:
+- Make a compact dagger with a narrow, pointed blade and a small but clearly protective guard.
+- The grip should be slim and ergonomic, with a slight pommel or terminal cap.
+- Keep the blade proportions refined and controlled. It is a close-contact tool, not a short sword.
+- Include a discreet protected conductor near the blade root or inside a narrow groove, and a very small sealed cell in the hilt.
+- The powered effect should be a brief contact arc; do not show a long-range projectile or large energy discharge.
+
+Surface and ornament:
+- Use satin steel for the blade and aged brass/bronze for the guard, pommel, and cell collar.
+- Add fine engraved scrollwork to the guard and grip fittings. Keep the blade mostly clean, with a restrained etched line or maker's mark.
+- Use a carved hardwood grip or dark leather-wrapped handle with visible texture and small metal pins.
+- The cell indicator should be a tiny cyan line or inset, not a large crystal.
+
+Visual personality:
+- Compact, refined, practical, and quiet rather than magical or theatrical.
+- Preserve a recognisable dagger silhouette. Do not turn it into a double-edged oversized fantasy knife unless specifically requested by a separate design brief.
+
+H. SKYTHREAD CHARGE BOW
+Identity: elegant traditional bow with an integrated optional Totoafi charge path; physical arrows remain the primary ammunition.
+
+Form and proportions:
+- Build a graceful recurved or strongly curved bow with long tapered limbs and a clearly defined grip section.
+- The limbs should have a warm carved hardwood foundation, with shaped metal reinforcement plates or decorative inlays following the curve.
+- Add an intricately worked central grip/handle section. Use engraved bronze or brass fittings and a small protected cell near the grip.
+- The bowstring should be taut, fine, and visibly connected to both limb tips. Include a physically plausible arrow rest and nocking area.
+- The arrow is a separate physical object. Do not replace it with a beam or make the bow itself a solid energy arc.
+
+Surface and ornament:
+- Carve flowing ornamental patterns into the wood along the limbs, with fine brass inlay tracing selected curves.
+- Use raised metalwork and chased engraving around the central grip and limb roots.
+- Add subtle dark-blue or cyan conductor detailing along a protected inset path. When charged, show a restrained glow travelling along the path and optionally around the arrow shaft.
+- Keep the wood grain visible beneath the ornament. Avoid covering the entire bow in metal.
+
+Visual personality:
+- Graceful, crafted, and traditional in silhouette, with an Aza'ran technological refinement.
+- Preserve a usable string path and open central firing space. Do not add crossbow mechanisms, stocks, or oversized crystal ornaments.
+
+I. HARBOUR-LATCH COILBOW
+Identity: heavy, deliberate crossbow-style bolt launcher with optional powered pulse.
+
+Form and proportions:
+- Create a substantial crossbow with a horizontal bow assembly mounted across a long central stock.
+- The stock should have a carved hardwood body, a clear shoulder or rear support, and a defined central rail for the bolt.
+- Show a distinct latch/trigger housing and a mechanical tensioning structure. Keep these elements readable and integrated into the stock.
+- The bow limbs should be sturdy and symmetrical, with dark metal reinforcement and carefully shaped limb tips.
+- Include a protected sealed cell close to the central receiver, with a conductor path leading toward the bolt rail or forward assembly.
+- The bolt is physical ammunition and must remain visually distinct from the powered pulse.
+
+Surface and ornament:
+- Use dark reddish-brown hardwood for the stock, with carved borders and visible grain.
+- Add engraved bronze/brass plates to the latch housing, receiver, limb fittings, and end caps.
+- Use dark steel for the bow limbs, string hardware, rail, and working mechanisms.
+- Add fine scrollwork and raised metal borders, especially around the latch housing and central fittings.
+- Use restrained cyan glow in the protected conductor channel when charged. Do not make the whole bow glow.
+
+Visual personality:
+- Heavy, mechanical, carefully made, and slower to operate than the Skythread bow.
+- It must read as a crossbow, not a longbow. Preserve the horizontal limb assembly, central stock, bolt channel, and latch mechanism.
+
+CROSS-WEAPON CONSISTENCY RULES
+
+- The same Aza'ran workshop tradition should be recognisable across all nine devices: repeated engraving vocabulary, similar bronze/brass alloy, similar dark steel treatment, related wood finishes, and matching sealed-cell construction.
+- Do not make every weapon identical. Sidearms should be compact; long rifles should be linear; the fancaster should have a broad fan outlet; the clingmine should have four anchoring arms; blades should remain blades; the two bows should have clearly different longbow and crossbow silhouettes.
+- Place ornamental carving and metalwork where it reinforces structure: receiver plates, grip fittings, guards, collars, limb roots, pommels, and end caps.
+- Use fine, hand-engraved scrolls and geometric borders rather than random runes everywhere. If runes are used, make them sparse, purposeful, and integrated into maker's marks or cell housings.
+- Keep all mechanical interfaces plausible: bowstrings attach to limb tips; crossbow bolts sit on a rail; grips are sized for hands; guards protect fingers; sealed cells are retained by collars; emitters have a defined outlet.
+- Make the Totoafi cell a limited, replaceable power source. A weapon should not appear to generate infinite energy.
+- Dothwebia should read as a reflective silver-metal coupling medium within a separate chamber or liner, never as the fuel itself.
+- Powered modes use controlled liquid lightning. Unpowered modes for the coilblade, coildagger, Skythread bow, and Harbour-Latch coilbow should still look physically complete and usable.
+- Do not stack physical and powered damage visually. For hybrid blades, show either the physical edge or the powered edge state, not two simultaneous full-strength weapons.
+- The Fancaster's effect is a cone/fan, not a projectile. The Clingmine's effect is a single anchored pulse, not a roaming explosive.
+- Keep a restrained balance between ornament and function. Aza'ran technology is sophisticated craft, not indiscriminate decoration.
+
+GENERATION PROMPT TEMPLATE
+
+Use the following structure when generating an asset:
+
+"Create an original Aza'ran [WEAPON NAME] for the Aza'raan game. Follow the established Aza'ran workshop material language: [MATERIALS], [ORNAMENT PLACEMENT], [MECHANICAL SILHOUETTE], and [TOTOAFI/DOTHWEBIA CELL PLACEMENT]. Include [WEAPON-SPECIFIC FEATURES]. Show realistic carved wood grain, hand-engraved bronze/brass metalwork, dark steel structural components, carefully fitted seams, rivets, and restrained signs of use. If powered, show controlled cyan/turquoise liquid lightning contained within protected channels or a sealed chamber. Preserve a clear functional silhouette and physically legible construction. Render as a high-detail game-asset concept, full object visible, three-quarter view, neutral studio background, crisp material definition. Do not use modern tactical accessories, generic sci-fi blasters, random floating runes, excessive spikes, or uncontrolled energy effects."
+
+NEGATIVE PROMPT / AVOIDANCE LIST
+
+Avoid:
+- Generic smooth sci-fi guns with no craft identity.
+- Modern polymer pistol grips, Picatinny rails, optics, lasers, tactical lights, and contemporary military furniture.
+- Unengraved blank metal slabs when a decorated receiver, guard, collar, or fitting is specified.
+- Random ornamental clutter that hides the mechanism or silhouette.
+- Uncontained crystals, floating gems, or energy sources with no housing.
+- Uncontrolled lightning covering the entire weapon.
+- Blood, veins, organs, divine ichor, or biological fuel imagery for Totoafi.
+- Depicting Dothwebia as the fuel source.
+- Impossible bowstrings, disconnected limbs, crossbow bolts without a rail, or grips too small to hold.
+- Making every ranged weapon a conventional firearm.
+- Turning the Fancaster into a normal shotgun or the Clingmine into a robot.
+- Turning the Skythread bow into a crossbow or the Harbour-Latch coilbow into a longbow.
+- Adding extra barrels, blades, limbs, legs, spikes, or crystals that are not part of the specified silhouette.
+- Cropping the weapon, hiding its grip, obscuring the muzzle/point, or placing it in a busy scene when a clean asset render is requested.
+
+CANON AND SCOPE NOTE
+
+The nine weapon identities, their fictional energy system, and their gameplay roles follow the supplied Totoafi/Dothwebia and Thundercoil engineering specification. This document translates those identities into visual-generation instructions. It does not redefine their combat statistics, charge costs, durability, range, or mechanics. Where a visual detail is not fixed by the canon specification, it is presented as an art-direction implementation choice that should remain consistent across future generations.

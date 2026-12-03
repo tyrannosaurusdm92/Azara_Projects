@@ -1,0 +1,24 @@
+# Five legacy projects — feature-selection ledger
+
+The old projects were supplied as a single archive with five numbered subdirectories. The objective is one playable, Rise-compatible single-player RPG, **not** five home screens linked together. The original source remains in the user's upload, not in the production release.
+
+| Source | Observable original approach | Incorporated in unified game | Deliberately not retained | Where implemented |
+|---|---|---|---|---|
+| **Project 1** — React kingdom strategy (`src/App.jsx`, `src/mapGeneration.js`, `src/settlements.js`, `src/armyActions.js`, `src/worldEvents.js`) | Procedural region board, city development, army movement, adversary AI, turn-based kingdom economy, chronicle | Abstract 28-province board, three local civic projects, copper expenditure, progress indicators, independent records in character chronicle | Country names such as Kingdom of Alderwyn, conquest territories, owning cities, troop counters, React/Vite, sovereign/faction mechanics that would overwrite Belavadós canon | `script/js/unified.js`: `renderRegions`, `renderCouncil`, `council`; `style/unified.css` |
+| **Project 2** — PIXI top-down RPG (`src/map.min.js`, `src/entity/player.min.js`, `assets/map/textures/*`) | Panning pixel map, local movement, terrain blockers and sprite-based objects | 17×11 offline native Canvas local walk, keyboard/touch buttons, click neighbor, BFS landmark routes, accessible landmark list, a small subset of legacy decoration sprites | PIXI/jQuery CDN dependency, minified engine runtime, legacy monster stats/map canon, separate HTML menu | `renderWalk`, `tileType`, `route`, `walk`, `drawMap`, `assets/images/legacy_*.png` |
+| **Project 3** — Dragon Repeller (`script.js`, `index.html`) | Accessible text/buttons, simple shop, consumables, inventory, XP and 3-choice encounter flow | Trading-post catalogue, low-price provisions, purchases/sales using the same carrying capacity, accessible single-click actions | Dragon Repeller lore, monster names, instant fixed attack values, mandatory dragon boss, separate XP economy | `renderTrade`, `buy`, `sell`, `consume` |
+| **Project 4** — Vite battle RPG (`src/classes/game.js`, `src/classes/enemy.js`, `src/style.css`) | Readable hero/enemy battle display, vitality bars, impact feedback, battle action choices | Hero/vs/opponent stage above the existing simultaneous battle interface; retains encounter legibility and atmosphere | Alternating turns, ATK/MP formulas, Vite build, borrowed Final Fantasy/Xeen-style audio and character art, boss sequence | `renderBattle` in `script/js/app.js`, `.arena-*` CSS |
+| **Project 5** — Godthrone Gehenna (`js/novelengine.js`, `js/storydata.js`, `js/combat.js`, `js/storage.js`) | Scene-driven dialogue progression, class selection, branching conversation, source-memory persistence | Choice-based local witness dialogue, actor reaction states, unverified vs corroborated testimony, trust tracking, coherent class character identity | Different pantheon/realms/classes, mandatory linear realm combat, old combat math, Bootstrap/Google Fonts dependencies, separate visual novel HTML | `renderDialogue`, `speak`, `personState` |
+| **The existing Rise rewrite** — `The Unwritten Road` | Integrated 14 classes, 70 paths, Eight-Axis Covenant, standalone HTML, exploration, 8 quests, stat sheets, travel, deterministic combat, saves | **Retained as mechanical and UI foundation**; now branded *The Living Chronicle* | No rules are overridden by the older titles | `script/js/{data,rules,sheet,app}.js`, reference documentation |
+
+## Canon protection
+
+The source project's names, cities, gods, enemies and economies are **not** transferred directly to Aza’ra. Those imports would contradict the newer, explicit class-integrated documentation. Any newly proposed local location, voice line, merchant, project or map tile is presented as `NEW_GAME_DESIGN`, not a fixed historical source.
+
+## Sprite provenance
+
+Seven `legacy_*.png` tiles are copied, unaltered, from the user's supplied Project 2 `assets/map/textures/`. Authorship and redistribution rights are **not verified** by this archive. These are optional decorations; remove them for external commercial redistribution unless licensed. The map has built-in Canvas fallback drawings when the sprites are absent. Images from Projects 4 and 5 and recognizable franchise music were **not** copied. The small audio catalogue was already included in the prior Rise rewrite and has not been expanded from the older sources.
+
+## Implementation note
+
+Legacy code was studied but not concatenated: the React code required a build, the PIXI project used network-hosted scripts and its own content JSON, and the battle/novel engines assumed incompatible mechanics. Transplanting those runtimes would not meet the one-HTML, offline, no-executable requirement. New source in plain `script/js/unified.js` captures the compatible systems instead.

@@ -1,0 +1,14 @@
+# Package layout
+
+- `index.html`: only HTML entry point, native semantic shell and dialogs.
+- `script/js/chronicle.js`: unified record state, views, local save, interaction and game bridge.
+- `script/js/catalog.js`: generated local JSON data mirror for direct browser opening.
+- `script/js/calendar.js`: WebAssembly loader with exact embedded module mirror.
+- `script/wasm/chronicle.wasm`: compiled calendar, progress and deadline-class calculations.
+- `style/chronicle.css`: responsive steampunk character-sheet inspired visual system.
+- `style/wallpaper.css`: source character-sheet wallpaper reference and fallback.
+- `json/*.json`: player-oriented reference projections; no writable player saves shipped.
+- `docs/`: usage, integration, provenance, selected source guide documents.
+- `assets/images/`: optional exact offline wallpaper location.
+
+JavaScript handles DOM and browser persistence; WASM handles the calendar and small numerical operations. No Python is shipped. Changes to the JSON source require regenerating catalog.js to maintain offline parity.
