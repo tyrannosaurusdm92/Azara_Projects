@@ -1,0 +1,16 @@
+# Saves, migrations and historical locks
+
+Store one snapshot at each safe scene boundary and an append-only choice ledger between snapshots. An individual record includes `saveId`, `schemaVersion`, `contentVersion`, `rulesVersion`, `characterId`, `worldYearCE`, `location`, `stateRevision`, `rngState`, `alignment`, `alignmentLedger`, `quests`, `worldFlags`, `npcMemory`, `reputation`, `faith`, `inventoryInstances`, `wounds`, `conditions`, `lastEventHash` and a checksum. Atomic save transactions stage the event journal and snapshot; a crash before commit leaves the earlier snapshot intact. Autosaves precede high-stakes committed choices but restoring them cannot resample the same event in the active branch because its seed and causal ID persist. User-managed branching save slots are allowed and labeled alternatives, not silently merged histories.
+
+Import verifies checksum, referenced content pack and chronology. If an imported save at 277 CE claims a living Belavadós surface location, quarantine it and offer last valid recovery snapshot or an explicitly authorized relocated epilogue **on another surviving continent**, never invent a post-276 town. A content update that changes a quest ID must include a mapping and preserve prior evidence; if the alignment catalogue has changed, pause migration and expose old/new mapping to the author. A current canonical catalogue cannot be replaced based on an old prototype file. If a version cannot be reconciled, preserve the original export and offer a safe read-only history mode.
+
+**Class migration:** Old classless saves migrate forward to level 1, XP 0, 3 unspent perks, empty classes and path ranks with a non-destructive first-trial offer. Never auto-pick a deity, faith or alignment. Existing school ranks and all eight facets remain unchanged; add Focus maximum from Resolve and Awareness. For 213 CE saves, initialize `anubrioshPostFallConfirmed` to **false/unconfirmed**; never infer post-fall from class name. Store purchased perk IDs, dormant path rank and a list of committed practice event IDs to prevent reload farming. The migration is versioned `foundation→class-1.1` and reversible via unmodified original backup.
+
+## Pass 28 ending recovery implementation
+
+The current browser runtime now stores a dedicated automatic snapshot immediately before the last Dominion choice, plus the latest completed narrative chronicle. Both have separate checksummed envelopes, preserve the exact Current deck and existing event ledger, and are accessible from the ending/cinematic and title. The four manual branches still use their existing independent format. See `../magic/Pass_28_Hybrid_Rituals_and_Continuity.md` for implemented behavior and storage limitations. Restoring a prior snapshot is a deliberate alternative history and cannot merge completed history into the active branch.
+
+
+## 23 November 2026 author revision — Pass 29
+
+Maximum two selected deity archetypes, unlimited role mixing inside that pair, all eleven independent schools. Contextual alignment friction applies only to an actual declared learning or authored renewal check: matching contested +1, defining +2, largest applicable once, never a blanket lock or instant-cast tax. See [revised disciplines integration](../magic/Pass_29_Revised_Disciplines_and_Archetypes.md) for executable scope and the exact retained source.

@@ -1,0 +1,55 @@
+species	bloodline	mixed	visual_source	base_sheet
+Dril'thar	Grassland	False	supplied image crop	assets/images/base_sheets/dril-thar-grassland.png
+Dril'thar	Lush Forest	False	supplied image crop	assets/images/base_sheets/dril-thar-lush-forest.png
+Dril'thar	Marsh	False	supplied image crop	assets/images/base_sheets/dril-thar-marsh.png
+Dril'thar	Rainforest	False	supplied image crop	assets/images/base_sheets/dril-thar-rainforest.png
+Dril'thar	Ocean	False	supplied image crop	assets/images/base_sheets/dril-thar-ocean.png
+Dril'thar	Reef	False	supplied image crop	assets/images/base_sheets/dril-thar-reef.png
+Kaluseban	Psionic	False	procedural raster concept art	assets/images/base_sheets/kaluseban-psionic.png
+Kaluseban	Swamp	False	procedural raster concept art	assets/images/base_sheets/kaluseban-swamp.png
+Kaluseban	Arcane	False	procedural raster concept art	assets/images/base_sheets/kaluseban-arcane.png
+Kaluseban	Dark	False	procedural raster concept art	assets/images/base_sheets/kaluseban-dark.png
+Kaluseban	Stone	False	procedural raster concept art	assets/images/base_sheets/kaluseban-stone.png
+Kaluseban	Oceanic	False	procedural raster concept art	assets/images/base_sheets/kaluseban-oceanic.png
+Azrahai	Noitzideq	False	procedural raster concept art	assets/images/base_sheets/azrahai-noitzideq.png
+Azrahai	Saelftum	False	procedural raster concept art	assets/images/base_sheets/azrahai-saelftum.png
+Azrahai	Jazwed	False	procedural raster concept art	assets/images/base_sheets/azrahai-jazwed.png
+Azrahai	Khoalaros	False	procedural raster concept art	assets/images/base_sheets/azrahai-khoalaros.png
+Azrahai	Gauksneth	False	procedural raster concept art	assets/images/base_sheets/azrahai-gauksneth.png
+Azrahai	Tuorszom	False	procedural raster concept art	assets/images/base_sheets/azrahai-tuorszom.png
+Azrahai	Taudinax	False	procedural raster concept art	assets/images/base_sheets/azrahai-taudinax.png
+Azrahai	Gouxelq	False	procedural raster concept art	assets/images/base_sheets/azrahai-gouxelq.png
+Azrahai	Vautaces	False	procedural raster concept art	assets/images/base_sheets/azrahai-vautaces.png
+Panolima	Earth	False	procedural raster concept art	assets/images/base_sheets/panolima-earth.png
+Panolima	Fire	False	procedural raster concept art	assets/images/base_sheets/panolima-fire.png
+Panolima	Water	False	procedural raster concept art	assets/images/base_sheets/panolima-water.png
+Panolima	Air	False	procedural raster concept art	assets/images/base_sheets/panolima-air.png
+Panolima	Aether	False	procedural raster concept art	assets/images/base_sheets/panolima-aether.png
+Jaspey	Mosscap	False	procedural raster concept art	assets/images/base_sheets/jaspey-mosscap.png
+Jaspey	Gloomtail	False	procedural raster concept art	assets/images/base_sheets/jaspey-gloomtail.png
+Jaspey	Rotcap	False	procedural raster concept art	assets/images/base_sheets/jaspey-rotcap.png
+Deorbasun	Open Soul-Animal	False	procedural raster concept art	assets/images/base_sheets/deorbasun-open-soul-animal.png
+Gandirosha	Base	False	procedural raster concept art	assets/images/base_sheets/gandirosha-base.png
+Gwynis	Base	False	procedural raster concept art	assets/images/base_sheets/gwynis-base.png
+Geisamahi	Base	False	procedural raster concept art	assets/images/base_sheets/geisamahi-base.png
+Tamhiogal	Base	False	procedural raster concept art	assets/images/base_sheets/tamhiogal-base.png
+Aburata	Base	False	procedural raster concept art	assets/images/base_sheets/aburata-base.png
+Volsarii	Base	False	procedural raster concept art	assets/images/base_sheets/volsarii-base.png
+Zirramunis	Base	False	procedural raster concept art	assets/images/base_sheets/zirramunis-base.png
+Garuraqets	Butterfly-winged	False	procedural raster concept art	assets/images/base_sheets/garuraqets-butterfly-winged.png
+Garuraqets	Dragonfly-winged	False	procedural raster concept art	assets/images/base_sheets/garuraqets-dragonfly-winged.png
+Garuraqets	Leafwoven-winged	False	procedural raster concept art	assets/images/base_sheets/garuraqets-leafwoven-winged.png
+Garuraqets	Bioluminescent-winged	False	procedural raster concept art	assets/images/base_sheets/garuraqets-bioluminescent-winged.png
+Iamhazira	Base	False	procedural raster concept art	assets/images/base_sheets/iamhazira-base.png
+Aza’raan	Base	False	procedural raster concept art	assets/images/base_sheets/aza-raan-base.png
+Kalus’aan	Arcane	True	procedural raster concept art	assets/images/base_sheets/kalus-aan-arcane.png
+Kalus’aan	Starborne	True	procedural raster concept art	assets/images/base_sheets/kalus-aan-starborne.png
+Kalus’aan	Wildroot	True	procedural raster concept art	assets/images/base_sheets/kalus-aan-wildroot.png
+Kalus’aan	Tideborn	True	procedural raster concept art	assets/images/base_sheets/kalus-aan-tideborn.png
+Kalus’aan	Stonebound	True	procedural raster concept art	assets/images/base_sheets/kalus-aan-stonebound.png
+Kalus’aan	Umbral	True	procedural raster concept art	assets/images/base_sheets/kalus-aan-umbral.png
+Kalusogal	Base	True	procedural raster concept art	assets/images/base_sheets/kalusogal-base.png
+Aza’zira	Base	True	procedural raster concept art	assets/images/base_sheets/aza-zira-base.png
+Aza'basun	Base	True	procedural raster concept art	assets/images/base_sheets/aza-raan-with-deorbasun-ancestry-base.png
+Zirr'aanni	Base	True	procedural raster concept art	assets/images/base_sheets/aza-raan-with-zirramunis-ancestry-base.png
+Gan'raosha	Base	True	procedural raster concept art	assets/images/base_sheets/aza-raan-with-gandirosha-ancestry-base.png

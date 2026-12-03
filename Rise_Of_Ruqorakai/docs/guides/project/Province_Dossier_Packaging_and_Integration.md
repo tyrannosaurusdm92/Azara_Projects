@@ -1,0 +1,11 @@
+# Provincial HTML distribution and main game integration
+
+The game starts from `index.html`; 28 standalone *province browsing* documents are in `assets/code/locations`. They share a user-initiated, single-file browser viewer but are **not separate save engines**. The main Classical map tab requests map records from its matching province HTML in a hidden same-package iframe using `rr-request-map-v1` and `rr-map-result-v1`, validating the requested settlement ID and caching the last two map objects. This replaces the duplicate prior JavaScript map wrappers while preserving named source IDs and interactive geometry.
+
+Each HTML embeds one LZMA-alone (preset 6) payload that contains all province living maps compacted by a lossless key-shape dictionary, and one gzip compressed province core including surface and underwater records, transport modes, fares, timetables, direct services, itineraries originating in that province, local NPCs and local quests. Encoded payloads use an HTML-safe 91-character alphabet. The LZMA decoder is locally embedded and uses a Blob Worker when possible to keep the browser responsive. The illustrations are one-to-one matching WebP files stored under assets (not remotely fetched).
+
+For future editing, update the authoritative JSON or the canonical source content, regenerate each affected dossier and update the manifest. The compressed HTML is a **release build**, not the preferred human-editing format. The original Pass 15 source archive remains the provenance backstop for any replaced assets or retired wrappers.
+
+No atlas, audio, dice, NPC record, detailed street-map building, schedule, quest, transport route or main-game system was deliberately pruned. Maps marked floating could not be uniquely identified from supplied settlement flags; only identified underwater and waterfront scenes were recolored blue, with deep proposals colored more darkly.
+
+Limitations: decoding full provincial living data can still take time and memory on older devices; map HTMLs use modern DecompressionStream/Blob Worker APIs and fallback decoding; some browsers may restrict file:// frame requests. Full local double-click acceptance must be checked on a normal user's browser because this sandbox blocks file:// and local HTTP browsing by policy.

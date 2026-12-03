@@ -1,0 +1,6 @@
+# Form and presentation repair
+
+- One catalog form per bestiary creature; 35 old shape IDs migrate to canonical form IDs. Mantle spells render the same canonical creature, not an effect overlay. Legacy form bitmap and pixel payload removed.
+- The Forms tab is available for Deorbasun, a selected Deorbasun mixed lineage (including Aza'basun), or a documented class linked to Nature. The source contains 35 Nature-school Mantle spells and does not specify a separate class shapeshift flag; the Nature link is used as the eligibility rule. The class must learn a form/spell before equipping it; additional bestiary forms can be awarded via the gameplay bridge to a Nature-linked class.
+- Ancestry can choose one soul form at a time; a different choice replaces it. The latest requested mixed-heritage access is applied even though older racial rules disallow automatic full transformation for Aza'basun. Intelligent Dragon Peoples and folklore-reference entries stay in the bestiary but cannot be selected as transformations pending canon approval.
+- Species selection is canonical only; old unknown custom species are cleared. Gender representation is independent of gender identity and synchronizes between the sheet and Studio, with exact presentation-specific atlas selection.
