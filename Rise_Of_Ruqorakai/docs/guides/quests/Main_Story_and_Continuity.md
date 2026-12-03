@@ -1,0 +1,11 @@
+# Campaign arcs and immutable historical outcome
+
+**Proposed arc I, 213 CE — Open Measures.** An apparently practical transit charter changes how relief and information move. The player discovers surveys that can support safety or monopoly. The main quest “The Warrant of Smoke” makes multiple paths viable: cautious reform inside an office, public challenge from local institutions, neutral comparison or personal work elsewhere.
+
+**Proposed arc II — The Cost of a Route.** Disputes over a bridge, a rail line and confidential passage test who bears innovation’s risk. “Measured River,” “Sparks Beneath the Rail” and “Passage Without Names” can resolve in different orders. The player may owe a merchant, trust a worker, oppose the Council’s agent or help both parties agree on independent review. An ally’s trust and a route’s safety can diverge.
+
+**Proposed arc III — What the Map Omits.** Contradictory records and witness memories about earlier campaigns require a choice between rapid publication, protected testimony and continuing investigation. No dossier proves an unrecorded Belavadós treaty automatically. If the player earns trusted access, archive material may establish local truths, not change the corrected global chronology.
+
+**Proposed arc IV — Legacy, not a forced catastrophe scene.** Within a normal campaign’s timescale, a local shelter, an honest record and a changed relationship can have lasting meaning. A future optional long-calendar mode may move toward 276 with author-approved historical writing; every path must preserve total destruction. An after-276 epilogue, if authored, happens on a surviving continent or in clearly identified memories/testimony. No player path can travel the lost surface or “win” by resurrecting it. The Iron Council’s later 289 collapse does not undo the loss.
+
+**State flags:** `charter_documented`, `bridge_route_status`, `worker_injury_status`, `traveler_identity_public`, `archive_provenance`, `sanctuary_capacity`, `imperial_access`, `local_witness_count`. Flags are composable; an early choice must be referred to in later descriptions and NPC knowledge, and cross-quest contradictions are blocked by predicates. A late-game recap includes the exact choices and consequences without declaring the player’s alignment to be a verdict on a whole culture.
