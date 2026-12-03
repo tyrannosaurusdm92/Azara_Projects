@@ -1,0 +1,1 @@
+window.ROR_CATALOG=parent.ROR_PROVINCE_CATALOG;

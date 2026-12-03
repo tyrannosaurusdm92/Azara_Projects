@@ -1,0 +1,27 @@
+/* Embedded after the original dossier. RR25_TERRAIN is the per-province subset of the source biome ledger. */
+(()=>{'use strict';
+ const terrain=RR25_TERRAIN,deckBase=[-2,-2,-1,-1,-1,0,0,0,1,1,1,2];
+ const panel=document.createElement('section');panel.id='rr25-crossing';panel.className='card';panel.style.cssText='max-width:1450px;margin:24px auto;background:#142c3f;color:#f3ede2;border:1px solid #78bbc1';
+ panel.innerHTML='<h2>Terrain survey and crossing magic · practice</h2><p>Survey a source-indexed terrain, prepare an eligible crossing spell, then resolve a hazard. This is a hypothetical training course, not surveyed geography or campaign progress. The practice caster has Attunement 5, 8 Aether, and Nature / Elemental rank 16. Each step commits exactly one Current and cannot be repeated.</p><label class="control">Settlement <select id="rr25-site"></select></label><p id="rr25-preview" role="status"></p><div class="row"><button type="button" id="rr25-survey">Survey terrain</button><label class="control">Optional spell <select id="rr25-spell"></select></label><button type="button" id="rr25-cast">Cast crossing magic</button><button type="button" id="rr25-save">Resolve local hazard</button></div><p id="rr25-ledger" aria-live="polite"></p>';
+ (document.querySelector('footer')||document.body).before(panel);
+ const $=id=>document.getElementById(id),key='rr25:crossing:'+Object.keys(terrain)[0];
+ let state={seed:'',deck:[],cursor:0,cycle:0,sites:{},aether:8};
+ try{const v=JSON.parse(localStorage.getItem(key)||'null');if(v&&typeof v.seed==='string'&&Array.isArray(v.deck)&&v.deck.length===12&&v.deck.every(x=>deckBase.includes(x))&&Number.isInteger(v.cursor)&&v.cursor>=0&&v.cursor<=12&&Number.isInteger(v.cycle)&&v.cycle>=0&&v.sites&&typeof v.sites==='object'&&!Array.isArray(v.sites)&&Number.isInteger(v.aether)&&v.aether>=0&&v.aether<=8)state=v;}catch{}
+ if(!state.seed)state.seed=Array.from(crypto.getRandomValues(new Uint32Array(2))).join('-');
+ function draw(){if(state.deck.length!==12||state.cursor===12){let h=2166136261;for(const c of state.seed+'|'+state.cycle++){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}state.deck=deckBase.slice();for(let i=11;i>0;i--){h^=h<<13;h^=h>>>17;h^=h<<5;const j=(h>>>0)%(i+1);[state.deck[i],state.deck[j]]=[state.deck[j],state.deck[i]];}state.cursor=0;}return state.deck[state.cursor++];}
+ function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{}}
+ const defs={'spell-rootbridge':{name:'Rootbridge',cost:2,mode:'prep',biomes:['Forest','Jungle']},'spell-stonewake-route':{name:'Stonewake Route',cost:5,mode:'prep',biomes:['Wetland','Riverside']},'spell-adapt-pressure-sheath':{name:'Pressure-Sheath',cost:3,mode:'ward',biomes:['Wetland','Riverside']}};
+ const row=()=>terrain[$('rr25-site').value],record=()=>state.sites[$('rr25-site').value]||{};
+ function options(){const select=$('rr25-spell');select.replaceChildren();for(const [id,d] of Object.entries(defs)){if(!d.biomes.includes(row()?.biome))continue;const opt=document.createElement('option');opt.value=id;opt.textContent=`${d.name} · ${d.cost} Aether`;select.append(opt);}refresh();}
+ function refresh(){const t=row(),r=record(),d=defs[$('rr25-spell').value];$('rr25-survey').disabled=!t||!!r.survey||!!r.hazard;$('rr25-cast').disabled=!t||!r.survey?.success||!!r.cast||!!r.hazard||!d||state.aether<d.cost;$('rr25-save').disabled=!t||!r.survey||!!r.hazard;
+ $('rr25-preview').textContent=t?`${t.biome} · ${t.hazard} · Pressure ${t.pressure} · practice Aether ${state.aether}/8. ${d?'Spell requires a successful survey and relevant medium.':'No supported crossing spell for this terrain; ordinary hazard check remains available.'}`:'No indexed terrain loaded.';
+ $('rr25-ledger').textContent=['survey','cast','hazard'].filter(k=>r[k]).map(k=>`${k}: Current ${r[k].current}, margin ${r[k].margin}, ${r[k].success?'success':'complication'}${r[k].exposure!==undefined?' · Exposure '+r[k].exposure:''}`).join(' | ')||'No committed practice for this settlement.';}
+ function commit(step){const id=$('rr25-site').value,t=row(),r=record();if(!t||!['survey','cast','hazard'].includes(step)||r[step]||r.hazard)return false;let effort=step==='cast'?9:5,prep=step==='survey'?0:r.survey?.success?1:0,d=null,spellId=null;
+  if(step==='cast'){spellId=$('rr25-spell').value;d=defs[spellId];if(!r.survey?.success||!d||!d.biomes.includes(t.biome)||state.aether<d.cost)return false;state.aether-=d.cost;}
+  if(step==='hazard'){if(!r.survey)return false;if(r.cast?.success&&defs[r.cast.spellId]?.mode==='prep')prep++;}
+  const current=draw(),pressure=t.pressure,margin=effort+prep+current-pressure,success=margin>=0;const e={current,effort:effort+prep,pressure,margin,success};if(spellId)e.spellId=spellId;if(step==='hazard')e.exposure=success||r.cast?.success&&defs[r.cast.spellId]?.mode==='ward'?0:1;
+  state.sites[id]={...r,[step]:e};save();refresh();return true;}
+ $('rr25-site').addEventListener('change',options);$('rr25-spell').addEventListener('change',refresh);for(const [id,step] of [['rr25-survey','survey'],['rr25-cast','cast'],['rr25-save','hazard']])$(id).addEventListener('click',()=>commit(step));
+ Promise.resolve(typeof ready==='object'?ready:null).then(()=>{for(const x of core.settlements||[]){if(!terrain[x.id])continue;const o=document.createElement('option');o.value=x.id;o.textContent=x.name||x.id;$('rr25-site').append(o);}options();}).catch(()=>{$('rr25-preview').textContent='Source data unavailable.';});
+ window.RR_PROVINCE_CROSSING25=Object.freeze({commit,records:()=>structuredClone(state.sites)});
+})();
