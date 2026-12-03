@@ -1,0 +1,79 @@
+[
+  {
+    "id": "rail",
+    "name": "Rail",
+    "symbol": "🚉",
+    "description": "Long-distance land travel on railway corridors; intermediate land stops permitted",
+    "technologyAvailabilityNotBeforeCE": 115,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  },
+  {
+    "id": "caravan",
+    "name": "Caravan",
+    "symbol": "🛤️",
+    "description": "Short-distance land travel with Braskarnaah-drawn wagons",
+    "technologyAvailabilityNotBeforeCE": 0,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  },
+  {
+    "id": "ferry",
+    "name": "Ferry",
+    "symbol": "⛵",
+    "description": "Short-distance coastal and river travel; small steam-powered vessel",
+    "technologyAvailabilityNotBeforeCE": 0,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  },
+  {
+    "id": "steamship",
+    "name": "Steamship",
+    "symbol": "🚢",
+    "description": "Long-distance coastal travel, floating settlements and islands; surface ports only",
+    "technologyAvailabilityNotBeforeCE": 0,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  },
+  {
+    "id": "skyship",
+    "name": "Skyship",
+    "symbol": "🪽",
+    "description": "Cities and capital cities only; wheeled terminal access",
+    "technologyAvailabilityNotBeforeCE": 105,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  },
+  {
+    "id": "submarine",
+    "name": "Submarine",
+    "symbol": "⚓",
+    "description": "Coastal, floating and deep-sea settlements; wheeled shore loading where appropriate",
+    "technologyAvailabilityNotBeforeCE": 0,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  },
+  {
+    "id": "portal",
+    "name": "Regulated Portal",
+    "symbol": "🌀",
+    "description": "Primarily capitals, plus specifically approved large cities",
+    "technologyAvailabilityNotBeforeCE": 0,
+    "canonicalMode": true,
+    "serviceRoutes": "Historical prototype only; current Pass 3 services are json/routes.json.gz.",
+    "source": "TTRPG/json/transit_rules.json",
+    "technologyGateStatus": "prototype game availability; refer to authored timeline for attested milestones"
+  }
+]

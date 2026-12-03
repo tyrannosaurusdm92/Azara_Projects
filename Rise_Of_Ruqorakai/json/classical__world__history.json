@@ -1,0 +1,114 @@
+[
+  {
+    "yearCE": 65,
+    "title": "Dawn of Steam",
+    "text": "Steam-powered engineering rises in the Kingdom of Ruqore, on Dakaroth.",
+    "unlockedAtYearCE": 65,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 78,
+    "title": "Steam workshops",
+    "text": "Steam-supported production spreads into farms, cargo and craft.",
+    "unlockedAtYearCE": 78,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 91,
+    "title": "Leyline factories",
+    "text": "Arcane industry and engineered power expand Ruqorakai influence.",
+    "unlockedAtYearCE": 91,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 102,
+    "title": "Zephonarai campaign",
+    "text": "The Dominion advances in Zephonarai; Theramali falls.",
+    "unlockedAtYearCE": 102,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 105,
+    "title": "Skyship age",
+    "text": "Airborne travel and commerce connect distant ports and settlements.",
+    "unlockedAtYearCE": 105,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 115,
+    "title": "Rail networks",
+    "text": "Rail travel becomes a new force in trade and provincial government.",
+    "unlockedAtYearCE": 115,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 125,
+    "title": "The highland struggle",
+    "text": "The Dominion fights for control of highland strongholds.",
+    "unlockedAtYearCE": 125,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 140,
+    "title": "Changing pantheon",
+    "text": "Nephthysra is born during a period of divine and civic change.",
+    "unlockedAtYearCE": 140,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 145,
+    "title": "Zephonarai subdued",
+    "text": "Dominion influence has spread widely through Zephonarai.",
+    "unlockedAtYearCE": 145,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 182,
+    "title": "Theraeon exiled",
+    "text": "Religious resistance and state power redraw political boundaries.",
+    "unlockedAtYearCE": 182,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 213,
+    "title": "Iron Dominion ascent",
+    "text": "New pressures alter alliances, trade privileges and travel rights.",
+    "unlockedAtYearCE": 213,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 276,
+    "title": "Belavadós destroyed",
+    "text": "The Iron Dominion detonates an anti-matter/dark-matter weapon against Belavadós. The continent is destroyed.",
+    "unlockedAtYearCE": 276,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 289,
+    "title": "The Dominion falls",
+    "text": "The Iron Dominion finally collapses; its neighboring territories face turmoil.",
+    "unlockedAtYearCE": 289,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  },
+  {
+    "yearCE": 313,
+    "title": "Successor states",
+    "text": "New powers emerge in the wake of Imperial collapse.",
+    "unlockedAtYearCE": 313,
+    "sourceStatus": "canon timeline / historical paraphrase",
+    "notAvailableBeforeUnlock": true
+  }
+]

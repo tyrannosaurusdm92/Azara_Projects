@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "tables": [
+    {
+      "id": "loot-1",
+      "context": "flooded-wayhouse",
+      "weights": {
+        "material": 4,
+        "food": 2,
+        "document": 2,
+        "tool": 1,
+        "coin": 1
+      },
+      "guaranteed": "one route clue",
+      "uniquenessRule": "Unique documents and named relics are awarded once per world, even after repeat visits.",
+      "neverScaleWithLevel": true
+    },
+    {
+      "id": "loot-2",
+      "context": "charted-dominion-depot",
+      "weights": {
+        "material": 3,
+        "document": 3,
+        "tool": 2,
+        "coin": 2
+      },
+      "guaranteed": "one logistical fact",
+      "uniquenessRule": "Unique documents and named relics are awarded once per world, even after repeat visits.",
+      "neverScaleWithLevel": true
+    },
+    {
+      "id": "loot-3",
+      "context": "family-exile-cache",
+      "weights": {
+        "document": 4,
+        "historical object": 3,
+        "coin": 1,
+        "material": 2
+      },
+      "guaranteed": "one personal name, not invented as canon",
+      "uniquenessRule": "Unique documents and named relics are awarded once per world, even after repeat visits.",
+      "neverScaleWithLevel": true
+    },
+    {
+      "id": "loot-4",
+      "context": "marsh-shore",
+      "weights": {
+        "ingredient": 4,
+        "material": 2,
+        "tool": 1,
+        "document": 2,
+        "coin": 1
+      },
+      "guaranteed": "one ecosystem observation",
+      "uniquenessRule": "Unique documents and named relics are awarded once per world, even after repeat visits.",
+      "neverScaleWithLevel": true
+    }
+  ],
+  "rollMethod": "Use independent SHA-256(saveUUID|cacheId|firstOpen|lootVersion) bytes and unbiased rejection sampling for an integer 0..totalWeight-1. Choose the ordered cumulative weight interval; cache the selected item permanently. The current deck is used for uncertain actions, not loot."
+}

@@ -1,0 +1,326 @@
+{
+  "source": "TTRPG/js/azara_pantheon_data.js",
+  "rule": "No deity diminished before Traditional; exile does not imply power loss",
+  "records": [
+    {
+      "name": "Ruqore",
+      "standing": {
+        "Ancient": "Primary",
+        "Archaic": "Primary",
+        "Classical": "Primary",
+        "Traditional": "Primary",
+        "Modern": "Secondary"
+      }
+    },
+    {
+      "name": "Nefarokir",
+      "standing": {
+        "Ancient": "Primary",
+        "Archaic": "Primary",
+        "Classical": "Primary",
+        "Traditional": "Primary",
+        "Modern": "Primary"
+      }
+    },
+    {
+      "name": "Hathruna",
+      "standing": {
+        "Ancient": "Primary",
+        "Archaic": "Secondary",
+        "Classical": "Primary",
+        "Traditional": "Primary",
+        "Modern": "Primary"
+      }
+    },
+    {
+      "name": "Bastveig",
+      "standing": {
+        "Ancient": "Primary",
+        "Archaic": "Primary",
+        "Classical": "Primary",
+        "Traditional": "Primary",
+        "Modern": "Secondary"
+      }
+    },
+    {
+      "name": "Marduthor",
+      "standing": {
+        "Ancient": "Secondary",
+        "Archaic": "Primary",
+        "Classical": "Primary",
+        "Traditional": "Secondary",
+        "Modern": "Secondary"
+      }
+    },
+    {
+      "name": "Oskar'enlil",
+      "standing": {
+        "Ancient": "Secondary",
+        "Archaic": "Exiled",
+        "Classical": "Tertiary",
+        "Traditional": "Exiled",
+        "Modern": "Tertiary"
+      }
+    },
+    {
+      "name": "Enkirael",
+      "standing": {
+        "Ancient": "Secondary",
+        "Archaic": "Tertiary",
+        "Classical": "Secondary",
+        "Traditional": "Secondary",
+        "Modern": "Tertiary"
+      }
+    },
+    {
+      "name": "Sokhivar",
+      "standing": {
+        "Ancient": "Secondary",
+        "Archaic": "Secondary",
+        "Classical": "Secondary",
+        "Traditional": "Primary",
+        "Modern": "Primary"
+      }
+    },
+    {
+      "name": "Anubriosh",
+      "standing": {
+        "Ancient": "Tertiary",
+        "Archaic": "Tertiary",
+        "Classical": "Secondary",
+        "Traditional": "Secondary",
+        "Modern": "Tertiary"
+      }
+    },
+    {
+      "name": "Raeshkul",
+      "standing": {
+        "Ancient": "Tertiary",
+        "Archaic": "Secondary",
+        "Classical": "Secondary",
+        "Traditional": "Tertiary",
+        "Modern": "Tertiary"
+      }
+    },
+    {
+      "name": "Ishtanora",
+      "standing": {
+        "Ancient": "Tertiary",
+        "Archaic": "Tertiary",
+        "Classical": "Tertiary",
+        "Traditional": "Secondary",
+        "Modern": "Tertiary"
+      }
+    },
+    {
+      "name": "Horundar",
+      "standing": {
+        "Ancient": "Tertiary",
+        "Archaic": "Tertiary",
+        "Classical": "Secondary",
+        "Traditional": "Tertiary",
+        "Modern": "Diminished"
+      }
+    },
+    {
+      "name": "Selkhanis",
+      "standing": {
+        "Ancient": "Tertiary",
+        "Archaic": "Exiled",
+        "Classical": "Tertiary",
+        "Traditional": "Secondary",
+        "Modern": "Diminished"
+      }
+    },
+    {
+      "name": "Thalunesh",
+      "standing": {
+        "Ancient": "Demigod",
+        "Archaic": "Demigod",
+        "Classical": "Demigod",
+        "Traditional": "Demigod",
+        "Modern": "Demigod"
+      }
+    },
+    {
+      "name": "Valkhamesh",
+      "standing": {
+        "Ancient": "Demigod",
+        "Archaic": "Demigod",
+        "Classical": "Demigod",
+        "Traditional": "Demigod",
+        "Modern": "Demigod"
+      }
+    },
+    {
+      "name": "Setrimir",
+      "standing": {
+        "Ancient": "Demigod",
+        "Archaic": "Demigod",
+        "Classical": "Demigod",
+        "Traditional": "Demigod",
+        "Modern": "Demigod"
+      }
+    },
+    {
+      "name": "Valsera",
+      "standing": {
+        "Ancient": "Demigod",
+        "Archaic": "Demigod",
+        "Classical": "Demigod",
+        "Traditional": "Demigod",
+        "Modern": "Demigod"
+      }
+    },
+    {
+      "name": "Nephthysra",
+      "standing": {
+        "Ancient": "Demigod",
+        "Archaic": "Demigod",
+        "Classical": "Demigod",
+        "Traditional": "Demigod",
+        "Modern": "Demigod"
+      }
+    },
+    {
+      "name": "Eirzunet-Eirna",
+      "standing": {
+        "Ancient": "Demigod",
+        "Archaic": "Demigod",
+        "Classical": "Demigod",
+        "Traditional": "Demigod",
+        "Modern": "Demigod"
+      }
+    },
+    {
+      "name": "Eirzunet",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Exiled",
+        "Classical": "Exiled",
+        "Traditional": "Exiled",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Freyseth",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Exiled",
+        "Classical": "Exiled",
+        "Traditional": "Exiled",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Nebyrr",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Exiled",
+        "Classical": "Exiled",
+        "Traditional": "Exiled",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Oskar'enlil-Tyrom",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Exiled",
+        "Classical": "Exiled",
+        "Traditional": "Diminished",
+        "Modern": "Diminished"
+      }
+    },
+    {
+      "name": "Sigrananna",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Secondary",
+        "Classical": "Tertiary",
+        "Traditional": "Tertiary",
+        "Modern": "Tertiary"
+      }
+    },
+    {
+      "name": "Thoryn-Rahek",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Exiled",
+        "Classical": "Exiled",
+        "Traditional": "Diminished",
+        "Modern": "Diminished"
+      }
+    },
+    {
+      "name": "Vulkiris",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Tertiary",
+        "Classical": "Tertiary",
+        "Traditional": "Exiled",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Wenaskozid",
+      "standing": {
+        "Ancient": "Exiled",
+        "Archaic": "Exiled",
+        "Classical": "Tertiary",
+        "Traditional": "Tertiary",
+        "Modern": "Diminished"
+      }
+    },
+    {
+      "name": "Anubaldir",
+      "standing": {
+        "Ancient": "not recorded",
+        "Archaic": "not recorded",
+        "Classical": "Exiled",
+        "Traditional": "Tertiary",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Asethyr",
+      "standing": {
+        "Ancient": "not recorded",
+        "Archaic": "not recorded",
+        "Classical": "Exiled",
+        "Traditional": "Diminished",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Iskareth",
+      "standing": {
+        "Ancient": "not recorded",
+        "Archaic": "not recorded",
+        "Classical": "Exiled",
+        "Traditional": "Tertiary",
+        "Modern": "Diminished"
+      }
+    },
+    {
+      "name": "Thalunesh-Lyeuth",
+      "standing": {
+        "Ancient": "not recorded",
+        "Archaic": "not recorded",
+        "Classical": "Exiled",
+        "Traditional": "Diminished",
+        "Modern": "Exiled"
+      }
+    },
+    {
+      "name": "Raeshkul-Elysh",
+      "standing": {
+        "Ancient": "not recorded",
+        "Archaic": "not recorded",
+        "Classical": "Exiled",
+        "Traditional": "Diminished",
+        "Modern": "Diminished"
+      }
+    }
+  ]
+}

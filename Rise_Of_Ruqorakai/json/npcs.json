@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "npc-nera-vale",
+      "name": "Nera Vale",
+      "role": "Floodbank Assembly",
+      "motivation": "A dam safety inspector who fears a rushed repair",
+      "factionId": "faction-floodbank-assembly",
+      "expertiseSkillId": "inquiry",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-olen-das",
+      "name": "Olen Das",
+      "role": "Iron Survey Office",
+      "motivation": "A surveyor who values truthful measurements over his superiors",
+      "factionId": "faction-iron-survey-office",
+      "expertiseSkillId": "engineering",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-tiri-coast",
+      "name": "Tiri Coast",
+      "role": "Independent Ferrymen",
+      "motivation": "A ferryperson guarding a passenger’s location",
+      "factionId": "faction-independent-ferrymen",
+      "expertiseSkillId": "navigation",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-mavin-red",
+      "name": "Mavin Red",
+      "role": "Testimony Circle",
+      "motivation": "A careful archivist with partial family accounts",
+      "factionId": "faction-testimony-circle",
+      "expertiseSkillId": "inquiry",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-sela-khor",
+      "name": "Sela Khor",
+      "role": "Rail Ward Workers",
+      "motivation": "A foreperson protecting workers from both patrons and sabotage",
+      "factionId": "faction-rail-ward-workers",
+      "expertiseSkillId": "engineering",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-yiren-ael",
+      "name": "Yiren Ael",
+      "role": "Sanctuary House",
+      "motivation": "A volunteer coordinating scarce beds",
+      "factionId": "faction-sanctuary-house",
+      "expertiseSkillId": "care",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-daro-wens",
+      "name": "Daro Wens",
+      "role": "Merchant Compact",
+      "motivation": "A negotiator with conflicting obligations to traders and families",
+      "factionId": "faction-merchant-compact",
+      "expertiseSkillId": "negotiation",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    },
+    {
+      "id": "npc-eri-noth",
+      "name": "Eri Noth",
+      "role": "Quiet Shore Mariners",
+      "motivation": "A pilot who knows alternative routes but fears storms",
+      "factionId": "faction-quiet-shore-mariners",
+      "expertiseSkillId": "navigation",
+      "trust": 0,
+      "trustRange": [
+        -3,
+        3
+      ],
+      "knowledgeIds": [],
+      "memory": [],
+      "fear": "A preventable harm to people in their care",
+      "agenda": "Make an independent choice based on available evidence",
+      "dialoguePolicy": "Track what they know, what they suspect and what they can safely reveal separately.",
+      "combatPolicy": "Seek cover and de-escalation; withdraw below one third Vitality unless protecting someone.",
+      "sourceStatus": "PROPOSED_SCENARIO_NPC; not attested historical individual"
+    }
+  ]
+}

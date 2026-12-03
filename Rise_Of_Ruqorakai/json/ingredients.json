@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "mossglass",
+      "name": "Mossglass frond",
+      "source": "safe damp shade",
+      "fictionalProperty": "wet binding",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "emberleaf",
+      "name": "Emberleaf fiber",
+      "source": "cultivated kiln pots",
+      "fictionalProperty": "heat buffer",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "tidepearls",
+      "name": "Tidepearl grit",
+      "source": "shore harvest",
+      "fictionalProperty": "mineral suspension",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "pale-reed",
+      "name": "Pale reed stem",
+      "source": "marsh bank",
+      "fictionalProperty": "flexible filter",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "stonecap",
+      "name": "Stonecap lichen",
+      "source": "damp stone",
+      "fictionalProperty": "slow-release binder",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "sky-resin",
+      "name": "Sky resin",
+      "source": "skyship orchard proposal",
+      "fictionalProperty": "sealant",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "hush-salt",
+      "name": "Hush salt",
+      "source": "licensed mineral market",
+      "fictionalProperty": "sound-damping grain",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "thaw-root",
+      "name": "Thaw root",
+      "source": "floodplain cultivation",
+      "fictionalProperty": "warming carrier",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "veil-honey",
+      "name": "Veil honey",
+      "source": "managed hives",
+      "fictionalProperty": "suspension",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    },
+    {
+      "id": "iron-petal",
+      "name": "Iron petal",
+      "source": "polluted rail verge",
+      "fictionalProperty": "metal-binding tint",
+      "sourceStatus": "NEW_FICTION; not real herbal medicine"
+    }
+  ]
+}

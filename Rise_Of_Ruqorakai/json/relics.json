@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "enchant-etched-return",
+      "name": "Etched Return",
+      "slot": "weapon",
+      "effect": "On a missed contact, recover 1 Breath once per scene.",
+      "activationAether": 2,
+      "craftSchoolId": "arcane",
+      "identification": "Careful assay and witnessed activation",
+      "limits": "One permanent etching per item; no automatic stacking",
+      "consequence": "Each unstable application adds 1 Exposure until repaired",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "enchant-guarded-margin",
+      "name": "Guarded Margin",
+      "slot": "armor",
+      "effect": "First incoming impact per encounter -1.",
+      "activationAether": 2,
+      "craftSchoolId": "holy",
+      "identification": "Careful assay and witnessed activation",
+      "limits": "One permanent etching per item; no automatic stacking",
+      "consequence": "Each unstable application adds 1 Exposure until repaired",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "enchant-quiet-signature",
+      "name": "Quiet Signature",
+      "slot": "jewelry",
+      "effect": "Gain 1 prep to inspect a forged seal.",
+      "activationAether": 1,
+      "craftSchoolId": "illusion",
+      "identification": "Careful assay and witnessed activation",
+      "limits": "One permanent etching per item; no automatic stacking",
+      "consequence": "Each unstable application adds 1 Exposure until repaired",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "enchant-tidemark-wake",
+      "name": "Tidemark Wake",
+      "slot": "tool",
+      "effect": "Reveal one past waterline for a scene.",
+      "activationAether": 1,
+      "craftSchoolId": "nature",
+      "identification": "Careful assay and witnessed activation",
+      "limits": "One permanent etching per item; no automatic stacking",
+      "consequence": "Each unstable application adds 1 Exposure until repaired",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "enchant-short-circuit",
+      "name": "Short Circuit",
+      "slot": "weapon",
+      "effect": "Decisive contact with a construct gives offbalance 1.",
+      "activationAether": 2,
+      "craftSchoolId": "elemental",
+      "identification": "Careful assay and witnessed activation",
+      "limits": "One permanent etching per item; no automatic stacking",
+      "consequence": "Each unstable application adds 1 Exposure until repaired",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "enchant-unpaid-clause",
+      "name": "Unpaid Clause",
+      "slot": "cursed relic",
+      "effect": "Increase negotiation effort by 1, but gain 1 Exposure at each bargain.",
+      "activationAether": 1,
+      "craftSchoolId": "infernal",
+      "identification": "Careful assay and witnessed activation",
+      "limits": "One permanent etching per item; no automatic stacking",
+      "consequence": "Each unstable application adds 1 Exposure until repaired",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "biome": "Valley",
+    "type": "Village",
+    "locations": 66,
+    "npcs": 61
+  },
+  {
+    "biome": "Valley",
+    "type": "Town",
+    "locations": 149,
+    "npcs": 139
+  },
+  {
+    "biome": "Valley",
+    "type": "Township",
+    "locations": 198,
+    "npcs": 185
+  },
+  {
+    "biome": "Valley",
+    "type": "City",
+    "locations": 245,
+    "npcs": 229
+  },
+  {
+    "biome": "Valley",
+    "type": "Capital City",
+    "locations": 332,
+    "npcs": 316
+  },
+  {
+    "biome": "Grassland",
+    "type": "Village",
+    "locations": 71,
+    "npcs": 66
+  },
+  {
+    "biome": "Grassland",
+    "type": "Town",
+    "locations": 149,
+    "npcs": 139
+  },
+  {
+    "biome": "Grassland",
+    "type": "Township",
+    "locations": 195,
+    "npcs": 182
+  },
+  {
+    "biome": "Grassland",
+    "type": "City",
+    "locations": 245,
+    "npcs": 229
+  },
+  {
+    "biome": "Grassland",
+    "type": "Capital City",
+    "locations": 332,
+    "npcs": 315
+  },
+  {
+    "biome": "Deep Ocean",
+    "type": "Village",
+    "locations": 65,
+    "npcs": 61
+  },
+  {
+    "biome": "Deep Ocean",
+    "type": "Town",
+    "locations": 144,
+    "npcs": 135
+  },
+  {
+    "biome": "Deep Ocean",
+    "type": "Township",
+    "locations": 202,
+    "npcs": 189
+  },
+  {
+    "biome": "Deep Ocean",
+    "type": "City",
+    "locations": 245,
+    "npcs": 230
+  },
+  {
+    "biome": "Deep Ocean",
+    "type": "Capital City",
+    "locations": 342,
+    "npcs": 326
+  },
+  {
+    "biome": "Ocean Surface",
+    "type": "Village",
+    "locations": 66,
+    "npcs": 62
+  },
+  {
+    "biome": "Ocean Surface",
+    "type": "Town",
+    "locations": 145,
+    "npcs": 136
+  },
+  {
+    "biome": "Ocean Surface",
+    "type": "Township",
+    "locations": 197,
+    "npcs": 185
+  },
+  {
+    "biome": "Ocean Surface",
+    "type": "City",
+    "locations": 237,
+    "npcs": 223
+  },
+  {
+    "biome": "Ocean Surface",
+    "type": "Capital City",
+    "locations": 334,
+    "npcs": 319
+  },
+  {
+    "biome": "Coastal",
+    "type": "Village",
+    "locations": 63,
+    "npcs": 59
+  },
+  {
+    "biome": "Coastal",
+    "type": "Town",
+    "locations": 135,
+    "npcs": 126
+  },
+  {
+    "biome": "Coastal",
+    "type": "Township",
+    "locations": 198,
+    "npcs": 185
+  },
+  {
+    "biome": "Coastal",
+    "type": "City",
+    "locations": 238,
+    "npcs": 223
+  },
+  {
+    "biome": "Coastal",
+    "type": "Capital City",
+    "locations": 337,
+    "npcs": 321
+  },
+  {
+    "biome": "Mountainside",
+    "type": "Village",
+    "locations": 69,
+    "npcs": 64
+  },
+  {
+    "biome": "Mountainside",
+    "type": "Town",
+    "locations": 143,
+    "npcs": 134
+  },
+  {
+    "biome": "Mountainside",
+    "type": "Township",
+    "locations": 192,
+    "npcs": 180
+  },
+  {
+    "biome": "Mountainside",
+    "type": "City",
+    "locations": 250,
+    "npcs": 234
+  },
+  {
+    "biome": "Mountainside",
+    "type": "Capital City",
+    "locations": 337,
+    "npcs": 321
+  },
+  {
+    "biome": "Cavern",
+    "type": "Village",
+    "locations": 68,
+    "npcs": 63
+  },
+  {
+    "biome": "Cavern",
+    "type": "Town",
+    "locations": 137,
+    "npcs": 128
+  },
+  {
+    "biome": "Cavern",
+    "type": "Township",
+    "locations": 196,
+    "npcs": 183
+  },
+  {
+    "biome": "Cavern",
+    "type": "City",
+    "locations": 252,
+    "npcs": 236
+  },
+  {
+    "biome": "Cavern",
+    "type": "Capital City",
+    "locations": 333,
+    "npcs": 316
+  },
+  {
+    "biome": "Hills",
+    "type": "Village",
+    "locations": 60,
+    "npcs": 55
+  },
+  {
+    "biome": "Hills",
+    "type": "Town",
+    "locations": 149,
+    "npcs": 136
+  },
+  {
+    "biome": "Hills",
+    "type": "Township",
+    "locations": 195,
+    "npcs": 179
+  },
+  {
+    "biome": "Hills",
+    "type": "City",
+    "locations": 239,
+    "npcs": 220
+  },
+  {
+    "biome": "Hills",
+    "type": "Capital City",
+    "locations": 341,
+    "npcs": 319
+  },
+  {
+    "biome": "Riverside",
+    "type": "Village",
+    "locations": 67,
+    "npcs": 63
+  },
+  {
+    "biome": "Riverside",
+    "type": "Town",
+    "locations": 140,
+    "npcs": 131
+  },
+  {
+    "biome": "Riverside",
+    "type": "Township",
+    "locations": 192,
+    "npcs": 180
+  },
+  {
+    "biome": "Riverside",
+    "type": "City",
+    "locations": 252,
+    "npcs": 237
+  },
+  {
+    "biome": "Riverside",
+    "type": "Capital City",
+    "locations": 340,
+    "npcs": 324
+  },
+  {
+    "biome": "Wetland",
+    "type": "Village",
+    "locations": 68,
+    "npcs": 63
+  },
+  {
+    "biome": "Wetland",
+    "type": "Town",
+    "locations": 146,
+    "npcs": 136
+  },
+  {
+    "biome": "Wetland",
+    "type": "Township",
+    "locations": 201,
+    "npcs": 188
+  },
+  {
+    "biome": "Wetland",
+    "type": "City",
+    "locations": 246,
+    "npcs": 230
+  },
+  {
+    "biome": "Wetland",
+    "type": "Capital City",
+    "locations": 334,
+    "npcs": 318
+  },
+  {
+    "biome": "Forest",
+    "type": "Village",
+    "locations": 67,
+    "npcs": 61
+  },
+  {
+    "biome": "Forest",
+    "type": "Town",
+    "locations": 144,
+    "npcs": 133
+  },
+  {
+    "biome": "Forest",
+    "type": "Township",
+    "locations": 197,
+    "npcs": 183
+  },
+  {
+    "biome": "Forest",
+    "type": "City",
+    "locations": 252,
+    "npcs": 235
+  },
+  {
+    "biome": "Forest",
+    "type": "Capital City",
+    "locations": 342,
+    "npcs": 324
+  },
+  {
+    "biome": "Jungle",
+    "type": "Village",
+    "locations": 62,
+    "npcs": 57
+  },
+  {
+    "biome": "Jungle",
+    "type": "Town",
+    "locations": 149,
+    "npcs": 138
+  },
+  {
+    "biome": "Jungle",
+    "type": "Township",
+    "locations": 194,
+    "npcs": 181
+  },
+  {
+    "biome": "Jungle",
+    "type": "City",
+    "locations": 247,
+    "npcs": 230
+  },
+  {
+    "biome": "Jungle",
+    "type": "Capital City",
+    "locations": 335,
+    "npcs": 318
+  }
+]

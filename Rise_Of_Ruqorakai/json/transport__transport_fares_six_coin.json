@@ -1,0 +1,43 @@
+{
+  "schema": "azara.transport.fare.v1",
+  "minorUnit": "Tzorbania",
+  "ratio": 10,
+  "coinNames": [
+    "Tzorbania",
+    "Eucolonia",
+    "Gargetia",
+    "Veneirosa",
+    "Isilvora",
+    "Mahovia"
+  ],
+  "fareFormula": "ceil(baseMinor + straightLineKm*modePerKmMinor), with terrain modifier for rail/caravan and 15% portal security surcharge",
+  "currencyInvariant": "lower five digits 0–9, Mahovia unbounded, no floating point wallet storage",
+  "fareBasis": "proposed in-world passenger tariffs, not extracted existing tariffs",
+  "noPublicPortalPurchase": true,
+  "workedExamples": [
+    {
+      "minorUnits": 9,
+      "display": "9 🟠 Tzorbania"
+    },
+    {
+      "minorUnits": 10,
+      "display": "1 🟤 Eucolonia"
+    },
+    {
+      "minorUnits": 999,
+      "display": "9 ⚪ Gargetia, 9 🟤 Eucolonia, 9 🟠 Tzorbania"
+    },
+    {
+      "minorUnits": 12345,
+      "display": "1 🟡 Isilvora, 2 🟢 Veneirosa, 3 ⚪ Gargetia, 4 🟤 Eucolonia, 5 🟠 Tzorbania"
+    },
+    {
+      "minorUnits": 100000,
+      "display": "1 🔷 Mahovia"
+    },
+    {
+      "minorUnits": 356789,
+      "display": "3 🔷 Mahovia, 5 🟡 Isilvora, 6 🟢 Veneirosa, 7 ⚪ Gargetia, 8 🟤 Eucolonia, 9 🟠 Tzorbania"
+    }
+  ]
+}

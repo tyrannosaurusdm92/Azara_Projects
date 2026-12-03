@@ -1,0 +1,46 @@
+{
+  "repository": "tyrannosaurusdm92/Azara_Projects",
+  "revision": "6576b1fa7bf6baf224cb32de92a01ae946d64c11",
+  "treeURL": "https://api.github.com/repos/tyrannosaurusdm92/Azara_Projects/git/trees/6576b1fa7bf6baf224cb32de92a01ae946d64c11?recursive=1",
+  "rawBase": "https://raw.githubusercontent.com/tyrannosaurusdm92/Azara_Projects/6576b1fa7bf6baf224cb32de92a01ae946d64c11/",
+  "coreFiles": {
+    "TTRPG_core": [
+      "TTRPG/json/named_provinces_source.json",
+      "TTRPG/json/named_settlements_source.json",
+      "TTRPG/json/settlement_index.json",
+      "TTRPG/json/provinces_settlements.json",
+      "TTRPG/json/visitable_locations.json",
+      "TTRPG/json/settlement_npcs.json",
+      "TTRPG/json/immersive_settlement_templates.json",
+      "TTRPG/json/race_categories.json",
+      "TTRPG/json/aza_calendar.json",
+      "TTRPG/json/transit_rules.json",
+      "TTRPG/json/elarvess_living_population.json",
+      "TTRPG/json/elarvess_goods_services.json",
+      "TTRPG/json/elarvess_complete.json",
+      "TTRPG/json/elarvess_location_buildings.json",
+      "TTRPG/json/dominion_classical_canon.json",
+      "TTRPG/js/azara_pantheon_data.js",
+      "TTRPG/js/belavados-core/alignment-catalog.js",
+      "TTRPG/js/belavados-core/eight-axis-covenant.js"
+    ],
+    "AWS_language": [
+      "AWS/json/azaraan-rules/historical-dictionary.json",
+      "AWS/json/azaraan-rules/grammar-eras.json",
+      "AWS/json/azaraan-rules/particles-and-morphology.json",
+      "AWS/json/azaraan-rules/alphabet-and-sounds.json",
+      "AWS/json/azaraan-rules/historical-sound-changes.json",
+      "AWS/json/azaraan-rules/phonotactics.json",
+      "AWS/json/keyboard/font-unicode-map.json",
+      "AWS/json/keyboard/modern-khmer-hieroglyph-mapping.json",
+      "AWS/json/keyboard/evolution-chart.json",
+      "AWS/json/keyboard/source-era-font-map.json",
+      "AWS/json/khmer-unicode-registry.json",
+      "AWS/assets/glyph/aws-language-data.json"
+    ]
+  },
+  "fullMapPathPrefix": "TTRPG/json/living_maps/",
+  "importPolicy": "Exact original files, not rewritten. Installer stores them in canon_originals, separate from game scaffolding.",
+  "canCreateFullyOfflineArchive": true,
+  "initialZipContainsFullRawPopulationAndAll162MapFiles": false
+}

@@ -1,0 +1,24 @@
+{
+  "schema":"ruqorakai.reliquary.current.v1",
+  "sourceStatus":"NEW_GAME_DESIGN_NOT_HISTORICAL_CANON",
+  "originalCombatAuthority":"docs/guides/combat/Combat_Rules.md",
+  "resolver":"saved seeded 12-token Current deck",
+  "tokens":[-2,-2,-1,-1,-1,0,0,0,1,1,1,2],
+  "physicalDie":"d6",
+  "faceForCurrent":"current + 3",
+  "faceSixUsedForCanonicalResolution":false,
+  "otherDiceTypes":"free-play physical renderer only; no automatic combat effect",
+  "advantage":{"condition":"documented investigation of NPC home/workplace","implementation":"+1 evidenced preparation edge, capped at 2","drawAdditionalToken":false},
+  "disadvantage":{"condition":"Exposure >= 3","implementation":"+1 pressure for provincial check","drawAdditionalToken":false},
+  "checks":[
+    {"id":"investigate","facet":"reason","skill":"inquiry","pressure":6,"target":"mapped building","success":"bounded evidence record","failure":"exposure +1"},
+    {"id":"interview","facet":"presence","skill":"negotiation","pressure":6,"target":"local recorded NPC","success":"NPC-specific trust +1","failure":"exposure +1"},
+    {"id":"contest","facet":"resolve","skill":"negotiation","pressure":6,"target":"local recorded NPC","opponent":"same-beat Current draw; opposition effort=3+current; compare against max(6,opposition+3)","failure":"exposure +1; witness trust -1"},
+    {"id":"save","facet":"resolve","skill":"warding","pressure":6,"target":"current settlement hazard","success":"exposure -1 to minimum 0","failure":"exposure +1"},
+    {"id":"arcane","facet":"attunement","trainedSchoolRequired":true,"pressure":7,"cost":{"aether":1},"target":"mapped building","success":"bounded source-context observation","failure":"exposure +1"}
+  ],
+  "oncePerKey":"settlement::target-kind::target-id::approach",
+  "campaignStateKeys":["provincialFieldwork","provincialTrust"],
+  "dossierState":"independent field notes; no campaign rewards",
+  "historicalCutoffCE":276
+}

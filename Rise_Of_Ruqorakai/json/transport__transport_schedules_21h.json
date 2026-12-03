@@ -1,0 +1,129 @@
+{
+  "schema": "aza_ra_classical_transport_clock.v1",
+  "hoursPerDay": 21,
+  "minutesPerHour": 60,
+  "minutesPerDay": 1260,
+  "daysPerWeek": 6,
+  "daysPerMonth": 30,
+  "monthsPerYear": 8,
+  "calendarSource": "canonical geographic package timeSystem",
+  "clockConvention": "00:00–20:59 local civic station time, provisional common timetable reference; provincial UTC source tags not translated to 21-hour dates",
+  "scheduleKeys": {
+    "rural_caravan": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "04:00",
+        "12:00"
+      ],
+      "peakNote": "Rural market caravan; 2 departures each 21-hour day"
+    },
+    "rural_ferry": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "02:00",
+        "07:00",
+        "13:00",
+        "18:00"
+      ],
+      "peakNote": "Rural feeder crossings; weather and tide dependent"
+    },
+    "subsea_connector": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "01:00",
+        "08:00",
+        "15:00"
+      ],
+      "peakNote": "Pressure-safety inspection required; wheeled shore approach"
+    },
+    "rail_network": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "01:00",
+        "05:00",
+        "09:00",
+        "13:00",
+        "17:00",
+        "20:00"
+      ],
+      "peakNote": "Main-line train; station clock 00:00–20:59"
+    },
+    "urban_skyship": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "03:00",
+        "10:00",
+        "17:00"
+      ],
+      "peakNote": "Cities and capitals exclusively; landing wheels at bays"
+    },
+    "official_portal": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "06:00",
+        "15:00"
+      ],
+      "peakNote": "Qualifying authority or royalty with valid Arcane Transit Authority pass; approved endpoint clearance; no public tickets."
+    },
+    "coastal_steamship": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "departures": [
+        "02:00",
+        "10:00",
+        "18:00"
+      ],
+      "peakNote": "Public maritime route; weather dependent"
+    }
+  },
+  "dayOffsetCalculation": "arrivalTotalMin=departureMin+journeyMinutes; dayOffset=floor(arrivalTotalMin/1260); clockMinute=arrivalTotalMin%1260",
+  "weatherClosure": "Services may be cancelled; next scheduled slot not guaranteed during storms, low Totoafi or portal field instability"
+}

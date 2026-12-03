@@ -1,0 +1,70 @@
+{
+  "schema": "ruqorakai.psionic.fieldplay.v26",
+  "source": "docs/references/game_data/psionic_abilities.json in updated transport revision; copied byte-for-byte as json/psionic_abilities.json",
+  "system": "Native 12-token Current, 8 facets, separate Focus resource; Aether magic unaffected",
+  "catalogueRecords": 79,
+  "implementedTechniques": [
+    {
+      "id": "psi-stillpoint-breath",
+      "target": "self / mapped settlement",
+      "focus": 1,
+      "effect": "one use -1 distraction pressure on next eligible local check",
+      "limits": "not automatic success; no passive stacking"
+    },
+    {
+      "id": "psi-telltale-grain",
+      "target": "mapped craft/industrial/research building",
+      "focus": 1,
+      "effect": "one bounded local pattern observation, not invention of canonical secret",
+      "limits": "requires a recorded source building"
+    },
+    {
+      "id": "psi-quiet-ledger",
+      "target": "previously interviewed person with five indexed schedule records",
+      "focus": 1,
+      "effect": "one +1 preparation on next contested claim with that same person",
+      "limits": "requires ordinary prior interview and observed records; no mind reading"
+    },
+    {
+      "id": "psi-grain-choice",
+      "target": "mapped hills/mountainside/valley/cavern/riverside/wetland",
+      "focus": 1,
+      "effect": "one +1 preparation to eligible Fieldcraft survey",
+      "limits": "only mapped uneven terrain and skill match"
+    },
+    {
+      "id": "psi-chalk-carousel",
+      "target": "mapped Navigation survey",
+      "focus": 1,
+      "effect": "+1 preparation on next Navigation survey",
+      "limits": "proposed loose practice markers, no projectiles"
+    },
+    {
+      "id": "psi-memory-landmark",
+      "target": "successful personal terrain survey",
+      "focus": 1,
+      "effect": "records recalled source survey as a clue",
+      "limits": "not independent proof"
+    },
+    {
+      "id": "psi-cistern-eddy",
+      "target": "surveyed Wetland or Riverside",
+      "focus": 2,
+      "effect": "-1 pressure on next local hazard",
+      "limits": "rank 4; open-water exercise, no flood"
+    },
+    {
+      "id": "psi-fracture-premonition",
+      "target": "investigated engineering building",
+      "focus": 2,
+      "effect": "+1 preparation on next local Navigation survey",
+      "limits": "rank 4; no prophecy"
+    }
+  ],
+  "nonimplementedCatalogueEntries": "Other source techniques remain catalogue records until implemented.",
+  "eligibility": "Aza’raan innate novice aptitude, verified practiced discipline, or current trained Psionist class path; other species require a once-per-site witnessed introductory practice at an indexed learning venue. No free school ranks, no consumed spell books.",
+  "progression": "First applied rank 4: four distinct successful local technique sites with a consumed preparation or recorded observation, then a guided venue challenge costing 2 Focus; proposed milestone. Higher ranks remain unimplemented.",
+  "outcomes": "Aether unchanged, Focus spent before draw including failure, no reroll same source scene; practice preparation used once, distinct trust and alignment; no involuntary mind link",
+  "provenance": "NEW_GAME_DESIGN_BOUNDED_IMPLEMENTATION of source technique definitions",
+  "standalone": "Each of 28 province HTML files has an independent Focus study ledger, not the main game campaign save."
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0",
+  "pass": 20,
+  "authority": "docs/guides/combat/Techniques_and_Conditions.md; combat.js; Combat_Rules.md; Damage_and_Mitigation.md",
+  "coreResolver": "twelve-token Current deck (authoritative); equipped Arcane Dice Reliquary is cosmetic physics presentation",
+  "playableCombatTechniqueIds": [
+    "tech-plain-contact",
+    "tech-committed-break",
+    "tech-cover",
+    "tech-turn-aside",
+    "tech-return-cut",
+    "tech-false-opening",
+    "tech-hold-fast",
+    "tech-low-slip",
+    "tech-grounded-brace",
+    "tech-focus-turn",
+    "tech-withdraw-under-cover"
+  ],
+  "note": "Plain Contact is offered as Strike. Ten other techniques are selectable as named actions. The other nine remain source-catalogued but not executable until their targeting requirements are implemented.",
+  "records": [
+    {
+      "id": "tech-plain-contact",
+      "name": "Plain Contact",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-committed-break",
+      "name": "Committed Break",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-second-line",
+      "name": "Second Line",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-cover",
+      "name": "Cover",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-turn-aside",
+      "name": "Turn Aside",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-return-cut",
+      "name": "Return Cut",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-false-opening",
+      "name": "False Opening",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-unseat",
+      "name": "Unseat",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-untie-hand",
+      "name": "Untie Hand",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-hold-fast",
+      "name": "Hold Fast",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-low-slip",
+      "name": "Low Slip",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-grounded-brace",
+      "name": "Grounded Brace",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-split-reach",
+      "name": "Split Reach",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-measured-shot",
+      "name": "Measured Shot",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-hidden-angle",
+      "name": "Hidden Angle",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-controlled-end",
+      "name": "Controlled End",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-rider-line",
+      "name": "Rider Line",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-focus-turn",
+      "name": "Focus Turn",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-strain-cut",
+      "name": "Strain Cut",
+      "runtimeStatus": "source_reference_only",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    },
+    {
+      "id": "tech-withdraw-under-cover",
+      "name": "Withdraw Under Cover",
+      "runtimeStatus": "implemented",
+      "sourceStatus": "NEW_GAME_DESIGN"
+    }
+  ]
+}

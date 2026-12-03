@@ -1,0 +1,71 @@
+{
+  "gameId": "rise-of-ruqorakai",
+  "entry": "index.html",
+  "offline": true,
+  "singlePlayer": true,
+  "historicalStartYearCE": 213,
+  "belavadosDestroyedYearCE": 276,
+  "stateSchemaVersion": "2.0",
+  "dataSource": "sheet_world_rebalanced.json for live province/settlement assignment; world_reference_index.json for original source index",
+  "modules": 30,
+  "vendoredEffectLibraries": 3,
+  "gameplayStory": "dominion_chronicle.json (fictional chapters)",
+  "historicalEnding": "276 CE narrative epilogue; no physical post-276 travel",
+  "gameplayOperations": "dominion_operations.json (12 fictional three-part cases; 36 scenes)",
+  "projectedPlaytimeHoursNotGuaranteed": {
+    "mainStory": [
+      15,
+      40
+    ],
+    "mainStoryFactionsSideQuests": [
+      50,
+      120
+    ],
+    "completionistSinglePlaythrough": [
+      200,
+      275
+    ],
+    "multipleMajorOutcomeRuns": [
+      275,
+      "400+"
+    ],
+    "status": "DESIGN TARGET ONLY; Pass 7 implemented content is not measured to meet these durations"
+  },
+  "gameplayClassTrials": {
+    "source": "class_trials.json",
+    "stages": [
+      "OBSERVE",
+      "SAMPLE",
+      "DECIDE"
+    ],
+    "trialCount": 14,
+    "pathCount": 70,
+    "saveFields": [
+      "trialPending",
+      "trialHistory"
+    ],
+    "status": "implemented bounded solo training; historical mentor availability not canonically indexed"
+  },
+  "gameplayMixtures": {
+    "source": "potions.json + ingredients.json",
+    "recipes": 26,
+    "supportedWithBoundedTargets": 20,
+    "referenceOnlyWithoutBoundedTargets": 6,
+    "craftingSkill": "mixtures",
+    "newPressure": 8,
+    "knownPressure": 6,
+    "hazardPressure": 10,
+    "status": "some supported effects are situational; no medical claims"
+  },
+  "dicePresentation": {
+    "type": "local-iframe-threejs-physics",
+    "entry": "assets/dice/index.html",
+    "sets": 20,
+    "sizes": 7,
+    "requiresWebGL": true,
+    "autoshowsWhenCurrentDrawn": true,
+    "ruleSystem": "unchanged twelve-token Effort/Current deck",
+    "characterEquipmentKey": "character.sheetExtras.diceCollection",
+    "noNetworkDependency": true
+  }
+}

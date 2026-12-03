@@ -1,0 +1,43 @@
+{
+  "revision": "Documentation Pass 3 / 2026-12-03",
+  "authority": "Latest explicit author correction; overrides conflicting earlier transit statements.",
+  "playableRegion": "Belavadós",
+  "distancePolicy": {
+    "canonicalNumericCutoffKm": null,
+    "planningScreenStraightLineKm": 200,
+    "note": "200 km is an editorial screening threshold for legacy caravan/ferry proposals only, not canon or a universal maximum. Rail can stop at intermediate land stations. Route surveys and final short/long boundaries require author approval."
+  },
+  "modes": {
+    "train": {
+      "role": "Long-distance land travel on railway corridors; intermediate land stops permitted",
+      "landOnly": true
+    },
+    "caravan": {
+      "role": "Short-distance land travel with Braskarnaah-drawn wagons",
+      "landOnly": true
+    },
+    "steamship": {
+      "role": "Long-distance coastal travel, floating settlements and islands; surface ports only"
+    },
+    "ferry": {
+      "role": "Short-distance coastal and river travel; small steam-powered vessel"
+    },
+    "submarine": {
+      "role": "Coastal, floating and deep-sea settlements; wheeled shore loading where appropriate"
+    },
+    "skyship": {
+      "role": "Cities and capital cities only; wheeled terminal access"
+    },
+    "portal": {
+      "role": "Primarily capitals, plus specifically approved large cities",
+      "requires": "qualifying official authority or royalty AND valid Arcane Transit Authority pass AND approved endpoints and route clearance",
+      "public": false,
+      "additionalApprovedCities": []
+    }
+  },
+  "notes": [
+    "No rail or caravan endpoint in Ocean Surface or Deep Ocean. Island rail/caravan only on continuous land; no crossing open water.",
+    "No sun; three moons; gods actively walk Aza’ra; pre-radiation setting.",
+    "Cash register back faces away from player; portal purchases cannot grant clearance."
+  ]
+}

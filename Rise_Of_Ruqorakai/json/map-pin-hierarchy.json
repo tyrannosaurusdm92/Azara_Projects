@@ -1,0 +1,348 @@
+{
+  "groups": {
+    "Government & Civic": [
+      {
+        "type": "Government Building",
+        "color": "#4169E1"
+      },
+      {
+        "type": "Town Hall",
+        "color": "#4169E1"
+      },
+      {
+        "type": "Courthouse",
+        "color": "#4682B4"
+      },
+      {
+        "type": "Guard Station",
+        "color": "#1E3A8A"
+      },
+      {
+        "type": "Barracks",
+        "color": "#1B365D"
+      },
+      {
+        "type": "Embassy",
+        "color": "#0F52BA"
+      },
+      {
+        "type": "Administrative District",
+        "color": "#6A5ACD"
+      }
+    ],
+    "Religious": [
+      {
+        "type": "Temple",
+        "color": "#D4AF37"
+      },
+      {
+        "type": "Shrine",
+        "color": "#E6C56A"
+      },
+      {
+        "type": "Cathedral",
+        "color": "#FFD700"
+      },
+      {
+        "type": "Sacred Grove",
+        "color": "#2E8B57"
+      },
+      {
+        "type": "Religious District",
+        "color": "#FFBF00"
+      }
+    ],
+    "Medical": [
+      {
+        "type": "Hospital",
+        "color": "#C62828"
+      },
+      {
+        "type": "Healer",
+        "color": "#D94A4A"
+      },
+      {
+        "type": "Apothecary",
+        "color": "#A23B72"
+      },
+      {
+        "type": "Medical District",
+        "color": "#D9534F"
+      }
+    ],
+    "Commercial": [
+      {
+        "type": "Market",
+        "color": "#F57C00"
+      },
+      {
+        "type": "Merchant Hall",
+        "color": "#E67E22"
+      },
+      {
+        "type": "Trading Post",
+        "color": "#B87333"
+      },
+      {
+        "type": "Bazaar",
+        "color": "#F39C12"
+      },
+      {
+        "type": "Commercial District",
+        "color": "#FF9800"
+      }
+    ],
+    "Hospitality": [
+      {
+        "type": "Tavern",
+        "color": "#8B5A2B"
+      },
+      {
+        "type": "Inn",
+        "color": "#C19A6B"
+      },
+      {
+        "type": "Hostel",
+        "color": "#D2B48C"
+      },
+      {
+        "type": "Entertainment Venue",
+        "color": "#CD7F32"
+      }
+    ],
+    "Education": [
+      {
+        "type": "Library",
+        "color": "#6A0DAD"
+      },
+      {
+        "type": "University",
+        "color": "#7851A9"
+      },
+      {
+        "type": "Academy",
+        "color": "#4B0082"
+      },
+      {
+        "type": "School",
+        "color": "#9370DB"
+      }
+    ],
+    "Industry & Crafting": [
+      {
+        "type": "Blacksmith",
+        "color": "#555555"
+      },
+      {
+        "type": "Workshop",
+        "color": "#707070"
+      },
+      {
+        "type": "Foundry",
+        "color": "#3D3D3D"
+      },
+      {
+        "type": "Warehouse",
+        "color": "#708090"
+      },
+      {
+        "type": "Industrial District",
+        "color": "#2A3439"
+      }
+    ],
+    "Agriculture": [
+      {
+        "type": "Farm",
+        "color": "#4CAF50"
+      },
+      {
+        "type": "Orchard",
+        "color": "#66BB6A"
+      },
+      {
+        "type": "Vineyard",
+        "color": "#6B8E23"
+      },
+      {
+        "type": "Ranch",
+        "color": "#557A46"
+      },
+      {
+        "type": "Agricultural District",
+        "color": "#228B22"
+      }
+    ],
+    "Nature": [
+      {
+        "type": "Park",
+        "color": "#32CD32"
+      },
+      {
+        "type": "Garden",
+        "color": "#98FB98"
+      },
+      {
+        "type": "Sacred Grove",
+        "color": "#2E8B57"
+      },
+      {
+        "type": "Forest Area",
+        "color": "#006400"
+      },
+      {
+        "type": "Nature Reserve",
+        "color": "#1B5E20"
+      }
+    ],
+    "Maritime": [
+      {
+        "type": "Dock",
+        "color": "#1E88E5"
+      },
+      {
+        "type": "Harbor",
+        "color": "#1565C0"
+      },
+      {
+        "type": "Shipyard",
+        "color": "#0D47A1"
+      },
+      {
+        "type": "Fishing Wharf",
+        "color": "#00838F"
+      },
+      {
+        "type": "Maritime District",
+        "color": "#0277BD"
+      }
+    ],
+    "Residential": [
+      {
+        "type": "Residence",
+        "color": "#B0BEC5"
+      },
+      {
+        "type": "Housing District",
+        "color": "#A9A9A9"
+      },
+      {
+        "type": "Neighborhood",
+        "color": "#90A4AE"
+      },
+      {
+        "type": "Apartments",
+        "color": "#CFD8DC"
+      }
+    ],
+    "Noble & Elite": [
+      {
+        "type": "Noble Estate",
+        "color": "#5E35B1"
+      },
+      {
+        "type": "Manor",
+        "color": "#673AB7"
+      },
+      {
+        "type": "Palace",
+        "color": "#512DA8"
+      },
+      {
+        "type": "Aristocratic District",
+        "color": "#4527A0"
+      }
+    ],
+    "Criminal & Underground": [
+      {
+        "type": "Thieves Guild",
+        "color": "#7B1113"
+      },
+      {
+        "type": "Smuggler Den",
+        "color": "#5D1916"
+      },
+      {
+        "type": "Black Market",
+        "color": "#222222"
+      },
+      {
+        "type": "Criminal District",
+        "color": "#4A0404"
+      }
+    ],
+    "Transportation": [
+      {
+        "type": "Train Station",
+        "color": "#5F7FA3"
+      },
+      {
+        "type": "Caravan Station",
+        "color": "#8B4513"
+      },
+      {
+        "type": "Ferry Terminal",
+        "color": "#1E88E5"
+      },
+      {
+        "type": "Steamship Port",
+        "color": "#1565C0"
+      },
+      {
+        "type": "Submarine Terminal",
+        "color": "#006D77"
+      },
+      {
+        "type": "Skyship Port",
+        "color": "#87CEEB"
+      },
+      {
+        "type": "Portal Facility",
+        "color": "#7B2CBF"
+      },
+      {
+        "type": "Warehouse",
+        "color": "#708090"
+      },
+      {
+        "type": "Freight Depot",
+        "color": "#B7410E"
+      }
+    ],
+    "Special": [
+      {
+        "type": "Quest Location",
+        "color": "#00BCD4"
+      },
+      {
+        "type": "Major Plot Location",
+        "color": "#FFD700"
+      },
+      {
+        "type": "Intrigue Location",
+        "color": "#8A2BE2"
+      },
+      {
+        "type": "Secret Location",
+        "color": "#311B92"
+      },
+      {
+        "type": "Unique Landmark",
+        "color": "#009688"
+      }
+    ]
+  },
+  "states": {
+    "default": {
+      "opacity": 1,
+      "borderWidth": 1.5
+    },
+    "hover": {
+      "opacity": 1,
+      "borderWidth": 2
+    },
+    "selected": {
+      "opacity": 1,
+      "borderWidth": 3
+    }
+  }
+}

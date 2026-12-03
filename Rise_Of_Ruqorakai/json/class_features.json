@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.1.0",
+  "records": [
+    {
+      "id": "feature-black-tearbrand",
+      "name": "Black Tearbrand",
+      "classId": "class-thorned-reclaimer",
+      "gate": {
+        "eventFlag": "anubrioshPostFallConfirmed",
+        "introRite": true
+      },
+      "type": "toggle",
+      "numeric": {
+        "healingMultiplier": 1.1,
+        "necroticDamageMultiplier": 1.1,
+        "divineDisruptionResistanceMultiplier": 0.85
+      },
+      "stacking": "classwide single toggle; no five-role stacking; defense value is a testing proposal",
+      "visual": "black tear streaks deepen as necromancy is used; descriptive text alternative required",
+      "sourceStatus": "EXPLICIT_SIGNATURE; resistance tuning proposed"
+    },
+    {
+      "id": "feature-thornveil-ascension",
+      "name": "Thornveil Ascension",
+      "classId": "class-thorned-reclaimer",
+      "gate": {
+        "eventFlag": "anubrioshPostFallConfirmed",
+        "requiredPathRank": 20,
+        "requiredQuest": true,
+        "requiresNecromancyTraining": true
+      },
+      "type": "invocation",
+      "numeric": {
+        "channelSeconds": 15,
+        "channelBeats": 3,
+        "aftereffectSeconds": 30,
+        "aftereffectBeats": 6,
+        "aftereffectHealingMultiplier": 0.8,
+        "aftereffectDamageMultiplier": 0.8,
+        "proposedDuringHealingMultiplier": 1.5,
+        "proposedDuringNecroticDamageMultiplier": 1.5
+      },
+      "stacking": "single invocation, no role swap bypass, no guaranteed resurrection; 1 beat = 5 fictional seconds",
+      "sourceStatus": "FIXED_15_30_SECONDS_AND_20_PERCENT_AFTEREFFECT; 50_PERCENT_BONUS_PROPOSAL"
+    },
+    {
+      "id": "feature-tears-of-the-exiled",
+      "name": "Tears of the Exiled",
+      "classId": "class-thorned-reclaimer",
+      "gate": {
+        "eventFlag": "anubrioshPostFallConfirmed",
+        "etheristRank": 10,
+        "questOrEquivalency": true
+      },
+      "type": "ritual",
+      "numeric": {
+        "proposedHealingPercentMaxVitality": 8,
+        "proposedNecroticResistanceBonusPercent": 15,
+        "proposedDurationSeconds": 15,
+        "proposedMaxStoredPerAlly": 3
+      },
+      "stacking": "auto-distribute to consenting NPC allies, not loot; solo player need not have a human teammate; no automatic revive",
+      "sourceStatus": "AUTO_COLLECTION_SOURCE_EXPLICIT; VALUES_PROPOSED"
+    },
+    {
+      "id": "feature-soul-shatter",
+      "name": "Soul Shatter",
+      "classId": "class-thorned-reclaimer",
+      "gate": {
+        "eventFlag": "anubrioshPostFallConfirmed",
+        "steelbornRank": 20,
+        "equivalentPostFallQuest": true,
+        "requiresNecromancyTraining": true
+      },
+      "type": "melee_touch",
+      "numeric": {
+        "thrallSeconds": 60,
+        "thrallBeats": 12
+      },
+      "target": "hostile consenting-not-required combatant NPC only, never civilian NPC, companion, or a human player; elite contest telegraphed",
+      "consequence": "hostile coercive use may harm divine reputation, witnessed standing, NPC trust; eight-axis only through qualified events",
+      "limitations": "No ranged conversion; effect only after successful contact and resistance; no time-extension stacks. No real-time control input.",
+      "sourceStatus": "FIXED_60_SECONDS_MELEE_TOUCH_PVE_SIGNATURE"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "dril-thar",
+    "name": "Dril'thar",
+    "category": "approved species",
+    "description": "Amphibious people with webbed hands and feet and often a prehensile tail.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "kaluseban",
+    "name": "Kaluseban",
+    "category": "approved species",
+    "description": "Slender, magic-dependent people of varied inherited features and colors.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "azrahai",
+    "name": "Azrahai",
+    "category": "approved species",
+    "description": "Draconic people with scales, tails and lineage-specific wings.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "panolima",
+    "name": "Panolima",
+    "category": "approved species",
+    "description": "People with one of five visible elemental affinities.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "jaspey",
+    "name": "Jaspey",
+    "category": "approved species",
+    "description": "One people with Mosscap, Gloomtail and Rotcap forms.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "deorbasun",
+    "name": "Deorbasun",
+    "category": "approved species",
+    "description": "Magical shapeshifters with varied feline or beastlike traits.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "gandirosha",
+    "name": "Gandirosha",
+    "category": "approved species",
+    "description": "Agile people bearing softly luminous skin and variable sigil markings.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "gwynis",
+    "name": "Gwynis",
+    "category": "approved species",
+    "description": "Dream-born people with luminous or shadow-touched forms.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "geisamahi",
+    "name": "Geisamahi",
+    "category": "approved species",
+    "description": "Compact, ferret- or stoatlike people with dexterous hands.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "tamhiogal",
+    "name": "Tamhiogal",
+    "category": "approved species",
+    "description": "Amphibious people of vivid finlike coloration and land/water forms.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "aburata",
+    "name": "Aburata",
+    "category": "approved species",
+    "description": "Infernal magical beings with humanoid and equine-inspired forms.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "volsarii",
+    "name": "Volsarii",
+    "category": "approved species",
+    "description": "Four-armed ethereal people with antennae and iridescent skin.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "zirramunis",
+    "name": "Zirramunis",
+    "category": "approved species",
+    "description": "Sturdy, muscular people with stone-toned skin and skilled hands.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "garuraqets",
+    "name": "Garuraqets",
+    "category": "approved species",
+    "description": "Fine-boned, luminous winged magic-dependent people.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "iamhazira",
+    "name": "Iamhazira",
+    "category": "approved species",
+    "description": "Tall, powerful people with diverse tusks and personal markings.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "azaraan",
+    "name": "Aza’raan",
+    "category": "approved species",
+    "description": "Often tall and slender, with lineages bearing distinctive eyes, hair and markings.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "kalusaan",
+    "name": "Kalus’aan",
+    "category": "approved mixed heritage, not a separate species",
+    "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "kalusogal",
+    "name": "Kalusogal",
+    "category": "approved mixed heritage, not a separate species",
+    "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "azazira",
+    "name": "Aza’zira",
+    "category": "approved mixed heritage, not a separate species",
+    "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "azaraan-with-deorbasun-ancestry",
+    "name": "Aza’raan with Deorbasun ancestry",
+    "category": "approved mixed heritage, not a separate species",
+    "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "azaraan-with-zirramunis-ancestry",
+    "name": "Aza’raan with Zirramunis ancestry",
+    "category": "approved mixed heritage, not a separate species",
+    "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  },
+  {
+    "id": "azaraan-with-gandirosha-ancestry",
+    "name": "Aza’raan with Gandirosha ancestry",
+    "category": "approved mixed heritage, not a separate species",
+    "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+    "playerCanSelect": true,
+    "innateMorality": null,
+    "source": "TTRPG/json/race_categories.json"
+  }
+]

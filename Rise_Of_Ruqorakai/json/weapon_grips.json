@@ -1,0 +1,202 @@
+{
+  "weapon-canal-needler": [
+    0.8,
+    0.1
+  ],
+  "weapon-glassbank-foil": [
+    0.8,
+    0.07
+  ],
+  "weapon-ironwake-greatblade": [
+    0.18,
+    0.1
+  ],
+  "weapon-harbor-crescent": [
+    0.25,
+    0.88
+  ],
+  "weapon-tidehook-sabre": [
+    0.15,
+    0.15
+  ],
+  "weapon-hearthline-longsword": [
+    0.17,
+    0.9
+  ],
+  "weapon-saltpiercer-knife": [
+    0.75,
+    0.08
+  ],
+  "weapon-ledger-thorn": [
+    0.55,
+    0.55
+  ],
+  "weapon-marshwake-twinblade": [
+    0.5,
+    0.5
+  ],
+  "weapon-foundry-splitter": [
+    0.2,
+    0.88
+  ],
+  "weapon-ridgetop-beak": [
+    0.25,
+    0.9
+  ],
+  "weapon-foremast-pike": [
+    0.15,
+    0.9
+  ],
+  "weapon-wayfarer-spear": [
+    0.15,
+    0.9
+  ],
+  "weapon-gatejaw-halberd": [
+    0.2,
+    0.9
+  ],
+  "weapon-reedbank-glaive": [
+    0.2,
+    0.88
+  ],
+  "weapon-harbor-lance": [
+    0.15,
+    0.9
+  ],
+  "weapon-weatherbound-staff": [
+    0.2,
+    0.86
+  ],
+  "weapon-quay-hammer": [
+    0.15,
+    0.9
+  ],
+  "weapon-tollhouse-maul": [
+    0.22,
+    0.9
+  ],
+  "weapon-lichen-mace": [
+    0.22,
+    0.86
+  ],
+  "weapon-skyhook-bow": [
+    0.5,
+    0.45
+  ],
+  "weapon-tidesail-bow": [
+    0.5,
+    0.45
+  ],
+  "weapon-spindle-crossbow": [
+    0.25,
+    0.78
+  ],
+  "weapon-fogbank-thrower": [
+    0.2,
+    0.8
+  ],
+  "weapon-dockline-sling": [
+    0.5,
+    0.65
+  ],
+  "weapon-ferryhook": [
+    0.25,
+    0.88
+  ],
+  "weapon-ropecoil": [
+    0.5,
+    0.5
+  ],
+  "weapon-archive-staff": [
+    0.2,
+    0.88
+  ],
+  "weapon-ashmender-wand": [
+    0.2,
+    0.88
+  ],
+  "weapon-oathbound-shield": [
+    0.5,
+    0.52
+  ],
+  "weapon-quayside-buckler": [
+    0.5,
+    0.52
+  ],
+  "weapon-storm-warrant": [
+    0.16,
+    0.9
+  ],
+  "weapon-adapt-sicklehook-guardblade": [
+    0.25,
+    0.85
+  ],
+  "weapon-adapt-passward-shortblade": [
+    0.23,
+    0.13
+  ],
+  "weapon-adapt-warden-curvesaber": [
+    0.25,
+    0.2
+  ],
+  "weapon-adapt-rivet-splitter": [
+    0.2,
+    0.8
+  ],
+  "weapon-adapt-twin-prong-workknife": [
+    0.8,
+    0.1
+  ],
+  "weapon-adapt-ridge-poleblade": [
+    0.2,
+    0.88
+  ],
+  "weapon-adapt-ferry-signal-javelin": [
+    0.17,
+    0.88
+  ],
+  "weapon-adapt-stonecord-sling": [
+    0.6,
+    0.5
+  ],
+  "weapon-adapt-riverbank-thrower": [
+    0.2,
+    0.9
+  ],
+  "weapon-adapt-stormline-composite-bow": [
+    0.5,
+    0.5
+  ],
+  "weapon-adapt-tether-cast-bolas": [
+    0.5,
+    0.5
+  ],
+  "weapon-adapt-harbor-crossbow": [
+    0.22,
+    0.8
+  ],
+  "weapon-adapt-ironworks-guardpole": [
+    0.2,
+    0.9
+  ],
+  "weapon-adapt-dockside-billhook": [
+    0.2,
+    0.86
+  ],
+  "weapon-adapt-canal-fender-mace": [
+    0.2,
+    0.88
+  ],
+  "weapon-adapt-waveshield-spear": [
+    0.15,
+    0.88
+  ],
+  "armor-oathbound-shield": [
+    0.5,
+    0.52
+  ],
+  "armor-quayside-buckler": [
+    0.5,
+    0.52
+  ]
+}

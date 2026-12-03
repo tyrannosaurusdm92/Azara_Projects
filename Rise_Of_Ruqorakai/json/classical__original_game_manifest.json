@@ -1,0 +1,66 @@
+{
+  "game": "Rise of Ruqorakai",
+  "edition": "Classical Belavadós Illustrated Offline Base 1.1",
+  "buildDate": "2026-11-20",
+  "sourceRevision": "6576b1fa7bf6baf224cb32de92a01ae946d64c11",
+  "origin": "TTRPG and AWS source dictionaries, plus procedural game scaffolding",
+  "playerFacing": true,
+  "playerCanWriteInAzaraan": false,
+  "scriptEncoding": "Khmer Unicode; full historic glyph art requires original font",
+  "startingYearCE": 115,
+  "destructionYearCE": 276,
+  "endOfDominionCE": 289,
+  "traditionalEraBeginsCE": 828,
+  "canon": {
+    "provinces": 28,
+    "namedSettlements": 163,
+    "species": 16,
+    "mixedHeritages": 6,
+    "deities": 32,
+    "transitModes": 7,
+    "alignmentProfiles": 81
+  },
+  "proceduralScaffold": {
+    "buildings": 2908,
+    "citizens": 5511,
+    "tradeEntries": 9787,
+    "routes": 163,
+    "quests": 353
+  },
+  "language": {
+    "eraStages": 4,
+    "proposedParticleFamilies": 27,
+    "readingPuzzles": 108,
+    "playerWriting": false,
+    "readingDocuments": 652
+  },
+  "explicitLimitation": "The initial archive does not embed the huge canonical NPC/population and 162 live map files; run the pinned-source sync script to add them as exact originals.",
+  "atlas": {
+    "count": 163,
+    "dimensions": [
+      1056,
+      1056
+    ],
+    "renderer": "deterministic original cartography",
+    "sourceGeometry": "prototype location footprint percentages, not canonical GIS",
+    "shaIndex": "data/places/atlas_index.json",
+    "interactive": true,
+    "touchPanAndZoom": true
+  },
+  "playerSearch": {
+    "locations": true,
+    "npcNames": true
+  },
+  "features": [
+    "offline desktop/mobile HTML",
+    "interactive illustrated atlas",
+    "hourly NPC schedules",
+    "historical era reveals",
+    "player dialogue prototypes",
+    "routes and prices",
+    "read-only Aza’raan deciphering",
+    "journal and quest tracking",
+    "touch/mouse pan and zoom",
+    "save to browser storage"
+  ]
+}

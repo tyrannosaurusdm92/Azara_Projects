@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "axes": [
+    "altruism",
+    "lawfulness",
+    "cooperation",
+    "honor",
+    "mercy",
+    "transformation",
+    "autonomy",
+    "restraint"
+  ],
+  "scoreMin": 0,
+  "scoreMax": 3000,
+  "initialScore": 1500,
+  "bands": [
+    {
+      "id": "DEFINING_LOW",
+      "min": 0,
+      "max": 749
+    },
+    {
+      "id": "CONTESTED_LOW",
+      "min": 750,
+      "max": 1499
+    },
+    {
+      "id": "PIVOT",
+      "min": 1500,
+      "max": 1500
+    },
+    {
+      "id": "CONTESTED_HIGH",
+      "min": 1501,
+      "max": 2249
+    },
+    {
+      "id": "DEFINING_HIGH",
+      "min": 2250,
+      "max": 3000
+    }
+  ],
+  "slotByBand": {
+    "DEFINING_LOW": "LOW",
+    "CONTESTED_LOW": "LOW",
+    "PIVOT": "NEUTRAL",
+    "CONTESTED_HIGH": "HIGH",
+    "DEFINING_HIGH": "HIGH"
+  },
+  "namedProfileAxisOrder": [
+    "altruism",
+    "lawfulness",
+    "cooperation",
+    "honor"
+  ],
+  "digitMap": {
+    "altruism": {
+      "LOW": "0",
+      "NEUTRAL": "1",
+      "HIGH": "2"
+    },
+    "lawfulness": {
+      "HIGH": "0",
+      "NEUTRAL": "1",
+      "LOW": "2"
+    },
+    "cooperation": {
+      "HIGH": "0",
+      "NEUTRAL": "1",
+      "LOW": "2"
+    },
+    "honor": {
+      "LOW": "0",
+      "NEUTRAL": "1",
+      "HIGH": "2"
+    }
+  },
+  "quizReference": "alignment_quiz.json",
+  "catalogReference": "alignment_81_types.json",
+  "eventScale": {
+    "TRIVIAL": [
+      0
+    ],
+    "MINOR": [
+      25,
+      50
+    ],
+    "MEANINGFUL": [
+      50,
+      100
+    ],
+    "MAJOR": [
+      100,
+      250
+    ],
+    "CAMPAIGN_DEFINING": [
+      250,
+      500
+    ]
+  },
+  "eventInvariants": [
+    "Validated voluntary meaningful evidence",
+    "One award per axis per causal scene unless distinct beats are declared",
+    "Aggregate deltas then clamp once",
+    "Ledger stores requested and actual deltas",
+    "Recompute all bands and the named profile atomically",
+    "Do not alter faction reputation or faith by implicit conversion"
+  ]
+}

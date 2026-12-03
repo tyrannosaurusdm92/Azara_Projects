@@ -1,0 +1,60 @@
+{
+  "packageVersion": "class-integrated-2026-11-20",
+  "referenceFiles": [
+    {
+      "name": "Azara_Eight_Axis_81_Canonical_Alignment_Types(4).json",
+      "sha256": "0eaf1f63fc17250febc8d1ccb3e839f91efa5459ff722ce0ee1afb09d609501c",
+      "sizeBytes": 66068
+    },
+    {
+      "name": "Azara_Eight_Axis_Covenant_Desktop_Mobile_Game_Specification(4).txt",
+      "sha256": "137956c1bf163f371eb04c551c171b1837c74d1fe12bada65427c9c1faf82d79",
+      "sizeBytes": 100187
+    },
+    {
+      "name": "Belavados_Complete_Historical_Cultural_Compendium_50k_plus(2).txt",
+      "sha256": "de128a1db5907bb8b769236dfa24d84459abdcfbedd8cb9294bf55fb214c7d11",
+      "sizeBytes": 1869426
+    },
+    {
+      "name": "Rise_of_Ruqorakai_Classical_Belavados_Game_Base(1).zip",
+      "sha256": "b83803999b12397a0eba6a29ff3c017363e18c4d32f5952c93ebc0fe65725227",
+      "sizeBytes": 71548384
+    },
+    {
+      "name": "Skyrim_Magic_Stats_Classes_Progression_Research_50000_Words(3).txt",
+      "sha256": "e78b03f4e3b773b74d4fcc1d26c703f4e4dcf0855e1c3102a0f57285962e4ad8",
+      "sizeBytes": 565089
+    },
+    {
+      "name": "🔁 School-Based Magic Disciplines.txt",
+      "sha256": "9b7cf83c483a807f64495d3a76fdbe8ed7207691763573587c249ec1e47de7d7",
+      "sizeBytes": 122166
+    }
+  ],
+  "liveRepositoryChecks": {
+    "repository": "tyrannosaurusdm92/Azara_Projects",
+    "checkedDate": "2026-11-20",
+    "TTRPG/docs/canon/2026-11-20_Covenant_Dominion_Canon.md": "c7f13d0749e6fcab55ebd04d0035e6b05b142ce2",
+    "TTRPG/json/canon/approved_species_roster.json": "c13b5d46a975d6079cd42a0ce54602b99fbc4dd8",
+    "TTRPG/json/canon/pantheon_five_eras.json": "09cc4db72173a353c9974315276910b3a08b6c2e",
+    "TTRPG/json/aza_calendar.json": "f2744a93a353ef6430936c6c96f1304b3628a875"
+  },
+  "knownLiveConflict": "Five Classical pantheon entries still say Diminished in live roster; explicit 2026-11-20 correction forbids this and supplied Classical ZIP says Exiled.",
+  "googleDoc": {
+    "url": "https://docs.google.com/document/d/1zXdic_nVh2f6hUpH7CDej6rfWLX72fJXe-oEAupBlBQ/edit",
+    "title": "🔁 School-Based Magic Disciplines",
+    "accessStatus": "read successfully 2026-11-20 via connected account"
+  },
+  "classIntegration": {
+    "mode": "14_deity_archetypes_70_paths",
+    "classAuthority": "School-Based Magic Disciplines section 8, explicit Nov 2026 class specification",
+    "worldAuthority": "Belavadós historical reference; 276 CE annihilation unchanged",
+    "engineAuthority": "Rise eight-facet/current-deck existing foundation",
+    "cardSourceSha256": "76368c1505d86bcd2483ee13a00c9fe4fae5241cc6cd962ef78bd3cc5c226063",
+    "transferCount": 52,
+    "cardSourceIncludedInPackage": false,
+    "postFallAnubrioshGate": "explicit verified event required; no date invented",
+    "levelAndPoolReconciliation": "XP+perks integrated, eight-facet pools retained, Focus added"
+  }
+}

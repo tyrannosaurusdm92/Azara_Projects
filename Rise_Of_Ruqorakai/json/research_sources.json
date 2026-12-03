@@ -1,0 +1,185 @@
+{
+  "accessedDate": "2026-11-20",
+  "records": [
+    {
+      "id": "UNESCO-ethics",
+      "title": "UNESCO, Ethics and Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/ethics-and-ich-00866",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "UNESCO-oral",
+      "title": "UNESCO, Oral traditions and expressions",
+      "url": "https://ich.unesco.org/en/oral-traditions-and-expressions-00053",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "NMAI-stories",
+      "title": "National Museum of the American Indian, Storytelling and Oral Traditions",
+      "url": "https://americanindian.si.edu/nk360/informational/storytelling-and-oral-traditions",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "NMAI-review",
+      "title": "National Museum of the American Indian, Selecting Native Literature",
+      "url": "https://americanindian.si.edu/nk360/pdf/Native-American-Literature-in-Your-Classroom-Full.pdf",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "AIATSIS-protocol",
+      "title": "AIATSIS, cultural protocols",
+      "url": "https://atsilirn.aiatsis.gov.au/protocols.php",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "TeAra-taniwha",
+      "title": "Te Ara, Taniwha by Basil Keane",
+      "url": "https://teara.govt.nz/en/taniwha",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-naga",
+      "title": "Metropolitan Museum of Art, Nagaraja",
+      "url": "https://www.metmuseum.org/art/collection/search/38199",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-mesopotamia",
+      "title": "Metropolitan Museum of Art, Apkallu figure",
+      "url": "https://www.metmuseum.org/art/collection/search/324338",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-egypt",
+      "title": "Metropolitan Museum of Art, Bes-image amulet",
+      "url": "https://www.metmuseum.org/art/collection/search/551398",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-persian",
+      "title": "Metropolitan Museum of Art, Zal Consults the Magi",
+      "url": "https://www.metmuseum.org/art/collection/search/452117",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-china",
+      "title": "Metropolitan Museum of Art, Dragon and phoenix imagery",
+      "url": "https://www.metmuseum.org/art/collection/search/42543",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-japan",
+      "title": "Metropolitan Museum of Art, Kappa with a cucumber",
+      "url": "https://www.metmuseum.org/art/collection/search/59126",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-greek",
+      "title": "Metropolitan Museum of Art, Bronze hydria siren",
+      "url": "https://www.metmuseum.org/art/collection/search/248149",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-mesoamerica",
+      "title": "Metropolitan Museum of Art, Feathered serpent face ornaments",
+      "url": "https://www.metmuseum.org/art/collection/search/722156",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-andes",
+      "title": "Metropolitan Museum of Art, Paracas double-spouted vessel",
+      "url": "https://www.metmuseum.org/art/collection/search/308487",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "TeAra-rivers",
+      "title": "Te Ara, Māori and rivers",
+      "url": "https://teara.govt.nz/en/rivers/page-3",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Duchas-banshee",
+      "title": "National Folklore Collection UCD, The Banshee, Schools Collection",
+      "url": "https://www.duchas.ie/en/cbes/4758542/4753045/5014917",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Smithsonian-Anansi",
+      "title": "Smithsonian National Museum of African Art, Grace Kwami Sculpture",
+      "url": "https://africa.si.edu/collection/object/nmafa_93-17-1",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Smithsonian-artful",
+      "title": "Smithsonian National Museum of African Art, Artful Animals",
+      "url": "https://africa.si.edu/exhibitions/artful-animals",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "UNESCO-griot",
+      "title": "UNESCO, Moorish epic T’heydinn",
+      "url": "https://ich.unesco.org/en/RL/moorish-epic-t-heydinn-00524",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-armor",
+      "title": "Metropolitan Museum of Art, Arms and Armor in Medieval Europe",
+      "url": "https://www.metmuseum.org/essays/arms-and-armor-in-medieval-europe",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-brigandine",
+      "title": "Metropolitan Museum of Art, Brigandine Armor",
+      "url": "https://www.metmuseum.org/art/collection/search/23080",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-lamellar",
+      "title": "Metropolitan Museum of Art, Japanese Dō-maru",
+      "url": "https://www.metmuseum.org/art/collection/search/22505",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Armouries-halberd",
+      "title": "Royal Armouries, Hundred Years War weapons",
+      "url": "https://royalarmouries.org/objects-and-stories/stories/the-hundred-years-war-1337-1453",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Armouries-crossbow",
+      "title": "Royal Armouries, Target Crossbow and Windlass",
+      "url": "https://royalarmouries.org/objects-and-stories/up-close-online-exhibition/crossbow",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-south-asia",
+      "title": "Metropolitan Museum of Art, The Nature Deities of Early South Asia",
+      "url": "https://www.metmuseum.org/essays/the-nature-deities-of-early-south-asia",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Estonian-revenant",
+      "title": "Estonian Folklore Archives research, revenant",
+      "url": "https://www.folklore.ee/folklore/vol2/viluoja.htm",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-greek-oracle",
+      "title": "Metropolitan Museum of Art, Greek Gods and Religious Practices",
+      "url": "https://www.metmuseum.org/essays/greek-gods-and-religious-practices",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-simurgh",
+      "title": "Metropolitan Museum of Art, On Birds and Beauty",
+      "url": "https://www.metmuseum.org/perspectives/concourse-of-the-birds",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    },
+    {
+      "id": "Met-Korea",
+      "title": "Chuncheon National Museum, Korean temple tile and dokkaebi motif",
+      "url": "https://chuncheon.museum.go.kr/eng/sub02_0109.do",
+      "use": "Historical/contextual orientation, not direct creature-stat conversion"
+    }
+  ]
+}

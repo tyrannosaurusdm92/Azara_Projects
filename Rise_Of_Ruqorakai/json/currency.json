@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "systemId": "azara-six-tier-radix10",
+  "canonicalAuthorUpdate": true,
+  "smallestUnit": "tzorbania",
+  "base": 10,
+  "storageModel": {
+    "type": "nonnegativeBigIntegerDecimalString",
+    "field": "minorUnits",
+    "reason": "avoid integer precision loss and preserve unlimited Mahovia"
+  },
+  "denominations": [
+    {
+      "id": "tzorbania",
+      "name": "Tzorbania",
+      "emoji": "🟠",
+      "orderLowToHigh": 0,
+      "valueInTzorbania": "1",
+      "maxDisplayedCoins": 9,
+      "exchangeToNext": 10
+    },
+    {
+      "id": "eucolonia",
+      "name": "Eucolonia",
+      "emoji": "🟤",
+      "orderLowToHigh": 1,
+      "valueInTzorbania": "10",
+      "maxDisplayedCoins": 9,
+      "exchangeToNext": 10
+    },
+    {
+      "id": "gargetia",
+      "name": "Gargetia",
+      "emoji": "⚪",
+      "orderLowToHigh": 2,
+      "valueInTzorbania": "100",
+      "maxDisplayedCoins": 9,
+      "exchangeToNext": 10
+    },
+    {
+      "id": "veneirosa",
+      "name": "Veneirosa",
+      "emoji": "🟢",
+      "orderLowToHigh": 3,
+      "valueInTzorbania": "1000",
+      "maxDisplayedCoins": 9,
+      "exchangeToNext": 10
+    },
+    {
+      "id": "isilvora",
+      "name": "Isilvora",
+      "emoji": "🟡",
+      "orderLowToHigh": 4,
+      "valueInTzorbania": "10000",
+      "maxDisplayedCoins": 9,
+      "exchangeToNext": 10
+    },
+    {
+      "id": "mahovia",
+      "name": "Mahovia",
+      "emoji": "🔷",
+      "orderLowToHigh": 5,
+      "valueInTzorbania": "100000",
+      "maxDisplayedCoins": null,
+      "exchangeToNext": null
+    }
+  ],
+  "normalization": {
+    "algorithm": "For each lower denomination d_i, count_i = floor(minorUnits/10^i) % 10; Mahovia=floor(minorUnits/100000).",
+    "negativeRule": "Transactions cannot create a negative wallet unless an explicitly modeled debt is recorded separately.",
+    "transactionRule": "Use integer minor units, apply atomic debit/credit once per eventId; never use floating-point exchange math.",
+    "migrationRule": "Legacy source fields valueCopper or starter copper are interpreted as equal minor unit numeric amounts for transitional prototype pricing only; they do not assert copper coins exist in world.",
+    "displayOrder": "Mahovia, Isilvora, Veneirosa, Gargetia, Eucolonia, Tzorbania"
+  },
+  "examples": [
+    {
+      "minorUnits": "0",
+      "display": "0 🟠 Tzorbania"
+    },
+    {
+      "minorUnits": "9",
+      "display": "9 🟠 Tzorbania"
+    },
+    {
+      "minorUnits": "10",
+      "display": "1 🟤 Eucolonia"
+    },
+    {
+      "minorUnits": "123456",
+      "display": "1 🔷 Mahovia, 2 🟡 Isilvora, 3 🟢 Veneirosa, 4 ⚪ Gargetia, 5 🟤 Eucolonia, 6 🟠 Tzorbania"
+    },
+    {
+      "minorUnits": "1000000",
+      "display": "10 🔷 Mahovia"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.1.0",
+  "gameId": "rise-of-ruqorakai",
+  "mode": "solo-text-first",
+  "pvp": false,
+  "schoolBooks": false,
+  "classCount": 14,
+  "pathCount": 70,
+  "pathMilestonesPerPath": 5,
+  "schoolCount": 11,
+  "facets": [
+    "might",
+    "finesse",
+    "vigor",
+    "awareness",
+    "reason",
+    "resolve",
+    "presence",
+    "attunement"
+  ],
+  "recovery": {
+    "shortRestFocus": 3,
+    "fullRestFocus": "full"
+  },
+  "time": {
+    "secondsPerCommittedBeat": 5,
+    "uiTimedInput": false
+  },
+  "world": {
+    "startYearCE": 213,
+    "optionalSandboxYearCE": 115,
+    "belavadosDestroyedYearCE": 276,
+    "worldFlags": {
+      "anubrioshPostFallConfirmed": {
+        "default": false,
+        "mustBeSetFromVerifiedNarrative": true
+      }
+    }
+  },
+  "prerequisites": {
+    "purchasedTierRanks": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "perkCosts": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "spellNeedsSchoolRank": true,
+    "retirementNeverLosesSchoolOrClassRank": true,
+    "noForcedWorship": true,
+    "noAutomaticAlignmentFromClass": true
+  },
+  "sourceOrder": [
+    "current author request",
+    "School-Based Magic Disciplines: explicit class section + magic schools",
+    "Rise eight-facet foundation & exact alignment",
+    "Belavadós history",
+    "Card-game content inspiration only"
+  ],
+  "selectedDeityArchetypeLimit": 2,
+  "activePathLimit": 10,
+  "selectionStateKey": "selectedDeityArchetypeIds",
+  "revisionSource": "School-Based Magic Disciplines - Revised(1).txt, 23 November 2026",
+  "archetypeReplacement": {
+    "requiresTrial": true,
+    "refundOutgoingPathPerks": "100%",
+    "preserveRanks": true,
+    "schoolLock": false,
+    "retireRoleKeepsSlot": true
+  }
+}

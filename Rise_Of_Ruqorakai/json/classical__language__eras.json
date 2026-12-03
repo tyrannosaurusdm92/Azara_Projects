@@ -1,0 +1,34 @@
+[
+  {
+    "id": "proto",
+    "start": "1351 BCE",
+    "end": "1040 BCE",
+    "wordOrder": "SOV predominant; ritual verb-initial possible",
+    "orthography": "Independent historical glyphs; limited stacking",
+    "source": "AWS/json/azaraan-rules/grammar-eras.json"
+  },
+  {
+    "id": "ancient",
+    "start": "1039 BCE",
+    "end": "286 BCE",
+    "wordOrder": "SOV neutral; SVO in contact speech",
+    "orthography": "Mostly independent historic phoneme signs",
+    "source": "AWS/json/azaraan-rules/grammar-eras.json"
+  },
+  {
+    "id": "archaic",
+    "start": "285 BCE",
+    "end": "6 BCE",
+    "wordOrder": "SOV/SVO transition, disambiguated by particles",
+    "orthography": "Independent letters and early subscripts",
+    "source": "AWS/json/azaraan-rules/grammar-eras.json"
+  },
+  {
+    "id": "classical",
+    "start": "5 BCE",
+    "end": "827 CE",
+    "wordOrder": "SVO preferred; formal VSO possible",
+    "orthography": "Base + up to two subscripts; one accent per atomic letter",
+    "source": "AWS/json/azaraan-rules/grammar-eras.json"
+  }
+]

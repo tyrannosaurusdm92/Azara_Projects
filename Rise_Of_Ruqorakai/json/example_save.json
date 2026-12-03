@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentVersion": "class-integrated-2026-11-20",
+  "rulesVersion": "1.1.0",
+  "saveId": "example-save-do-not-reuse",
+  "characterId": "example-yari-do-not-reuse",
+  "worldYearCE": 213,
+  "locationId": "aelvanyr-drakesylva",
+  "stateRevision": 0,
+  "character": {
+    "characterId": "example-yari-do-not-reuse",
+    "name": "Yari",
+    "facets": {
+      "might": 2,
+      "finesse": 3,
+      "vigor": 3,
+      "awareness": 3,
+      "reason": 3,
+      "resolve": 2,
+      "presence": 2,
+      "attunement": 2
+    },
+    "skills": {
+      "engineering": 2,
+      "inquiry": 1,
+      "negotiation": 1,
+      "fieldcraft": 1,
+      "care": 1
+    },
+    "schools": {},
+    "alignment": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "worldYearCE": 213,
+    "locationId": "aelvanyr-drakesylva",
+    "inventoryInstances": [],
+    "questStates": {},
+    "classState": {
+      "characterLevel": 1,
+      "characterXP": 0,
+      "unspentGeneralPerks": 3,
+      "unspentSpecialistPerks": 0,
+      "selectedStartingClassId": "class-forge-architect",
+      "learnedClassIds": [
+        "class-forge-architect"
+      ],
+      "paths": {
+        "class-forge-architect-psionist": {
+          "rank": 1,
+          "active": true,
+          "purchasedPerkAbilityIds": [],
+          "practiceEventIds": []
+        }
+      },
+      "trialResults": {
+        "trial-forge-architect": "creation-tutorial-passed"
+      },
+      "retiredClassIds": [],
+      "completedPracticeEventIds": []
+    }
+  },
+  "survival": {
+    "vitality": 31,
+    "breath": 14,
+    "aether": 10,
+    "wounds": [],
+    "conditions": [],
+    "focus": 11
+  },
+  "rngState": {
+    "deckOrder": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      -1,
+      0,
+      1,
+      -2,
+      -1,
+      0,
+      1
+    ],
+    "cursor": 0,
+    "deckNumber": 0,
+    "seed": "example-only"
+  },
+  "alignment": {
+    "scores": {
+      "altruism": 1500,
+      "lawfulness": 1500,
+      "cooperation": 1500,
+      "honor": 1500,
+      "mercy": 1500,
+      "transformation": 1500,
+      "autonomy": 1500,
+      "restraint": 1500
+    },
+    "profileKey": "1111",
+    "profileId": "AZA-ALN-041",
+    "revision": 0
+  },
+  "alignmentLedger": [],
+  "quests": {},
+  "worldFlags": {
+    "anubrioshPostFallConfirmed": false
+  },
+  "npcMemory": {},
+  "reputation": {},
+  "faith": {},
+  "inventoryInstances": [],
+  "lastEventHash": null,
+  "checksum": "example-only-recompute"
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "province-aelvanyr",
+    "name": "Aelvanyr",
+    "government": "Participatory Democracy",
+    "capitalSettlementId": "aelvanyr-drakesylva",
+    "capitalName": "Drakesylva",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-aelwynora",
+    "name": "Aelwynora",
+    "government": "Consensus Democracy",
+    "capitalSettlementId": "aelwynora-elarithen",
+    "capitalName": "Elarithen",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-astraevos",
+    "name": "Astraevos",
+    "government": "Noocracy",
+    "capitalSettlementId": "astraevos-vaelunthir",
+    "capitalName": "Vaelunthir",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-bravelyn",
+    "name": "Bravelyn",
+    "government": "Federal Republic",
+    "capitalSettlementId": "bravelyn-loxvire",
+    "capitalName": "Loxvire",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-ceulrithan",
+    "name": "Ceulrithan",
+    "government": "Confessional State",
+    "capitalSettlementId": "ceulrithan-gildri",
+    "capitalName": "Gildri",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-drakmorren",
+    "name": "Drakmorren",
+    "government": "Oligarchy",
+    "capitalSettlementId": "drakmorren-grimvald",
+    "capitalName": "Grimvald",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-earrorim",
+    "name": "Earrorim",
+    "government": "City-State League",
+    "capitalSettlementId": "earrorim-glattonica",
+    "capitalName": "Glattonica",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-el-dravire-riverrealm",
+    "name": "El'dravire Riverrealm",
+    "government": "Parliamentary Democracy",
+    "capitalSettlementId": "el-dravire-riverrealm-lorangriel",
+    "capitalName": "Lorangriel",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-eldermere",
+    "name": "Eldermere",
+    "government": "Cooperative Commonwealth",
+    "capitalSettlementId": "eldermere-sylvanreach",
+    "capitalName": "Sylvanreach",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-falthrakar",
+    "name": "Falthrakar",
+    "government": "Military Regency",
+    "capitalSettlementId": "falthrakar-nellvaris",
+    "capitalName": "Nellvaris",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 6,
+    "townAvailable": true
+  },
+  {
+    "id": "province-gruddirynn",
+    "name": "Gruddirynn",
+    "government": "Council Republic",
+    "capitalSettlementId": "gruddirynn-sleakitika",
+    "capitalName": "Sleakitika",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-iazethas",
+    "name": "Iazethas",
+    "government": "Plutocracy",
+    "capitalSettlementId": "iazethas-mostrerah",
+    "capitalName": "Mostrerah",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-jormaelis",
+    "name": "Jor’maelis",
+    "government": "Protectorate",
+    "capitalSettlementId": "jormaelis-mossirueth",
+    "capitalName": "Mossirueth",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-kaelvorrin",
+    "name": "Kaelvorrin",
+    "government": "Meritocracy",
+    "capitalSettlementId": "kaelvorrin-dunvyr",
+    "capitalName": "Dunvyr",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 5,
+    "townAvailable": true
+  },
+  {
+    "id": "province-kharvathen",
+    "name": "Kharvathen",
+    "government": "Feudal Compact",
+    "capitalSettlementId": "kharvathen-kharzund",
+    "capitalName": "Kharzund",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-khorvaak",
+    "name": "Khorvaak",
+    "government": "Tribal Confederation",
+    "capitalSettlementId": "khorvaak-vorathun",
+    "capitalName": "Vorathûn",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 6,
+    "townAvailable": true
+  },
+  {
+    "id": "province-luntharave",
+    "name": "Lun’tharavé",
+    "government": "Diarchy",
+    "capitalSettlementId": "luntharave-auralisthra",
+    "capitalName": "Auralisthra",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-marrowynd",
+    "name": "Marrowynd",
+    "government": "Pirate Compact",
+    "capitalSettlementId": "marrowynd-stormharrow",
+    "capitalName": "Stormharrow",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-nalvessir",
+    "name": "Nalvessir",
+    "government": "Parliamentary Marsh Council",
+    "capitalSettlementId": "nalvessir-greenmire",
+    "capitalName": "Greenmire",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-pelvoryn",
+    "name": "Pelvoryn",
+    "government": "Aristocracy",
+    "capitalSettlementId": "pelvoryn-belynthar",
+    "capitalName": "Belynthar",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-sylvaveryn",
+    "name": "Sylvavéryn",
+    "government": "Theocracy",
+    "capitalSettlementId": "sylvaveryn-vaelthyros",
+    "capitalName": "Vaelthyros",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-thalryss",
+    "name": "Thalryss",
+    "government": "Maritime Regency",
+    "capitalSettlementId": "thalryss-skulltide-expanse",
+    "capitalName": "Skulltide Expanse",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-vaelmyrith",
+    "name": "Vaelmyrith",
+    "government": "Noocracy",
+    "capitalSettlementId": "vaelmyrith-eldryssar",
+    "capitalName": "Eldryssar",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 6,
+    "townAvailable": false
+  },
+  {
+    "id": "province-valerune",
+    "name": "Valerune",
+    "government": null,
+    "capitalSettlementId": "marrowynd-cindervale-coast",
+    "capitalName": "Cindervale Coast",
+    "capitalDesignationStatus": "GAME_DESIGN_PROMOTED_EXISTING_SETTLEMENT",
+    "settlementCount": 6,
+    "townAvailable": true
+  },
+  {
+    "id": "province-virelport",
+    "name": "Virelport",
+    "government": "Merchant Republic",
+    "capitalSettlementId": "virelport-bronzewake",
+    "capitalName": "Bronzewake",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 6,
+    "townAvailable": false
+  },
+  {
+    "id": "province-vuelmora",
+    "name": "Vuelmora",
+    "government": "Council Republic",
+    "capitalSettlementId": "vuelmora-hyselva",
+    "capitalName": "Hyselva",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": true
+  },
+  {
+    "id": "province-zaltharuun",
+    "name": "Zal’tharuun",
+    "government": "Oligarchy",
+    "capitalSettlementId": "zaltharuun-sszaruun",
+    "capitalName": "Sszaruun",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  },
+  {
+    "id": "province-zharvokh",
+    "name": "Zharvokh",
+    "government": "Military Regency",
+    "capitalSettlementId": "zharvokh-karag-thul",
+    "capitalName": "Karag-Thûl",
+    "capitalDesignationStatus": "ORIGINAL_SOURCE_INDEX",
+    "settlementCount": 7,
+    "townAvailable": false
+  }
+]
