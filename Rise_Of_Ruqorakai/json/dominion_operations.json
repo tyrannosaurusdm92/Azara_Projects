@@ -1,0 +1,1636 @@
+{
+  "schemaVersion": "1.0",
+  "sourceStatus": "NEW_GAME_FICTION_NOT_CANON",
+  "destructionYearCE": 276,
+  "description": "12 authored, 3-part faction operations tied to indexed settlements. Public cases for everyone; three exclusive lanes after first Dominion choice. Place assignments are new gameplay fiction, not geographic-historical claims.",
+  "operations": [
+    {
+      "id": "operation-floodbank-watch",
+      "title": "The Floodbank Watch",
+      "lane": "public",
+      "unlocksAfterMainChapter": 0,
+      "siteId": "aelvanyr-drakesylva",
+      "provinceId": "province-aelvanyr",
+      "siteName": "Drakesylva",
+      "hook": "The river has learned the rhythm of Dominion pumps; three nights of water have risen against the tide. Engineers call the anomaly acceptable while dwellings at the bank begin to sink.",
+      "factionId": "faction-floodbank-assembly",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "An etched copper pressure chart hangs beside a hand-marked household evacuation map. The two records disagree precisely where the embankment is weakest.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Trace the pump readings before anyone changes them",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "A pressure drop proves the instruments were recalibrated after the first complaint.",
+              "facet": "reason",
+              "skill": "engineering",
+              "pressure": 6,
+              "clue": "op:floodbank-watch:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask river households to mark the waterline themselves",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The marks reveal that the official ledger omitted a full night of flooding.",
+              "facet": "awareness",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:floodbank-watch:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The survey office requests permission to shut the rivergate before the public hearing. A lock now may avert damage, but could trap ferries downstream.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Approve a witnessed temporary gate closure",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The crew acts with clear conditions and promises a reopening inspection.",
+              "reputation": {
+                "faction-floodbank-assembly": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Nera Vale and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Publish the unaltered waterline maps first",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Ferry-workers carry the copied measurements to nearby households before the gate is touched.",
+              "reputation": {
+                "faction-floodbank-assembly": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Nera Vale and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Insist the gate requires consent from both shores",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "An emergency assembly negotiates a narrow window without granting permanent control.",
+              "reputation": {
+                "faction-floodbank-assembly": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Nera Vale and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The water subsides slowly, but families still need a decision about their homes.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Escort families to a safer shelter",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "You prioritize people over salvaging the office instruments.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-floodbank-assembly": 1
+              },
+              "witness": "Nera Vale and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Preserve independent measurements in two repositories",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "No single office can now replace the only copy of the waterline chart.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-floodbank-assembly": 1
+              },
+              "witness": "Nera Vale and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "diagnostic": {
+        "question": "Which record is safest to trust first?",
+        "options": [
+          {
+            "id": "a",
+            "text": "The unaltered chart plus household measurements"
+          },
+          {
+            "id": "b",
+            "text": "The final office summary alone"
+          },
+          {
+            "id": "c",
+            "text": "The newest unsigned gauge reading"
+          }
+        ],
+        "answer": "a",
+        "hint": "The office summary omits nights, while witnessed measurements can be cross-checked.",
+        "clue": "op:floodbank-watch:diagnostic"
+      },
+      "liaisonId": "npc-nera-vale",
+      "liaisonName": "Nera Vale"
+    },
+    {
+      "id": "operation-salt-road-charter",
+      "title": "The Salt Road Charter",
+      "lane": "public",
+      "unlocksAfterMainChapter": 0,
+      "siteId": "aelvanyr-elarvess",
+      "provinceId": "province-aelvanyr",
+      "siteName": "Elarvess",
+      "hook": "A new toll schedule promises reliable supply convoys but quietly charges the same fee to a laden cart and an empty stretcher. The clerks assume no one will challenge the table.",
+      "factionId": "faction-independent-ferrymen",
+      "counterpartFactionId": "faction-merchant-compact",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "Two clerks watch a queue of carriers; a signed exception would help the injured but leave the entire toll structure untouched.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Audit the weight and hardship categories",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The chart distinguishes commerce from emergency travel, despite the printed claim of uniform costs.",
+              "facet": "reason",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:salt-road-charter:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Hear the carriers before examining the charter",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "An injured porter explains which exemptions were deleted from the last draft.",
+              "facet": "presence",
+              "skill": "negotiation",
+              "pressure": 6,
+              "clue": "op:salt-road-charter:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "A Dominion revenue agent offers to amend the charter if the ruling remains private.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Accept an immediate exemption under public oversight",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The injured travel at once, while the amended rule remains open to inspection.",
+              "reputation": {
+                "faction-independent-ferrymen": 1,
+                "faction-merchant-compact": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Tiri Coast and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Reject the secret amendment and demand public accounting",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Merchants must defend the fee in a hall full of the people who pay it.",
+              "reputation": {
+                "faction-independent-ferrymen": 1,
+                "faction-merchant-compact": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Tiri Coast and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Negotiate an emergency-free corridor with a sunset date",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The charter gains an expiration clause that can be tested against actual passage.",
+              "reputation": {
+                "faction-independent-ferrymen": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Tiri Coast and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "By evening, the queue has thinned; what remains is a choice about accountability.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Organize free passage for the vulnerable",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "Carriers take turns keeping the emergency lane open.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-independent-ferrymen": 1
+              },
+              "witness": "Tiri Coast and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Preserve the competing draft charters",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "The alterations are witnessed, so the official story cannot deny they existed.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-independent-ferrymen": 1
+              },
+              "witness": "Tiri Coast and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-tiri-coast",
+      "liaisonName": "Tiri Coast"
+    },
+    {
+      "id": "operation-lantern-ward",
+      "title": "Lantern Ward",
+      "lane": "public",
+      "unlocksAfterMainChapter": 1,
+      "siteId": "aelwynora-elarithen",
+      "provinceId": "province-aelwynora",
+      "siteName": "Elarithen",
+      "hook": "Sanctuary lamps near a new laboratory have begun flickering to the pulse of its engines. The healers say patients wake at every surge; the laboratory calls the disturbance inconsequential.",
+      "factionId": "faction-sanctuary-house",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "Inside the ward, the air tastes metallic and the sleepers hear a vibration too low for the clerks to record.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Measure the vibrations beside an occupied cot",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The strongest pulse arrives before each lamp dims.",
+              "facet": "reason",
+              "skill": "engineering",
+              "pressure": 6,
+              "clue": "op:lantern-ward:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Interview patients with their permission",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "Several unrelated accounts agree on the time of each surge.",
+              "facet": "presence",
+              "skill": "care",
+              "pressure": 6,
+              "clue": "op:lantern-ward:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The laboratory offers to move the affected patients rather than interrupt its work.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Require a supervised nighttime shutdown",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The laboratory loses a shift and the ward gains a night of uninterrupted sleep.",
+              "reputation": {
+                "faction-sanctuary-house": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Yiren Ael and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Bring the ward testimony to a public hearing",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The patients control which details are shared; the disturbance is no longer invisible.",
+              "reputation": {
+                "faction-sanctuary-house": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Yiren Ael and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Negotiate an independent barrier test before relocation",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The ward remains open while workers test a reversible protective screen.",
+              "reputation": {
+                "faction-sanctuary-house": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Yiren Ael and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The lamps finally steady, though none can guarantee the laboratory will stay quiet.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Help the ward prepare a portable shelter",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "Beds and blankets are arranged before another disturbance can isolate anyone.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-sanctuary-house": 1
+              },
+              "witness": "Yiren Ael and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Duplicate the pulse logs beyond the institution",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "A set of dated readings is placed with impartial witnesses.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-sanctuary-house": 1
+              },
+              "witness": "Yiren Ael and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-yiren-ael",
+      "liaisonName": "Yiren Ael"
+    },
+    {
+      "id": "operation-shoreline-lights",
+      "title": "The Shoreline Lights",
+      "lane": "public",
+      "unlocksAfterMainChapter": 2,
+      "siteId": "el-dravire-riverrealm-lorangriel",
+      "provinceId": "province-el-dravire-riverrealm",
+      "siteName": "Lorangriel",
+      "hook": "Boats navigating a fog-bank follow Dominion signal lamps, but the colors were changed without consulting local pilots. Two crews vanished from sight before dawn.",
+      "factionId": "faction-quiet-shore-mariners",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "At the jetty, three lantern codes compete: the posted notice, a mariner’s memorized sequence, and the actual positions of the lamps.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Compare the signal order against the tide tables",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The red lamp is marking an outgoing channel when the tide is rising.",
+              "facet": "awareness",
+              "skill": "navigation",
+              "pressure": 6,
+              "clue": "op:shoreline-lights:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask the returning crew what they actually saw",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "Their wet logbook confirms the new colors reverse the safest approach.",
+              "facet": "presence",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:shoreline-lights:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The signaling office argues a standardized code will save more lives in future than any immediate confusion costs.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Restore the old lights pending an agreed transition",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Local pilots direct boats while the office records the revision.",
+              "reputation": {
+                "faction-quiet-shore-mariners": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Eri Noth and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Warn all crews and refuse the new signal pattern",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Boat captains share a safe route beyond the office’s control.",
+              "reputation": {
+                "faction-quiet-shore-mariners": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Eri Noth and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Run both systems with independent monitors",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The transition stays reversible while crews check the lights themselves.",
+              "reputation": {
+                "faction-quiet-shore-mariners": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Eri Noth and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "A boat has returned, and the question is what knowledge travels with it.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Assist the waiting families at the shore",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "You help people find shelter and verified news rather than unsupported assurances.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-quiet-shore-mariners": 1
+              },
+              "witness": "Eri Noth and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Archive both lamp-code versions with dates",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "Later readers can see exactly when the official chart diverged from reality.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-quiet-shore-mariners": 1
+              },
+              "witness": "Eri Noth and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "diagnostic": {
+        "question": "The tide is rising, but a signal claims the outgoing channel is safe. What is the warranted response?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Follow the office chart without testing it"
+          },
+          {
+            "id": "b",
+            "text": "Send a boat into the current to prove the route"
+          },
+          {
+            "id": "c",
+            "text": "Cross-check against tide and returning crews"
+          }
+        ],
+        "answer": "c",
+        "hint": "Independent observations outweigh a posted code that conflicts with tide movement.",
+        "clue": "op:shoreline-lights:diagnostic"
+      },
+      "liaisonId": "npc-eri-noth",
+      "liaisonName": "Eri Noth"
+    },
+    {
+      "id": "operation-coil-efficiency",
+      "title": "The Glass Coil",
+      "lane": "join",
+      "unlocksAfterMainChapter": 1,
+      "siteId": "aelvanyr-drakesylva",
+      "provinceId": "province-aelvanyr",
+      "siteName": "Drakesylva",
+      "hook": "A Dominion furnace can heat an entire ward with a fraction of its former fuel. The trial team wants to run it beside inhabited rooms before completing a safety review.",
+      "factionId": "faction-iron-survey-office",
+      "counterpartFactionId": "faction-rail-ward-workers",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "In a hot iron gallery, the only evacuation door opens against the pressure of the experimental exhaust. The project chief calls the flaw theoretical.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Inspect the pressure seal before endorsing the trial",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "An inward hinge makes evacuation slower exactly when the temperature spikes.",
+              "facet": "reason",
+              "skill": "engineering",
+              "pressure": 6,
+              "clue": "op:coil-efficiency:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask the night crew which warnings they were instructed to ignore",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "A maintenance apprentice admits the relief vent has never been tested under load.",
+              "facet": "presence",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:coil-efficiency:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The project board offers you the chance to accelerate a public benefit at a private risk.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Permit a limited trial only after consent and a test evacuation",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "A reduced-power trial produces useful heat without exposing unbriefed residents.",
+              "reputation": {
+                "faction-iron-survey-office": 1,
+                "faction-rail-ward-workers": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Olen Das and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Suspend the run and publish the ignored warning",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The furnace goes cold and the engineers must defend their haste in public.",
+              "reputation": {
+                "faction-iron-survey-office": 1,
+                "faction-rail-ward-workers": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Olen Das and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Keep the project but give the ward an independent veto",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Residents gain a real stop control over a system they did not design.",
+              "reputation": {
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Olen Das and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The furnace could still be useful; the prototype is not its final form.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Help install a manual release lever",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "The crew can open a route without waiting for a distant supervisor.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-iron-survey-office": 1
+              },
+              "witness": "Olen Das and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Keep both the original and revised schematics",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "The safety revision remains traceable rather than being rewritten as the original plan.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-iron-survey-office": 1
+              },
+              "witness": "Olen Das and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "diagnostic": {
+        "question": "Before closing the return line on a hot coil, what must be confirmed?",
+        "options": [
+          {
+            "id": "a",
+            "text": "That the trial quota has been met"
+          },
+          {
+            "id": "b",
+            "text": "That the relief vent is open"
+          },
+          {
+            "id": "c",
+            "text": "That the doors are barred"
+          }
+        ],
+        "answer": "b",
+        "hint": "A relief path must be open before the return line is sealed.",
+        "clue": "op:coil-efficiency:diagnostic"
+      },
+      "liaisonId": "npc-olen-das",
+      "liaisonName": "Olen Das"
+    },
+    {
+      "id": "operation-trial-ledger",
+      "title": "The Trial Ledger",
+      "lane": "join",
+      "unlocksAfterMainChapter": 2,
+      "siteId": "astraevos-vaelunthir",
+      "provinceId": "province-astraevos",
+      "siteName": "Vaelunthir",
+      "hook": "A research office reports extraordinary recovery rates from a new treatment. Its own ledger labels an entire column of adverse outcomes as irregular observations.",
+      "factionId": "faction-testimony-circle",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "The hospital corridor carries the sounds of ordinary relief and hidden distress; a locked registry separates the two.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Reconcile patient counts against medicine deliveries",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The totals cannot both be true without patients missing from the published table.",
+              "facet": "reason",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:trial-ledger:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Seek voluntary testimony without promising rescue",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "Two witnesses agree to speak if their identities are kept from the test board.",
+              "facet": "presence",
+              "skill": "care",
+              "pressure": 6,
+              "clue": "op:trial-ledger:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "A department head offers to protect your position if the public results go unchallenged.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Demand informed consent and suspend the disputed trials",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The board is forced to seek permission it previously assumed.",
+              "reputation": {
+                "faction-testimony-circle": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Safeguard witnesses and send the findings outside the office",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "A sealed bundle leaves the registry under independent custody.",
+              "reputation": {
+                "faction-testimony-circle": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Require an external review with patients present",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The review cannot begin without people who experienced the treatment.",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "An honest ledger does not guarantee justice, but a false one almost guarantees impunity.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Ensure patients receive care regardless of testimony",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "The sick are treated without making their cooperation a condition.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "witness": "Mavin Red and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Preserve duplicate clinical records without names",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "The pattern of harm survives even if identifying details must remain private.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "witness": "Mavin Red and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-mavin-red",
+      "liaisonName": "Mavin Red"
+    },
+    {
+      "id": "operation-patent-harbor",
+      "title": "The Patent Harbor",
+      "lane": "join",
+      "unlocksAfterMainChapter": 4,
+      "siteId": "ceulrithan-gildri",
+      "provinceId": "province-ceulrithan",
+      "siteName": "Gildri",
+      "hook": "An ironworks patent promises safer docking chains, then bans local foundries from repairing them. A broken chain strands half a harbor behind a proprietary replacement order.",
+      "factionId": "faction-rail-ward-workers",
+      "counterpartFactionId": "faction-merchant-compact",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "An inventor says the monopoly protects precision; dockhands show you a workable repair that the licence forbids.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Test the damaged chain against the official specification",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "A dimensional error in the licensed joint explains repeated fractures.",
+              "facet": "reason",
+              "skill": "engineering",
+              "pressure": 6,
+              "clue": "op:patent-harbor:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Interview independent foundry workers",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "Their repair notes show a safer rivet that predates the patent dispute.",
+              "facet": "presence",
+              "skill": "negotiation",
+              "pressure": 6,
+              "clue": "op:patent-harbor:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The Dominion office insists enforcing the patent will prevent unsafe copies despite the stranded vessels.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "License an emergency public repair standard",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The office keeps its claim but cannot withhold safe harbor passage.",
+              "reputation": {
+                "faction-rail-ward-workers": 1,
+                "faction-merchant-compact": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Sela Khor and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Release the foundry design against the monopoly",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The harbor reopens before the patent court can meet.",
+              "reputation": {
+                "faction-rail-ward-workers": 1,
+                "faction-merchant-compact": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Sela Khor and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Broker open independent testing of both designs",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Repairs depend on measured performance rather than ownership of the method.",
+              "reputation": {
+                "faction-rail-ward-workers": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Sela Khor and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The chains can now be mended. Whether the owners will accept that remains unclear.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Help the crews repair the oldest links",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "Workers restore safe routes before revenue calculations resume.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-rail-ward-workers": 1
+              },
+              "witness": "Sela Khor and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Deposit the rejected specifications with neutral custodians",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "A public comparison remains available after the officials depart.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-rail-ward-workers": 1
+              },
+              "witness": "Sela Khor and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-sela-khor",
+      "liaisonName": "Sela Khor"
+    },
+    {
+      "id": "operation-hidden-crossing",
+      "title": "The Hidden Crossing",
+      "lane": "oppose",
+      "unlocksAfterMainChapter": 1,
+      "siteId": "aelvanyr-rootmere",
+      "provinceId": "province-aelvanyr",
+      "siteName": "Rootmere",
+      "hook": "A census decree requires every traveler to carry a Dominion pass. A ferry captain hides people whose villages have been left off the new registry.",
+      "factionId": "faction-independent-ferrymen",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "The river is narrow enough to cross by hand, but every boat is counted at the tower and the patrol claims the count protects public order.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Study the patrol schedule without risking a passenger",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "You find a gap caused by supply shifts, not by a secret informant.",
+              "facet": "awareness",
+              "skill": "fieldcraft",
+              "pressure": 6,
+              "clue": "op:hidden-crossing:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask the unregistered travelers what route they would choose",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The people affected refuse to be moved like anonymous cargo and name their own limits.",
+              "facet": "presence",
+              "skill": "negotiation",
+              "pressure": 6,
+              "clue": "op:hidden-crossing:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "A captain asks you to choose between an immediate crossing and a public stand against the census.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Secure voluntary passage with an exit route",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The people aboard understand the hazards and can refuse.",
+              "reputation": {
+                "faction-independent-ferrymen": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Tiri Coast and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Challenge the census at the tower in front of witnesses",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The patrol must explain why a person becomes invisible when a ledger says so.",
+              "reputation": {
+                "faction-independent-ferrymen": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Tiri Coast and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Negotiate a temporary crossing exception with local guarantors",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The passage stays open under a revocable agreement, not a secret favor.",
+              "reputation": {
+                "faction-independent-ferrymen": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Tiri Coast and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The ferry departs, but its passengers still need a place where they can choose what happens next.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Coordinate shelter on the far bank",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "Travelers receive food and choices instead of another compulsory registration.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-independent-ferrymen": 1
+              },
+              "witness": "Tiri Coast and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Protect the ferry log without recording private identities",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "The crossing can be verified without turning passengers into evidence against themselves.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-independent-ferrymen": 1
+              },
+              "witness": "Tiri Coast and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-tiri-coast",
+      "liaisonName": "Tiri Coast"
+    },
+    {
+      "id": "operation-ash-printers",
+      "title": "The Ash Printers",
+      "lane": "oppose",
+      "unlocksAfterMainChapter": 2,
+      "siteId": "bravelyn-loxvire",
+      "provinceId": "province-bravelyn",
+      "siteName": "Loxvire",
+      "hook": "A Dominion office has ordered a bookbinder to destroy records of a failed industrial hearing. The printer asks which copies can be saved before inspectors arrive.",
+      "factionId": "faction-testimony-circle",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "Paper ashes float over a courtyard. The binder will not endanger apprentices merely to preserve a complete archive.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Sort which documents contain firsthand evidence",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "Witness seals separate verified testimony from pamphlet rumor.",
+              "facet": "reason",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:ash-printers:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask the apprentices what they can safely carry",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The youngest workers know a drainage passage but refuse to carry anyone else’s names.",
+              "facet": "finesse",
+              "skill": "stealth",
+              "pressure": 6,
+              "clue": "op:ash-printers:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The inspectors claim the destruction order is necessary to prevent panic over unreliable data.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Carry verified copies into a witnessed appeal",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The office must answer for deleting records rather than merely disputing their contents.",
+              "reputation": {
+                "faction-testimony-circle": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Help the printer hide testimony from confiscation",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The printed account leaves the site before the collection teams arrive.",
+              "reputation": {
+                "faction-testimony-circle": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Offer a public audit of disputed and undisputed pages",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Witnesses agree on which facts can be established without fabricating certainty.",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The press is silent by morning. The testimony need not be.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Move the apprentices to safety first",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "No page is worth demanding a child’s participation in a dangerous flight.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "witness": "Mavin Red and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Create a redacted copy that protects witnesses",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "The substance survives without publishing names against their wishes.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "witness": "Mavin Red and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-mavin-red",
+      "liaisonName": "Mavin Red"
+    },
+    {
+      "id": "operation-iron-strike",
+      "title": "The Quiet Strike",
+      "lane": "oppose",
+      "unlocksAfterMainChapter": 5,
+      "siteId": "drakmorren-grimvald",
+      "provinceId": "province-drakmorren",
+      "siteName": "Grimvald",
+      "hook": "Rail workers have refused to repair an engine carrying unconsented test subjects. The Dominion promises replacements if the line remains still another day.",
+      "factionId": "faction-rail-ward-workers",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "A rail foreman holds a broken control key while a medical car waits under armed escort. Workers know the line; the passengers do not know its destination.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Inspect the coupling and find a safe way to halt the car",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The coupling can be isolated without putting the passengers at risk.",
+              "facet": "reason",
+              "skill": "engineering",
+              "pressure": 6,
+              "clue": "op:iron-strike:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask the workers what action they are willing to sustain",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The strike committee insists that passengers must retain a say in the remedy.",
+              "facet": "presence",
+              "skill": "negotiation",
+              "pressure": 6,
+              "clue": "op:iron-strike:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "An official offers amnesty to workers who abandon the medical car and return to their posts.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Demand release of the passengers before the line reopens",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The office must answer the testimony before restoring traffic.",
+              "reputation": {
+                "faction-rail-ward-workers": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Sela Khor and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Support a nonviolent work stoppage with food and shelter",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The strike survives a day without treating exhausted workers as disposable.",
+              "reputation": {
+                "faction-rail-ward-workers": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Sela Khor and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Negotiate independent monitoring for both the car and the crews",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The line can reopen only under conditions witnessed by people outside the office.",
+              "reputation": {
+                "faction-rail-ward-workers": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Sela Khor and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The engine stops. The argument over what it was built to carry continues.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Escort affected passengers to independent care",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "The passengers choose where they will be heard.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-rail-ward-workers": 1
+              },
+              "witness": "Sela Khor and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Record the coupling design and safety orders",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "Neither side can later invent a mechanical necessity for coercion.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-rail-ward-workers": 1
+              },
+              "witness": "Sela Khor and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-sela-khor",
+      "liaisonName": "Sela Khor"
+    },
+    {
+      "id": "operation-seven-seals",
+      "title": "Seven Seals",
+      "lane": "independent",
+      "unlocksAfterMainChapter": 1,
+      "siteId": "aelwynora-elarithen",
+      "provinceId": "province-aelwynora",
+      "siteName": "Elarithen",
+      "hook": "A tribunal receives seven sealed statements about a laboratory explosion. One official wants to name the guilty before opening them all; another fears the seals will be tampered with.",
+      "factionId": "faction-testimony-circle",
+      "counterpartFactionId": "faction-sanctuary-house",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "Every statement has two witnesses, but only four seals bear an intact date stamp. Public certainty is being demanded before the evidence can bear it.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Compare the physical seals and their recorded dates",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The oldest testimony was delivered after the hearing officially closed.",
+              "facet": "reason",
+              "skill": "inquiry",
+              "pressure": 6,
+              "clue": "op:seven-seals:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Interview the witnesses separately about custody",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "Two people independently describe a missing interval in the chain of custody.",
+              "facet": "presence",
+              "skill": "negotiation",
+              "pressure": 6,
+              "clue": "op:seven-seals:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "The tribunal offers you an advisory seat if you agree to make the ruling final tonight.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Require a provisional finding that may be revised",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The tribunal records what is known and what remains disputed.",
+              "reputation": {
+                "faction-testimony-circle": 1,
+                "faction-sanctuary-house": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Demand public release of verified evidence and corrections",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "A correction register becomes part of the proceedings.",
+              "reputation": {
+                "faction-testimony-circle": 1,
+                "faction-sanctuary-house": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Refuse a verdict until independent witnesses can testify",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "The council postpones punishment instead of using uncertainty as proof.",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Mavin Red and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The final seal remains unbroken; nothing makes an unknown truth safe to invent.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Help protect witnesses while the inquiry continues",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "People retain the choice to testify or withdraw.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "witness": "Mavin Red and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Preserve the chain-of-custody register",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "Later review can distinguish real knowledge from institutional confidence.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-testimony-circle": 1
+              },
+              "witness": "Mavin Red and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "diagnostic": {
+        "question": "Which provisional finding does the evidence actually support?",
+        "options": [
+          {
+            "id": "a",
+            "text": "All seven statements are authentic"
+          },
+          {
+            "id": "b",
+            "text": "Four seals have intact dates, leaving three unresolved"
+          },
+          {
+            "id": "c",
+            "text": "The undated seals prove the office lied"
+          }
+        ],
+        "answer": "b",
+        "hint": "An incomplete custody chain warrants uncertainty, not an invented verdict.",
+        "clue": "op:seven-seals:diagnostic"
+      },
+      "liaisonId": "npc-mavin-red",
+      "liaisonName": "Mavin Red"
+    },
+    {
+      "id": "operation-common-measure",
+      "title": "The Common Measure",
+      "lane": "independent",
+      "unlocksAfterMainChapter": 4,
+      "siteId": "el-dravire-riverrealm-merrinthal",
+      "provinceId": "province-el-dravire-riverrealm",
+      "siteName": "Merrinthal",
+      "hook": "The Iron Survey Office offers a standard bridge gauge; independent guilds fear it will become a licence to exclude them from crossings they already maintain.",
+      "factionId": "faction-floodbank-assembly",
+      "counterpartFactionId": "faction-iron-survey-office",
+      "sourceStatus": "NEW_GAME_FICTION_NOT_HISTORICAL",
+      "phases": [
+        {
+          "id": "investigate",
+          "title": "Gather grounded evidence",
+          "text": "A bronze gauge rests between two nearly identical beams. Small errors make enormous differences when a heavy cart reaches the center.",
+          "choices": [
+            {
+              "id": "measure",
+              "label": "Measure both beams with each guild’s instruments",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The readings differ enough to demand a shared calibration rather than a vote.",
+              "facet": "reason",
+              "skill": "engineering",
+              "pressure": 6,
+              "clue": "op:common-measure:measurement"
+            },
+            {
+              "id": "listen",
+              "label": "Ask who will pay for repairs once the trial ends",
+              "detail": "Investigative check. An unsuccessful test yields a partial clue rather than a repeatable roll.",
+              "result": "The proposed agreement omits every local maintenance obligation.",
+              "facet": "presence",
+              "skill": "negotiation",
+              "pressure": 6,
+              "clue": "op:common-measure:testimony"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "The contested decision",
+          "text": "Both parties ask you to endorse their instrument as the only legitimate one.",
+          "choices": [
+            {
+              "id": "cooperate",
+              "label": "Propose openly tested common standards with an appeal",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Guild and office agree to record failures alongside successes.",
+              "reputation": {
+                "faction-floodbank-assembly": 1,
+                "faction-iron-survey-office": 1
+              },
+              "axes": {
+                "cooperation": 35,
+                "restraint": 20
+              },
+              "reason": "You publicly accepted conditions of accountable cooperation with both affected parties.",
+              "witness": "Nera Vale and affected workers at the public hearing"
+            },
+            {
+              "id": "defy",
+              "label": "Publish the discrepancies without endorsing a monopoly",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "Bridge users can compare costs, errors and repair responsibilities.",
+              "reputation": {
+                "faction-floodbank-assembly": 1,
+                "faction-iron-survey-office": -1
+              },
+              "axes": {
+                "autonomy": 45,
+                "honor": 30
+              },
+              "reason": "You acted publicly against an imposed mandate while recording its immediate consequences.",
+              "witness": "Nera Vale and affected workers at the public hearing"
+            },
+            {
+              "id": "mediate",
+              "label": "Require rotating independent custodians for the standard",
+              "detail": "A public, witnessed decision. Consequences are recorded once.",
+              "result": "No institution permanently owns the measure everyone relies upon.",
+              "reputation": {
+                "faction-floodbank-assembly": 1
+              },
+              "axes": {
+                "restraint": 35,
+                "mercy": 25
+              },
+              "reason": "You required consent, review or a revocable agreement rather than granting unlimited authority.",
+              "witness": "Nera Vale and affected workers at the public hearing"
+            }
+          ]
+        },
+        {
+          "id": "stewardship",
+          "title": "What must endure",
+          "text": "The bridge remains in use under a new instrument agreement.",
+          "choices": [
+            {
+              "id": "people",
+              "label": "Help train repairers from both sides",
+              "detail": "A concrete duty to people; a final choice, not a historical guarantee.",
+              "result": "Practical knowledge spreads beyond any single office.",
+              "legacy": "people",
+              "practice": "care",
+              "reputation": {
+                "faction-floodbank-assembly": 1
+              },
+              "witness": "Nera Vale and local stewards during follow-up"
+            },
+            {
+              "id": "records",
+              "label": "Archive calibration failures alongside successes",
+              "detail": "Preserve accountable records without claiming future survival.",
+              "result": "The record shows that progress was earned by admitting error.",
+              "legacy": "record",
+              "practice": "inquiry",
+              "reputation": {
+                "faction-floodbank-assembly": 1
+              },
+              "witness": "Nera Vale and local stewards during follow-up"
+            }
+          ]
+        }
+      ],
+      "liaisonId": "npc-nera-vale",
+      "liaisonName": "Nera Vale"
+    }
+  ]
+}

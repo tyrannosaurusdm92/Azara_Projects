@@ -1,0 +1,2528 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "Supplied Classical Belavadós game-base ZIP; compendium controls historical interpretation",
+  "use": "Indexed names and descriptors only; locations, routes, NPC schedules and generated quests in the older ZIP are prototype material, not historical evidence",
+  "provinces": [
+    {
+      "id": "province-aelvanyr",
+      "name": "Aelvanyr",
+      "governmentTypeIndex": "Participatory Democracy",
+      "settlementIds": [
+        "aelvanyr-drakesylva",
+        "aelvanyr-elarvess",
+        "aelvanyr-everwake",
+        "aelvanyr-faeloryn",
+        "aelvanyr-lunawyn",
+        "aelvanyr-mythraelyn",
+        "aelvanyr-rootmere",
+        "aelvanyr-sylvarielle",
+        "aelvanyr-vaelithorne",
+        "aelvanyr-wildbloom"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-aelwynora",
+      "name": "Aelwynora",
+      "governmentTypeIndex": "Consensus Democracy",
+      "settlementIds": [
+        "aelwynora-elarithen",
+        "aelwynora-ulwyn",
+        "aelwynora-wilsara",
+        "aelwynora-yltharien"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-astraevos",
+      "name": "Astraevos",
+      "governmentTypeIndex": "Noocracy",
+      "settlementIds": [
+        "astraevos-vaelunthir",
+        "astraevos-mythalora",
+        "astraevos-aelshoreth",
+        "astraevos-cyralune",
+        "astraevos-orithalune",
+        "astraevos-caelmyros"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-bravelyn",
+      "name": "Bravelyn",
+      "governmentTypeIndex": "Federal Republic",
+      "settlementIds": [
+        "bravelyn-loxvire",
+        "bravelyn-qasvire",
+        "bravelyn-qelvandra",
+        "bravelyn-solvaryn",
+        "bravelyn-sundervale",
+        "bravelyn-xelvoryn"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-ceulrithan",
+      "name": "Ceulrithan",
+      "governmentTypeIndex": "Confessional State",
+      "settlementIds": [
+        "ceulrithan-gildri",
+        "ceulrithan-cindrau",
+        "ceulrithan-turyne",
+        "ceulrithan-qovei",
+        "ceulrithan-rilvays",
+        "ceulrithan-faelith"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-drakmorren",
+      "name": "Drakmorren",
+      "governmentTypeIndex": "Oligarchy",
+      "settlementIds": [
+        "drakmorren-grimvald",
+        "drakmorren-vorakmar",
+        "drakmorren-fenwyrd",
+        "drakmorren-kharrowfen",
+        "drakmorren-morvakar"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-earrorim",
+      "name": "Earrorim",
+      "governmentTypeIndex": "City-State League",
+      "settlementIds": [
+        "earrorim-glattonica",
+        "earrorim-iciarene",
+        "earrorim-wagriolyn",
+        "earrorim-ullunor",
+        "earrorim-obriasos",
+        "earrorim-wrasserah"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-el-dravire-riverrealm",
+      "name": "El'dravire Riverrealm",
+      "governmentTypeIndex": "Parliamentary Democracy",
+      "settlementIds": [
+        "el-dravire-riverrealm-lorangriel",
+        "el-dravire-riverrealm-merrinthal",
+        "el-dravire-riverrealm-murethash",
+        "el-dravire-riverrealm-yivanyr",
+        "el-dravire-riverrealm-veloraskkis"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-eldermere",
+      "name": "Eldermere",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "settlementIds": [
+        "eldermere-sylvanreach",
+        "eldermere-oakenshire",
+        "eldermere-riverbloom",
+        "eldermere-aelgrove",
+        "eldermere-cloverfen",
+        "eldermere-mossvale",
+        "eldermere-faelmere",
+        "eldermere-lunebriar"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-falthrakar",
+      "name": "Falthrakar",
+      "governmentTypeIndex": "Military Regency",
+      "settlementIds": [
+        "falthrakar-nellvaris",
+        "falthrakar-brokharn",
+        "falthrakar-gorathkar",
+        "falthrakar-lithvar"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-gruddirynn",
+      "name": "Gruddirynn",
+      "governmentTypeIndex": "Council Republic",
+      "settlementIds": [
+        "gruddirynn-sleakitika",
+        "gruddirynn-umiotope",
+        "gruddirynn-wrobetopia",
+        "gruddirynn-bleosianys"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-iazethas",
+      "name": "Iazethas",
+      "governmentTypeIndex": "Plutocracy",
+      "settlementIds": [
+        "iazethas-mostrerah",
+        "iazethas-bleasacia",
+        "iazethas-streccea",
+        "iazethas-leammipa"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-jormaelis",
+      "name": "Jor’maelis",
+      "governmentTypeIndex": "Protectorate",
+      "settlementIds": [
+        "jormaelis-mossirueth",
+        "jormaelis-utchmyrith",
+        "jormaelis-yirethaulor",
+        "jormaelis-limioreimn",
+        "jormaelis-rnzeuluun",
+        "jormaelis-ishvoryk"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-kaelvorrin",
+      "name": "Kaelvorrin",
+      "governmentTypeIndex": "Meritocracy",
+      "settlementIds": [
+        "kaelvorrin-dunvyr",
+        "kaelvorrin-mistval",
+        "kaelvorrin-silverwake"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-kharvathen",
+      "name": "Kharvathen",
+      "governmentTypeIndex": "Feudal Compact",
+      "settlementIds": [
+        "kharvathen-kharzund",
+        "kharvathen-ironwood",
+        "kharvathen-dorghalun",
+        "kharvathen-greybriar",
+        "kharvathen-zarveng",
+        "kharvathen-thornbreak",
+        "kharvathen-draskminn",
+        "kharvathen-rivenwild",
+        "kharvathen-lorath",
+        "kharvathen-skarnfell",
+        "kharvathen-bloodmire",
+        "kharvathen-wildsunder",
+        "kharvathen-pokbith",
+        "kharvathen-thoyndor",
+        "kharvathen-hethsther"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-khorvaak",
+      "name": "Khorvaak",
+      "governmentTypeIndex": "Tribal Confederation",
+      "settlementIds": [
+        "khorvaak-vorathun",
+        "khorvaak-khazovar"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-luntharave",
+      "name": "Lun’tharavé",
+      "governmentTypeIndex": "Diarchy",
+      "settlementIds": [
+        "luntharave-auralisthra",
+        "luntharave-seralun",
+        "luntharave-vireluna",
+        "luntharave-sylmaris",
+        "luntharave-neruvea"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-marrowynd",
+      "name": "Marrowynd",
+      "governmentTypeIndex": "Pirate Compact",
+      "settlementIds": [
+        "marrowynd-stormharrow",
+        "marrowynd-blacktide-reach",
+        "marrowynd-thalmerrow",
+        "marrowynd-seawynd-hollow",
+        "marrowynd-myrkwake",
+        "marrowynd-vaelshore",
+        "marrowynd-cindervale-coast",
+        "marrowynd-kharrowport"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-nalvessir",
+      "name": "Nalvessir",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "settlementIds": [
+        "nalvessir-greenmire",
+        "nalvessir-porthelis",
+        "nalvessir-briarwater",
+        "nalvessir-bentharys",
+        "nalvessir-palevanna",
+        "nalvessir-balmire",
+        "nalvessir-frostfen",
+        "nalvessir-pellavess"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-pelvoryn",
+      "name": "Pelvoryn",
+      "governmentTypeIndex": "Aristocracy",
+      "settlementIds": [
+        "pelvoryn-belynthar",
+        "pelvoryn-gavaryn",
+        "pelvoryn-lysvire",
+        "pelvoryn-fensylth"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-sylvaveryn",
+      "name": "Sylvavéryn",
+      "governmentTypeIndex": "Theocracy",
+      "settlementIds": [
+        "sylvaveryn-vaelthyros",
+        "sylvaveryn-elaravosk",
+        "sylvaveryn-myrvaelun",
+        "sylvaveryn-sylthados",
+        "sylvaveryn-thalavaryn",
+        "sylvaveryn-vaerundell",
+        "sylvaveryn-lethyrvos",
+        "sylvaveryn-aelmyrwald"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-thalryss",
+      "name": "Thalryss",
+      "governmentTypeIndex": "Maritime Regency",
+      "settlementIds": [
+        "thalryss-skulltide-expanse",
+        "thalryss-leviamor",
+        "thalryss-ocevaruun",
+        "thalryss-blackwake-isles",
+        "thalryss-thalkazuun",
+        "thalryss-dreadcurrent",
+        "thalryss-vorthalass",
+        "thalryss-abyrros",
+        "thalryss-grimwater-reach"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-vaelmyrith",
+      "name": "Vaelmyrith",
+      "governmentTypeIndex": "Noocracy",
+      "settlementIds": [
+        "vaelmyrith-eldryssar",
+        "vaelmyrith-lunethryl",
+        "vaelmyrith-velkynwood",
+        "vaelmyrith-whispergrove"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-valerune",
+      "name": "Valerune",
+      "governmentTypeIndex": null,
+      "settlementIds": [],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-virelport",
+      "name": "Virelport",
+      "governmentTypeIndex": "Merchant Republic",
+      "settlementIds": [
+        "virelport-bronzewake",
+        "virelport-veilstrand",
+        "virelport-straithaven",
+        "virelport-stormgullet"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-vuelmora",
+      "name": "Vuelmora",
+      "governmentTypeIndex": "Council Republic",
+      "settlementIds": [
+        "vuelmora-hyselva",
+        "vuelmora-oelnoreu",
+        "vuelmora-mornelya",
+        "vuelmora-ithmora",
+        "vuelmora-glysera"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-zaltharuun",
+      "name": "Zal’tharuun",
+      "governmentTypeIndex": "Oligarchy",
+      "settlementIds": [
+        "zaltharuun-sszaruun",
+        "zaltharuun-thalzuroth",
+        "zaltharuun-xalvoroq",
+        "zaltharuun-ithkazuun",
+        "zaltharuun-varesh-ka",
+        "zaltharuun-zhurakthel",
+        "zaltharuun-vaelzahara",
+        "zaltharuun-amazuul",
+        "zaltharuun-kethmora"
+      ],
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "province-zharvokh",
+      "name": "Zharvokh",
+      "governmentTypeIndex": "Military Regency",
+      "settlementIds": [
+        "zharvokh-karag-thul",
+        "zharvokh-vulkradun",
+        "zharvokh-tharvokar",
+        "zharvokh-moltharok",
+        "zharvokh-drakzhul"
+      ],
+      "status": "ATTESTED_INDEX"
+    }
+  ],
+  "settlements": [
+    {
+      "id": "aelvanyr-drakesylva",
+      "name": "Drakesylva",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-elarvess",
+      "name": "Elarvess",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-everwake",
+      "name": "Everwake",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-faeloryn",
+      "name": "Faeloryn",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-lunawyn",
+      "name": "Lunawyn",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-mythraelyn",
+      "name": "Mythraelyn",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-rootmere",
+      "name": "Rootmere",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-sylvarielle",
+      "name": "Sylvarielle",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-vaelithorne",
+      "name": "Vaelithorne",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelvanyr-wildbloom",
+      "name": "Wildbloom",
+      "provinceId": "province-aelvanyr",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Participatory Democracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelwynora-elarithen",
+      "name": "Elarithen",
+      "provinceId": "province-aelwynora",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Consensus Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelwynora-ulwyn",
+      "name": "Ulwyn",
+      "provinceId": "province-aelwynora",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Consensus Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelwynora-wilsara",
+      "name": "Wilsara",
+      "provinceId": "province-aelwynora",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Consensus Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "aelwynora-yltharien",
+      "name": "Yltharien",
+      "provinceId": "province-aelwynora",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Consensus Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "astraevos-vaelunthir",
+      "name": "Vaelunthir",
+      "provinceId": "province-astraevos",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "astraevos-mythalora",
+      "name": "Mythalora",
+      "provinceId": "province-astraevos",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "astraevos-aelshoreth",
+      "name": "Aelshoreth",
+      "provinceId": "province-astraevos",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "astraevos-cyralune",
+      "name": "Cyralune",
+      "provinceId": "province-astraevos",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "astraevos-orithalune",
+      "name": "Orithalune",
+      "provinceId": "province-astraevos",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "astraevos-caelmyros",
+      "name": "Caelmyros",
+      "provinceId": "province-astraevos",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "bravelyn-loxvire",
+      "name": "Loxvire",
+      "provinceId": "province-bravelyn",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Federal Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "bravelyn-qasvire",
+      "name": "Qasvire",
+      "provinceId": "province-bravelyn",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Federal Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "bravelyn-qelvandra",
+      "name": "Qelvandra",
+      "provinceId": "province-bravelyn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Federal Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "bravelyn-solvaryn",
+      "name": "Solvaryn",
+      "provinceId": "province-bravelyn",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Federal Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "bravelyn-sundervale",
+      "name": "Sundervale",
+      "provinceId": "province-bravelyn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Federal Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "bravelyn-xelvoryn",
+      "name": "Xelvoryn",
+      "provinceId": "province-bravelyn",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Federal Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "ceulrithan-gildri",
+      "name": "Gildri",
+      "provinceId": "province-ceulrithan",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Confessional State",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "ceulrithan-cindrau",
+      "name": "Cindrau",
+      "provinceId": "province-ceulrithan",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Confessional State",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "ceulrithan-turyne",
+      "name": "Turyne",
+      "provinceId": "province-ceulrithan",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Confessional State",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "ceulrithan-qovei",
+      "name": "Qov’ei",
+      "provinceId": "province-ceulrithan",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Confessional State",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "ceulrithan-rilvays",
+      "name": "Rilvays",
+      "provinceId": "province-ceulrithan",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Confessional State",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "ceulrithan-faelith",
+      "name": "Faelith",
+      "provinceId": "province-ceulrithan",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Confessional State",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "drakmorren-grimvald",
+      "name": "Grimvald",
+      "provinceId": "province-drakmorren",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "drakmorren-vorakmar",
+      "name": "Vorakmar",
+      "provinceId": "province-drakmorren",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "drakmorren-fenwyrd",
+      "name": "Fenwyrd",
+      "provinceId": "province-drakmorren",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "drakmorren-kharrowfen",
+      "name": "Kharrowfen",
+      "provinceId": "province-drakmorren",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "drakmorren-morvakar",
+      "name": "Morvakar",
+      "provinceId": "province-drakmorren",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "earrorim-glattonica",
+      "name": "Glattonica",
+      "provinceId": "province-earrorim",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "City-State League",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "earrorim-iciarene",
+      "name": "Iciarene",
+      "provinceId": "province-earrorim",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "City-State League",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "earrorim-wagriolyn",
+      "name": "Wagriolyn",
+      "provinceId": "province-earrorim",
+      "typeIndex": "City",
+      "governmentTypeIndex": "City-State League",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "earrorim-ullunor",
+      "name": "Ullunor",
+      "provinceId": "province-earrorim",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "City-State League",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "earrorim-obriasos",
+      "name": "Obriasos",
+      "provinceId": "province-earrorim",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "City-State League",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "earrorim-wrasserah",
+      "name": "Wrasserah",
+      "provinceId": "province-earrorim",
+      "typeIndex": "City",
+      "governmentTypeIndex": "City-State League",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "el-dravire-riverrealm-lorangriel",
+      "name": "Lorangriel",
+      "provinceId": "province-el-dravire-riverrealm",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Parliamentary Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "el-dravire-riverrealm-merrinthal",
+      "name": "Merrinthal",
+      "provinceId": "province-el-dravire-riverrealm",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Democracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "el-dravire-riverrealm-murethash",
+      "name": "Murethash",
+      "provinceId": "province-el-dravire-riverrealm",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "el-dravire-riverrealm-yivanyr",
+      "name": "Yi’vanyr",
+      "provinceId": "province-el-dravire-riverrealm",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Parliamentary Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "el-dravire-riverrealm-veloraskkis",
+      "name": "Veloraskkis",
+      "provinceId": "province-el-dravire-riverrealm",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Democracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-sylvanreach",
+      "name": "Sylvanreach",
+      "provinceId": "province-eldermere",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-oakenshire",
+      "name": "Oakenshire",
+      "provinceId": "province-eldermere",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-riverbloom",
+      "name": "Riverbloom",
+      "provinceId": "province-eldermere",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-aelgrove",
+      "name": "Aelgrove",
+      "provinceId": "province-eldermere",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-cloverfen",
+      "name": "Cloverfen",
+      "provinceId": "province-eldermere",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-mossvale",
+      "name": "Mossvale",
+      "provinceId": "province-eldermere",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-faelmere",
+      "name": "Faelmere",
+      "provinceId": "province-eldermere",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "eldermere-lunebriar",
+      "name": "Lunebriar",
+      "provinceId": "province-eldermere",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Cooperative Commonwealth",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "falthrakar-nellvaris",
+      "name": "Nellvaris",
+      "provinceId": "province-falthrakar",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "falthrakar-brokharn",
+      "name": "Brokharn",
+      "provinceId": "province-falthrakar",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "falthrakar-gorathkar",
+      "name": "Gorathkar",
+      "provinceId": "province-falthrakar",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "falthrakar-lithvar",
+      "name": "Lithvar",
+      "provinceId": "province-falthrakar",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "gruddirynn-sleakitika",
+      "name": "Sleakitika",
+      "provinceId": "province-gruddirynn",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "gruddirynn-umiotope",
+      "name": "Umiotope",
+      "provinceId": "province-gruddirynn",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "gruddirynn-wrobetopia",
+      "name": "Wrobetopia",
+      "provinceId": "province-gruddirynn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "gruddirynn-bleosianys",
+      "name": "Bleosianys",
+      "provinceId": "province-gruddirynn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "iazethas-mostrerah",
+      "name": "Mostrerah",
+      "provinceId": "province-iazethas",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Plutocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "iazethas-bleasacia",
+      "name": "Bleasacia",
+      "provinceId": "province-iazethas",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Plutocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "iazethas-streccea",
+      "name": "Streccea",
+      "provinceId": "province-iazethas",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Plutocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "iazethas-leammipa",
+      "name": "Leammipa",
+      "provinceId": "province-iazethas",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Plutocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "jormaelis-mossirueth",
+      "name": "Mossirueth",
+      "provinceId": "province-jormaelis",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Protectorate",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "jormaelis-utchmyrith",
+      "name": "Utch’myrith",
+      "provinceId": "province-jormaelis",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Protectorate",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "jormaelis-yirethaulor",
+      "name": "Yire’thaulor",
+      "provinceId": "province-jormaelis",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Protectorate",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "jormaelis-limioreimn",
+      "name": "Li’mioreimn",
+      "provinceId": "province-jormaelis",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Protectorate",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "jormaelis-rnzeuluun",
+      "name": "Rnzeuluun",
+      "provinceId": "province-jormaelis",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Protectorate",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "jormaelis-ishvoryk",
+      "name": "Ish’voryk",
+      "provinceId": "province-jormaelis",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Protectorate",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kaelvorrin-dunvyr",
+      "name": "Dunvyr",
+      "provinceId": "province-kaelvorrin",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Meritocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kaelvorrin-mistval",
+      "name": "Mistval",
+      "provinceId": "province-kaelvorrin",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Meritocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kaelvorrin-silverwake",
+      "name": "Silverwake",
+      "provinceId": "province-kaelvorrin",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Meritocracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-kharzund",
+      "name": "Kharzund",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-ironwood",
+      "name": "Ironwood",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-dorghalun",
+      "name": "Dorghalun",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-greybriar",
+      "name": "Greybriar",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-zarveng",
+      "name": "Zarveng",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-thornbreak",
+      "name": "Thornbreak",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-draskminn",
+      "name": "Draskminn",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-rivenwild",
+      "name": "Rivenwild",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-lorath",
+      "name": "Lorath",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-skarnfell",
+      "name": "Skarnfell",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-bloodmire",
+      "name": "Bloodmire",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-wildsunder",
+      "name": "Wildsunder",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-pokbith",
+      "name": "Pokbith",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-thoyndor",
+      "name": "Thoyndor",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "kharvathen-hethsther",
+      "name": "Heths’ther",
+      "provinceId": "province-kharvathen",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Feudal Compact",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "khorvaak-vorathun",
+      "name": "Vorathûn",
+      "provinceId": "province-khorvaak",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Tribal Confederation",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "khorvaak-khazovar",
+      "name": "Khazovar",
+      "provinceId": "province-khorvaak",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Tribal Confederation",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "luntharave-auralisthra",
+      "name": "Auralisthra",
+      "provinceId": "province-luntharave",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Diarchy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "luntharave-seralun",
+      "name": "Seralun",
+      "provinceId": "province-luntharave",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Diarchy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "luntharave-vireluna",
+      "name": "Vireluna",
+      "provinceId": "province-luntharave",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Diarchy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "luntharave-sylmaris",
+      "name": "Sylmaris",
+      "provinceId": "province-luntharave",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Diarchy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "luntharave-neruvea",
+      "name": "Neruvéa",
+      "provinceId": "province-luntharave",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Diarchy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-stormharrow",
+      "name": "Stormharrow",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-blacktide-reach",
+      "name": "Blacktide Reach",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-thalmerrow",
+      "name": "Thalmerrow",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-seawynd-hollow",
+      "name": "Seawynd Hollow",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-myrkwake",
+      "name": "Myrkwake",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-vaelshore",
+      "name": "Vaelshore",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-cindervale-coast",
+      "name": "Cindervale Coast",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "marrowynd-kharrowport",
+      "name": "Kharrowport",
+      "provinceId": "province-marrowynd",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Pirate Compact",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-greenmire",
+      "name": "Greenmire",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-porthelis",
+      "name": "Porthelis",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-briarwater",
+      "name": "Briarwater",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-bentharys",
+      "name": "Bentharys",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-palevanna",
+      "name": "Palevanna",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-balmire",
+      "name": "Balmire",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-frostfen",
+      "name": "Frostfen",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "nalvessir-pellavess",
+      "name": "Pellavess",
+      "provinceId": "province-nalvessir",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Parliamentary Marsh Council",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "pelvoryn-belynthar",
+      "name": "Belynthar",
+      "provinceId": "province-pelvoryn",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Aristocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "pelvoryn-gavaryn",
+      "name": "Gavaryn",
+      "provinceId": "province-pelvoryn",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Aristocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "pelvoryn-lysvire",
+      "name": "Lysvire",
+      "provinceId": "province-pelvoryn",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Aristocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "pelvoryn-fensylth",
+      "name": "Fensylth",
+      "provinceId": "province-pelvoryn",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Aristocracy",
+      "biomeIndex": "Swamp Marsh",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-vaelthyros",
+      "name": "Vaelthyros",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-elaravosk",
+      "name": "Elaravosk",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-myrvaelun",
+      "name": "Myrvaelûn",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-sylthados",
+      "name": "Sylthadös",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-thalavaryn",
+      "name": "Thalavaryn",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-vaerundell",
+      "name": "Vaerundell",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-lethyrvos",
+      "name": "Lethyrvos",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "sylvaveryn-aelmyrwald",
+      "name": "Aelmyrwald",
+      "provinceId": "province-sylvaveryn",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Theocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-skulltide-expanse",
+      "name": "Skulltide Expanse",
+      "provinceId": "province-thalryss",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-leviamor",
+      "name": "Leviamor",
+      "provinceId": "province-thalryss",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-ocevaruun",
+      "name": "Ocevaruun",
+      "provinceId": "province-thalryss",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-blackwake-isles",
+      "name": "Blackwake Isles",
+      "provinceId": "province-thalryss",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-thalkazuun",
+      "name": "Thal’kazuun",
+      "provinceId": "province-thalryss",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-dreadcurrent",
+      "name": "Dreadcurrent",
+      "provinceId": "province-thalryss",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-vorthalass",
+      "name": "Vorthalass",
+      "provinceId": "province-thalryss",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-abyrros",
+      "name": "Abyrros",
+      "provinceId": "province-thalryss",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "thalryss-grimwater-reach",
+      "name": "Grimwater Reach",
+      "provinceId": "province-thalryss",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Maritime Regency",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vaelmyrith-eldryssar",
+      "name": "Eldryssar",
+      "provinceId": "province-vaelmyrith",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vaelmyrith-lunethryl",
+      "name": "Lunethryl",
+      "provinceId": "province-vaelmyrith",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Hill Plateau",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vaelmyrith-velkynwood",
+      "name": "Velkynwood",
+      "provinceId": "province-vaelmyrith",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vaelmyrith-whispergrove",
+      "name": "Whispergrove",
+      "provinceId": "province-vaelmyrith",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Noocracy",
+      "biomeIndex": "Forest",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "virelport-bronzewake",
+      "name": "Bronzewake",
+      "provinceId": "province-virelport",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Merchant Republic",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "virelport-veilstrand",
+      "name": "Veilstrand",
+      "provinceId": "province-virelport",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Merchant Republic",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "virelport-straithaven",
+      "name": "Straithaven",
+      "provinceId": "province-virelport",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Merchant Republic",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "virelport-stormgullet",
+      "name": "Stormgullet",
+      "provinceId": "province-virelport",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Merchant Republic",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vuelmora-hyselva",
+      "name": "Hyselva",
+      "provinceId": "province-vuelmora",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vuelmora-oelnoreu",
+      "name": "Oelnoreu",
+      "provinceId": "province-vuelmora",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vuelmora-mornelya",
+      "name": "Mornelya",
+      "provinceId": "province-vuelmora",
+      "typeIndex": "Town",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vuelmora-ithmora",
+      "name": "Ithmora",
+      "provinceId": "province-vuelmora",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "vuelmora-glysera",
+      "name": "Glysera",
+      "provinceId": "province-vuelmora",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Council Republic",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-sszaruun",
+      "name": "Sszaruun",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-thalzuroth",
+      "name": "Thal’zuroth",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Surface Docks Coastal",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-xalvoroq",
+      "name": "Xal’voroq",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-ithkazuun",
+      "name": "Ithkazuun",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-varesh-ka",
+      "name": "Varesh-Ka",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-zhurakthel",
+      "name": "Zhurak’thel",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-vaelzahara",
+      "name": "Vaelzahara",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-amazuul",
+      "name": "Amazuul",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zaltharuun-kethmora",
+      "name": "Keth’mora",
+      "provinceId": "province-zaltharuun",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Oligarchy",
+      "biomeIndex": "Grassland Plains",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zharvokh-karag-thul",
+      "name": "Karag-Thûl",
+      "provinceId": "province-zharvokh",
+      "typeIndex": "Capital City",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zharvokh-vulkradun",
+      "name": "Vulkradûn",
+      "provinceId": "province-zharvokh",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zharvokh-tharvokar",
+      "name": "Tharvokar",
+      "provinceId": "province-zharvokh",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zharvokh-moltharok",
+      "name": "Moltharok",
+      "provinceId": "province-zharvokh",
+      "typeIndex": "City",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    },
+    {
+      "id": "zharvokh-drakzhul",
+      "name": "Drakzhul",
+      "provinceId": "province-zharvokh",
+      "typeIndex": "Village",
+      "governmentTypeIndex": "Military Regency",
+      "biomeIndex": "Mountain",
+      "status": "ATTESTED_INDEX",
+      "validBeforeYearCE": 276
+    }
+  ],
+  "speciesAndMixedHeritages": [
+    {
+      "id": "dril-thar",
+      "name": "Dril'thar",
+      "category": "approved species",
+      "description": "Amphibious people with webbed hands and feet and often a prehensile tail.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "kaluseban",
+      "name": "Kaluseban",
+      "category": "approved species",
+      "description": "Slender, magic-dependent people of varied inherited features and colors.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "azrahai",
+      "name": "Azrahai",
+      "category": "approved species",
+      "description": "Draconic people with scales, tails and lineage-specific wings.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "panolima",
+      "name": "Panolima",
+      "category": "approved species",
+      "description": "People with one of five visible elemental affinities.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "jaspey",
+      "name": "Jaspey",
+      "category": "approved species",
+      "description": "Jaspey are a very tiny, intelligent raccoon–fungus hybrid people of Aza'ra, not humanoids. Their anatomy is distinctly raccoonlike: small four-legged bodies, rounded ears, pointed muzzles, dexterous little forepaws, dark facial masks, and ringed, expressive tails. Living fungi grow as an integral part of their bodies, appearing as mushroom caps, mycelial textures, mosslike growths, and spore-bearing patches rather than as hats or costumes. Every Jaspey possesses natural spore-based magic. They are instinctively gifted at stealth, nimble theft and scavenging, and restorative fungal healing. Mosscap, Gloomtail, and Rotcap are the three established forms of this same non-humanoid people.",
+      "status": "ATTESTED_INDEX",
+      "anatomy": "Non-humanoid, very tiny, four-legged raccoon–fungus hybrid; capable of brief hind-leg rearing and dexterous paw use.",
+      "sourceStatus": "AUTHOR_CORRECTED_2026_11_22"
+    },
+    {
+      "id": "deorbasun",
+      "name": "Deorbasun",
+      "category": "approved species",
+      "description": "Magical shapeshifters with varied feline or beastlike traits.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "gandirosha",
+      "name": "Gandirosha",
+      "category": "approved species",
+      "description": "Agile people bearing softly luminous skin and variable sigil markings.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "gwynis",
+      "name": "Gwynis",
+      "category": "approved species",
+      "description": "Dream-born people with luminous or shadow-touched forms.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "geisamahi",
+      "name": "Geisamahi",
+      "category": "approved species",
+      "description": "Compact, ferret- or stoatlike people with dexterous hands.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "tamhiogal",
+      "name": "Tamhiogal",
+      "category": "approved species",
+      "description": "Amphibious people of vivid finlike coloration and land/water forms.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "aburata",
+      "name": "Aburata",
+      "category": "approved species",
+      "description": "Infernal magical beings with humanoid and equine-inspired forms.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "volsarii",
+      "name": "Volsarii",
+      "category": "approved species",
+      "description": "Four-armed ethereal people with antennae and iridescent skin.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "zirramunis",
+      "name": "Zirramunis",
+      "category": "approved species",
+      "description": "Sturdy, muscular people with stone-toned skin and skilled hands.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "garuraqets",
+      "name": "Garuraqets",
+      "category": "approved species",
+      "description": "Fine-boned, luminous winged magic-dependent people.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "iamhazira",
+      "name": "Iamhazira",
+      "category": "approved species",
+      "description": "Tall, powerful people with diverse tusks and personal markings.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "azaraan",
+      "name": "Aza’raan",
+      "category": "approved species",
+      "description": "Often tall and slender, with lineages bearing distinctive eyes, hair and markings.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "kalusaan",
+      "name": "Kalus’aan",
+      "category": "approved mixed heritage, not a separate species",
+      "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "kalusogal",
+      "name": "Kalusogal",
+      "category": "approved mixed heritage, not a separate species",
+      "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "azazira",
+      "name": "Aza’zira",
+      "category": "approved mixed heritage, not a separate species",
+      "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "azaraan-with-deorbasun-ancestry",
+      "name": "Aza’raan with Deorbasun ancestry",
+      "category": "approved mixed heritage, not a separate species",
+      "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "azaraan-with-zirramunis-ancestry",
+      "name": "Aza’raan with Zirramunis ancestry",
+      "category": "approved mixed heritage, not a separate species",
+      "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+      "status": "ATTESTED_INDEX"
+    },
+    {
+      "id": "azaraan-with-gandirosha-ancestry",
+      "name": "Aza’raan with Gandirosha ancestry",
+      "category": "approved mixed heritage, not a separate species",
+      "description": "A recognized mixed-ancestry tradition; personal appearance and culture vary by family.",
+      "status": "ATTESTED_INDEX"
+    }
+  ],
+  "deities": [
+    {
+      "id": "ruqore",
+      "name": "Ruqore",
+      "classicalStandingIndex": "Primary",
+      "domainsIndex": "Sky authority, thunder, kingship and cosmic law",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "nefarokir",
+      "name": "Nefarokir",
+      "classicalStandingIndex": "Primary",
+      "domainsIndex": "Death, ancestors, passage and spirit memory",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "hathruna",
+      "name": "Hathruna",
+      "classicalStandingIndex": "Primary",
+      "domainsIndex": "Fertility, agriculture, fungi and rebirth",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "bastveig",
+      "name": "Bastveig",
+      "classicalStandingIndex": "Primary",
+      "domainsIndex": "Oceanic renewal, storms, tides and reefs",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "marduthor",
+      "name": "Marduthor",
+      "classicalStandingIndex": "Primary",
+      "domainsIndex": "Creation, invention, sacred speech and metalwork",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "oskar-enlil",
+      "name": "Oskar'enlil",
+      "classicalStandingIndex": "Tertiary",
+      "domainsIndex": "Protection, civic harmony and self-determination",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "enkirael",
+      "name": "Enkirael",
+      "classicalStandingIndex": "Secondary",
+      "domainsIndex": "Courage, combat and survival",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "sokhivar",
+      "name": "Sokhivar",
+      "classicalStandingIndex": "Secondary",
+      "domainsIndex": "Healing, breath, aether winds and prophecy",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "anubriosh",
+      "name": "Anubriosh",
+      "classicalStandingIndex": "Secondary",
+      "domainsIndex": "Communication, travel, trade and thresholds",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "raeshkul",
+      "name": "Raeshkul",
+      "classicalStandingIndex": "Secondary",
+      "domainsIndex": "Strategy, probability, psionic insight and astral memory",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "ishtanora",
+      "name": "Ishtanora",
+      "classicalStandingIndex": "Tertiary",
+      "domainsIndex": "Hearths, households and harvest stores",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "horundar",
+      "name": "Horundar",
+      "classicalStandingIndex": "Secondary",
+      "domainsIndex": "Navigation, opportunity and ocean crossings",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "selkhanis",
+      "name": "Selkhanis",
+      "classicalStandingIndex": "Tertiary",
+      "domainsIndex": "Destiny, shared endurance and restoration",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "thalunesh",
+      "name": "Thalunesh",
+      "classicalStandingIndex": "Demigod",
+      "domainsIndex": "Shapeshifting, threshold trickery and wandering",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "valkhamesh",
+      "name": "Valkhamesh",
+      "classicalStandingIndex": "Demigod",
+      "domainsIndex": "Heroic competition, storm prestige and glory",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "setrimir",
+      "name": "Setrimir",
+      "classicalStandingIndex": "Demigod",
+      "domainsIndex": "Invention, awakened tools and artificial life",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "valsera",
+      "name": "Valsera",
+      "classicalStandingIndex": "Demigod",
+      "domainsIndex": "Refer to complete pantheon canon for specific domains",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "nephthysra",
+      "name": "Nephthysra",
+      "classicalStandingIndex": "Demigod",
+      "domainsIndex": "Love, attraction, beauty and empathy",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "eirzunet-eirna",
+      "name": "Eirzunet-Eirna",
+      "classicalStandingIndex": "Demigod",
+      "domainsIndex": "Oaths, twilight secrecy and hidden truth",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "eirzunet",
+      "name": "Eirzunet",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Necromancy, shadow magic and transformation",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "freyseth",
+      "name": "Freyseth",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Crossroads, sworn pacts and fate",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "nebyrr",
+      "name": "Nebyrr",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Written law, agreements and inheritance",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "oskar-enlil-tyrom",
+      "name": "Oskar'enlil-Tyrom",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Hidden resistance and precise sabotage",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "sigrananna",
+      "name": "Sigrananna",
+      "classicalStandingIndex": "Tertiary",
+      "domainsIndex": "Moonlit forests, hunting and vigilance",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "thoryn-rahek",
+      "name": "Thoryn-Rahek",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Famine, disease and biological survival",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "vulkiris",
+      "name": "Vulkiris",
+      "classicalStandingIndex": "Tertiary",
+      "domainsIndex": "Rebellion and revolutionary momentum",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "wenaskozid",
+      "name": "Wenaskozid",
+      "classicalStandingIndex": "Tertiary",
+      "domainsIndex": "Craft mastery and enchanted tools",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "anubaldir",
+      "name": "Anubaldir",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Prophecy, resilience, duty and endurance",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "asethyr",
+      "name": "Asethyr",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Fortune, joyful freedom and revelry",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "iskareth",
+      "name": "Iskareth",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Pleasure, instinctive vitality and kinship",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "thalunesh-lyeuth",
+      "name": "Thalunesh-Lyeuth",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Illusion, creative identity and altered awareness",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    },
+    {
+      "id": "raeshkul-elysh",
+      "name": "Raeshkul-Elysh",
+      "classicalStandingIndex": "Exiled",
+      "domainsIndex": "Dreams, nightmares and psychic insight",
+      "status": "ATTESTED_INDEX",
+      "noAlignmentFromDomain": true
+    }
+  ],
+  "divineStandingConflict": "The live 2026-11-20 five-era pantheon JSON still labels five Classical figures Diminished; the later explicit author correction forbids pre-Traditional Diminished. This package follows that correction and the supplied Classical ZIP, which label them Exiled. Reconcile source JSON before shipping.",
+  "historicalEvents": [
+    {
+      "yearCE": 65,
+      "title": "Dawn of Steam",
+      "text": "Steam-powered engineering rises in the Kingdom of Ruqore, on Dakaroth.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 78,
+      "title": "Steam workshops",
+      "text": "Steam-supported production spreads into farms, cargo and craft.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 91,
+      "title": "Leyline factories",
+      "text": "Arcane industry and engineered power expand Ruqorakai influence.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 102,
+      "title": "Zephonarai campaign",
+      "text": "The Dominion advances in Zephonarai; Theramali falls.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 105,
+      "title": "Skyship age",
+      "text": "Airborne travel and commerce connect distant ports and settlements.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 115,
+      "title": "Rail networks",
+      "text": "Rail travel becomes a new force in trade and provincial government.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 125,
+      "title": "The highland struggle",
+      "text": "The Dominion fights for control of highland strongholds.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 140,
+      "title": "Changing pantheon",
+      "text": "Nephthysra is born during a period of divine and civic change.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 145,
+      "title": "Zephonarai subdued",
+      "text": "Dominion influence has spread widely through Zephonarai.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 182,
+      "title": "Theraeon exiled",
+      "text": "Religious resistance and state power redraw political boundaries.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 213,
+      "title": "Iron Dominion ascent",
+      "text": "New pressures alter alliances, trade privileges and travel rights.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 276,
+      "title": "Belavadós destroyed",
+      "text": "The Iron Dominion detonates an anti-matter/dark-matter weapon against Belavadós. The continent is destroyed.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 289,
+      "title": "The Dominion falls",
+      "text": "The Iron Dominion finally collapses; its neighboring territories face turmoil.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    },
+    {
+      "yearCE": 313,
+      "title": "Successor states",
+      "text": "New powers emerge in the wake of Imperial collapse.",
+      "sourceStatus": "canon timeline / historical paraphrase"
+    }
+  ]
+}

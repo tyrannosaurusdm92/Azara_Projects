@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "AZP-proto-SUBJ",
+    "stage": "proto",
+    "script": "រអហអឆនអ",
+    "romanization": "rahaena",
+    "sourceTerm": "SUBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement away from origin",
+      "inclusive we",
+      "subject/agent marker",
+      "negation"
+    ],
+    "answer": "subject/agent marker",
+    "translation": "subject/agent marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-OBJ",
+    "stage": "proto",
+    "script": "កឆហអឆនអ",
+    "romanization": "kehaena",
+    "sourceTerm": "OBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "marked object marker",
+      "exclusive we",
+      "topic/contrast",
+      "past/completion"
+    ],
+    "answer": "marked object marker",
+    "translation": "marked object marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-DAT",
+    "stage": "proto",
+    "script": "នអហអឆនអ",
+    "romanization": "nahaena",
+    "sourceTerm": "DAT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "focus",
+      "alienable ownership",
+      "present/ongoing",
+      "recipient/beneficiary"
+    ],
+    "answer": "recipient/beneficiary",
+    "translation": "recipient/beneficiary",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-LOC",
+    "stage": "proto",
+    "script": "លងហអឆនអ",
+    "romanization": "lohaena",
+    "sourceTerm": "LOC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "yes-no question",
+      "inalienable belonging",
+      "static location",
+      "future/expected"
+    ],
+    "answer": "static location",
+    "translation": "static location",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-GOAL",
+    "stage": "proto",
+    "script": "យឩហអឆនអ",
+    "romanization": "yuhaena",
+    "sourceTerm": "GOAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "near demonstrative",
+      "progressive action",
+      "plural group",
+      "movement toward goal"
+    ],
+    "answer": "movement toward goal",
+    "translation": "movement toward goal",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-SOURCE",
+    "stage": "proto",
+    "script": "មឩហអឆនអ",
+    "romanization": "muhaena",
+    "sourceTerm": "SOURCE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exactly two referents",
+      "movement away from origin",
+      "resulting state",
+      "distant demonstrative"
+    ],
+    "answer": "movement away from origin",
+    "translation": "movement away from origin",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-TAM_PAST",
+    "stage": "proto",
+    "script": "សអហអឆនអ",
+    "romanization": "sahaena",
+    "sourceTerm": "TAM_PAST",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inclusive we",
+      "past/completion",
+      "connects constituents",
+      "negation"
+    ],
+    "answer": "past/completion",
+    "translation": "past/completion",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-TAM_PRESENT",
+    "stage": "proto",
+    "script": "នញហអឆនអ",
+    "romanization": "nihaena",
+    "sourceTerm": "TAM_PRESENT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "topic/contrast",
+      "direct evidence",
+      "exclusive we",
+      "present/ongoing"
+    ],
+    "answer": "present/ongoing",
+    "translation": "present/ongoing",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-TAM_FUTURE",
+    "stage": "proto",
+    "script": "យឆហអឆនអ",
+    "romanization": "yehaena",
+    "sourceTerm": "TAM_FUTURE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "focus",
+      "reported information",
+      "alienable ownership"
+    ],
+    "answer": "future/expected",
+    "translation": "future/expected",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-ASPECT_PROGRESSIVE",
+    "stage": "proto",
+    "script": "មញងហអឆនអ",
+    "romanization": "miohaena",
+    "sourceTerm": "ASPECT_PROGRESSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inalienable belonging",
+      "yes-no question",
+      "polite/ritual register",
+      "progressive action"
+    ],
+    "answer": "progressive action",
+    "translation": "progressive action",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-ASPECT_COMPLETED",
+    "stage": "proto",
+    "script": "តឆអហអឆនអ",
+    "romanization": "teahaena",
+    "sourceTerm": "ASPECT_COMPLETED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "resulting state",
+      "plural group",
+      "subject/agent marker",
+      "near demonstrative"
+    ],
+    "answer": "resulting state",
+    "translation": "resulting state",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-NEG",
+    "stage": "proto",
+    "script": "នងហអឆនអ",
+    "romanization": "nohaena",
+    "sourceTerm": "NEG",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "distant demonstrative",
+      "negation",
+      "marked object marker",
+      "exactly two referents"
+    ],
+    "answer": "negation",
+    "translation": "negation",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-TOPIC",
+    "stage": "proto",
+    "script": "អរងហអឆនអ",
+    "romanization": "arohaena",
+    "sourceTerm": "TOPIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inclusive we",
+      "recipient/beneficiary",
+      "topic/contrast",
+      "connects constituents"
+    ],
+    "answer": "topic/contrast",
+    "translation": "topic/contrast",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-FOCUS",
+    "stage": "proto",
+    "script": "ឆហអហអឆនអ",
+    "romanization": "ehahaena",
+    "sourceTerm": "FOCUS",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "direct evidence",
+      "static location",
+      "focus",
+      "exclusive we"
+    ],
+    "answer": "focus",
+    "translation": "focus",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-QUESTION",
+    "stage": "proto",
+    "script": "ញហអហអឆនអ",
+    "romanization": "ihahaena",
+    "sourceTerm": "QUESTION",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "yes-no question",
+      "movement toward goal",
+      "alienable ownership",
+      "reported information"
+    ],
+    "answer": "yes-no question",
+    "translation": "yes-no question",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-PLURAL",
+    "stage": "proto",
+    "script": "នឆហអឆនអ",
+    "romanization": "nehaena",
+    "sourceTerm": "PLURAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inalienable belonging",
+      "movement away from origin",
+      "polite/ritual register",
+      "plural group"
+    ],
+    "answer": "plural group",
+    "translation": "plural group",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-DUAL",
+    "stage": "proto",
+    "script": "នញយអហអឆនអ",
+    "romanization": "niyahaena",
+    "sourceTerm": "DUAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "subject/agent marker",
+      "past/completion",
+      "near demonstrative",
+      "exactly two referents"
+    ],
+    "answer": "exactly two referents",
+    "translation": "exactly two referents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-INCLUSIVE",
+    "stage": "proto",
+    "script": "យអហអឆនអ",
+    "romanization": "yahaena",
+    "sourceTerm": "INCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inclusive we",
+      "marked object marker",
+      "present/ongoing",
+      "distant demonstrative"
+    ],
+    "answer": "inclusive we",
+    "translation": "inclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-EXCLUSIVE",
+    "stage": "proto",
+    "script": "យងហអឆនអ",
+    "romanization": "yohaena",
+    "sourceTerm": "EXCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "connects constituents",
+      "recipient/beneficiary",
+      "exclusive we"
+    ],
+    "answer": "exclusive we",
+    "translation": "exclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-POSSESSION_ALIENABLE",
+    "stage": "proto",
+    "script": "អឆហអឆនអ",
+    "romanization": "aehaena",
+    "sourceTerm": "POSSESSION_ALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "direct evidence",
+      "alienable ownership",
+      "progressive action",
+      "static location"
+    ],
+    "answer": "alienable ownership",
+    "translation": "alienable ownership",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-POSSESSION_INALIENABLE",
+    "stage": "proto",
+    "script": "ងញហអឆនអ",
+    "romanization": "oihaena",
+    "sourceTerm": "POSSESSION_INALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "reported information",
+      "inalienable belonging",
+      "movement toward goal",
+      "resulting state"
+    ],
+    "answer": "inalienable belonging",
+    "translation": "inalienable belonging",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-DEMONSTRATIVE_NEAR",
+    "stage": "proto",
+    "script": "នឆញហអឆនអ",
+    "romanization": "neihaena",
+    "sourceTerm": "DEMONSTRATIVE_NEAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "negation",
+      "movement away from origin",
+      "polite/ritual register",
+      "near demonstrative"
+    ],
+    "answer": "near demonstrative",
+    "translation": "near demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-DEMONSTRATIVE_FAR",
+    "stage": "proto",
+    "script": "រអញហអឆនអ",
+    "romanization": "raihaena",
+    "sourceTerm": "DEMONSTRATIVE_FAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "past/completion",
+      "distant demonstrative",
+      "subject/agent marker",
+      "topic/contrast"
+    ],
+    "answer": "distant demonstrative",
+    "translation": "distant demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-COORDINATOR",
+    "stage": "proto",
+    "script": "អមអហអឆនអ",
+    "romanization": "amahaena",
+    "sourceTerm": "COORDINATOR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "connects constituents",
+      "marked object marker",
+      "focus",
+      "present/ongoing"
+    ],
+    "answer": "connects constituents",
+    "translation": "connects constituents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-EVIDENTIAL_DIRECT",
+    "stage": "proto",
+    "script": "ហញហអឆនអ",
+    "romanization": "hihaena",
+    "sourceTerm": "EVIDENTIAL_DIRECT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "direct evidence",
+      "yes-no question",
+      "recipient/beneficiary",
+      "future/expected"
+    ],
+    "answer": "direct evidence",
+    "translation": "direct evidence",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-EVIDENTIAL_REPORTED",
+    "stage": "proto",
+    "script": "សហអហអឆនអ",
+    "romanization": "shahaena",
+    "sourceTerm": "EVIDENTIAL_REPORTED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "plural group",
+      "reported information",
+      "static location",
+      "progressive action"
+    ],
+    "answer": "reported information",
+    "translation": "reported information",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-proto-HONORIFIC",
+    "stage": "proto",
+    "script": "អរញហអឆនអ",
+    "romanization": "arihaena",
+    "sourceTerm": "HONORIFIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "polite/ritual register",
+      "resulting state",
+      "exactly two referents",
+      "movement toward goal"
+    ],
+    "answer": "polite/ritual register",
+    "translation": "polite/ritual register",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-SUBJ",
+    "stage": "ancient",
+    "script": "រអហឆនអ",
+    "romanization": "rahena",
+    "sourceTerm": "SUBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "subject/agent marker",
+      "negation",
+      "movement away from origin",
+      "inclusive we"
+    ],
+    "answer": "subject/agent marker",
+    "translation": "subject/agent marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-OBJ",
+    "stage": "ancient",
+    "script": "កឆហឆនអ",
+    "romanization": "kehena",
+    "sourceTerm": "OBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "marked object marker",
+      "exclusive we",
+      "past/completion",
+      "topic/contrast"
+    ],
+    "answer": "marked object marker",
+    "translation": "marked object marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-DAT",
+    "stage": "ancient",
+    "script": "នអហឆនអ",
+    "romanization": "nahena",
+    "sourceTerm": "DAT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "focus",
+      "recipient/beneficiary",
+      "alienable ownership",
+      "present/ongoing"
+    ],
+    "answer": "recipient/beneficiary",
+    "translation": "recipient/beneficiary",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-LOC",
+    "stage": "ancient",
+    "script": "លងហឆនអ",
+    "romanization": "lohena",
+    "sourceTerm": "LOC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "static location",
+      "yes-no question",
+      "inalienable belonging",
+      "future/expected"
+    ],
+    "answer": "static location",
+    "translation": "static location",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-GOAL",
+    "stage": "ancient",
+    "script": "យឩហឆនអ",
+    "romanization": "yuhena",
+    "sourceTerm": "GOAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "near demonstrative",
+      "plural group",
+      "movement toward goal",
+      "progressive action"
+    ],
+    "answer": "movement toward goal",
+    "translation": "movement toward goal",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-SOURCE",
+    "stage": "ancient",
+    "script": "មឩហឆនអ",
+    "romanization": "muhena",
+    "sourceTerm": "SOURCE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exactly two referents",
+      "resulting state",
+      "distant demonstrative",
+      "movement away from origin"
+    ],
+    "answer": "movement away from origin",
+    "translation": "movement away from origin",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-TAM_PAST",
+    "stage": "ancient",
+    "script": "សអហឆនអ",
+    "romanization": "sahena",
+    "sourceTerm": "TAM_PAST",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inclusive we",
+      "connects constituents",
+      "negation",
+      "past/completion"
+    ],
+    "answer": "past/completion",
+    "translation": "past/completion",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-TAM_PRESENT",
+    "stage": "ancient",
+    "script": "នញហឆនអ",
+    "romanization": "nihena",
+    "sourceTerm": "TAM_PRESENT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exclusive we",
+      "topic/contrast",
+      "direct evidence",
+      "present/ongoing"
+    ],
+    "answer": "present/ongoing",
+    "translation": "present/ongoing",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-TAM_FUTURE",
+    "stage": "ancient",
+    "script": "យឆហឆនអ",
+    "romanization": "yehena",
+    "sourceTerm": "TAM_FUTURE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "reported information",
+      "focus",
+      "alienable ownership"
+    ],
+    "answer": "future/expected",
+    "translation": "future/expected",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-ASPECT_PROGRESSIVE",
+    "stage": "ancient",
+    "script": "មញងហឆនអ",
+    "romanization": "miohena",
+    "sourceTerm": "ASPECT_PROGRESSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "yes-no question",
+      "inalienable belonging",
+      "polite/ritual register",
+      "progressive action"
+    ],
+    "answer": "progressive action",
+    "translation": "progressive action",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-ASPECT_COMPLETED",
+    "stage": "ancient",
+    "script": "តឆអហឆនអ",
+    "romanization": "teahena",
+    "sourceTerm": "ASPECT_COMPLETED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "near demonstrative",
+      "resulting state",
+      "plural group",
+      "subject/agent marker"
+    ],
+    "answer": "resulting state",
+    "translation": "resulting state",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-NEG",
+    "stage": "ancient",
+    "script": "នងហឆនអ",
+    "romanization": "nohena",
+    "sourceTerm": "NEG",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exactly two referents",
+      "distant demonstrative",
+      "marked object marker",
+      "negation"
+    ],
+    "answer": "negation",
+    "translation": "negation",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-TOPIC",
+    "stage": "ancient",
+    "script": "អរងហឆនអ",
+    "romanization": "arohena",
+    "sourceTerm": "TOPIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inclusive we",
+      "connects constituents",
+      "topic/contrast",
+      "recipient/beneficiary"
+    ],
+    "answer": "topic/contrast",
+    "translation": "topic/contrast",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-FOCUS",
+    "stage": "ancient",
+    "script": "ឆហអហឆនអ",
+    "romanization": "ehahena",
+    "sourceTerm": "FOCUS",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exclusive we",
+      "focus",
+      "direct evidence",
+      "static location"
+    ],
+    "answer": "focus",
+    "translation": "focus",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-QUESTION",
+    "stage": "ancient",
+    "script": "ញហអហឆនអ",
+    "romanization": "ihahena",
+    "sourceTerm": "QUESTION",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "alienable ownership",
+      "movement toward goal",
+      "reported information",
+      "yes-no question"
+    ],
+    "answer": "yes-no question",
+    "translation": "yes-no question",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-PLURAL",
+    "stage": "ancient",
+    "script": "នឆហឆនអ",
+    "romanization": "nehena",
+    "sourceTerm": "PLURAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement away from origin",
+      "polite/ritual register",
+      "inalienable belonging",
+      "plural group"
+    ],
+    "answer": "plural group",
+    "translation": "plural group",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-DUAL",
+    "stage": "ancient",
+    "script": "នញយអហឆនអ",
+    "romanization": "niyahena",
+    "sourceTerm": "DUAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "near demonstrative",
+      "exactly two referents",
+      "subject/agent marker",
+      "past/completion"
+    ],
+    "answer": "exactly two referents",
+    "translation": "exactly two referents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-INCLUSIVE",
+    "stage": "ancient",
+    "script": "យអហឆនអ",
+    "romanization": "yahena",
+    "sourceTerm": "INCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inclusive we",
+      "distant demonstrative",
+      "present/ongoing",
+      "marked object marker"
+    ],
+    "answer": "inclusive we",
+    "translation": "inclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-EXCLUSIVE",
+    "stage": "ancient",
+    "script": "យងហឆនអ",
+    "romanization": "yohena",
+    "sourceTerm": "EXCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "connects constituents",
+      "future/expected",
+      "exclusive we",
+      "recipient/beneficiary"
+    ],
+    "answer": "exclusive we",
+    "translation": "exclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-POSSESSION_ALIENABLE",
+    "stage": "ancient",
+    "script": "អឆហឆនអ",
+    "romanization": "aehena",
+    "sourceTerm": "POSSESSION_ALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "progressive action",
+      "direct evidence",
+      "alienable ownership",
+      "static location"
+    ],
+    "answer": "alienable ownership",
+    "translation": "alienable ownership",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-POSSESSION_INALIENABLE",
+    "stage": "ancient",
+    "script": "ងញហឆនអ",
+    "romanization": "oihena",
+    "sourceTerm": "POSSESSION_INALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "resulting state",
+      "reported information",
+      "inalienable belonging",
+      "movement toward goal"
+    ],
+    "answer": "inalienable belonging",
+    "translation": "inalienable belonging",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-DEMONSTRATIVE_NEAR",
+    "stage": "ancient",
+    "script": "នឆញហឆនអ",
+    "romanization": "neihena",
+    "sourceTerm": "DEMONSTRATIVE_NEAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "near demonstrative",
+      "negation",
+      "movement away from origin",
+      "polite/ritual register"
+    ],
+    "answer": "near demonstrative",
+    "translation": "near demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-DEMONSTRATIVE_FAR",
+    "stage": "ancient",
+    "script": "រអញហឆនអ",
+    "romanization": "raihena",
+    "sourceTerm": "DEMONSTRATIVE_FAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "topic/contrast",
+      "past/completion",
+      "subject/agent marker",
+      "distant demonstrative"
+    ],
+    "answer": "distant demonstrative",
+    "translation": "distant demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-COORDINATOR",
+    "stage": "ancient",
+    "script": "អមអហឆនអ",
+    "romanization": "amahena",
+    "sourceTerm": "COORDINATOR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "focus",
+      "marked object marker",
+      "connects constituents",
+      "present/ongoing"
+    ],
+    "answer": "connects constituents",
+    "translation": "connects constituents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-EVIDENTIAL_DIRECT",
+    "stage": "ancient",
+    "script": "ហញហឆនអ",
+    "romanization": "hihena",
+    "sourceTerm": "EVIDENTIAL_DIRECT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "direct evidence",
+      "recipient/beneficiary",
+      "yes-no question"
+    ],
+    "answer": "direct evidence",
+    "translation": "direct evidence",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-EVIDENTIAL_REPORTED",
+    "stage": "ancient",
+    "script": "សហអហឆនអ",
+    "romanization": "shahena",
+    "sourceTerm": "EVIDENTIAL_REPORTED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "progressive action",
+      "reported information",
+      "static location",
+      "plural group"
+    ],
+    "answer": "reported information",
+    "translation": "reported information",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-ancient-HONORIFIC",
+    "stage": "ancient",
+    "script": "អរញហឆនអ",
+    "romanization": "arihena",
+    "sourceTerm": "HONORIFIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement toward goal",
+      "polite/ritual register",
+      "resulting state",
+      "exactly two referents"
+    ],
+    "answer": "polite/ritual register",
+    "translation": "polite/ritual register",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-SUBJ",
+    "stage": "archaic",
+    "script": "រអឆនអ",
+    "romanization": "raena",
+    "sourceTerm": "SUBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "negation",
+      "subject/agent marker",
+      "movement away from origin",
+      "inclusive we"
+    ],
+    "answer": "subject/agent marker",
+    "translation": "subject/agent marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-OBJ",
+    "stage": "archaic",
+    "script": "កឆឆនអ",
+    "romanization": "keena",
+    "sourceTerm": "OBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "marked object marker",
+      "past/completion",
+      "topic/contrast",
+      "exclusive we"
+    ],
+    "answer": "marked object marker",
+    "translation": "marked object marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-DAT",
+    "stage": "archaic",
+    "script": "នអឆនអ",
+    "romanization": "naena",
+    "sourceTerm": "DAT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "alienable ownership",
+      "recipient/beneficiary",
+      "present/ongoing",
+      "focus"
+    ],
+    "answer": "recipient/beneficiary",
+    "translation": "recipient/beneficiary",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-LOC",
+    "stage": "archaic",
+    "script": "លងឆនអ",
+    "romanization": "loena",
+    "sourceTerm": "LOC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "yes-no question",
+      "static location",
+      "inalienable belonging"
+    ],
+    "answer": "static location",
+    "translation": "static location",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-GOAL",
+    "stage": "archaic",
+    "script": "យឩឆនអ",
+    "romanization": "yuena",
+    "sourceTerm": "GOAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement toward goal",
+      "plural group",
+      "near demonstrative",
+      "progressive action"
+    ],
+    "answer": "movement toward goal",
+    "translation": "movement toward goal",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-SOURCE",
+    "stage": "archaic",
+    "script": "មឩឆនអ",
+    "romanization": "muena",
+    "sourceTerm": "SOURCE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "distant demonstrative",
+      "resulting state",
+      "exactly two referents",
+      "movement away from origin"
+    ],
+    "answer": "movement away from origin",
+    "translation": "movement away from origin",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-TAM_PAST",
+    "stage": "archaic",
+    "script": "សអឆនអ",
+    "romanization": "saena",
+    "sourceTerm": "TAM_PAST",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "connects constituents",
+      "negation",
+      "inclusive we",
+      "past/completion"
+    ],
+    "answer": "past/completion",
+    "translation": "past/completion",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-TAM_PRESENT",
+    "stage": "archaic",
+    "script": "នញឆនអ",
+    "romanization": "niena",
+    "sourceTerm": "TAM_PRESENT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exclusive we",
+      "direct evidence",
+      "present/ongoing",
+      "topic/contrast"
+    ],
+    "answer": "present/ongoing",
+    "translation": "present/ongoing",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-TAM_FUTURE",
+    "stage": "archaic",
+    "script": "យឆឆនអ",
+    "romanization": "yeena",
+    "sourceTerm": "TAM_FUTURE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "reported information",
+      "alienable ownership",
+      "focus"
+    ],
+    "answer": "future/expected",
+    "translation": "future/expected",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-ASPECT_PROGRESSIVE",
+    "stage": "archaic",
+    "script": "មញងឆនអ",
+    "romanization": "mioena",
+    "sourceTerm": "ASPECT_PROGRESSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "progressive action",
+      "yes-no question",
+      "inalienable belonging",
+      "polite/ritual register"
+    ],
+    "answer": "progressive action",
+    "translation": "progressive action",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-ASPECT_COMPLETED",
+    "stage": "archaic",
+    "script": "តឆអឆនអ",
+    "romanization": "teaena",
+    "sourceTerm": "ASPECT_COMPLETED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "near demonstrative",
+      "resulting state",
+      "plural group",
+      "subject/agent marker"
+    ],
+    "answer": "resulting state",
+    "translation": "resulting state",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-NEG",
+    "stage": "archaic",
+    "script": "នងឆនអ",
+    "romanization": "noena",
+    "sourceTerm": "NEG",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "negation",
+      "exactly two referents",
+      "marked object marker",
+      "distant demonstrative"
+    ],
+    "answer": "negation",
+    "translation": "negation",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-TOPIC",
+    "stage": "archaic",
+    "script": "អរងឆនអ",
+    "romanization": "aroena",
+    "sourceTerm": "TOPIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "topic/contrast",
+      "connects constituents",
+      "inclusive we",
+      "recipient/beneficiary"
+    ],
+    "answer": "topic/contrast",
+    "translation": "topic/contrast",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-FOCUS",
+    "stage": "archaic",
+    "script": "ឆហអឆនអ",
+    "romanization": "ehaena",
+    "sourceTerm": "FOCUS",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "direct evidence",
+      "exclusive we",
+      "focus",
+      "static location"
+    ],
+    "answer": "focus",
+    "translation": "focus",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-QUESTION",
+    "stage": "archaic",
+    "script": "ញហអឆនអ",
+    "romanization": "ihaena",
+    "sourceTerm": "QUESTION",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement toward goal",
+      "reported information",
+      "alienable ownership",
+      "yes-no question"
+    ],
+    "answer": "yes-no question",
+    "translation": "yes-no question",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-PLURAL",
+    "stage": "archaic",
+    "script": "នឆឆនអ",
+    "romanization": "neena",
+    "sourceTerm": "PLURAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "plural group",
+      "polite/ritual register",
+      "movement away from origin",
+      "inalienable belonging"
+    ],
+    "answer": "plural group",
+    "translation": "plural group",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-DUAL",
+    "stage": "archaic",
+    "script": "នញយអឆនអ",
+    "romanization": "niyaena",
+    "sourceTerm": "DUAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exactly two referents",
+      "subject/agent marker",
+      "near demonstrative",
+      "past/completion"
+    ],
+    "answer": "exactly two referents",
+    "translation": "exactly two referents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-INCLUSIVE",
+    "stage": "archaic",
+    "script": "យអឆនអ",
+    "romanization": "yaena",
+    "sourceTerm": "INCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "distant demonstrative",
+      "inclusive we",
+      "present/ongoing",
+      "marked object marker"
+    ],
+    "answer": "inclusive we",
+    "translation": "inclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-EXCLUSIVE",
+    "stage": "archaic",
+    "script": "យងឆនអ",
+    "romanization": "yoena",
+    "sourceTerm": "EXCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "future/expected",
+      "recipient/beneficiary",
+      "exclusive we",
+      "connects constituents"
+    ],
+    "answer": "exclusive we",
+    "translation": "exclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-POSSESSION_ALIENABLE",
+    "stage": "archaic",
+    "script": "អឆឆនអ",
+    "romanization": "aeena",
+    "sourceTerm": "POSSESSION_ALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "progressive action",
+      "alienable ownership",
+      "direct evidence",
+      "static location"
+    ],
+    "answer": "alienable ownership",
+    "translation": "alienable ownership",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-POSSESSION_INALIENABLE",
+    "stage": "archaic",
+    "script": "ងញឆនអ",
+    "romanization": "oiena",
+    "sourceTerm": "POSSESSION_INALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "reported information",
+      "movement toward goal",
+      "resulting state",
+      "inalienable belonging"
+    ],
+    "answer": "inalienable belonging",
+    "translation": "inalienable belonging",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-DEMONSTRATIVE_NEAR",
+    "stage": "archaic",
+    "script": "នឆញឆនអ",
+    "romanization": "neiena",
+    "sourceTerm": "DEMONSTRATIVE_NEAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement away from origin",
+      "near demonstrative",
+      "negation",
+      "polite/ritual register"
+    ],
+    "answer": "near demonstrative",
+    "translation": "near demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-DEMONSTRATIVE_FAR",
+    "stage": "archaic",
+    "script": "រអញឆនអ",
+    "romanization": "raiena",
+    "sourceTerm": "DEMONSTRATIVE_FAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "subject/agent marker",
+      "past/completion",
+      "topic/contrast",
+      "distant demonstrative"
+    ],
+    "answer": "distant demonstrative",
+    "translation": "distant demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-COORDINATOR",
+    "stage": "archaic",
+    "script": "អមអឆនអ",
+    "romanization": "amaena",
+    "sourceTerm": "COORDINATOR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "present/ongoing",
+      "marked object marker",
+      "focus",
+      "connects constituents"
+    ],
+    "answer": "connects constituents",
+    "translation": "connects constituents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-EVIDENTIAL_DIRECT",
+    "stage": "archaic",
+    "script": "ហញឆនអ",
+    "romanization": "hiena",
+    "sourceTerm": "EVIDENTIAL_DIRECT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "direct evidence",
+      "yes-no question",
+      "future/expected",
+      "recipient/beneficiary"
+    ],
+    "answer": "direct evidence",
+    "translation": "direct evidence",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-EVIDENTIAL_REPORTED",
+    "stage": "archaic",
+    "script": "សហអឆនអ",
+    "romanization": "shaena",
+    "sourceTerm": "EVIDENTIAL_REPORTED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "reported information",
+      "progressive action",
+      "static location",
+      "plural group"
+    ],
+    "answer": "reported information",
+    "translation": "reported information",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-archaic-HONORIFIC",
+    "stage": "archaic",
+    "script": "អរញឆនអ",
+    "romanization": "ariena",
+    "sourceTerm": "HONORIFIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement toward goal",
+      "exactly two referents",
+      "resulting state",
+      "polite/ritual register"
+    ],
+    "answer": "polite/ritual register",
+    "translation": "polite/ritual register",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-SUBJ",
+    "stage": "classical",
+    "script": "រអនអ",
+    "romanization": "rana",
+    "sourceTerm": "SUBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "subject/agent marker",
+      "negation",
+      "inclusive we",
+      "movement away from origin"
+    ],
+    "answer": "subject/agent marker",
+    "translation": "subject/agent marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-OBJ",
+    "stage": "classical",
+    "script": "កឆនអ",
+    "romanization": "kena",
+    "sourceTerm": "OBJ",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "marked object marker",
+      "exclusive we",
+      "past/completion",
+      "topic/contrast"
+    ],
+    "answer": "marked object marker",
+    "translation": "marked object marker",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-DAT",
+    "stage": "classical",
+    "script": "នអនអ",
+    "romanization": "nana",
+    "sourceTerm": "DAT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "focus",
+      "recipient/beneficiary",
+      "present/ongoing",
+      "alienable ownership"
+    ],
+    "answer": "recipient/beneficiary",
+    "translation": "recipient/beneficiary",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-LOC",
+    "stage": "classical",
+    "script": "លងនអ",
+    "romanization": "lona",
+    "sourceTerm": "LOC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "yes-no question",
+      "static location",
+      "inalienable belonging",
+      "future/expected"
+    ],
+    "answer": "static location",
+    "translation": "static location",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-GOAL",
+    "stage": "classical",
+    "script": "យឩនអ",
+    "romanization": "yuna",
+    "sourceTerm": "GOAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "plural group",
+      "near demonstrative",
+      "movement toward goal",
+      "progressive action"
+    ],
+    "answer": "movement toward goal",
+    "translation": "movement toward goal",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-SOURCE",
+    "stage": "classical",
+    "script": "មឩនអ",
+    "romanization": "muna",
+    "sourceTerm": "SOURCE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "movement away from origin",
+      "distant demonstrative",
+      "resulting state",
+      "exactly two referents"
+    ],
+    "answer": "movement away from origin",
+    "translation": "movement away from origin",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-TAM_PAST",
+    "stage": "classical",
+    "script": "សអនអ",
+    "romanization": "sana",
+    "sourceTerm": "TAM_PAST",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "negation",
+      "inclusive we",
+      "past/completion",
+      "connects constituents"
+    ],
+    "answer": "past/completion",
+    "translation": "past/completion",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-TAM_PRESENT",
+    "stage": "classical",
+    "script": "នញនអ",
+    "romanization": "nina",
+    "sourceTerm": "TAM_PRESENT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "exclusive we",
+      "present/ongoing",
+      "topic/contrast",
+      "direct evidence"
+    ],
+    "answer": "present/ongoing",
+    "translation": "present/ongoing",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-TAM_FUTURE",
+    "stage": "classical",
+    "script": "យឆនអ",
+    "romanization": "yena",
+    "sourceTerm": "TAM_FUTURE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "focus",
+      "alienable ownership",
+      "future/expected",
+      "reported information"
+    ],
+    "answer": "future/expected",
+    "translation": "future/expected",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-ASPECT_PROGRESSIVE",
+    "stage": "classical",
+    "script": "មញងនអ",
+    "romanization": "miona",
+    "sourceTerm": "ASPECT_PROGRESSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "yes-no question",
+      "progressive action",
+      "polite/ritual register",
+      "inalienable belonging"
+    ],
+    "answer": "progressive action",
+    "translation": "progressive action",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-ASPECT_COMPLETED",
+    "stage": "classical",
+    "script": "តឆអនអ",
+    "romanization": "teana",
+    "sourceTerm": "ASPECT_COMPLETED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "plural group",
+      "resulting state",
+      "subject/agent marker",
+      "near demonstrative"
+    ],
+    "answer": "resulting state",
+    "translation": "resulting state",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-NEG",
+    "stage": "classical",
+    "script": "នងនអ",
+    "romanization": "nona",
+    "sourceTerm": "NEG",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "distant demonstrative",
+      "marked object marker",
+      "exactly two referents",
+      "negation"
+    ],
+    "answer": "negation",
+    "translation": "negation",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-TOPIC",
+    "stage": "classical",
+    "script": "អរងនអ",
+    "romanization": "arona",
+    "sourceTerm": "TOPIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "topic/contrast",
+      "connects constituents",
+      "inclusive we",
+      "recipient/beneficiary"
+    ],
+    "answer": "topic/contrast",
+    "translation": "topic/contrast",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-FOCUS",
+    "stage": "classical",
+    "script": "ឆហអនអ",
+    "romanization": "ehana",
+    "sourceTerm": "FOCUS",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "focus",
+      "static location",
+      "direct evidence",
+      "exclusive we"
+    ],
+    "answer": "focus",
+    "translation": "focus",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-QUESTION",
+    "stage": "classical",
+    "script": "ញហអនអ",
+    "romanization": "ihana",
+    "sourceTerm": "QUESTION",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "reported information",
+      "movement toward goal",
+      "yes-no question",
+      "alienable ownership"
+    ],
+    "answer": "yes-no question",
+    "translation": "yes-no question",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-PLURAL",
+    "stage": "classical",
+    "script": "នឆនអ",
+    "romanization": "nena",
+    "sourceTerm": "PLURAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "polite/ritual register",
+      "inalienable belonging",
+      "plural group",
+      "movement away from origin"
+    ],
+    "answer": "plural group",
+    "translation": "plural group",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-DUAL",
+    "stage": "classical",
+    "script": "នញយអនអ",
+    "romanization": "niyana",
+    "sourceTerm": "DUAL",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "past/completion",
+      "exactly two referents",
+      "subject/agent marker",
+      "near demonstrative"
+    ],
+    "answer": "exactly two referents",
+    "translation": "exactly two referents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-INCLUSIVE",
+    "stage": "classical",
+    "script": "យអនអ",
+    "romanization": "yana",
+    "sourceTerm": "INCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "distant demonstrative",
+      "inclusive we",
+      "marked object marker",
+      "present/ongoing"
+    ],
+    "answer": "inclusive we",
+    "translation": "inclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-EXCLUSIVE",
+    "stage": "classical",
+    "script": "យងនអ",
+    "romanization": "yona",
+    "sourceTerm": "EXCLUSIVE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "recipient/beneficiary",
+      "connects constituents",
+      "future/expected",
+      "exclusive we"
+    ],
+    "answer": "exclusive we",
+    "translation": "exclusive we",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-POSSESSION_ALIENABLE",
+    "stage": "classical",
+    "script": "អឆនអ",
+    "romanization": "aena",
+    "sourceTerm": "POSSESSION_ALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "static location",
+      "direct evidence",
+      "alienable ownership",
+      "progressive action"
+    ],
+    "answer": "alienable ownership",
+    "translation": "alienable ownership",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-POSSESSION_INALIENABLE",
+    "stage": "classical",
+    "script": "ងញនអ",
+    "romanization": "oina",
+    "sourceTerm": "POSSESSION_INALIENABLE",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "inalienable belonging",
+      "resulting state",
+      "movement toward goal",
+      "reported information"
+    ],
+    "answer": "inalienable belonging",
+    "translation": "inalienable belonging",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-DEMONSTRATIVE_NEAR",
+    "stage": "classical",
+    "script": "នឆញនអ",
+    "romanization": "neina",
+    "sourceTerm": "DEMONSTRATIVE_NEAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "polite/ritual register",
+      "negation",
+      "near demonstrative",
+      "movement away from origin"
+    ],
+    "answer": "near demonstrative",
+    "translation": "near demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-DEMONSTRATIVE_FAR",
+    "stage": "classical",
+    "script": "រអញនអ",
+    "romanization": "raina",
+    "sourceTerm": "DEMONSTRATIVE_FAR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "topic/contrast",
+      "distant demonstrative",
+      "past/completion",
+      "subject/agent marker"
+    ],
+    "answer": "distant demonstrative",
+    "translation": "distant demonstrative",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-COORDINATOR",
+    "stage": "classical",
+    "script": "អមអនអ",
+    "romanization": "amana",
+    "sourceTerm": "COORDINATOR",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "present/ongoing",
+      "connects constituents",
+      "focus",
+      "marked object marker"
+    ],
+    "answer": "connects constituents",
+    "translation": "connects constituents",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-EVIDENTIAL_DIRECT",
+    "stage": "classical",
+    "script": "ហញនអ",
+    "romanization": "hina",
+    "sourceTerm": "EVIDENTIAL_DIRECT",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "recipient/beneficiary",
+      "direct evidence",
+      "yes-no question",
+      "future/expected"
+    ],
+    "answer": "direct evidence",
+    "translation": "direct evidence",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-EVIDENTIAL_REPORTED",
+    "stage": "classical",
+    "script": "សហអនអ",
+    "romanization": "shana",
+    "sourceTerm": "EVIDENTIAL_REPORTED",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "static location",
+      "plural group",
+      "reported information",
+      "progressive action"
+    ],
+    "answer": "reported information",
+    "translation": "reported information",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  },
+  {
+    "id": "AZP-classical-HONORIFIC",
+    "stage": "classical",
+    "script": "អរញនអ",
+    "romanization": "arina",
+    "sourceTerm": "HONORIFIC",
+    "prompt": "What function does this recorded particle represent?",
+    "choices": [
+      "polite/ritual register",
+      "resulting state",
+      "exactly two referents",
+      "movement toward goal"
+    ],
+    "answer": "polite/ritual register",
+    "translation": "polite/ritual register",
+    "scriptStatus": "Khmer Unicode transcription of a proposed reconstructed form; not historical facsimile",
+    "writeInputEnabled": false,
+    "unscriptedCharacters": [],
+    "status": "prototype puzzle based on proposed lexicon"
+  }
+]
