@@ -1,0 +1,583 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "bleeding",
+      "name": "Bleeding",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "vitality -severity at end of each beat",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "bandage or Vein Quiet; treatment reduces severity 1",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "poisoned",
+      "name": "Poisoned",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "breath recovery -severity per rest",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "identify toxin; antidote reduces severity 1",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "burning",
+      "name": "Burning",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "vitality -severity at end of beat",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "douse or smother; water removes at least 1",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "frozen",
+      "name": "Frozen",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "footwork effort -severity",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "warm shelter, dry clothing",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "shocked",
+      "name": "Shocked",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "next declared technique costs severity extra Breath",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "grounding and shelter",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "stunned",
+      "name": "Stunned",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "cannot add preparation in next beat",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "one beat to orient; safe cover",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "silenced",
+      "name": "Silenced",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "spoken incantations gain +2 pressure; accessible gesture substitute remains possible",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "leave source radius or interrupt silencing",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "blinded",
+      "name": "Blinded",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "targeting unseen creature adds +2 pressure",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "restore light or use known sounds",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "weakened",
+      "name": "Weakened",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "force impact -severity (minimum 1)",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "rest or remove magical source",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "cursed",
+      "name": "Cursed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "first meaningful check per scene gains +severity pressure",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "identify anchor and unbind",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "hexed",
+      "name": "Hexed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "enemy preparation +severity against one designated objective",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "break designation or protect objective",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "charmed",
+      "name": "Charmed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "one offered social option seems favorable; player always retains agency",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "counterevidence or leave source",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "frightened",
+      "name": "Frightened",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "approach toward source costs severity Breath",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "safety and grounding",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "confused",
+      "name": "Confused",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "scene provides one incorrect lead explicitly marked uncertain",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "independent corroboration",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "paralyzed",
+      "name": "Paralyzed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "cannot physically reposition; accessible speech and thought remain",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "medical care or remove binding source",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "petrified",
+      "name": "Petrified",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "movement blocked while protection remains fixed",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "identify cause, safe controlled reversal",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "exhausted",
+      "name": "Exhausted",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "max Breath reduced by 2*severity",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "full rest with shelter and food",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "diseased",
+      "name": "Diseased",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "max Vitality reduced by severity",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "care across recovery scenes",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "corrupted",
+      "name": "Corrupted",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "unstable casting adds severity Exposure",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "cleanse documented source; not a moral score",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "possessed",
+      "name": "Possessed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "body is contested; owner may choose resistance/support path",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "Spirit unbinding; no automatic loss of character agency",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "bound",
+      "name": "Bound",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "movement from near to reach adds 2 pressure",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "cut tether or contact anchor",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "restrained",
+      "name": "Restrained",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "cannot leave near band until released",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "break restraint with Might or careful Finesse",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "regenerating",
+      "name": "Regenerating",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "restore severity Vitality at start of next beat once",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "ends after one pulse; cannot stack identical effects",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "protected",
+      "name": "Protected",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "absorb severity impact from next one contact",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "break ward or use distinct damage type",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "blessed",
+      "name": "Blessed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "one chosen care or shelter effort +severity",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "ends after one use",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "concealed",
+      "name": "Concealed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "first hostile observer adds +2 pressure to target you",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "physical touch or independent second observer",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "vulnerable",
+      "name": "Vulnerable",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "next one contact ignores severity armor absorb",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "repair exposed seam or cover",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "resistant",
+      "name": "Resistant",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "one chosen hazard reduces severity exposure",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "different hazard or duration expires",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "slowed",
+      "name": "Slowed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "reposition one band costs severity Breath",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "wait, remove terrain source",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "offbalance",
+      "name": "Offbalance",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "next defensive preparation -severity",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "ground stance or ally brace",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "sundered",
+      "name": "Sundered",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "physical armor absorb -severity for next contact",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "field repair",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "unbound",
+      "name": "Unbound",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "one magical tether is removed",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "rebind only with fresh valid consent",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "revealed",
+      "name": "Revealed",
+      "application": "Only from an authored spell, hazard, creature ability or technique specifying this condition; direct player agency checks apply.",
+      "severityRange": [
+        1,
+        3
+      ],
+      "defaultSeverity": 1,
+      "duration": "1 beat for immediate combat; 1 scene for a specified sustained effect; injury and disease persist until care",
+      "mechanicalEffect": "one uncertain clue becomes verifiable or visibly marked as inference",
+      "stacking": "Same source refreshes duration; different sources add severity to max 3, not extra copies.",
+      "resistance": "Resolve for mind/spirit, Vigor for bodily, relevant equipment ward for magical, or a specific hazard counter.",
+      "removal": "new contrary evidence may supersede it",
+      "recovery": "Expiry or successful contextual care; no automatic permanent injury from one condition.",
+      "interactions": "Bleeding and burning apply after simultaneous impact; protected absorbs before physical armor; stunned reduces preparation, never silences all input."
+    },
+    {
+      "id": "creature-form",
+      "name": "Creature Form (voluntary)",
+      "application": "Only self-target Nature Mantle spells, with player confirmation and spell duration.",
+      "severityRange": [
+        1,
+        1
+      ],
+      "defaultSeverity": 1,
+      "duration": "spell duration, maximum one scene / 12 combat beats unless upgraded",
+      "mechanicalEffect": "shape-specific signature movement or sensing only; original PC stat pools and defense caps apply",
+      "stacking": "one form per caster; new form replaces old safely without copied stats",
+      "resistance": "caster is willing; external dispel may resolve against Nature spell focus",
+      "removal": "voluntary reversion or expiry; external dispel can end",
+      "recovery": "all equipment and wounds remain, consciousness preserved",
+      "interactions": "no reproductive/sexual/age/relationship disguise effects; not a valid route around consent or NPC identity"
+    }
+  ]
+}

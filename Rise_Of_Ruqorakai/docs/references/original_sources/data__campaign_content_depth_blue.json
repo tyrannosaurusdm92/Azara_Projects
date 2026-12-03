@@ -1,0 +1,805 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+  "note": "24 authored QUEST BLUEPRINTS, not complete playable quest scripts, nor guaranteed hours of content",
+  "projectedPlaytimes": {
+    "rushedMainApproxHours": [
+      10,
+      15
+    ],
+    "mainStoryHours": [
+      15,
+      40
+    ],
+    "mainPlusFactionsAndSideQuestsHours": [
+      50,
+      120
+    ],
+    "singlePlaythroughCompletionistHours": [
+      200,
+      275
+    ],
+    "multipleRunsMajorOutcomeHours": [
+      275,
+      null
+    ],
+    "multipleRunsUpperDescription": "400+ hours (open-ended upper range)",
+    "validationStatus": "projection only; not measured completed content"
+  },
+  "designBudget": {
+    "mainStoryHours": [
+      15,
+      40
+    ],
+    "rushedMainHours": [
+      10,
+      15
+    ],
+    "mainAndSideHours": [
+      50,
+      120
+    ],
+    "singleRunCompletionistHours": [
+      200,
+      275
+    ],
+    "majorOutcomesReplayHours": "275–400+",
+    "status": "author targets only, no completed playtime telemetry"
+  },
+  "systemsForDepth": [
+    "skill-driven but non-grindy learning",
+    "meaningful rarity and equipment tradeoffs",
+    "11 school magic and three psionic disciplines",
+    "race and bloodline specific exploration",
+    "full-bodied transport and fuel economy",
+    "named NPC memory with incomplete information",
+    "consensual family/households/work",
+    "fixed macro-history but branching rescue and political legacies"
+  ],
+  "branchingGuards": [
+    "no mandatory affiliation with Iron Dominion",
+    "player may support, resist or cooperate selectively",
+    "continental destruction in 276 CE fixed",
+    "Hris’maa remains only a name/whisper, not fully revealed identity",
+    "no forced reading books",
+    "no indiscriminate NPC omniscience",
+    "100% one run excludes mutually exclusive branches",
+    "no invented official province names, settlements or schedules"
+  ],
+  "qualityTargets": {
+    "meaningfulActionsPerScene": [
+      2,
+      6
+    ],
+    "uniqueSceneWords": [
+      120,
+      350
+    ],
+    "characterConsequencesPerMajorArcAtLeast": 3,
+    "distinctApproachesPerQuest": 3,
+    "noUnchangedReroll": true,
+    "contentCountAsShippedOnlyAfter": "authored -> wired -> QA passed -> timing measured"
+  },
+  "questBlueprints": [
+    {
+      "id": "blueprint-dam-ledger-dispute",
+      "title": "Dam Ledger Dispute",
+      "category": "engineering",
+      "moralQuestion": "truth",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Nera Vale and Olen Das disagree over a pressured report.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "publish measurements",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "allow audited state repair",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "commission independent survey",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "falsified repair records remain remembered",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-missing-ferry-passenger",
+      "title": "Missing Ferry Passenger",
+      "category": "transport",
+      "moralQuestion": "privacy",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Tiri Coast protects a passenger's location from an officer.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "honor privacy and find safe shelter",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "seek a documented warrant",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "broker a voluntary witness interview",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "NPC private location never leaks automatically",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-worker-s-breath",
+      "title": "Worker's Breath",
+      "category": "labor",
+      "moralQuestion": "care",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Rail workers ask whether a damaged converter can be safely operated.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "halt operation and repair",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "organize partial service with safeguards",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "report supervisor negligence",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "affected shifts and wages persist",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-fungal-rootline",
+      "title": "Fungal Rootline",
+      "category": "ecology",
+      "moralQuestion": "consent",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Jaspey caretakers report a damaged fungal corridor.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "negotiate harvest limits",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "restore safe mycelium",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "isolate contaminated growth",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "recovered habitat changes future route clues",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-first-lamp-after-rain",
+      "title": "First Lamp After Rain",
+      "category": "household",
+      "moralQuestion": "trust",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A public shelter has a single damaged Totoafi-fed light source.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "repair certified converter",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "reroute power transparently",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "stage nonpowered lighting",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "residents remember access and fairness",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-the-borrowed-signature",
+      "title": "The Borrowed Signature",
+      "category": "inquiry",
+      "moralQuestion": "evidence",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A forged survey seal changes a legal permit.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "compare physical seal",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "mediate public review",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "uncover provenance via testimony",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "legal rights and gossip diverge",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-skyship-load-notice",
+      "title": "Skyship Load Notice",
+      "category": "transport",
+      "moralQuestion": "safety",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A skyship's disclosed cargo exceeds its certified lift margin.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "reduce cargo",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "repair lattice and retest",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "delay and arrange other passage",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "time and safety flags persist",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-wet-ceiling-crossing",
+      "title": "Wet Ceiling Crossing",
+      "category": "ancestry",
+      "moralQuestion": "rescue",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A flooded passage isolates a supply crew.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "use wet climbing with Dril'thar help",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "secure mundane rope route",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "open alternate accessible path",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "survivors retain specific witnesses",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-chamber-of-two-metals",
+      "title": "Chamber of Two Metals",
+      "category": "engineering",
+      "moralQuestion": "stewardship",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Discarded Dothwebia fouls a natural hot spring.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "hire safe clean-up",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "trace disposal origin",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "suspend plant operation",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "contaminated site requires staged restoration",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-three-names-one-grave",
+      "title": "Three Names, One Grave",
+      "category": "funeral",
+      "moralQuestion": "memory",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Two registers contradict a survivor's account.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "compare documentary provenance",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "respectfully question witnesses",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "mark uncertainty pending recovery",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "no invented testimony or forced spirit answers",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-the-silent-letter",
+      "title": "The Silent Letter",
+      "category": "psionics",
+      "moralQuestion": "consent",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A courier offers a mental message but recipient did not consent.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "request explicit opt-in",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "deliver physical message",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "decline delivery",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "ward and privacy choices respected",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-unpaid-apprentices",
+      "title": "Unpaid Apprentices",
+      "category": "labor",
+      "moralQuestion": "agency",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A workshop trains students but fails to pay promised wages.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "mediate fair contract",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "document wage theft",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "propose cooperative apprenticeship",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "contracts persist, no child forced work",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-dust-carried-oath",
+      "title": "Dust-Carried Oath",
+      "category": "social",
+      "moralQuestion": "culture",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A council's deliberation is overwhelmed by noise and confusion.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "facilitate noncoercive shared signals",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "arrange quiet accessible assembly",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "record dissenting votes accurately",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "no forced agreement",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-a-mill-on-borrowed-time",
+      "title": "A Mill on Borrowed Time",
+      "category": "resources",
+      "moralQuestion": "ecology",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A damaged gear threatens water and a village's irrigation.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "telekinetic alignment + proper repair",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "dismantle and restore foundation",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "fund alternate channels",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "water access affects later farming",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-the-jealous-machine",
+      "title": "The Jealous Machine",
+      "category": "technology",
+      "moralQuestion": "evidence",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "An unstable converter creates false readings that seem like intent.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "verify with independent instrument",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "inspect Dothwebia service",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "shut down with care",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "machine not declared sentient without evidence",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-silkwind-cargo-claim",
+      "title": "Silkwind Cargo Claim",
+      "category": "trade",
+      "moralQuestion": "economy",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Lost cargo is reported twice by competing owners.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "trace item ledger",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "hear both claimants",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "hold cargo pending legal decision",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "provenance and trade trust updated",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-the-rain-path-nursery",
+      "title": "The Rain-Path Nursery",
+      "category": "family",
+      "moralQuestion": "care",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A guardian's travel plan exposes a child to a risky crossing.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "arrange trusted childcare",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "improve the route",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "postpone trip",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "child remains safe and has durable identity",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-the-same-night-two-witnesses",
+      "title": "The Same Night, Two Witnesses",
+      "category": "investigation",
+      "moralQuestion": "memory",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Witnesses to an arrest remember the order differently.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "build evidence chronology",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "host voluntary witness circle",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "disclose uncertainty openly",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "no psychic extraction",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-pact-in-the-workhouse",
+      "title": "Pact in the Workhouse",
+      "category": "class",
+      "moralQuestion": "labor",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Infernal legal terms burden a crew beyond what was stated.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "examine contract",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "challenge coercive term",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "negotiate substitute duty",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "class affiliation does not decide truth",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-reflections-of-the-missing",
+      "title": "Reflections of the Missing",
+      "category": "magic",
+      "moralQuestion": "investigation",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A lost person's trace appears in two water mirrors.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "test prior visual record",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "speak with local relatives",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "track physical route",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "illusion never proves telepresence",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-repair-before-honor",
+      "title": "Repair Before Honor",
+      "category": "factions",
+      "moralQuestion": "autonomy",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A Dominion sponsor offers an honorific for suppressing a safety report.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "refuse and publish",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "accept limited audited contract",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "expose pressure through workers",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "elite title not free character-creation grant",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-the-last-safe-wharf",
+      "title": "The Last Safe Wharf",
+      "category": "travel",
+      "moralQuestion": "accessibility",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "A damaged boarding ramp blocks passengers during evacuation.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "repair accessible access",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "arrange ground-level transfer",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "divert to a usable verified berth",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "route choices affect evacuation",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-a-coin-in-six-colors",
+      "title": "A Coin in Six Colors",
+      "category": "economy",
+      "moralQuestion": "trade",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Merchant totals disagree after denomination exchanges.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "audit radix-10 ledger",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "honor genuine credit",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "challenge fraud without accusation",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "wallet event log prevents duplicate charge",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "blueprint-children-of-the-archive",
+      "title": "Children of the Archive",
+      "category": "family",
+      "moralQuestion": "continuity",
+      "era": "Classical Belavadós, main campaign start 213 CE; placement must be canon-verified",
+      "status": "DESIGN_BLUEPRINT_NOT_PLAYABLE_QUEST",
+      "hook": "Guardian records are threatened by approaching destruction.",
+      "approaches": [
+        {
+          "id": "A",
+          "choice": "preserve kinship documents",
+          "mechanicalHook": "select any source-valid skill/spell/psionic approach; require grounded resources and one coherent tactic"
+        },
+        {
+          "id": "B",
+          "choice": "find voluntary sponsors",
+          "mechanicalHook": "distinct social/engineering/faction approach with visible consent and persistent cost"
+        },
+        {
+          "id": "C",
+          "choice": "relocate safely",
+          "mechanicalHook": "third route allows independence, delay, retreat or different proof"
+        }
+      ],
+      "persistentFallout": "child identity and care persists beyond quest resolution",
+      "factionReactivity": "Individual NPC/faction response conditional on direct knowledge and actual results; no telepathic world reputation",
+      "failureForward": "Return with new evidence, hire help, withdraw, or accept bounded documented cost; never softlock the whole campaign",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Eight-Axis Covenant — Starting Profile",
+  "questionCount": 24,
+  "questions": [
+    {
+      "id": "alt-01",
+      "axis": "altruism",
+      "scenario": "A bridge crew can repair only one crossing before the storm. Who supplies the last spare beam?",
+      "choices": [
+        {
+          "id": "alt-01-P",
+          "text": "Offer it to the crew if another supply can be secured without delaying your trip.",
+          "units": {
+            "altruism": 0
+          }
+        },
+        {
+          "id": "alt-01-H",
+          "text": "Give it up for stranded strangers although your own passage will be lost.",
+          "units": {
+            "altruism": 1
+          }
+        },
+        {
+          "id": "alt-01-L",
+          "text": "Claim it for your own paid crossing, under the same permit terms as everyone else.",
+          "units": {
+            "altruism": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "alt-02",
+      "axis": "altruism",
+      "scenario": "An apprentice earned a grant you also need. A clerk offers you a lawful chance to revise the award.",
+      "choices": [
+        {
+          "id": "alt-02-H",
+          "text": "Withdraw your claim when you learn the apprentice has no other safe option.",
+          "units": {
+            "altruism": 1
+          }
+        },
+        {
+          "id": "alt-02-L",
+          "text": "Argue for your own case even knowing the apprentice loses the only place.",
+          "units": {
+            "altruism": -1
+          }
+        },
+        {
+          "id": "alt-02-P",
+          "text": "Ask for a transparent review and accept whichever claim prevails.",
+          "units": {
+            "altruism": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "alt-03",
+      "axis": "altruism",
+      "scenario": "A relief kitchen has one surplus crate after promised portions are packed.",
+      "choices": [
+        {
+          "id": "alt-03-L",
+          "text": "Take the paid salvage right for your household before any new claimants arrive.",
+          "units": {
+            "altruism": -1
+          }
+        },
+        {
+          "id": "alt-03-P",
+          "text": "Wait for the next inventory to determine whether anyone else has a stronger claim.",
+          "units": {
+            "altruism": 0
+          }
+        },
+        {
+          "id": "alt-03-H",
+          "text": "Carry it at personal cost to an overlooked family even though you could legally keep it.",
+          "units": {
+            "altruism": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "law-01",
+      "axis": "lawfulness",
+      "scenario": "A ferryman is ordered to use a new crossing registry that excludes a remote hamlet.",
+      "choices": [
+        {
+          "id": "law-01-H",
+          "text": "Follow the registry and petition officials for a formal amendment.",
+          "units": {
+            "lawfulness": 1
+          }
+        },
+        {
+          "id": "law-01-L",
+          "text": "Carry villagers outside the registry in open defiance and document why.",
+          "units": {
+            "lawfulness": -1
+          }
+        },
+        {
+          "id": "law-01-P",
+          "text": "Seek a temporary exception while the hamlet challenges the rule.",
+          "units": {
+            "lawfulness": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "law-02",
+      "axis": "lawfulness",
+      "scenario": "An emergency bell has a strict rule: only trained wardens may sound it.",
+      "choices": [
+        {
+          "id": "law-02-L",
+          "text": "Sound it yourself now and accept investigation afterward.",
+          "units": {
+            "lawfulness": -1
+          }
+        },
+        {
+          "id": "law-02-P",
+          "text": "Find a warden unless delay would clearly put lives at risk.",
+          "units": {
+            "lawfulness": 0
+          }
+        },
+        {
+          "id": "law-02-H",
+          "text": "Use the prescribed warden channel despite the inconvenience.",
+          "units": {
+            "lawfulness": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "law-03",
+      "axis": "lawfulness",
+      "scenario": "A town assembly suspends an old market license without consulting stallholders.",
+      "choices": [
+        {
+          "id": "law-03-P",
+          "text": "Negotiate a trial market while keeping a legal appeal open.",
+          "units": {
+            "lawfulness": 0
+          }
+        },
+        {
+          "id": "law-03-H",
+          "text": "Close your stall and pursue a vote to restore its license.",
+          "units": {
+            "lawfulness": 1
+          }
+        },
+        {
+          "id": "law-03-L",
+          "text": "Organize an unlicensed market at once to test the suspension.",
+          "units": {
+            "lawfulness": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "coo-01",
+      "axis": "cooperation",
+      "scenario": "Two repair guilds dispute which team will lead a dam rescue.",
+      "choices": [
+        {
+          "id": "coo-01-L",
+          "text": "Challenge the other leader and settle direction through direct contest.",
+          "units": {
+            "cooperation": -1
+          }
+        },
+        {
+          "id": "coo-01-P",
+          "text": "Propose parallel tasks but keep authority open until the water is measured.",
+          "units": {
+            "cooperation": 0
+          }
+        },
+        {
+          "id": "coo-01-H",
+          "text": "Invite both guilds into a shared plan with jointly checked responsibilities.",
+          "units": {
+            "cooperation": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "coo-02",
+      "axis": "cooperation",
+      "scenario": "A stranger knows a route to missing hikers but insists on joining the search.",
+      "choices": [
+        {
+          "id": "coo-02-P",
+          "text": "Test their route first, then decide whether to work together.",
+          "units": {
+            "cooperation": 0
+          }
+        },
+        {
+          "id": "coo-02-H",
+          "text": "Agree on signals and search as a team, sharing the risk.",
+          "units": {
+            "cooperation": 1
+          }
+        },
+        {
+          "id": "coo-02-L",
+          "text": "Demand their route and proceed alone to avoid divided control.",
+          "units": {
+            "cooperation": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "coo-03",
+      "axis": "cooperation",
+      "scenario": "Three neighbors want access to the same damaged workshop.",
+      "choices": [
+        {
+          "id": "coo-03-H",
+          "text": "Negotiate a pooled repair schedule and help the slowest neighbor.",
+          "units": {
+            "cooperation": 1
+          }
+        },
+        {
+          "id": "coo-03-L",
+          "text": "Compete for the first available slot and defend the result.",
+          "units": {
+            "cooperation": -1
+          }
+        },
+        {
+          "id": "coo-03-P",
+          "text": "Use a rotating schedule only if deadlines make it feasible.",
+          "units": {
+            "cooperation": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "hon-01",
+      "axis": "honor",
+      "scenario": "You promised a witness confidentiality; revealing their location would speed a hearing.",
+      "choices": [
+        {
+          "id": "hon-01-P",
+          "text": "Seek their consent before deciding whether to reveal the location.",
+          "units": {
+            "honor": 0
+          }
+        },
+        {
+          "id": "hon-01-H",
+          "text": "Keep the promise and explain the delay even if you lose the hearing.",
+          "units": {
+            "honor": 1
+          }
+        },
+        {
+          "id": "hon-01-L",
+          "text": "Reveal only the location without seeking consent because the hearing may protect other people.",
+          "units": {
+            "honor": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "hon-02",
+      "axis": "honor",
+      "scenario": "A trader accidentally undercharges you for a rare component.",
+      "choices": [
+        {
+          "id": "hon-02-H",
+          "text": "Return immediately and pay the agreed price at your own expense.",
+          "units": {
+            "honor": 1
+          }
+        },
+        {
+          "id": "hon-02-L",
+          "text": "Accept the lower total to keep an urgent delivery on time, though you know it is a mistake.",
+          "units": {
+            "honor": -1
+          }
+        },
+        {
+          "id": "hon-02-P",
+          "text": "Ask for a recount only if the discrepancy survives the next tally.",
+          "units": {
+            "honor": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "hon-03",
+      "axis": "honor",
+      "scenario": "A rival offers a duel on terms you accepted; then they are injured before it begins.",
+      "choices": [
+        {
+          "id": "hon-03-L",
+          "text": "Proceed under the written terms because delaying risks the people awaiting the outcome.",
+          "units": {
+            "honor": -1
+          }
+        },
+        {
+          "id": "hon-03-P",
+          "text": "Pause until both parties can renegotiate the conditions.",
+          "units": {
+            "honor": 0
+          }
+        },
+        {
+          "id": "hon-03-H",
+          "text": "Honor the intended fair terms and offer a later contest.",
+          "units": {
+            "honor": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "mer-01",
+      "axis": "mercy",
+      "scenario": "A defeated raider offers to identify the stolen supplies if spared.",
+      "choices": [
+        {
+          "id": "mer-01-H",
+          "text": "Spare them and arrange safe custody and a fair hearing despite cost.",
+          "units": {
+            "mercy": 1
+          }
+        },
+        {
+          "id": "mer-01-L",
+          "text": "Enforce the announced severe penalty to deter another raid, despite a safe custody option.",
+          "units": {
+            "mercy": -1
+          }
+        },
+        {
+          "id": "mer-01-P",
+          "text": "Hold them safely while verifying both testimony and risk.",
+          "units": {
+            "mercy": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "mer-02",
+      "axis": "mercy",
+      "scenario": "A thief has returned the medicine they stole; the town wants exile.",
+      "choices": [
+        {
+          "id": "mer-02-L",
+          "text": "Support the town’s established exile policy to reassure households still afraid of theft.",
+          "units": {
+            "mercy": -1
+          }
+        },
+        {
+          "id": "mer-02-P",
+          "text": "Ask for restitution and a careful review of future risk.",
+          "units": {
+            "mercy": 0
+          }
+        },
+        {
+          "id": "mer-02-H",
+          "text": "Sponsor supervised restitution and advocate a chance to remain.",
+          "units": {
+            "mercy": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "mer-03",
+      "axis": "mercy",
+      "scenario": "A harmful guard admits the abuse of a neighbor and offers to testify.",
+      "choices": [
+        {
+          "id": "mer-03-P",
+          "text": "Hear the testimony before recommending a proportionate consequence.",
+          "units": {
+            "mercy": 0
+          }
+        },
+        {
+          "id": "mer-03-H",
+          "text": "Seek a path to restitution that limits punishment without denying harm.",
+          "units": {
+            "mercy": 1
+          }
+        },
+        {
+          "id": "mer-03-L",
+          "text": "Oppose mitigation because victims were promised a full penalty, even if testimony repairs other harm.",
+          "units": {
+            "mercy": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "tra-01",
+      "axis": "transformation",
+      "scenario": "A floodplain town has used the same bank walls for generations; new measurements show failure.",
+      "choices": [
+        {
+          "id": "tra-01-L",
+          "text": "Keep the walls and adapt repairs within the old plan.",
+          "units": {
+            "transformation": -1
+          }
+        },
+        {
+          "id": "tra-01-P",
+          "text": "Run a small trial of the new design before committing.",
+          "units": {
+            "transformation": 0
+          }
+        },
+        {
+          "id": "tra-01-H",
+          "text": "Replace the plan broadly and fund the difficult transition.",
+          "units": {
+            "transformation": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "tra-02",
+      "axis": "transformation",
+      "scenario": "An archive uses only family names for ownership, excluding adopted families.",
+      "choices": [
+        {
+          "id": "tra-02-P",
+          "text": "Pilot a parallel registry and compare disputes.",
+          "units": {
+            "transformation": 0
+          }
+        },
+        {
+          "id": "tra-02-H",
+          "text": "Rewrite the ownership rules to recognize families on equal terms.",
+          "units": {
+            "transformation": 1
+          }
+        },
+        {
+          "id": "tra-02-L",
+          "text": "Preserve the old registry and add case-by-case exceptions.",
+          "units": {
+            "transformation": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "tra-03",
+      "axis": "transformation",
+      "scenario": "A farming cooperative is offered a safe but unfamiliar irrigation method.",
+      "choices": [
+        {
+          "id": "tra-03-H",
+          "text": "Reorganize the cooperative to adopt the proven new method widely.",
+          "units": {
+            "transformation": 1
+          }
+        },
+        {
+          "id": "tra-03-L",
+          "text": "Favor old methods and repair known channels first.",
+          "units": {
+            "transformation": -1
+          }
+        },
+        {
+          "id": "tra-03-P",
+          "text": "Test the method on one field with clear consent.",
+          "units": {
+            "transformation": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "aut-01",
+      "axis": "autonomy",
+      "scenario": "Your chosen household duty conflicts with an independent expedition you want.",
+      "choices": [
+        {
+          "id": "aut-01-P",
+          "text": "Ask the household to renegotiate who covers it.",
+          "units": {
+            "autonomy": 0
+          }
+        },
+        {
+          "id": "aut-01-H",
+          "text": "Arrange replacement care and choose your own expedition.",
+          "units": {
+            "autonomy": 1
+          }
+        },
+        {
+          "id": "aut-01-L",
+          "text": "Let the duty determine your route for this season.",
+          "units": {
+            "autonomy": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "aut-02",
+      "axis": "autonomy",
+      "scenario": "A respected mentor assigns you a path after training, although you are free to decline.",
+      "choices": [
+        {
+          "id": "aut-02-H",
+          "text": "Choose your own specialization and explain it honestly.",
+          "units": {
+            "autonomy": 1
+          }
+        },
+        {
+          "id": "aut-02-L",
+          "text": "Accept the assigned role because the relationship calls for it.",
+          "units": {
+            "autonomy": -1
+          }
+        },
+        {
+          "id": "aut-02-P",
+          "text": "Discuss a temporary posting before making a long-term choice.",
+          "units": {
+            "autonomy": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "aut-03",
+      "axis": "autonomy",
+      "scenario": "A town offers you a permanent post but asks you to surrender free travel.",
+      "choices": [
+        {
+          "id": "aut-03-L",
+          "text": "Take the post to fulfill the community obligation you value.",
+          "units": {
+            "autonomy": -1
+          }
+        },
+        {
+          "id": "aut-03-P",
+          "text": "Request seasonal service with time to reconsider.",
+          "units": {
+            "autonomy": 0
+          }
+        },
+        {
+          "id": "aut-03-H",
+          "text": "Decline and serve the town on terms you set yourself.",
+          "units": {
+            "autonomy": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "res-01",
+      "axis": "restraint",
+      "scenario": "A powerful device would end a siege faster, but its effects are uncertain.",
+      "choices": [
+        {
+          "id": "res-01-H",
+          "text": "Delay activation and set safeguards even though pressure grows.",
+          "units": {
+            "restraint": 1
+          }
+        },
+        {
+          "id": "res-01-L",
+          "text": "Activate it before testing if it can save your immediate position.",
+          "units": {
+            "restraint": -1
+          }
+        },
+        {
+          "id": "res-01-P",
+          "text": "Limit its output while another team checks the risk.",
+          "units": {
+            "restraint": 0
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "res-02",
+      "axis": "restraint",
+      "scenario": "A rival insults you in a tense negotiation.",
+      "choices": [
+        {
+          "id": "res-02-L",
+          "text": "Answer immediately with the harshest tactic available.",
+          "units": {
+            "restraint": -1
+          }
+        },
+        {
+          "id": "res-02-P",
+          "text": "Ask for a pause if the next exchange becomes heated.",
+          "units": {
+            "restraint": 0
+          }
+        },
+        {
+          "id": "res-02-H",
+          "text": "Regulate your response and ask for a concrete remedy.",
+          "units": {
+            "restraint": 1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    },
+    {
+      "id": "res-03",
+      "axis": "restraint",
+      "scenario": "An uncommon energy tonic will help for a night but may impair judgment.",
+      "choices": [
+        {
+          "id": "res-03-P",
+          "text": "Try a small supervised amount if the need is real.",
+          "units": {
+            "restraint": 0
+          }
+        },
+        {
+          "id": "res-03-H",
+          "text": "Refuse the dose until its effect can be responsibly evaluated.",
+          "units": {
+            "restraint": 1
+          }
+        },
+        {
+          "id": "res-03-L",
+          "text": "Use the maximum permitted dose to keep up with the caravan.",
+          "units": {
+            "restraint": -1
+          }
+        }
+      ],
+      "scoringEvidence": "One targeted axis; cross-axis changes require a separate contextual gameplay event."
+    }
+  ],
+  "algorithm": {
+    "initialScore": 1500,
+    "pointsPerUnit": 500,
+    "unitsPerQuestion": [
+      -1,
+      0,
+      1
+    ],
+    "axisFormula": "score[axis] = clamp(1500 + 500 * sum(chosen.units[axis]), 0, 3000)",
+    "uniqueAnswerPerQuestion": true,
+    "neutralIsExactly": 1500,
+    "bandLookup": "See alignment_scoring.json",
+    "namedAxisOrder": [
+      "altruism",
+      "lawfulness",
+      "cooperation",
+      "honor"
+    ],
+    "keyDigitMap": {
+      "altruism": {
+        "LOW": "0",
+        "NEUTRAL": "1",
+        "HIGH": "2"
+      },
+      "lawfulness": {
+        "HIGH": "0",
+        "NEUTRAL": "1",
+        "LOW": "2"
+      },
+      "cooperation": {
+        "HIGH": "0",
+        "NEUTRAL": "1",
+        "LOW": "2"
+      },
+      "honor": {
+        "LOW": "0",
+        "NEUTRAL": "1",
+        "HIGH": "2"
+      }
+    },
+    "catalogLookup": "Join four digits in namedAxisOrder; find exact catalog.key in alignment_81_types.json. Do not infer key from a type name."
+  },
+  "choiceOrderMeaning": "Answers are displayed in the file order; no choice grants a gameplay reward."
+}

@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": "1.1.0",
+  "game": "Rise of Ruqorakai",
+  "edition": "single-player Classical Belavadós",
+  "approval": "Races/names/ancestries/appearance are author-approved or source-documented; numeric buffs, skill assignment and affinity effects are new PROPOSED game design",
+  "racesCount": 16,
+  "mixedHeritagesCount": 6,
+  "eightFacetCreation": {
+    "facetMin": 1,
+    "facetCreationMax": 4,
+    "facets": [
+      "attunement",
+      "awareness",
+      "finesse",
+      "might",
+      "presence",
+      "reason",
+      "resolve",
+      "vigor"
+    ],
+    "baselineTotal": 8,
+    "raceGrantedFacetPoints": 2,
+    "freeAllocationPoints": 10,
+    "creationTotal": 20,
+    "postCreationCap": 6
+  },
+  "universalSkillCreation": {
+    "raceGrantedRank1Skills": 2,
+    "discretionaryRank1Skills": 2,
+    "discretionaryRank2Skills": 1,
+    "maxStartingSkillRank": 2,
+    "distinctSkillsAtCreation": 5,
+    "totalStartingSkillRanks": 6
+  },
+  "schoolAffinityRule": {
+    "primaryTrainingEffortBonus": 1,
+    "secondaryTrainingEffortBonus": 0,
+    "appliesTo": "genuine learning/practice demonstrations in the named school only; not damage, not spell casting, not rank gain",
+    "noLockout": true,
+    "startingSchoolRanksRemainZero": true,
+    "subtypeOverrides": "When chosen, primary school affinity becomes the listed override; secondary stays the parent profile unless it equals the new primary, then it becomes original primary."
+  },
+  "heritageSelectionRule": {
+    "requireFirstSpeciesSelection": true,
+    "requireDocumentedCompatibleParentPair": true,
+    "allowedPairs": {
+      "Kalus’aan": [
+        "Aza’raan",
+        "Kaluseban"
+      ],
+      "Kalusogal": [
+        "Tamhiogal",
+        "Kaluseban"
+      ],
+      "Aza’zira": [
+        "Aza’raan",
+        "Iamhazira"
+      ],
+      "Aza’raan with Deorbasun ancestry": [
+        "Aza’raan",
+        "Deorbasun"
+      ],
+      "Aza’raan with Zirramunis ancestry": [
+        "Aza’raan",
+        "Zirramunis"
+      ],
+      "Aza’raan with Gandirosha ancestry": [
+        "Aza’raan",
+        "Gandirosha"
+      ]
+    },
+    "requiresExplicitKalusogalTidebornLineageEvidence": true,
+    "noBuffStacking": true,
+    "noArbitraryHeritageCombinations": true
+  },
+  "records": [
+    {
+      "id": "dril-thar",
+      "name": "Dril'thar",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "finesse": 1,
+        "awareness": 1
+      },
+      "baseUniversalSkills": {
+        "fieldcraft": 1,
+        "navigation": 1
+      },
+      "primarySchoolAffinity": "nature",
+      "secondarySchoolAffinity": "elemental",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Small to modestly sized amphibious people, usually about one to four feet tall, with sinewy limbs, damp protective skin, webbed hands and feet, and often a powerful prehensile tail. Sensory fins or frills can frame the head. Large reflective eyes, color-shifting patterns, and luminous markings permit both speech and visual expression. They can move upright or on four limbs; moisture is essential to their health.",
+      "subtypes": [
+        {
+          "name": "Grassland",
+          "appearance": "Light sky blue, pale tan or sun-washed gold surfaces adapted to open wet meadows. Legs remain strong for leaping and traversing shallow water.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-dril-thar-grassland",
+          "practicedAbilityId": "heritage-practice-dril-thar-grassland"
+        },
+        {
+          "name": "Lush Forest",
+          "appearance": "Moss green, bark brown and lichen gray coloring; fine rootlike patterns help bodies blend into shaded wet woodland.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-dril-thar-lush-forest",
+          "practicedAbilityId": "heritage-practice-dril-thar-lush-forest"
+        },
+        {
+          "name": "Marsh",
+          "appearance": "Peat brown, slate gray and murky green mottling, often with a denser protective skin coating for stagnant wetlands.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-dril-thar-marsh",
+          "practicedAbilityId": "heritage-practice-dril-thar-marsh"
+        },
+        {
+          "name": "Rainforest",
+          "appearance": "Vivid emerald, sapphire or violet skins carrying bright bioluminescent rainlike markings and pronounced sensory frills.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-dril-thar-rainforest",
+          "practicedAbilityId": "heritage-practice-dril-thar-rainforest"
+        },
+        {
+          "name": "Ocean",
+          "appearance": "Ocean lineages may be slightly larger, with elongated swimming profiles, reflective seafoam or deep blue skin, and strong tails.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-dril-thar-ocean",
+          "practicedAbilityId": "heritage-practice-dril-thar-ocean"
+        },
+        {
+          "name": "Reef",
+          "appearance": "Brilliant reds, turquoise, luminous pink and textured coral-like patterning; fins and webbing support reef-water movement.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-dril-thar-reef",
+          "practicedAbilityId": "heritage-practice-dril-thar-reef"
+        }
+      ],
+      "playingNote": "Amphibious route-finding, concealment and wetland awareness; maintain hydration.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-dril-thar-passive",
+        "race-dril-thar-active",
+        "race-dril-thar-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "kaluseban",
+      "name": "Kaluseban",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "reason": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "inquiry": 1,
+        "mixtures": 1
+      },
+      "primarySchoolAffinity": "arcane",
+      "secondarySchoolAffinity": "spirit",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Tall, slender, graceful magic-dependent humanoids with features that vary markedly among bloodlines. Skin may range from pale ivory through earth green and brown to deep sapphire. Eyes glow faintly in the color of their affinity, while fine hair can shimmer or float in dense ambient magic. Appearance should communicate personal lineage, not a single uniform skin color.",
+      "subtypes": [
+        {
+          "name": "Psionic",
+          "appearance": "psionic light in the eyes or temple markings can be an individual appearance cue.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kaluseban-psionic",
+          "practicedAbilityId": "heritage-practice-kaluseban-psionic"
+        },
+        {
+          "name": "Swamp",
+          "appearance": "Wetland greens and browns with reed-like markings are characteristic possible looks. The historic text describes woodland and marsh-linked ancestors, but not every detail of this current label.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kaluseban-swamp",
+          "practicedAbilityId": "heritage-practice-kaluseban-swamp"
+        },
+        {
+          "name": "Arcane",
+          "appearance": "Luminous pale or violet skin and shifting magical markings are among the approved options for an arcane lineage.",
+          "primarySchoolOverride": "arcane",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kaluseban-arcane",
+          "practicedAbilityId": "heritage-practice-kaluseban-arcane"
+        },
+        {
+          "name": "Dark",
+          "appearance": "Low-light, shadow-touched coloring and dim luminescence can occur in this bloodline.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kaluseban-dark",
+          "practicedAbilityId": "heritage-practice-kaluseban-dark"
+        },
+        {
+          "name": "Stone",
+          "appearance": "Source describes granite, sandstone and muted moonstone coloration, crystalline highlights, and markings reminiscent of stone inscriptions.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kaluseban-stone",
+          "practicedAbilityId": "heritage-practice-kaluseban-stone"
+        },
+        {
+          "name": "Oceanic",
+          "appearance": "Pearlescent aquamarine or tide-blue color and water-adapted accents are approved visual options.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kaluseban-oceanic",
+          "practicedAbilityId": "heritage-practice-kaluseban-oceanic"
+        }
+      ],
+      "playingNote": "Magic-dependent perception and careful manipulation; lineage changes the easiest practice.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-kaluseban-passive",
+        "race-kaluseban-active",
+        "race-kaluseban-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "azrahai",
+      "name": "Azrahai",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "might": 1,
+        "vigor": 1
+      },
+      "baseUniversalSkills": {
+        "warding": 1,
+        "fieldcraft": 1
+      },
+      "primarySchoolAffinity": "elemental",
+      "secondarySchoolAffinity": "arcane",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Original Aza'ran draconic people whose living anatomy includes scales, a powerful tail, clawed hands, facial ridges and, where appropriate to lineage, wings. Bodies range from heavy mineral-armored to long and streamlined. Ancient records call these same people Azh’raim; their modern name is Azrahai.",
+      "subtypes": [
+        {
+          "name": "Noitzideq",
+          "appearance": "Tall with layered green or blue-green scales, gold and dark speckles, feather-edged aerodynamic wings, and a muscular tail.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-noitzideq",
+          "practicedAbilityId": "heritage-practice-azrahai-noitzideq"
+        },
+        {
+          "name": "Saelftum",
+          "appearance": "Massive, volcanic-adapted build with charcoal or black scales, amber and red accents, broad wings, horns and molten-looking fissures.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-saelftum",
+          "practicedAbilityId": "heritage-practice-azrahai-saelftum"
+        },
+        {
+          "name": "Jazwed",
+          "appearance": "Coarse red-green iridescent scales, crystal clusters, dense muscular frame and shorter gliding wings adapted to heat.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-jazwed",
+          "practicedAbilityId": "heritage-practice-azrahai-jazwed"
+        },
+        {
+          "name": "Khoalaros",
+          "appearance": "Long aquatic body with dark reflective scales, bioluminescent veins, webbed extremities, dorsal fins and swimming-capable wings and tail.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-khoalaros",
+          "practicedAbilityId": "heritage-practice-azrahai-khoalaros"
+        },
+        {
+          "name": "Gauksneth",
+          "appearance": "Pale sand-colored crystalline scales, slim limbs and long sail-like wings suited to arid terrain.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-gauksneth",
+          "practicedAbilityId": "heritage-practice-azrahai-gauksneth"
+        },
+        {
+          "name": "Tuorszom",
+          "appearance": "Gray, brown and black layered scales with mineral streaks, protective plates, and broad climbing hands and feet.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-tuorszom",
+          "practicedAbilityId": "heritage-practice-azrahai-tuorszom"
+        },
+        {
+          "name": "Taudinax",
+          "appearance": "Dark iridescent scales, semi-translucent patches, silent wings, elongated fingers and a flexible tail.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-taudinax",
+          "practicedAbilityId": "heritage-practice-azrahai-taudinax"
+        },
+        {
+          "name": "Gouxelq",
+          "appearance": "Deep blue metallic scales, crystal protrusions on shoulders and knuckles, heavy frame and broad flight wings.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-gouxelq",
+          "practicedAbilityId": "heritage-practice-azrahai-gouxelq"
+        },
+        {
+          "name": "Vautaces",
+          "appearance": "Smooth ruby-red and cream scales with radiant crystal edging, long fingers, elegant wings and fine facial ridges.",
+          "primarySchoolOverride": "holy",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-azrahai-vautaces",
+          "practicedAbilityId": "heritage-practice-azrahai-vautaces"
+        }
+      ],
+      "playingNote": "Scaled body and powerful tail can alter travel/cover options; wings depend on bloodline.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-azrahai-passive",
+        "race-azrahai-active",
+        "race-azrahai-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "panolima",
+      "name": "Panolima",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "resolve": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "fieldcraft": 1,
+        "mixtures": 1
+      },
+      "primarySchoolAffinity": "elemental",
+      "secondarySchoolAffinity": "arcane",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "People whose bodies visibly reflect one of five elemental affinities, rather than a separate generic Elementaris species. Some are solid as stone, some carry ember patterns, others appear fluid, airy or illuminated by magical energy. Their silhouettes and voices may change with the environment; none of those forms should be mistaken for a separate current species.",
+      "subtypes": [
+        {
+          "name": "Earth",
+          "appearance": "Bark or stone textured skin, mosslike hair, weighty build, earthy fissures and a deep resonant voice.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-panolima-earth",
+          "practicedAbilityId": "heritage-practice-panolima-earth"
+        },
+        {
+          "name": "Fire",
+          "appearance": "Glowing ember veins, heatlike shimmer and hair that can suggest flame; specific color and physiology vary.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-panolima-fire",
+          "practicedAbilityId": "heritage-practice-panolima-fire"
+        },
+        {
+          "name": "Water",
+          "appearance": "Fluid, reflective skin and flowing hair or limbs that resemble currents; water effects need not imply constant liquid anatomy.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-panolima-water",
+          "practicedAbilityId": "heritage-practice-panolima-water"
+        },
+        {
+          "name": "Air",
+          "appearance": "Light, wind-swept features and shifting translucency, with clothing or hair that seems moved by unseen breezes.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-panolima-air",
+          "practicedAbilityId": "heritage-practice-panolima-air"
+        },
+        {
+          "name": "Aether",
+          "appearance": "Luminous magical auras, irregular light patterns and other non-elemental arcane features.",
+          "primarySchoolOverride": "arcane",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-panolima-aether",
+          "practicedAbilityId": "heritage-practice-panolima-aether"
+        }
+      ],
+      "playingNote": "Visible elemental manifestation informs safe environmental techniques; elemental form is a choice.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-panolima-passive",
+        "race-panolima-active",
+        "race-panolima-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "jaspey",
+      "name": "Jaspey",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "awareness": 1,
+        "resolve": 1
+      },
+      "baseUniversalSkills": {
+        "fieldcraft": 1,
+        "mixtures": 1
+      },
+      "primarySchoolAffinity": "nature",
+      "secondarySchoolAffinity": "spirit",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Jaspey are recognized as one people with three established forms, Mosscap, Gloomtail, and Rotcap. Each form has identifiable surface markings or anatomy. Their shared underlying body plan is not specified in the surviving current reference, so no extra height, limb count, or facial anatomy is invented here.",
+      "subtypes": [
+        {
+          "name": "Mosscap",
+          "appearance": "A moss-textured head or crown, with soft green-brown highlights.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-jaspey-mosscap",
+          "practicedAbilityId": "heritage-practice-jaspey-mosscap"
+        },
+        {
+          "name": "Gloomtail",
+          "appearance": "A shadow-adapted tail or low-light markings.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-jaspey-gloomtail",
+          "practicedAbilityId": "heritage-practice-jaspey-gloomtail"
+        },
+        {
+          "name": "Rotcap",
+          "appearance": "Dark fungal or decay-associated patterning.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-jaspey-rotcap",
+          "practicedAbilityId": "heritage-practice-jaspey-rotcap"
+        }
+      ],
+      "playingNote": "Fungal and low-light perception; do not turn Rotcap into compulsory undeath.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-jaspey-passive",
+        "race-jaspey-active",
+        "race-jaspey-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "deorbasun",
+      "name": "Deorbasun",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "vigor": 1,
+        "awareness": 1
+      },
+      "baseUniversalSkills": {
+        "bonding": 1,
+        "fieldcraft": 1
+      },
+      "primarySchoolAffinity": "nature",
+      "secondarySchoolAffinity": "spirit",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Tall to towering magical shapeshifters, sometimes feline or beastlike, whose physiques vary from muscular to lithe. Fur, scales or earth-toned skin, reflective eyes, wings, tails or other animal features vary according to the individual's soul bond. No single default animal form applies to every member.",
+      "subtypes": [
+        {
+          "name": "Open Soul-Animal",
+          "appearance": "This is an open choice, not a preset wolf, cat or bird subtype. Record the person’s initial appearance and update markings or silhouette only after the true soul bond is established.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-deorbasun-open-soul-animal",
+          "practicedAbilityId": "heritage-practice-deorbasun-open-soul-animal"
+        }
+      ],
+      "playingNote": "Soul-animal bond remains individual and unfixed at creation.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-deorbasun-passive",
+        "race-deorbasun-active",
+        "race-deorbasun-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "gandirosha",
+      "name": "Gandirosha",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "finesse": 1,
+        "presence": 1
+      },
+      "baseUniversalSkills": {
+        "performance": 1,
+        "negotiation": 1
+      },
+      "primarySchoolAffinity": "illusion",
+      "secondarySchoolAffinity": "dream",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Wiry or lithe agile figures, roughly three to six feet tall in the detailed source, with softly luminous skin and shifting freckle-like or sigil markings. Hair can range from honey and copper to chestnut, jade and gold. Eyes may glow subtly when magic is active; layered clothes and charms suit travel and performance.",
+      "subtypes": [],
+      "playingNote": "Expressive performance and sigil-bearing agility; no mandatory temperament.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-gandirosha-passive",
+        "race-gandirosha-active",
+        "race-gandirosha-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "gwynis",
+      "name": "Gwynis",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "awareness": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "inquiry": 1,
+        "stealth": 1
+      },
+      "primarySchoolAffinity": "dream",
+      "secondarySchoolAffinity": "illusion",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Dream-born people with forms ranging from tall, shadow-touched silhouettes to luminous figures with weightless hair and shifting auroral features. Their eyes may appear to perceive several layers of reality. Intangibility and visual fluidity vary with magic and should not be assigned as a compulsory permanent body type.",
+      "subtypes": [],
+      "playingNote": "Dream-born perception without assuming permanent intangibility.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-gwynis-passive",
+        "race-gwynis-active",
+        "race-gwynis-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "geisamahi",
+      "name": "Geisamahi",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "finesse": 1,
+        "reason": 1
+      },
+      "baseUniversalSkills": {
+        "stealth": 1,
+        "crafting": 1
+      },
+      "primarySchoolAffinity": "illusion",
+      "secondarySchoolAffinity": "arcane",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Small, upright, ferret- or stoatlike people with compact wiry bodies, elongated muzzles, expressive eyes, twitching whiskers and opposable thumbs. Fur may be brown, russet, orange, snow white or patterned. Their movement is nimble and acrobatic, and they often carry small belts and handmade tools.",
+      "subtypes": [],
+      "playingNote": "Fine tools and agile motion; small-body access must have alternate routes.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-geisamahi-passive",
+        "race-geisamahi-active",
+        "race-geisamahi-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "tamhiogal",
+      "name": "Tamhiogal",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "vigor": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "navigation": 1,
+        "care": 1
+      },
+      "primarySchoolAffinity": "elemental",
+      "secondarySchoolAffinity": "nature",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Amphibious aquatic people with dramatic betta-fish coloration: brilliant blues, violets, teals, reds and shifting iridescence. On land they have scaled humanoid legs and arms, bioluminescent jellyfish-like hair, reflective eyes and scales at the face and neck. In water, gills, webbing, dorsal fins and a long caudal fin become prominent. They need hydration and tidal energy.",
+      "subtypes": [],
+      "playingNote": "Land/water adaptation with hydration and tidal support.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-tamhiogal-passive",
+        "race-tamhiogal-active",
+        "race-tamhiogal-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "aburata",
+      "name": "Aburata",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "might": 1,
+        "resolve": 1
+      },
+      "baseUniversalSkills": {
+        "warding": 1,
+        "negotiation": 1
+      },
+      "primarySchoolAffinity": "infernal",
+      "secondarySchoolAffinity": "elemental",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Infernal magical beings with a humanoid and a quadrupedal equine-inspired form. Humanoid skin can resemble obsidian, molten iron or violet stone, marked by ember veins and living sigils. Curved or bladelike horns, fire-bright or voidlike eyes, varied hair and a prehensile tail distinguish individuals. The equine form adds a muscular horse-like trunk and hooved legs.",
+      "subtypes": [],
+      "playingNote": "Two physical forms; Infernal affinity is NOT evil alignment or coercion.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-aburata-passive",
+        "race-aburata-active",
+        "race-aburata-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "volsarii",
+      "name": "Volsarii",
+      "category": "species",
+      "canonicalClassification": "strict JSON species",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "attunement": 1,
+        "presence": 1
+      },
+      "baseUniversalSkills": {
+        "care": 1,
+        "performance": 1
+      },
+      "primarySchoolAffinity": "spirit",
+      "secondarySchoolAffinity": "dream",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Ethereal four-armed people with elongated ear horns, sensitive antennae, iridescent skin and luminous or nebula-like eyes. Hair can look like liquid light, drifting mist or fine feathers. They pass through several lives in service to Nyxarion; during the final life they develop wings. No fixed number of lives is established.",
+      "subtypes": [],
+      "playingNote": "Four arms and distinct life-phase traits; wings are not granted early.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-volsarii-passive",
+        "race-volsarii-active",
+        "race-volsarii-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "zirramunis",
+      "name": "Zirramunis",
+      "category": "species",
+      "canonicalClassification": "current MMORPG race document, approval relative to strict JSON pending",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "might": 1,
+        "reason": 1
+      },
+      "baseUniversalSkills": {
+        "engineering": 1,
+        "crafting": 1
+      },
+      "primarySchoolAffinity": "elemental",
+      "secondarySchoolAffinity": "arcane",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Compact, densely muscled humanoids with thick bones, strong forearms, calloused hands and skin ranging from granite gray and earth brown to ember-red. Their eyes shine in jewel-like shades. All genders may wear decorated beards, rings and braids as family or achievement records. The source does not name separate biological subtypes.",
+      "subtypes": [],
+      "playingNote": "Dense build and practiced handcrafts; no new biological subtypes.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-zirramunis-passive",
+        "race-zirramunis-active",
+        "race-zirramunis-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "garuraqets",
+      "name": "Garuraqets",
+      "category": "species",
+      "canonicalClassification": "current MMORPG race document, approval relative to strict JSON pending",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "finesse": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "fieldcraft": 1,
+        "performance": 1
+      },
+      "primarySchoolAffinity": "nature",
+      "secondarySchoolAffinity": "illusion",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Fine-boned, slender, magic-dependent winged people with iridescent skin in lilac, silver, mint and pale blue. Luminous hair may carry petals or glimmers. Their wings can resemble butterfly, dragonfly, leaves or living light; these are documented variations in wing morphology, not four separately approved species.",
+      "subtypes": [
+        {
+          "name": "Butterfly-winged",
+          "appearance": "Broad patterned wing membranes; source-documented wing morphology, not a separate species.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-garuraqets-butterfly-winged",
+          "practicedAbilityId": "heritage-practice-garuraqets-butterfly-winged"
+        },
+        {
+          "name": "Dragonfly-winged",
+          "appearance": "Fine transparent wings with a slender veined structure; source-documented morphology.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-garuraqets-dragonfly-winged",
+          "practicedAbilityId": "heritage-practice-garuraqets-dragonfly-winged"
+        },
+        {
+          "name": "Leafwoven-winged",
+          "appearance": "Leaflike wing outlines and botanical texturing; source-documented morphology.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-garuraqets-leafwoven-winged",
+          "practicedAbilityId": "heritage-practice-garuraqets-leafwoven-winged"
+        },
+        {
+          "name": "Bioluminescent-winged",
+          "appearance": "Wings patterned with active light; source-documented morphology.",
+          "primarySchoolOverride": "arcane",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-garuraqets-bioluminescent-winged",
+          "practicedAbilityId": "heritage-practice-garuraqets-bioluminescent-winged"
+        }
+      ],
+      "playingNote": "Magic-dependent wings may vary morphologically, not extra species.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-garuraqets-passive",
+        "race-garuraqets-active",
+        "race-garuraqets-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "iamhazira",
+      "name": "Iamhazira",
+      "category": "species",
+      "canonicalClassification": "current MMORPG race document, approval relative to strict JSON pending",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "might": 1,
+        "vigor": 1
+      },
+      "baseUniversalSkills": {
+        "forcecraft": 1,
+        "warding": 1
+      },
+      "primarySchoolAffinity": "elemental",
+      "secondarySchoolAffinity": "spirit",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Very tall, heavily muscled people built for endurance. Skin ranges from charcoal gray and ochre to muted green, with scars or war paint carrying personal histories. Tusks may bear rings or carvings. Eyes often resemble embers or dark steel, hair is thick and braided, and ears are elongated or battle-nicked. No current source supplies an approved biological bloodline list.",
+      "subtypes": [],
+      "playingNote": "Physical endurance and defense; no assumed violence or class.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-iamhazira-passive",
+        "race-iamhazira-active",
+        "race-iamhazira-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "azaraan",
+      "name": "Aza’raan",
+      "category": "species",
+      "canonicalClassification": "established Aza’raan people in race document, outside strict JSON",
+      "parentalAncestry": [],
+      "baseFacetBonuses": {
+        "reason": 1,
+        "awareness": 1
+      },
+      "baseUniversalSkills": {
+        "inquiry": 1,
+        "navigation": 1
+      },
+      "primarySchoolAffinity": "arcane",
+      "secondarySchoolAffinity": "dream",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Aza'raans are generally tall and relatively slender, with graceful long limbs, softly pointed and curved ears, and the softened paired V-shaped brow ridges inherited from Uxrowoiye ancestors. Their complexion is very, very pale through lightly tanned, broadly comparable in range to fair and lightly tanned complexions found in Italian, Slavic, and Balkan populations. The standard unmixed appearance is not bronze, copper-skinned, or amber-skinned. Hair is most often copper, red-copper, auburn, or dark auburn, sometimes brown, and only rarely black or blonde. Silver, blue, and green eyes are very common, occasionally dual-toned or subtly reflective in moonlight. Faint freckles, lightly luminous focus markings, and understated wave-like ritual designs remain possible personal traits. More varied coloring, features, textures, builds, and animal-like or magical traits can arise through recorded Kaluseban, Deorbasun, Zirramunis, Iamhazira, or Gandirosha heritage, without rewriting the usual appearance of unmixed Aza'raans.",
+      "subtypes": [],
+      "playingNote": "Attentive, graceful appearance with possible psionic traits; not guaranteed spell mastery.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-azaraan-passive",
+        "race-azaraan-active",
+        "race-azaraan-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "kalusaan",
+      "name": "Kalus’aan",
+      "category": "mixed_heritage",
+      "canonicalClassification": "documented mixed ancestry, not separate approved species",
+      "parentalAncestry": [
+        "Aza’raan",
+        "Kaluseban"
+      ],
+      "baseFacetBonuses": {
+        "reason": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "inquiry": 1,
+        "mixtures": 1
+      },
+      "primarySchoolAffinity": "arcane",
+      "secondarySchoolAffinity": "spirit",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Documented Aza’raan and Kaluseban mixed-ancestry community. Their Aza’raan cranial ridges, slender limbs, silver, blue, or green eyes and copper-to-auburn hair may mingle with Kaluseban color shifts, luminous marks, mineral textures, water-adapted accents, or forest and shadow features. The six documented Kalus’aan expressions are Arcane, Starborne, Wildroot, Tideborn, Stonebound, and Umbral; they are not six separate species. Appearance differs with the family and the particular Kaluseban bloodline.",
+      "subtypes": [
+        {
+          "name": "Arcane",
+          "appearance": "Gold, ivory or violet glow with shifting magical markings on skin and fingers.",
+          "primarySchoolOverride": "arcane",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kalusaan-arcane",
+          "practicedAbilityId": "heritage-practice-kalusaan-arcane"
+        },
+        {
+          "name": "Starborne",
+          "appearance": "Pale blue, silver or amethyst tones with star-like reflections in the eyes.",
+          "primarySchoolOverride": "dream",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kalusaan-starborne",
+          "practicedAbilityId": "heritage-practice-kalusaan-starborne"
+        },
+        {
+          "name": "Wildroot",
+          "appearance": "Earthy barklike patterns, vine motifs and green-brown skin variation.",
+          "primarySchoolOverride": "nature",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kalusaan-wildroot",
+          "practicedAbilityId": "heritage-practice-kalusaan-wildroot"
+        },
+        {
+          "name": "Tideborn",
+          "appearance": "Pearl-blue or aquamarine skin, subtle webbing and currentlike hair.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kalusaan-tideborn",
+          "practicedAbilityId": "heritage-practice-kalusaan-tideborn"
+        },
+        {
+          "name": "Stonebound",
+          "appearance": "Granite or sandstone skin accents, mineral shimmer and etched patterns.",
+          "primarySchoolOverride": "elemental",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kalusaan-stonebound",
+          "practicedAbilityId": "heritage-practice-kalusaan-stonebound"
+        },
+        {
+          "name": "Umbral",
+          "appearance": "Dark skin with phosphorescent veins or shadowlike symbols.",
+          "primarySchoolOverride": "illusion",
+          "provenance": "appearance author-approved; school override proposed, not canon",
+          "bloodlineAbilityId": "bloodline-kalusaan-umbral",
+          "practicedAbilityId": "heritage-practice-kalusaan-umbral"
+        }
+      ],
+      "playingNote": "Aza’raan + Kaluseban community; one of six expressions, not additional species.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-kalusaan-passive",
+        "race-kalusaan-active",
+        "race-kalusaan-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "kalusogal",
+      "name": "Kalusogal",
+      "category": "mixed_heritage",
+      "canonicalClassification": "documented mixed ancestry, not separate approved species",
+      "parentalAncestry": [
+        "Tamhiogal",
+        "Kaluseban"
+      ],
+      "baseFacetBonuses": {
+        "vigor": 1,
+        "attunement": 1
+      },
+      "baseUniversalSkills": {
+        "navigation": 1,
+        "care": 1
+      },
+      "primarySchoolAffinity": "elemental",
+      "secondarySchoolAffinity": "nature",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "A documented Tamhiogal and Tideborn Kaluseban mixed community. Land forms retain smooth scaled cheeks and limbs, glowing eyes and kelplike bioluminescent hair. Aquatic forms show a streamlined tail fin, elbow and spine fins, and richly colored blue, crimson and violet scales. The two parental ancestries account for variation without requiring an invented separate bloodline list. This is Tamhiogal and Kaluseban ancestry, not an Aza’raan heritage or a separate founding species.",
+      "subtypes": [],
+      "playingNote": "Tamhiogal + Tideborn-linked Kaluseban; respect water-associated ancestry requirements.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-kalusogal-passive",
+        "race-kalusogal-active",
+        "race-kalusogal-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "azazira",
+      "name": "Aza’zira",
+      "category": "mixed_heritage",
+      "canonicalClassification": "documented mixed ancestry, not separate approved species",
+      "parentalAncestry": [
+        "Aza’raan",
+        "Iamhazira"
+      ],
+      "baseFacetBonuses": {
+        "might": 1,
+        "awareness": 1
+      },
+      "baseUniversalSkills": {
+        "warding": 1,
+        "inquiry": 1
+      },
+      "primarySchoolAffinity": "spirit",
+      "secondarySchoolAffinity": "elemental",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "Documented Aza’raan and Iamhazira mixed-ancestry community. Individuals blend Aza’raan facial proportions, psionic markings, and reflective eyes with Iamhazira height, powerful musculature, endurance traits, braids, strong jaw structure, and sometimes tusk features. Complexion may extend beyond the unmixed pale-to-lightly-tanned baseline where that parental lineage is visible. Individuals may retain copper or auburn hair, or express their Iamhazira family’s tones and scar or ornament customs.",
+      "subtypes": [],
+      "playingNote": "Aza’raan + Iamhazira; robust without being assigned social rank.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-azazira-passive",
+        "race-azazira-active",
+        "race-azazira-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "azaraan-with-deorbasun-ancestry",
+      "name": "Aza’raan with Deorbasun ancestry",
+      "category": "mixed_heritage",
+      "canonicalClassification": "Aza’raan mixed-heritage appearance, not a separate species",
+      "parentalAncestry": [
+        "Aza’raan",
+        "Deorbasun"
+      ],
+      "baseFacetBonuses": {
+        "awareness": 1,
+        "presence": 1
+      },
+      "baseUniversalSkills": {
+        "bonding": 1,
+        "inquiry": 1
+      },
+      "primarySchoolAffinity": "nature",
+      "secondarySchoolAffinity": "spirit",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "An Aza’raan descendant of a Deorbasun family may keep pale-to-lightly-tanned Aza’raan skin and auburn or copper hair while expressing more pronounced reflective eyes, feline or other soul-animal hints, a heavier mane, unusual ear contours, tail, fur patches, claw-like nails, or rare wing features. The Deorbasun soul-animal bond is individually expressed and cannot be assigned a standard animal or fixed bloodline by appearance alone. No separate canonical community name has been established.",
+      "subtypes": [],
+      "playingNote": "Aza’raan + Deorbasun; soul-animal hints are personal, not assigned by looks.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-azaraan-with-deorbasun-ancestry-passive",
+        "race-azaraan-with-deorbasun-ancestry-active",
+        "race-azaraan-with-deorbasun-ancestry-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "azaraan-with-zirramunis-ancestry",
+      "name": "Aza’raan with Zirramunis ancestry",
+      "category": "mixed_heritage",
+      "canonicalClassification": "Aza’raan mixed-heritage appearance, not a separate species",
+      "parentalAncestry": [
+        "Aza’raan",
+        "Zirramunis"
+      ],
+      "baseFacetBonuses": {
+        "might": 1,
+        "reason": 1
+      },
+      "baseUniversalSkills": {
+        "engineering": 1,
+        "inquiry": 1
+      },
+      "primarySchoolAffinity": "arcane",
+      "secondarySchoolAffinity": "elemental",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "These descendants may be shorter or more densely built than a typical Aza’raan, with strong forearms, compact musculature, prominent bone structure, mineral-glinting eyes, stone-colored accent markings, and thick hair or beard growth. Copper and dark auburn hair and the silver, blue, or green Aza’raan eye spectrum can persist, with jeweled or metallic notes from Zirramunis heritage. No distinct mixed-species name or special fixed subtype is confirmed.",
+      "subtypes": [],
+      "playingNote": "Aza’raan + Zirramunis; mineral/compact traits vary by family.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-azaraan-with-zirramunis-ancestry-passive",
+        "race-azaraan-with-zirramunis-ancestry-active",
+        "race-azaraan-with-zirramunis-ancestry-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    },
+    {
+      "id": "azaraan-with-gandirosha-ancestry",
+      "name": "Aza’raan with Gandirosha ancestry",
+      "category": "mixed_heritage",
+      "canonicalClassification": "Aza’raan mixed-heritage appearance, not a separate species",
+      "parentalAncestry": [
+        "Aza’raan",
+        "Gandirosha"
+      ],
+      "baseFacetBonuses": {
+        "finesse": 1,
+        "awareness": 1
+      },
+      "baseUniversalSkills": {
+        "performance": 1,
+        "inquiry": 1
+      },
+      "primarySchoolAffinity": "illusion",
+      "secondarySchoolAffinity": "arcane",
+      "schoolAffinitiesGrantSpell": false,
+      "schoolAffinitiesGrantRank": false,
+      "appearance": "These descendants can retain the typical pale or lightly tanned Aza’raan complexion, copper or auburn hair and silver, blue, or green eyes, while expressing greater agility, a more compact or lithe build, freckles that resemble luminous sigils, more mobile facial expression, or colorful hair highlights associated with Gandirosha ancestry. These are variable family traits, not a separate named species or mandatory personality features.",
+      "subtypes": [],
+      "playingNote": "Aza’raan + Gandirosha; variable sigils and appearance, no forced personality.",
+      "appearanceCanonSource": "Approved Peoples and Appearance Canon, 2026-10-11",
+      "gameMechanicsStatus": "proposed integration balance pass 2026-11-21; not world lore canon",
+      "innateAbilityIds": [
+        "race-azaraan-with-gandirosha-ancestry-passive",
+        "race-azaraan-with-gandirosha-ancestry-active",
+        "race-azaraan-with-gandirosha-ancestry-signature"
+      ],
+      "innateRulesVersion": "2026-11-21-race-1.0"
+    }
+  ],
+  "innateTraitPolicy": "All 22 selections receive unique, nonstacking innate traits; bloodline modifiers replace one +1 niche edge; Aza’raan Uxrowo psionic/TK and Deorbasun soulform and Dril’thar gills/climbing are automatic."
+}

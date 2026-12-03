@@ -1,0 +1,682 @@
+{
+  "source": "User-supplied Classical Belavados V9 archive, extracted 2026-11-21",
+  "authoredCharacterSheetHTMLSHA256": "ce665e00f513cbfca3c1a8eb7f8cde5f081a6f52e9c384347d1ee7624f1290b1",
+  "files": {
+    "assets/classical/living_maps/vuelmora-ithmora.js": {
+      "sha256": "9311c7bfec941919db29369fa86bc5062cab9084d08dec3483f3c2a0ecf5cd21",
+      "crc32": 2827774888
+    },
+    "assets/classical/living_maps/zaltharuun-thalzuroth.js": {
+      "sha256": "46abdd8b76e6b8cc7bbf0cf708a42683c30c2b31d54161f8f4e735ea6808d1b9",
+      "crc32": 1813453830
+    },
+    "assets/classical/living_maps/aelvanyr-mythraelyn.js": {
+      "sha256": "291cef093db7d6b54754927bfd899279a74729b980ee25724cba8131c5ab0179",
+      "crc32": 3332209908
+    },
+    "assets/classical/living_maps/gruddirynn-bleosianys.js": {
+      "sha256": "4bbbc135caacc19917cba6ac27ec683393c14e7c58ba8c00693fd8b9192316b2",
+      "crc32": 1433794201
+    },
+    "assets/classical/living_maps/marrowynd-cindervale-coast.js": {
+      "sha256": "c26139358e8934f16806920f01f51b938f6f42cd37a0491bd0e8388edfe94a66",
+      "crc32": 3468121430
+    },
+    "assets/classical/living_maps/kharvathen-thoyndor.js": {
+      "sha256": "655c800f2fe54f8779e4dbbd91a26a818a78728a1ad61e8454641165c4ba4c98",
+      "crc32": 1544658424
+    },
+    "assets/classical/living_maps/bravelyn-xelvoryn.js": {
+      "sha256": "b852a5e57d308d7749c2c1db02eda9925748398fab8e67ca7b619ad637bd8aa9",
+      "crc32": 1523026630
+    },
+    "assets/classical/living_maps/eldermere-lunebriar.js": {
+      "sha256": "db1b42a56716a5989df3b33c5045fe61789c41b1477fed3b7bb07632f532c71d",
+      "crc32": 18046555
+    },
+    "assets/classical/living_maps/earrorim-wrasserah.js": {
+      "sha256": "ce4331e08351a21b0d695601e884bb5fe0cd88dbd39096708b2041bc968835d7",
+      "crc32": 4115411145
+    },
+    "assets/classical/living_maps/vaelmyrith-whispergrove.js": {
+      "sha256": "b859e6ef0d6a400e54da2a7c1903b0e8620add8dcd8268c74311b8d0fa9fcbcc",
+      "crc32": 996666579
+    },
+    "assets/classical/living_maps/astraevos-aelshoreth.js": {
+      "sha256": "a235c7e087b72629097f27c1cc975e8338917562e523f449fbb29268414efa96",
+      "crc32": 874074525
+    },
+    "assets/classical/living_maps/nalvessir-porthelis.js": {
+      "sha256": "16cc6763dc2c09eabaf9d8de49ab1a1b89efa5c48151432acbcd3bf491005675",
+      "crc32": 3421812806
+    },
+    "assets/classical/living_maps/zaltharuun-xalvoroq.js": {
+      "sha256": "202c37f3a6f76d98d89888b813061d56274fb3e07a2b3800e2e62055c2543ecb",
+      "crc32": 2226974371
+    },
+    "assets/classical/living_maps/nalvessir-frostfen.js": {
+      "sha256": "1ae22c823543ee536f092085331ad53ae7580f7ecd257e538dce7287f5f218a2",
+      "crc32": 3970610484
+    },
+    "assets/classical/living_maps/drakmorren-kharrowfen.js": {
+      "sha256": "5ada0357ab9cd6953174e4be95bd47bd7f78befc80b082ed7a851808e1d6855e",
+      "crc32": 1781114342
+    },
+    "assets/classical/living_maps/thalryss-thalkazuun.js": {
+      "sha256": "9a0e7893f7212b3d88adabf179e85e6bc94a25d8ee3035591d47e68fe4c496ea",
+      "crc32": 561379917
+    },
+    "assets/classical/living_maps/zaltharuun-vaelzahara.js": {
+      "sha256": "d1c674bdce64be186fc09c3d98d3bbdd31eec7fd8b1155a2f30bab3ff087baa2",
+      "crc32": 875629189
+    },
+    "assets/classical/living_maps/sylvaveryn-lethyrvos.js": {
+      "sha256": "158bcbeca4ae4659d4f09d055a6d9a7922fedee97d986e372e4a6aa27abd47c2",
+      "crc32": 929565887
+    },
+    "assets/classical/living_maps/kharvathen-thornbreak.js": {
+      "sha256": "01db7d8c65a30011fcdabb353b340d7a9c851af7ba39de723e74106fe06d8dd3",
+      "crc32": 3530650165
+    },
+    "assets/classical/living_maps/aelvanyr-everwake.js": {
+      "sha256": "48d3a55a0338e8afd578b8df2046fca9271457293611bfa23cd25b525d7a115c",
+      "crc32": 2507857846
+    },
+    "assets/classical/living_maps/kaelvorrin-dunvyr.js": {
+      "sha256": "a3d0d96f23891cb5d2389a8cec47e1edbda44832b2e2099f59b18aeedb66b329",
+      "crc32": 3574807895
+    },
+    "assets/classical/living_maps/zaltharuun-zhurakthel.js": {
+      "sha256": "4345060f9f54bd7004d4c73b3f38bbe04049600c9627cbdec4cb69286cc8fa3d",
+      "crc32": 1382001119
+    },
+    "assets/classical/living_maps/vuelmora-mornelya.js": {
+      "sha256": "c0b970c8d6cc00bfdb8cf9cc4ed99dbc4609a3307633c069ad1ddeb0c8154756",
+      "crc32": 3479544981
+    },
+    "assets/classical/living_maps/vuelmora-glysera.js": {
+      "sha256": "f4aace830dd73f8b1c71051da4d4129b17239db527c19ccf2363f7b725a11423",
+      "crc32": 753339365
+    },
+    "assets/classical/living_maps/kharvathen-hethsther.js": {
+      "sha256": "d9f8ac1dbd09a4652bf8a4630d3473e2507a13b818e2e22fe2f506e7ddd11639",
+      "crc32": 4075925158
+    },
+    "assets/classical/living_maps/nalvessir-balmire.js": {
+      "sha256": "ceb8003e51fa247b73077d65f27351d9074f49040dfb63548c6efaf134b3f084",
+      "crc32": 524747085
+    },
+    "assets/classical/living_maps/thalryss-leviamor.js": {
+      "sha256": "4c38f994c7c477b8c8148389173919b680b061dfb4ef030408e929fe8febc3aa",
+      "crc32": 1501821232
+    },
+    "assets/classical/living_maps/iazethas-leammipa.js": {
+      "sha256": "8f408905ff5cf238449a1ec653849db97a7aaad85c0f56a49bd93371a43a3722",
+      "crc32": 2133424793
+    },
+    "assets/classical/living_maps/iazethas-bleasacia.js": {
+      "sha256": "bb7ebb31c79ef9bff9ab9f3e2ca646cf77e367197f4ba9670e6d065a4cc4c253",
+      "crc32": 445116304
+    },
+    "assets/classical/living_maps/vuelmora-hyselva.js": {
+      "sha256": "16ecd716a81767a7881a20374ca523911250bb0c5870e93c0ec5861d54ab9261",
+      "crc32": 212301880
+    },
+    "assets/classical/living_maps/iazethas-mostrerah.js": {
+      "sha256": "0e2670daf5cff881c1cf06f4bb2015a86423ca19c75cbc373729c7e6bfa858bf",
+      "crc32": 2765273530
+    },
+    "assets/classical/living_maps/vaelmyrith-lunethryl.js": {
+      "sha256": "06ef50c62e78b5dee54c1dcc48c7b8a867883b962e394e425ee94922ca079472",
+      "crc32": 3180670640
+    },
+    "assets/classical/living_maps/luntharave-seralun.js": {
+      "sha256": "f78d0cfc6b10ea05a257eb7777491ccdb761b2c14dc6d13ae49fdb91a3ab0bf0",
+      "crc32": 572982013
+    },
+    "assets/classical/living_maps/gruddirynn-umiotope.js": {
+      "sha256": "403675e76cef6cdab8b2c9401c3a45a2cf720d833330deddf8bdd7aa3433c9b1",
+      "crc32": 876343935
+    },
+    "assets/classical/living_maps/eldermere-sylvanreach.js": {
+      "sha256": "e6d640a18a1b9ba3a8cb18f209cc2a9150c6eef14b02227acc5be22a498c9dd8",
+      "crc32": 413063690
+    },
+    "assets/classical/living_maps/zaltharuun-varesh-ka.js": {
+      "sha256": "ae2cf281ef85409a77f3a2100d4d7a85d7a1dcbefc3a1d87d28bf387b8e8e7ac",
+      "crc32": 3526814031
+    },
+    "assets/classical/living_maps/kharvathen-draskminn.js": {
+      "sha256": "c183dbfcdba3c4642da86b37885f5e54e9a85ecb7cf0717be191c8a7ba92833b",
+      "crc32": 4104057832
+    },
+    "assets/classical/living_maps/thalryss-ocevaruun.js": {
+      "sha256": "ec3c869f66c28a565a76ba268c5224e91ea6b6f7825245cd1d34fcc1906f7037",
+      "crc32": 2393915867
+    },
+    "assets/classical/living_maps/drakmorren-vorakmar.js": {
+      "sha256": "23f9ae0e35b90b13f19053c867bc46330bcc2327193cdc74778e9a1727e21c63",
+      "crc32": 2652118947
+    },
+    "assets/classical/living_maps/aelwynora-ulwyn.js": {
+      "sha256": "0c30bb04fb8df24d8a58c53f788f7be853358d7fd0e3bf48fc5e636e0fe80979",
+      "crc32": 2792198876
+    },
+    "assets/classical/living_maps/kharvathen-skarnfell.js": {
+      "sha256": "386fccfdcfa3d9765a5974595487c2215551bf62f349218f634917860a37fc8c",
+      "crc32": 1399107941
+    },
+    "assets/classical/living_maps/thalryss-grimwater-reach.js": {
+      "sha256": "3962e354718b828c5a2837c042101718fa51100be934a6916a66eba0a91a224b",
+      "crc32": 2880884649
+    },
+    "assets/classical/living_maps/thalryss-vorthalass.js": {
+      "sha256": "62c01098bc2c0ae353f3aa075fdfd59046f7ca3da2b39886d4780213155cd720",
+      "crc32": 1151890534
+    },
+    "assets/classical/living_maps/aelvanyr-wildbloom.js": {
+      "sha256": "ed3a97c6eede8e8c15ce85dd8eff90defe2e2c8e8d5b6b694e10f9b8f02b0012",
+      "crc32": 3437063864
+    },
+    "assets/classical/living_maps/eldermere-aelgrove.js": {
+      "sha256": "e2c7276f2d5e8aa6b2a936ce1ab1fa2811f8e19200d4da6b8b765a9238c9664b",
+      "crc32": 1904725335
+    },
+    "assets/classical/living_maps/el-dravire-riverrealm-murethash.js": {
+      "sha256": "d6f81ecd69dc05b55a7e201cd920fd8e9a0a2605e3aee910bbb13d048257b70b",
+      "crc32": 3187817370
+    },
+    "assets/classical/living_maps/vaelmyrith-velkynwood.js": {
+      "sha256": "5d37ed9650582476caf5e33e489771acc08055e3a52754cc18440c34e51eee6f",
+      "crc32": 50102238
+    },
+    "assets/classical/living_maps/marrowynd-vaelshore.js": {
+      "sha256": "a06c455dceb3fed3c4d557a7cfb60be5398b2e3502e2bda781f341fd3f85f5d9",
+      "crc32": 3292395844
+    },
+    "assets/classical/living_maps/aelwynora-yltharien.js": {
+      "sha256": "8731439ac0b53cc47865873889e12ebbdf88e9d32c937cd8f15b38d5450a189e",
+      "crc32": 2914760889
+    },
+    "assets/classical/living_maps/ceulrithan-faelith.js": {
+      "sha256": "0e323fbb2cc44c56f944a89b48a37a5ecf5f16e2516e4c57a0173a73cb61f043",
+      "crc32": 276221044
+    },
+    "assets/classical/living_maps/jormaelis-limioreimn.js": {
+      "sha256": "32ee3ad8071d99d4db24f2fda8a0e1bea697aa33ee3d9e44f69c3d7a9e21d937",
+      "crc32": 2084429750
+    },
+    "assets/classical/living_maps/marrowynd-kharrowport.js": {
+      "sha256": "32f132d56389d8a2f00cb1ec30879065cc78ae5d27c57b8c422259fd21acdf6c",
+      "crc32": 1532808656
+    },
+    "assets/classical/living_maps/kharvathen-rivenwild.js": {
+      "sha256": "d280931eeebf126567fb54eaf4c9d1db12c11e45067e64bc78360b28b7e8e1e8",
+      "crc32": 3497313735
+    },
+    "assets/classical/living_maps/luntharave-vireluna.js": {
+      "sha256": "a09df4eab6afae8d9b711333f280147a73fd4046bc15a9d73c52c86545dcc4fa",
+      "crc32": 247821365
+    },
+    "assets/classical/living_maps/eldermere-faelmere.js": {
+      "sha256": "8f1e704d4f76a2b7e43007daf4b111bde36bdc6edd28ab0689f72df57c53510f",
+      "crc32": 2999435705
+    },
+    "assets/classical/living_maps/drakmorren-fenwyrd.js": {
+      "sha256": "93855204cba7d3595bbd47d50f299efb938823712edbbafd4335b0a42438809f",
+      "crc32": 3452539849
+    },
+    "assets/classical/living_maps/kharvathen-greybriar.js": {
+      "sha256": "e4341a277576b78913c2dc75675152f656aedcbf32c834b0250acb08e3ea782d",
+      "crc32": 1130620097
+    },
+    "assets/classical/living_maps/bravelyn-qasvire.js": {
+      "sha256": "bef27a5eeb866d1a91460189d1b70ca082361636f011dcbeb996022c5389a876",
+      "crc32": 2526619382
+    },
+    "assets/classical/living_maps/vuelmora-oelnoreu.js": {
+      "sha256": "c1683340363514a94413b4edebf2671136f51a3c032813f18264130f9298ca65",
+      "crc32": 24823418
+    },
+    "assets/classical/living_maps/el-dravire-riverrealm-lorangriel.js": {
+      "sha256": "6acfd32ba652ab547e94def47b20f8aa68097063a5cccf17589291bdb225c87c",
+      "crc32": 2192384803
+    },
+    "assets/classical/living_maps/aelwynora-wilsara.js": {
+      "sha256": "f3e64a16d9544662cb6b30bac921a01c22be308772a3e343b996f0d3626f4cb0",
+      "crc32": 3099489648
+    },
+    "assets/classical/living_maps/ceulrithan-gildri.js": {
+      "sha256": "874e5723391d7d9a1e17070a2fd1a030d70b9b6ec13fde1e1b49f8fda73f1c2d",
+      "crc32": 3234482603
+    },
+    "assets/classical/living_maps/vaelmyrith-eldryssar.js": {
+      "sha256": "ee03996c1518626d1fe6a1676d3431f02b1913c2e34abfb86d196f7fe56755e0",
+      "crc32": 242006459
+    },
+    "assets/classical/living_maps/ceulrithan-qovei.js": {
+      "sha256": "12e85d317e1f599f00cd4e7ed8f1db4cf4646b2eb95edb4d0633e7960c35d876",
+      "crc32": 315138670
+    },
+    "assets/classical/living_maps/ceulrithan-turyne.js": {
+      "sha256": "640da12cf36ea7fa1b8c9d40af236226ab302f1c3792ebf0969e3d5a45eb3f60",
+      "crc32": 4033589282
+    },
+    "assets/classical/living_maps/kharvathen-kharzund.js": {
+      "sha256": "e442f4471afd6f3a77ed03d7528f3ccc478dcb78e0a46bc3370cfcecd7c97e62",
+      "crc32": 2658397021
+    },
+    "assets/classical/living_maps/thalryss-dreadcurrent.js": {
+      "sha256": "cd781c483ebd1cd839d0aeec5b38070d35dece87db0ff6fefca4c40a6a279e60",
+      "crc32": 3125766055
+    },
+    "assets/classical/living_maps/sylvaveryn-myrvaelun.js": {
+      "sha256": "4a0c9a5d71ba01e5034457215f0a9a82cad306afb7edbcc982b38f160845c27f",
+      "crc32": 3700614036
+    },
+    "assets/classical/living_maps/bravelyn-qelvandra.js": {
+      "sha256": "c2d672a8c2d0c39e57f9f4e69ab5a8c8e8bae51f463e274df1ee3ca6b5373ef7",
+      "crc32": 3667451376
+    },
+    "assets/classical/living_maps/sylvaveryn-thalavaryn.js": {
+      "sha256": "ec4a33295ddab607233e331b5dfbcd181dbbd452f79fba7b050c2873c93df903",
+      "crc32": 1454837038
+    },
+    "assets/classical/living_maps/kaelvorrin-mistval.js": {
+      "sha256": "787f6c25824b41d91d41400aca1ce20e6cabea277559296fcc721e15d3f36aa7",
+      "crc32": 4182902796
+    },
+    "assets/classical/living_maps/zharvokh-moltharok.js": {
+      "sha256": "3c99157a2f054c1a2920bc1865ad72ba33f7d31a5e0f9aac329a59e23b1eaa80",
+      "crc32": 2156341079
+    },
+    "assets/classical/living_maps/el-dravire-riverrealm-yivanyr.js": {
+      "sha256": "586f498454836e0a4a2f26462db7ec0d5a1a31ce4caa3f0bde05b9ec2bfa3974",
+      "crc32": 3830110355
+    },
+    "assets/classical/living_maps/kharvathen-ironwood.js": {
+      "sha256": "56cb5adf75050a1bde32bd05358cf23b7a57c5899fd103cab7ee1a632784a368",
+      "crc32": 1066490584
+    },
+    "assets/classical/living_maps/luntharave-sylmaris.js": {
+      "sha256": "aa637926733d40c8a598585cbb8e5fad6744167ad28031227a2622d6f95a11ec",
+      "crc32": 752889573
+    },
+    "assets/classical/living_maps/pelvoryn-fensylth.js": {
+      "sha256": "658731305eab6227ae08a0772382751057342c601b0622fb2d4a7e35701c90b4",
+      "crc32": 909628754
+    },
+    "assets/classical/living_maps/thalryss-skulltide-expanse.js": {
+      "sha256": "7caff6bfda1c71611271abd70a5fb6d91ec3a2803df2ccedfadbfc2173765550",
+      "crc32": 1067793139
+    },
+    "assets/classical/living_maps/sylvaveryn-elaravosk.js": {
+      "sha256": "0992aaa2fadf7554d37129e03e9160edac3e2c43cfbab049b697e876ba0e01b7",
+      "crc32": 3724256551
+    },
+    "assets/classical/living_maps/virelport-straithaven.js": {
+      "sha256": "d6a81f978f7dfca3bf3cbbab545ae9ab7b1745752bab5082d9a20c086767bc3b",
+      "crc32": 2694449521
+    },
+    "assets/classical/living_maps/kharvathen-lorath.js": {
+      "sha256": "5b24bd913c5aeaae5684265d76f02897eded25494d59304d97fc7dabb305be55",
+      "crc32": 3482509223
+    },
+    "assets/classical/living_maps/jormaelis-mossirueth.js": {
+      "sha256": "3e309a83273f3c5e699c221d3d6d88908a0e5133146a30e8864df292b8e2e8a5",
+      "crc32": 161345067
+    },
+    "assets/classical/living_maps/aelvanyr-drakesylva.js": {
+      "sha256": "378b5f038415ff34f42ff9cacefbdb3fd0d4c01f6a42f4755681b403db376ff0",
+      "crc32": 1680511103
+    },
+    "assets/classical/living_maps/jormaelis-rnzeuluun.js": {
+      "sha256": "9942b70a0d6d7101ec95124019bfa43171cdd91330ee4f58dbf0195a8f339f96",
+      "crc32": 1848406206
+    },
+    "assets/classical/living_maps/aelvanyr-sylvarielle.js": {
+      "sha256": "2ca678078ee98e83dc334347e777f64a93c88e59f772abe503577e69fd1de5d4",
+      "crc32": 2242136642
+    },
+    "assets/classical/living_maps/earrorim-ullunor.js": {
+      "sha256": "1599c5a9f27374122dcde1b8e763f887ffc79f1f819ba2d7ff48b9e2c77ab271",
+      "crc32": 2594376151
+    },
+    "assets/classical/living_maps/aelvanyr-rootmere.js": {
+      "sha256": "73470d6ef06a51e8b1445070f80f6867a17b813ff52aacf5658c823d888b7499",
+      "crc32": 3906340868
+    },
+    "assets/classical/living_maps/el-dravire-riverrealm-veloraskkis.js": {
+      "sha256": "cc63e04413e9899e51fd238cbae87e87e4f10ceb45b657c6ded112b5b93ce31c",
+      "crc32": 3537017734
+    },
+    "assets/classical/living_maps/falthrakar-lithvar.js": {
+      "sha256": "dfbf6e2f8ad2646a5084e7b4e7b719b9f10b83f5a7fcbf6590e189c8ff89ab76",
+      "crc32": 876001736
+    },
+    "assets/classical/living_maps/earrorim-wagriolyn.js": {
+      "sha256": "9aac6070e47fcd4f33b309f724e932913143476c5913dffd6a56b3cd76081fe5",
+      "crc32": 3916897488
+    },
+    "assets/classical/living_maps/zaltharuun-kethmora.js": {
+      "sha256": "a2610062daa05e337e59848ef47d777c31aeb0dd586fe98ee33d76070cd6f545",
+      "crc32": 2470423166
+    },
+    "assets/classical/living_maps/sylvaveryn-aelmyrwald.js": {
+      "sha256": "bc64cac2fc566b489726c8d56496453bebf8bd1d8acb570e95745ee705ce2bb2",
+      "crc32": 2520358316
+    },
+    "assets/classical/living_maps/luntharave-auralisthra.js": {
+      "sha256": "c13d28cffba5df0a26d4b2a3ff8b4417a8f107ac38d138e98001ac3badb87d59",
+      "crc32": 1201053691
+    },
+    "assets/classical/living_maps/astraevos-orithalune.js": {
+      "sha256": "23bf07865d3743f44d3453ef4b804eaf52b9b29cef9ca26387e41c48e36c62ad",
+      "crc32": 2608925960
+    },
+    "assets/classical/living_maps/pelvoryn-gavaryn.js": {
+      "sha256": "5de85b786b4e1a4c4ccd94c86933c6dec081be3a07be0e6169efe81c3aa3f9c5",
+      "crc32": 3715676689
+    },
+    "assets/classical/living_maps/zaltharuun-sszaruun.js": {
+      "sha256": "5368f0d408db2f9c100fc78f885a3273e2f3ce69989d761a3db0d271c810c795",
+      "crc32": 3332940108
+    },
+    "assets/classical/living_maps/pelvoryn-lysvire.js": {
+      "sha256": "ce3ae9b46be5ffbc2b9e1dd6e15fe47e358a08b074c65a01473aed3fed040fde",
+      "crc32": 332434523
+    },
+    "assets/classical/living_maps/falthrakar-brokharn.js": {
+      "sha256": "667a20b4328f08d5f8c4a9eadacb0a24c7b841bea4a38e3dd4077ce785844706",
+      "crc32": 2312771424
+    },
+    "assets/classical/living_maps/drakmorren-grimvald.js": {
+      "sha256": "809da8136df1398c53e2bd403481d54aed34cde1bc1d44cd17c83da494817b7d",
+      "crc32": 1480060880
+    },
+    "assets/classical/living_maps/bravelyn-loxvire.js": {
+      "sha256": "bc76bf8364a5d2767d820cd478920088c9118a45098a976f7003242eac993ab5",
+      "crc32": 3528602138
+    },
+    "assets/classical/living_maps/zharvokh-karag-thul.js": {
+      "sha256": "6d75edbc8ead4057b8df9a0329142ae8a78e03c56e30835abf36ea2f26a6076e",
+      "crc32": 870744845
+    },
+    "assets/classical/living_maps/virelport-stormgullet.js": {
+      "sha256": "5220fe2d919aaeab8ae879b5d497e257a6f7140253af83e05649770e1a654d9d",
+      "crc32": 3290407985
+    },
+    "assets/classical/living_maps/zharvokh-drakzhul.js": {
+      "sha256": "06f926296a0110c6d562bce7eeb64e083f6b3af3e89d33a705815e10273c8f6c",
+      "crc32": 4244925844
+    },
+    "assets/classical/living_maps/kharvathen-pokbith.js": {
+      "sha256": "f9a0de63ffcca21cd2a2daf59e11241c36a5566efd59f6867f65c4a16eeb8482",
+      "crc32": 2319683278
+    },
+    "assets/classical/living_maps/nalvessir-palevanna.js": {
+      "sha256": "85ba4002b73fa65c9731f56135e804fff6d47d31aab5b10d46a29f1700d49ae7",
+      "crc32": 1161511672
+    },
+    "assets/classical/living_maps/iazethas-streccea.js": {
+      "sha256": "8de36ab1778061731e10862f2bb27c391a4f3579e465810e3fcda257dcc2961b",
+      "crc32": 322400251
+    },
+    "assets/classical/living_maps/nalvessir-greenmire.js": {
+      "sha256": "457e4db5af0ec865e1b6ff43d4879ed7a2cb0e800bf74f727d3883002abeebec",
+      "crc32": 4219685459
+    },
+    "assets/classical/living_maps/sylvaveryn-sylthados.js": {
+      "sha256": "ee187fe0dbf4f27ddcc12a31929822821ac8616f1ea129a008432dbbb7edf43e",
+      "crc32": 1035651865
+    },
+    "assets/classical/living_maps/nalvessir-bentharys.js": {
+      "sha256": "b9728f3261cb37befc1982315c363e1ac64a2d5c51571336f1b54d30819cf0e3",
+      "crc32": 3168509795
+    },
+    "assets/classical/living_maps/gruddirynn-sleakitika.js": {
+      "sha256": "fcfc6f1f5d202480f8b39578872f5bd5091b1c2b44ea104f7f8f001227bd4612",
+      "crc32": 889568614
+    },
+    "assets/classical/living_maps/kaelvorrin-silverwake.js": {
+      "sha256": "2fe0dd46ee657d9682890e2a1e5abbdfbfe21d6da38837794c7363ae43545741",
+      "crc32": 2521711515
+    },
+    "assets/classical/living_maps/thalryss-blackwake-isles.js": {
+      "sha256": "3020343b4e7e0356111f3cf62c17c022a0c431755b7f4ded40dd7d6c076c99fd",
+      "crc32": 3244384488
+    },
+    "assets/classical/living_maps/eldermere-riverbloom.js": {
+      "sha256": "4919806749d55ab8d1c5df218fdfcf8cab8732ad4d19acbf8933e91a2e2f63c1",
+      "crc32": 544954043
+    },
+    "assets/classical/living_maps/ceulrithan-rilvays.js": {
+      "sha256": "14350a12ec2d4a53394b301521d3189dee5d08cb7ff1ca50f93b90961ae258e2",
+      "crc32": 3563736466
+    },
+    "assets/classical/living_maps/zaltharuun-amazuul.js": {
+      "sha256": "d9f84c0f5413b5c96645ffd3ea9622ed4459be574b8bf4a9fa75e6e32492e59b",
+      "crc32": 1967040966
+    },
+    "assets/classical/living_maps/aelvanyr-vaelithorne.js": {
+      "sha256": "623352d916d2c7d07f2098680f862b3cbdbab34a129f9bdb2228fe63e19275b2",
+      "crc32": 2476552031
+    },
+    "assets/classical/living_maps/nalvessir-briarwater.js": {
+      "sha256": "74818158115fd9ce06364b5436a34bc8a6c8c568fd20c37e7c13228e62797568",
+      "crc32": 2601212552
+    },
+    "assets/classical/living_maps/eldermere-cloverfen.js": {
+      "sha256": "a190d839c69bc30c09ad659e6504ad10901b6af4f77e5c33962e083890e5e9dc",
+      "crc32": 553463694
+    },
+    "assets/classical/living_maps/marrowynd-myrkwake.js": {
+      "sha256": "34daead52a48ef96254515e7ae1a915db05d0e116fa159962eb473fdec4e48e1",
+      "crc32": 2880782347
+    },
+    "assets/classical/living_maps/zaltharuun-ithkazuun.js": {
+      "sha256": "921c93413a85305600eeeadd38f3c6eff93b78011ae400144f069998080dd570",
+      "crc32": 2127484298
+    },
+    "assets/classical/living_maps/jormaelis-yirethaulor.js": {
+      "sha256": "5ee799907dbe940fd4b16cf7dbe8eb807a3dfa9eb52898984f9a16fd8b68986c",
+      "crc32": 440841676
+    },
+    "assets/classical/living_maps/marrowynd-seawynd-hollow.js": {
+      "sha256": "fc8c328a534c8c543aa1f9615b80f3ac2dcafd697a12d418d82f311b213d52b6",
+      "crc32": 2064884248
+    },
+    "assets/classical/living_maps/virelport-bronzewake.js": {
+      "sha256": "df9bf36362359f08cfe0c975a79374ddff519f6add24e69599167cc8e3157e7a",
+      "crc32": 2887626528
+    },
+    "assets/classical/living_maps/luntharave-neruvea.js": {
+      "sha256": "04b8081b84d5ce0267d0d150f9e8893ebf741ab7911c730c82fbbf992091d676",
+      "crc32": 2182765799
+    },
+    "assets/classical/living_maps/gruddirynn-wrobetopia.js": {
+      "sha256": "a174298ecfae0737e01074cb2f644f01c9d9b1eb90e53755e6e9b309e92d0d03",
+      "crc32": 2931621986
+    },
+    "assets/classical/living_maps/aelwynora-elarithen.js": {
+      "sha256": "7dcb7473eeccb6cec0ecf97749f837230c1c134857112e82c24b565f043194d3",
+      "crc32": 1534149474
+    },
+    "assets/classical/living_maps/zharvokh-tharvokar.js": {
+      "sha256": "807ef2de0d1cfc00047eb8a2dc73427b8f4f090b5cdaee4917ed8dde7497b428",
+      "crc32": 2871546363
+    },
+    "assets/classical/living_maps/sylvaveryn-vaelthyros.js": {
+      "sha256": "7be76f7cafdcdc7043360afaae9679a4e48cd05016b517771f34795771198870",
+      "crc32": 1844553093
+    },
+    "assets/classical/living_maps/kharvathen-zarveng.js": {
+      "sha256": "d45667074c217aa1bd0ea66f9723a32902c019f53df9888e673d81cdb9a0fffa",
+      "crc32": 3682030493
+    },
+    "assets/classical/living_maps/aelvanyr-lunawyn.js": {
+      "sha256": "f2848c3b749ddccc744a4eb7c3135450e55faf84187e80a0185072821d69ebc6",
+      "crc32": 3771553801
+    },
+    "assets/classical/living_maps/jormaelis-ishvoryk.js": {
+      "sha256": "3b9770069e63d77a5ad38e352721fc8b69e188230abbde82ff3a966cb386630c",
+      "crc32": 347843004
+    },
+    "assets/classical/living_maps/marrowynd-thalmerrow.js": {
+      "sha256": "3bf9a3f1fe44330d51c0b56a94dc92fcc5c23a521babf959683f6b62ee713f9b",
+      "crc32": 1132448567
+    },
+    "assets/classical/living_maps/nalvessir-pellavess.js": {
+      "sha256": "3a27e14d63e8f91f209f3163ec29f2d0a954ea95c309da4126c24f1a3aaab11b",
+      "crc32": 1031577976
+    },
+    "assets/classical/living_maps/kharvathen-dorghalun.js": {
+      "sha256": "a6dc65e168c93fc1dd6f3fae1431be15282a423253340a367a1690b639a2eedf",
+      "crc32": 2396727906
+    },
+    "assets/classical/living_maps/ceulrithan-cindrau.js": {
+      "sha256": "420b2fb7dde5f14b3858f73a4aec7cdd0f1fcfd115451fdcb8b477c52342eea7",
+      "crc32": 3557058428
+    },
+    "assets/classical/living_maps/thalryss-abyrros.js": {
+      "sha256": "0a8a46529179ad7386f077eebce38a090ca61c92ad154593ba0f5844b4f30f33",
+      "crc32": 3584588494
+    },
+    "assets/classical/living_maps/falthrakar-gorathkar.js": {
+      "sha256": "8ff37b44ba456ebf5ba9e583e5a5af621d8fd22461ecb988b00080b305c387d6",
+      "crc32": 15816677
+    },
+    "assets/classical/living_maps/eldermere-oakenshire.js": {
+      "sha256": "922ac8392eef52dc522dd6c959821d10478f6dfaf4698a266e8cf73fd44ace38",
+      "crc32": 3561728004
+    },
+    "assets/classical/living_maps/earrorim-iciarene.js": {
+      "sha256": "4e36185591307f048d4cffdb5a7f4e6ad2426dcf5447bcf2c5e453d112d0faaf",
+      "crc32": 423629298
+    },
+    "assets/classical/living_maps/earrorim-obriasos.js": {
+      "sha256": "4b6ae5f6ff4f76e5d0098d66ffb9be00e2f9d0d975ca8ed04d7009d9ee7c1079",
+      "crc32": 4248766719
+    },
+    "assets/classical/living_maps/marrowynd-blacktide-reach.js": {
+      "sha256": "f6dba3a871e7dd2191ea2cd0174b5346f3734eaff1d2036db93e7e82e4648fe0",
+      "crc32": 2423928712
+    },
+    "assets/classical/living_maps/drakmorren-morvakar.js": {
+      "sha256": "7d6514444bcff856f387004f680e54d68163e7a7b1db03b9cc3540fad98647a1",
+      "crc32": 227662681
+    },
+    "assets/classical/living_maps/eldermere-mossvale.js": {
+      "sha256": "bdc054d4a31c542a3fdaf754cfa753bde5179991023785ddeed2ce469d1d08cd",
+      "crc32": 767831088
+    },
+    "assets/classical/living_maps/zharvokh-vulkradun.js": {
+      "sha256": "a209eb43724707c47c6e9eba983f174d1b48ca25970215bdb0e024555b8cdbec",
+      "crc32": 849541039
+    },
+    "assets/classical/living_maps/khorvaak-vorathun.js": {
+      "sha256": "def542679db2634c2c53790e5935a7a28821e7dd59e3af059cf5dad33d8ea706",
+      "crc32": 2084282573
+    },
+    "assets/classical/living_maps/virelport-veilstrand.js": {
+      "sha256": "754c5059105a3a29d037ac601a68e01a379f91ed1ec882d39bdc25810efc673b",
+      "crc32": 2757477006
+    },
+    "assets/classical/living_maps/falthrakar-nellvaris.js": {
+      "sha256": "74de63a735b99dda9b47df6969b6df2b4718cbace60f12c3437a29ca8c04ef87",
+      "crc32": 1362713103
+    },
+    "assets/classical/living_maps/jormaelis-utchmyrith.js": {
+      "sha256": "b956795c5f126a07c05ede85581014e6ab64f87dbf0cc5c8db8ed914ff7d6867",
+      "crc32": 994626204
+    },
+    "assets/classical/living_maps/bravelyn-solvaryn.js": {
+      "sha256": "41dcc5515523782d4603313ee0fee26d85cf081b61d51f701136c0690ba94c9c",
+      "crc32": 951386001
+    },
+    "assets/classical/living_maps/el-dravire-riverrealm-merrinthal.js": {
+      "sha256": "0c17ceae7cdfbaa33ff4ab49d87f6a7a1b9d530f1e29bad4fd6e1c606b254e86",
+      "crc32": 3512884511
+    },
+    "assets/classical/living_maps/kharvathen-wildsunder.js": {
+      "sha256": "2b7eb1e77b384d212bec82d65dbb8733f21e716eb78d4b88a635d1312dbb7876",
+      "crc32": 294998435
+    },
+    "assets/classical/living_maps/astraevos-vaelunthir.js": {
+      "sha256": "a1f3929abf63cd1fd9c343d3679d2c0d8051cc841df0e0eb7150ff3adddbefed",
+      "crc32": 1415716169
+    },
+    "assets/classical/living_maps/khorvaak-khazovar.js": {
+      "sha256": "52f693b09abc7483413d6d1e6a333909687e2dbb0b4ee8264a50e704f62ab5ad",
+      "crc32": 2673502865
+    },
+    "assets/classical/living_maps/astraevos-cyralune.js": {
+      "sha256": "2b2336370fca57e3d217e2afb9a503a3d989c4f2b5e0d9578b4c16c431941cd7",
+      "crc32": 4099717686
+    },
+    "assets/classical/living_maps/sylvaveryn-vaerundell.js": {
+      "sha256": "3893f1c2078f2a4d917d2ec92aea282a324d7e37c6a331b9d1e6be1510df15ba",
+      "crc32": 2125956096
+    },
+    "assets/classical/living_maps/kharvathen-bloodmire.js": {
+      "sha256": "5e9a399b1926e9d5660a099350da51fbbf1840558542cb91bc99d41fe76bb497",
+      "crc32": 1246507723
+    },
+    "assets/classical/living_maps/astraevos-caelmyros.js": {
+      "sha256": "f589fb91b208b71bb5bafe68339c6e23d16c95c55fef56514e2f76c7d73dc9e9",
+      "crc32": 4270466705
+    },
+    "assets/classical/living_maps/earrorim-glattonica.js": {
+      "sha256": "a1a5e8d5634fc9891c6b96fc7e0e921476e25ad45a85be37799bf4b69f47b06e",
+      "crc32": 3445164849
+    },
+    "assets/classical/living_maps/bravelyn-sundervale.js": {
+      "sha256": "c9571abbb93294f6e7ef9dd9f0b8e13be9f6dee36fd628d28bec710a2aac5bf2",
+      "crc32": 2070559708
+    },
+    "assets/classical/living_maps/pelvoryn-belynthar.js": {
+      "sha256": "fa1bf667d313bdd4431a7e003c1f8d4bfef9f097d6876b86f075cf19c16da015",
+      "crc32": 3680532753
+    },
+    "assets/classical/living_maps/astraevos-mythalora.js": {
+      "sha256": "862a9cc2442e25ce1ef2521a6b11e7ccfaca021dac6ee0320e26d4fec44c1f3d",
+      "crc32": 729863695
+    },
+    "assets/classical/living_maps/marrowynd-stormharrow.js": {
+      "sha256": "dc16c307887a418bdd5ad2acace43a73c95519a018d0c048cb4c462c98e89cb8",
+      "crc32": 2884606187
+    },
+    "assets/classical/living_maps/aelvanyr-faeloryn.js": {
+      "sha256": "0baedfc3402421879c5868ae7bf6888d3238cd1fe288a43f77a300034a520cf5",
+      "crc32": 3674261143
+    },
+    "assets/classical/maps/elarvess.png": {
+      "sha256": "09f6b02eafca9489e269e9eddf25d7b99083e598ffde19f648da8d6c5d9c35e1",
+      "crc32": 4241958072
+    },
+    "assets/classical/elarvess_buildings.js": {
+      "sha256": "65c1dade8aa4d4cb0b855b17447f56f28ea9d8ded5d3d14a308b575faf31f834",
+      "crc32": 2581975116
+    },
+    "assets/classical/elarvess_population_data.js": {
+      "sha256": "5bf498c669d74d8fd18f49bd79a3096e8a67e67d7d640112f402ea781f860bf1",
+      "crc32": 1189559388
+    },
+    "assets/classical/transit/train.png": {
+      "sha256": "d1ce1c477f581d9750fd1308aaab300459dad353e925ad527c98dcb499afd43b",
+      "crc32": 2023518024
+    },
+    "assets/classical/transit/skyship.png": {
+      "sha256": "86687b0d45170435fc3ca8229855342ff534d1e2c86fe81b5d18dec814ce6566",
+      "crc32": 1621885466
+    },
+    "assets/classical/transit/submarine.png": {
+      "sha256": "524bf20e95f321528c8c5985080e96d3957380b51cf4390b7e5237ea590982ca",
+      "crc32": 1583284023
+    },
+    "assets/classical/transit/steamship.png": {
+      "sha256": "69d911ae0cff33c4d3b6332dbd8f220368b3a9319475613087c8f01b18e63687",
+      "crc32": 4120752214
+    }
+  }
+}

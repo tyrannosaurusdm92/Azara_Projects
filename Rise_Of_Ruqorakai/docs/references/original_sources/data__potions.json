@@ -1,0 +1,745 @@
+{
+  "schemaVersion": "1.1.0",
+  "records": [
+    {
+      "id": "mixture-stillwater-draught",
+      "name": "Stillwater Draught",
+      "kind": "vitality",
+      "ingredients": [
+        "mossglass",
+        "veil-honey"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "restore 4 Vitality, no wounds",
+      "duration": "2",
+      "application": "sip",
+      "countermeasure": "care",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 44,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-breathstep-tonic",
+      "name": "Breathstep Tonic",
+      "kind": "breath",
+      "ingredients": [
+        "pale-reed",
+        "veil-honey"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "restore 4 Breath once per scene",
+      "duration": "0",
+      "application": "sip",
+      "countermeasure": "rest",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 42,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-aether-temper",
+      "name": "Aether Temper",
+      "kind": "aether",
+      "ingredients": [
+        "tidepearls",
+        "stonecap"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "restore 3 Aether once per scene",
+      "duration": "0",
+      "application": "sip",
+      "countermeasure": "quiet",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 39,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-ashguard-oil",
+      "name": "Ashguard Oil",
+      "kind": "resistance",
+      "ingredients": [
+        "emberleaf",
+        "sky-resin"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reduce one heat hazard by 2 severity",
+      "duration": "one scene",
+      "application": "coat",
+      "countermeasure": "wash",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 38,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-floodskin-coat",
+      "name": "Floodskin Coat",
+      "kind": "resistance",
+      "ingredients": [
+        "mossglass",
+        "sky-resin"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reduce one wet hazard by 2 severity",
+      "duration": "one scene",
+      "application": "coat",
+      "countermeasure": "wash",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 40,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-bitter-ledger",
+      "name": "Bitter Ledger",
+      "kind": "antidote",
+      "ingredients": [
+        "hush-salt",
+        "veil-honey"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reduce one known poison by 1 severity",
+      "duration": "0",
+      "application": "sip",
+      "countermeasure": "diagnose",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 39,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-nightway-ink",
+      "name": "Nightway Ink",
+      "kind": "utility",
+      "ingredients": [
+        "hush-salt",
+        "stonecap"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "mark a path visible only in moonlit blue for a scene",
+      "duration": "one scene",
+      "application": "paint",
+      "countermeasure": "water",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 38,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-ironbind-solvent",
+      "name": "Ironbind Solvent",
+      "kind": "craft",
+      "ingredients": [
+        "tidepearls",
+        "iron-petal"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "remove one rusted joint penalty",
+      "duration": "one scene",
+      "application": "coat",
+      "countermeasure": "rinse",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 42,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-thawcoil-salve",
+      "name": "Thawcoil Salve",
+      "kind": "care",
+      "ingredients": [
+        "thaw-root",
+        "veil-honey"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reduce frozen by 1 severity",
+      "duration": "0",
+      "application": "coat",
+      "countermeasure": "rest",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 40,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-clearwake-mixture",
+      "name": "Clearwake Mixture",
+      "kind": "care",
+      "ingredients": [
+        "pale-reed",
+        "hush-salt"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reduce confused by 1 severity if consented",
+      "duration": "0",
+      "application": "sip",
+      "countermeasure": "corroboration",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 43,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-briar-smoke",
+      "name": "Briar Smoke",
+      "kind": "hazard",
+      "ingredients": [
+        "emberleaf",
+        "stonecap"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "create a one-beat obscured near band",
+      "duration": "one beat",
+      "application": "throw",
+      "countermeasure": "wind",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 37,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-glasswake-vial",
+      "name": "Glasswake Vial",
+      "kind": "explosive",
+      "ingredients": [
+        "iron-petal",
+        "sky-resin"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "break one unattended brittle seal, 3 impact to objects",
+      "duration": "instant",
+      "application": "throw",
+      "countermeasure": "cover",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 40,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-linehold-paste",
+      "name": "Linehold Paste",
+      "kind": "craft",
+      "ingredients": [
+        "stonecap",
+        "sky-resin"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "repair 2 durability to a rope or shield",
+      "duration": "instant",
+      "application": "apply",
+      "countermeasure": "fresh material",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 40,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-siltchill-flask",
+      "name": "Siltchill Flask",
+      "kind": "hazard",
+      "ingredients": [
+        "mossglass",
+        "tidepearls"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "slowed 1 on wet ground for two beats",
+      "duration": "2 beats",
+      "application": "throw",
+      "countermeasure": "dry",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 41,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-duskless-lenswash",
+      "name": "Duskless Lenswash",
+      "kind": "utility",
+      "ingredients": [
+        "pale-reed",
+        "iron-petal"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reveal a hidden etching if it exists",
+      "duration": "one scene",
+      "application": "wash",
+      "countermeasure": "false record",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 43,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-return-bloom",
+      "name": "Return Bloom",
+      "kind": "care",
+      "ingredients": [
+        "thaw-root",
+        "mossglass"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "stabilize one incapacitated person without restoring Vitality",
+      "duration": "one scene",
+      "application": "sip",
+      "countermeasure": "care",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 38,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-warded-ferry-oil",
+      "name": "Warded Ferry Oil",
+      "kind": "resistance",
+      "ingredients": [
+        "hush-salt",
+        "sky-resin"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "reduce one spirit hazard by 1 severity",
+      "duration": "one scene",
+      "application": "coat",
+      "countermeasure": "different school",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 42,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-kindle-reserve",
+      "name": "Kindle Reserve",
+      "kind": "breath",
+      "ingredients": [
+        "emberleaf",
+        "veil-honey"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "restore 2 Breath, then add 1 Exposure",
+      "duration": "instant",
+      "application": "sip",
+      "countermeasure": "rest",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 40,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-charter-dye",
+      "name": "Charter Dye",
+      "kind": "investigation",
+      "ingredients": [
+        "iron-petal",
+        "veil-honey"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "show one erased seal without proving its author",
+      "duration": "one scene",
+      "application": "paint",
+      "countermeasure": "forensic review",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 37,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-deepwater-buffer",
+      "name": "Deepwater Buffer",
+      "kind": "utility",
+      "ingredients": [
+        "tidepearls",
+        "pale-reed"
+      ],
+      "process": "Test purity, combine two reagents at a safe station, spend one scene and one crafting fuel, then seal one dose.",
+      "potency": 1,
+      "effect": "gain +1 prep on one flooded crossing",
+      "duration": "one scene",
+      "application": "sip",
+      "countermeasure": "safe route",
+      "discovery": "Experiment with a known property or hear the recipe from a practitioner; no book is required.",
+      "constraints": "One active effect per mixture kind; hazardous variants show the risk before use; all plants are fictional and have no real medical claim.",
+      "marketValueCopper": 42,
+      "sourceStatus": "NEW_FICTION"
+    },
+    {
+      "id": "mixture-adapt-copper-lichen-salve",
+      "name": "Copper Lichen Salve",
+      "kind": "vitality",
+      "ingredients": [
+        "emberleaf",
+        "hush-salt"
+      ],
+      "process": "Learn by witnessing care, tested practice, or an experienced maker; mix fictional tokens at a safe station for one scene. No book dependency.",
+      "potency": 1,
+      "effect": "restore 3 Vitality; does not close wounds",
+      "duration": "immediate or 1 scene as specified",
+      "application": "external",
+      "countermeasure": "care and observation",
+      "discovery": "Mentor, hands-on trial or practical use; never a skill book",
+      "constraints": "Fantasy-only ingredients, not medical instructions. One active mixture kind per target; no stacking identical dose.",
+      "marketValueCopper": 35,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_FICTION",
+      "adaptedFrom": "P01.1"
+    },
+    {
+      "id": "mixture-adapt-foamseal-field-wrap",
+      "name": "Foamseal Field Wrap",
+      "kind": "treatment",
+      "ingredients": [
+        "thaw-root",
+        "iron-petal"
+      ],
+      "process": "Learn by witnessing care, tested practice, or an experienced maker; mix fictional tokens at a safe station for one scene. No book dependency.",
+      "potency": 1,
+      "effect": "stabilize one bleeding wound for transport; does not heal all lost vitality",
+      "duration": "immediate or 1 scene as specified",
+      "application": "external",
+      "countermeasure": "care and observation",
+      "discovery": "Mentor, hands-on trial or practical use; never a skill book",
+      "constraints": "Fantasy-only ingredients, not medical instructions. One active mixture kind per target; no stacking identical dose.",
+      "marketValueCopper": 35,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_FICTION",
+      "adaptedFrom": "P02.1"
+    },
+    {
+      "id": "mixture-adapt-amber-sap-cooling-balm",
+      "name": "Amber Sap Cooling Balm",
+      "kind": "vitality",
+      "ingredients": [
+        "sky-resin",
+        "stonecap"
+      ],
+      "process": "Learn by witnessing care, tested practice, or an experienced maker; mix fictional tokens at a safe station for one scene. No book dependency.",
+      "potency": 1,
+      "effect": "restore 4 Vitality after a care scene; cannot stack with another vitality tonic",
+      "duration": "immediate or 1 scene as specified",
+      "application": "external",
+      "countermeasure": "care and observation",
+      "discovery": "Mentor, hands-on trial or practical use; never a skill book",
+      "constraints": "Fantasy-only ingredients, not medical instructions. One active mixture kind per target; no stacking identical dose.",
+      "marketValueCopper": 35,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_FICTION",
+      "adaptedFrom": "P01.2"
+    },
+    {
+      "id": "mixture-adapt-siltstone-handwash",
+      "name": "Siltstone Handwash",
+      "kind": "care",
+      "ingredients": [
+        "tidepearls",
+        "mossglass"
+      ],
+      "process": "Learn by witnessing care, tested practice, or an experienced maker; mix fictional tokens at a safe station for one scene. No book dependency.",
+      "potency": 1,
+      "effect": "remove one environmental contaminant from equipment, not an active disease",
+      "duration": "immediate or 1 scene as specified",
+      "application": "external",
+      "countermeasure": "care and observation",
+      "discovery": "Mentor, hands-on trial or practical use; never a skill book",
+      "constraints": "Fantasy-only ingredients, not medical instructions. One active mixture kind per target; no stacking identical dose.",
+      "marketValueCopper": 35,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_FICTION",
+      "adaptedFrom": "P03"
+    },
+    {
+      "id": "mixture-adapt-echo-shell-grounding-tincture",
+      "name": "Echo-Shell Grounding Tincture",
+      "kind": "focus",
+      "ingredients": [
+        "veil-honey",
+        "pale-reed"
+      ],
+      "process": "Learn by witnessing care, tested practice, or an experienced maker; mix fictional tokens at a safe station for one scene. No book dependency.",
+      "potency": 1,
+      "effect": "restore 2 Focus after quiet rest, not during simultaneous exchange",
+      "duration": "immediate or 1 scene as specified",
+      "application": "sip",
+      "countermeasure": "care and observation",
+      "discovery": "Mentor, hands-on trial or practical use; never a skill book",
+      "constraints": "Fantasy-only ingredients, not medical instructions. One active mixture kind per target; no stacking identical dose.",
+      "marketValueCopper": 35,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_FICTION",
+      "adaptedFrom": "P01.3"
+    },
+    {
+      "id": "mixture-adapt-reedweave-splint-kit",
+      "name": "Reedweave Splint Kit",
+      "kind": "treatment",
+      "ingredients": [
+        "hush-salt",
+        "tidepearls"
+      ],
+      "process": "Learn by witnessing care, tested practice, or an experienced maker; mix fictional tokens at a safe station for one scene. No book dependency.",
+      "potency": 1,
+      "effect": "support a sprain until a care scene; does not grant permanent injury immunity",
+      "duration": "immediate or 1 scene as specified",
+      "application": "external",
+      "countermeasure": "care and observation",
+      "discovery": "Mentor, hands-on trial or practical use; never a skill book",
+      "constraints": "Fantasy-only ingredients, not medical instructions. One active mixture kind per target; no stacking identical dose.",
+      "marketValueCopper": 35,
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_FICTION",
+      "adaptedFrom": "P02"
+    },
+    {
+      "id": "mixture-silt-reading-wash",
+      "name": "Silt-Reading Wash",
+      "kind": "fieldcraft",
+      "ingredients": [
+        "pale-reed",
+        "tidepearls"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 1,
+      "effect": "Remove one dust/ash inspection penalty for one scene.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "coat",
+      "countermeasure": "Polluted water spoils result.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 8,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-frill-lantern-salve",
+      "name": "Frill-Lantern Salve",
+      "kind": "signal",
+      "ingredients": [
+        "mossglass",
+        "veil-honey"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 1,
+      "effect": "Allow harmless bio-luminescent travel marking for two beats, not invisibility.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "apply",
+      "countermeasure": "Daylight masks markings.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 8,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-furnace-hush-wrap",
+      "name": "Furnace-Hush Wrap",
+      "kind": "protection",
+      "ingredients": [
+        "emberleaf",
+        "stonecap"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Reduce one environmental furnace-noise Inquiry penalty by 1.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "wrap",
+      "countermeasure": "Torn seal breaks dampening.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-driftgate-binding",
+      "name": "Driftgate Binding",
+      "kind": "repair",
+      "ingredients": [
+        "sky-resin",
+        "iron-petal"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Stabilize a verified loose gate fitting for one repair scene with +1 Engineering.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "coat",
+      "countermeasure": "Pressure exceeds verified fitting.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-tideward-thread-dye",
+      "name": "Tideward Thread Dye",
+      "kind": "navigation",
+      "ingredients": [
+        "hush-salt",
+        "tidepearls"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 1,
+      "effect": "Create a nonmagical color-change mark in contact with brackish water, +1 Navigation.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "mark",
+      "countermeasure": "Fresh water gives misleading reading.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 8,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-keenwake-buffer",
+      "name": "Keenwake Buffer",
+      "kind": "composure",
+      "ingredients": [
+        "thaw-root",
+        "veil-honey"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Remove one mundane sleepiness penalty on a single Inquiry attempt, then require rest.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "sip",
+      "countermeasure": "No substitute for sleep or medical treatment.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-coral-latch-paste",
+      "name": "Coral-Latch Paste",
+      "kind": "repair",
+      "ingredients": [
+        "tidepearls",
+        "sky-resin"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Temporarily protect small reef-safe tool fitting from water abrasion, +1 Crafting.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "coat",
+      "countermeasure": "Continual heavy current strips it.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-mycelium-witness-ink",
+      "name": "Mycelium Witness Ink",
+      "kind": "investigation",
+      "ingredients": [
+        "mossglass",
+        "stonecap"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 1,
+      "effect": "Show one moisture-induced fungal mark on a surface, +1 Inquiry with physical sample.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "write",
+      "countermeasure": "No living mycelium means no mark.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 8,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-glassfall-cradle",
+      "name": "Glassfall Cradle",
+      "kind": "protection",
+      "ingredients": [
+        "iron-petal",
+        "pale-reed"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Reduce one small shattered-glass environmental contact by 2, once per scene.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "wrap",
+      "countermeasure": "Does not stop projectile weapons.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-nightferry-trim",
+      "name": "Nightferry Trim",
+      "kind": "navigation",
+      "ingredients": [
+        "sky-resin",
+        "hush-salt"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 1,
+      "effect": "Improve a visible lantern's resistance to wet wind for one scene, +1 Navigation.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "coat",
+      "countermeasure": "Lantern must already have safe working light.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 8,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-dothwebia-survey-test-strip",
+      "name": "Dothwebia-Survey Test Strip",
+      "kind": "engineering",
+      "ingredients": [
+        "iron-petal",
+        "hush-salt"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Identify a suspected external contaminated coupling surface, +1 Engineering inspection; no extraction of metal.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "test",
+      "countermeasure": "Sealed casing yields no reading.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "mixture-totoafi-lattice-witness",
+      "name": "Totoafi-Lattice Witness",
+      "kind": "engineering",
+      "ingredients": [
+        "stonecap",
+        "tidepearls"
+      ],
+      "process": "Test both fictional reagents at an appropriate safe workshop, pay one small crafting fuel expense, perform one coherent crafting scene, record one output and any failure. No real chemical procedure.",
+      "potency": 2,
+      "effect": "Record a Totoafi sample's psionic response trend with a certified nonconsuming test, +1 Inquiry.",
+      "duration": "one scene unless spent on first eligible check",
+      "application": "test",
+      "countermeasure": "Not usable as fuel or replacement charge.",
+      "discovery": "Relevant NPC, contextual trial, resource provenance clue or safe, recorded experiment; no mandatory skill book",
+      "constraints": "Do not stack identical bonuses; not a real medicine or real mercury-processing recipe",
+      "misuseRisk": "Unidentified sample, contamination or inappropriate target causes a warned wasted dose, not arbitrary severe harm",
+      "craftPressure": 10,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    }
+  ]
+}

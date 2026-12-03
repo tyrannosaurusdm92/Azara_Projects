@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "aelvanyr-drakesylva",
+    "provinceId": "province-aelvanyr",
+    "provinceName": "Aelvanyr",
+    "name": "Drakesylva",
+    "type": "Capital City",
+    "biome": "Forest",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-elarvess",
+    "provinceId": "province-aelvanyr",
+    "provinceName": "Aelvanyr",
+    "name": "Elarvess",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-everwake",
+    "provinceId": "province-aelvanyr",
+    "provinceName": "Aelvanyr",
+    "name": "Everwake",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-faeloryn",
+    "provinceId": "province-kaelvorrin",
+    "provinceName": "Kaelvorrin",
+    "name": "Faeloryn",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-lunawyn",
+    "provinceId": "province-vaelmyrith",
+    "provinceName": "Vaelmyrith",
+    "name": "Lunawyn",
+    "type": "Village",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-mythraelyn",
+    "provinceId": "province-falthrakar",
+    "provinceName": "Falthrakar",
+    "name": "Mythraelyn",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-rootmere",
+    "provinceId": "province-aelvanyr",
+    "provinceName": "Aelvanyr",
+    "name": "Rootmere",
+    "type": "Village",
+    "biome": "Forest",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-sylvarielle",
+    "provinceId": "province-gruddirynn",
+    "provinceName": "Gruddirynn",
+    "name": "Sylvarielle",
+    "type": "City",
+    "biome": "Forest",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-vaelithorne",
+    "provinceId": "province-aelvanyr",
+    "provinceName": "Aelvanyr",
+    "name": "Vaelithorne",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelvanyr-wildbloom",
+    "provinceId": "province-aelvanyr",
+    "provinceName": "Aelvanyr",
+    "name": "Wildbloom",
+    "type": "City",
+    "biome": "Forest",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelwynora-elarithen",
+    "provinceId": "province-aelwynora",
+    "provinceName": "Aelwynora",
+    "name": "Elarithen",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelwynora-ulwyn",
+    "provinceId": "province-aelwynora",
+    "provinceName": "Aelwynora",
+    "name": "Ulwyn",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelwynora-wilsara",
+    "provinceId": "province-aelwynora",
+    "provinceName": "Aelwynora",
+    "name": "Wilsara",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "aelwynora-yltharien",
+    "provinceId": "province-aelwynora",
+    "provinceName": "Aelwynora",
+    "name": "Yltharien",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "astraevos-vaelunthir",
+    "provinceId": "province-astraevos",
+    "provinceName": "Astraevos",
+    "name": "Vaelunthir",
+    "type": "Capital City",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "astraevos-mythalora",
+    "provinceId": "province-astraevos",
+    "provinceName": "Astraevos",
+    "name": "Mythalora",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "astraevos-aelshoreth",
+    "provinceId": "province-astraevos",
+    "provinceName": "Astraevos",
+    "name": "Aelshoreth",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "astraevos-cyralune",
+    "provinceId": "province-astraevos",
+    "provinceName": "Astraevos",
+    "name": "Cyralune",
+    "type": "Village",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "astraevos-orithalune",
+    "provinceId": "province-astraevos",
+    "provinceName": "Astraevos",
+    "name": "Orithalune",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "astraevos-caelmyros",
+    "provinceId": "province-astraevos",
+    "provinceName": "Astraevos",
+    "name": "Caelmyros",
+    "type": "Township",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "bravelyn-loxvire",
+    "provinceId": "province-bravelyn",
+    "provinceName": "Bravelyn",
+    "name": "Loxvire",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "bravelyn-qasvire",
+    "provinceId": "province-bravelyn",
+    "provinceName": "Bravelyn",
+    "name": "Qasvire",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "bravelyn-qelvandra",
+    "provinceId": "province-bravelyn",
+    "provinceName": "Bravelyn",
+    "name": "Qelvandra",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "bravelyn-solvaryn",
+    "provinceId": "province-bravelyn",
+    "provinceName": "Bravelyn",
+    "name": "Solvaryn",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "bravelyn-sundervale",
+    "provinceId": "province-bravelyn",
+    "provinceName": "Bravelyn",
+    "name": "Sundervale",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "bravelyn-xelvoryn",
+    "provinceId": "province-bravelyn",
+    "provinceName": "Bravelyn",
+    "name": "Xelvoryn",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "ceulrithan-gildri",
+    "provinceId": "province-ceulrithan",
+    "provinceName": "Ceulrithan",
+    "name": "Gildri",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "ceulrithan-cindrau",
+    "provinceId": "province-ceulrithan",
+    "provinceName": "Ceulrithan",
+    "name": "Cindrau",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "ceulrithan-turyne",
+    "provinceId": "province-ceulrithan",
+    "provinceName": "Ceulrithan",
+    "name": "Turyne",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "ceulrithan-qovei",
+    "provinceId": "province-ceulrithan",
+    "provinceName": "Ceulrithan",
+    "name": "Qov’ei",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "ceulrithan-rilvays",
+    "provinceId": "province-ceulrithan",
+    "provinceName": "Ceulrithan",
+    "name": "Rilvays",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "ceulrithan-faelith",
+    "provinceId": "province-ceulrithan",
+    "provinceName": "Ceulrithan",
+    "name": "Faelith",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "drakmorren-grimvald",
+    "provinceId": "province-drakmorren",
+    "provinceName": "Drakmorren",
+    "name": "Grimvald",
+    "type": "Capital City",
+    "biome": "Mountain",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "drakmorren-vorakmar",
+    "provinceId": "province-drakmorren",
+    "provinceName": "Drakmorren",
+    "name": "Vorakmar",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "drakmorren-fenwyrd",
+    "provinceId": "province-drakmorren",
+    "provinceName": "Drakmorren",
+    "name": "Fenwyrd",
+    "type": "Town",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "drakmorren-kharrowfen",
+    "provinceId": "province-drakmorren",
+    "provinceName": "Drakmorren",
+    "name": "Kharrowfen",
+    "type": "City",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "drakmorren-morvakar",
+    "provinceId": "province-drakmorren",
+    "provinceName": "Drakmorren",
+    "name": "Morvakar",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "earrorim-glattonica",
+    "provinceId": "province-earrorim",
+    "provinceName": "Earrorim",
+    "name": "Glattonica",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "earrorim-iciarene",
+    "provinceId": "province-earrorim",
+    "provinceName": "Earrorim",
+    "name": "Iciarene",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "earrorim-wagriolyn",
+    "provinceId": "province-earrorim",
+    "provinceName": "Earrorim",
+    "name": "Wagriolyn",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "earrorim-ullunor",
+    "provinceId": "province-earrorim",
+    "provinceName": "Earrorim",
+    "name": "Ullunor",
+    "type": "Township",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "earrorim-obriasos",
+    "provinceId": "province-earrorim",
+    "provinceName": "Earrorim",
+    "name": "Obriasos",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "earrorim-wrasserah",
+    "provinceId": "province-earrorim",
+    "provinceName": "Earrorim",
+    "name": "Wrasserah",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "el-dravire-riverrealm-lorangriel",
+    "provinceId": "province-el-dravire-riverrealm",
+    "provinceName": "El'dravire Riverrealm",
+    "name": "Lorangriel",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "el-dravire-riverrealm-merrinthal",
+    "provinceId": "province-el-dravire-riverrealm",
+    "provinceName": "El'dravire Riverrealm",
+    "name": "Merrinthal",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "el-dravire-riverrealm-murethash",
+    "provinceId": "province-el-dravire-riverrealm",
+    "provinceName": "El'dravire Riverrealm",
+    "name": "Murethash",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "el-dravire-riverrealm-yivanyr",
+    "provinceId": "province-el-dravire-riverrealm",
+    "provinceName": "El'dravire Riverrealm",
+    "name": "Yi’vanyr",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "el-dravire-riverrealm-veloraskkis",
+    "provinceId": "province-el-dravire-riverrealm",
+    "provinceName": "El'dravire Riverrealm",
+    "name": "Veloraskkis",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-sylvanreach",
+    "provinceId": "province-eldermere",
+    "provinceName": "Eldermere",
+    "name": "Sylvanreach",
+    "type": "Capital City",
+    "biome": "Forest",
+    "timeZone": "UTC+8",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-oakenshire",
+    "provinceId": "province-eldermere",
+    "provinceName": "Eldermere",
+    "name": "Oakenshire",
+    "type": "Township",
+    "biome": "Forest",
+    "timeZone": "UTC+8",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-riverbloom",
+    "provinceId": "province-eldermere",
+    "provinceName": "Eldermere",
+    "name": "Riverbloom",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+8",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-aelgrove",
+    "provinceId": "province-eldermere",
+    "provinceName": "Eldermere",
+    "name": "Aelgrove",
+    "type": "Village",
+    "biome": "Forest",
+    "timeZone": "UTC+8",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-cloverfen",
+    "provinceId": "province-eldermere",
+    "provinceName": "Eldermere",
+    "name": "Cloverfen",
+    "type": "City",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+8",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-mossvale",
+    "provinceId": "province-valerune",
+    "provinceName": "Valerune",
+    "name": "Mossvale",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-faelmere",
+    "provinceId": "province-eldermere",
+    "provinceName": "Eldermere",
+    "name": "Faelmere",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+8",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "eldermere-lunebriar",
+    "provinceId": "province-pelvoryn",
+    "provinceName": "Pelvoryn",
+    "name": "Lunebriar",
+    "type": "Township",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "falthrakar-nellvaris",
+    "provinceId": "province-falthrakar",
+    "provinceName": "Falthrakar",
+    "name": "Nellvaris",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "falthrakar-brokharn",
+    "provinceId": "province-falthrakar",
+    "provinceName": "Falthrakar",
+    "name": "Brokharn",
+    "type": "Town",
+    "biome": "Mountain",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "falthrakar-gorathkar",
+    "provinceId": "province-falthrakar",
+    "provinceName": "Falthrakar",
+    "name": "Gorathkar",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "falthrakar-lithvar",
+    "provinceId": "province-falthrakar",
+    "provinceName": "Falthrakar",
+    "name": "Lithvar",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "gruddirynn-sleakitika",
+    "provinceId": "province-gruddirynn",
+    "provinceName": "Gruddirynn",
+    "name": "Sleakitika",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "gruddirynn-umiotope",
+    "provinceId": "province-gruddirynn",
+    "provinceName": "Gruddirynn",
+    "name": "Umiotope",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "gruddirynn-wrobetopia",
+    "provinceId": "province-gruddirynn",
+    "provinceName": "Gruddirynn",
+    "name": "Wrobetopia",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "gruddirynn-bleosianys",
+    "provinceId": "province-gruddirynn",
+    "provinceName": "Gruddirynn",
+    "name": "Bleosianys",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "iazethas-mostrerah",
+    "provinceId": "province-iazethas",
+    "provinceName": "Iazethas",
+    "name": "Mostrerah",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "iazethas-bleasacia",
+    "provinceId": "province-iazethas",
+    "provinceName": "Iazethas",
+    "name": "Bleasacia",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "iazethas-streccea",
+    "provinceId": "province-iazethas",
+    "provinceName": "Iazethas",
+    "name": "Streccea",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "iazethas-leammipa",
+    "provinceId": "province-iazethas",
+    "provinceName": "Iazethas",
+    "name": "Leammipa",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "jormaelis-mossirueth",
+    "provinceId": "province-jormaelis",
+    "provinceName": "Jor’maelis",
+    "name": "Mossirueth",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "jormaelis-utchmyrith",
+    "provinceId": "province-jormaelis",
+    "provinceName": "Jor’maelis",
+    "name": "Utch’myrith",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "jormaelis-yirethaulor",
+    "provinceId": "province-jormaelis",
+    "provinceName": "Jor’maelis",
+    "name": "Yire’thaulor",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "jormaelis-limioreimn",
+    "provinceId": "province-jormaelis",
+    "provinceName": "Jor’maelis",
+    "name": "Li’mioreimn",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "jormaelis-rnzeuluun",
+    "provinceId": "province-jormaelis",
+    "provinceName": "Jor’maelis",
+    "name": "Rnzeuluun",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "jormaelis-ishvoryk",
+    "provinceId": "province-jormaelis",
+    "provinceName": "Jor’maelis",
+    "name": "Ish’voryk",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kaelvorrin-dunvyr",
+    "provinceId": "province-kaelvorrin",
+    "provinceName": "Kaelvorrin",
+    "name": "Dunvyr",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kaelvorrin-mistval",
+    "provinceId": "province-kaelvorrin",
+    "provinceName": "Kaelvorrin",
+    "name": "Mistval",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kaelvorrin-silverwake",
+    "provinceId": "province-kaelvorrin",
+    "provinceName": "Kaelvorrin",
+    "name": "Silverwake",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-kharzund",
+    "provinceId": "province-kharvathen",
+    "provinceName": "Kharvathen",
+    "name": "Kharzund",
+    "type": "Capital City",
+    "biome": "Mountain",
+    "timeZone": "UTC-3",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-ironwood",
+    "provinceId": "province-valerune",
+    "provinceName": "Valerune",
+    "name": "Ironwood",
+    "type": "Town",
+    "biome": "Mountain",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-dorghalun",
+    "provinceId": "province-kaelvorrin",
+    "provinceName": "Kaelvorrin",
+    "name": "Dorghalun",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-greybriar",
+    "provinceId": "province-khorvaak",
+    "provinceName": "Khorvaak",
+    "name": "Greybriar",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC+10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-zarveng",
+    "provinceId": "province-kharvathen",
+    "provinceName": "Kharvathen",
+    "name": "Zarveng",
+    "type": "Village",
+    "biome": "Mountain",
+    "timeZone": "UTC-3",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-thornbreak",
+    "provinceId": "province-kharvathen",
+    "provinceName": "Kharvathen",
+    "name": "Thornbreak",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC-3",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-draskminn",
+    "provinceId": "province-zharvokh",
+    "provinceName": "Zharvokh",
+    "name": "Draskminn",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-rivenwild",
+    "provinceId": "province-kharvathen",
+    "provinceName": "Kharvathen",
+    "name": "Rivenwild",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC-3",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-lorath",
+    "provinceId": "province-aelwynora",
+    "provinceName": "Aelwynora",
+    "name": "Lorath",
+    "type": "Village",
+    "biome": "Mountain",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-skarnfell",
+    "provinceId": "province-kharvathen",
+    "provinceName": "Kharvathen",
+    "name": "Skarnfell",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC-3",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-bloodmire",
+    "provinceId": "province-drakmorren",
+    "provinceName": "Drakmorren",
+    "name": "Bloodmire",
+    "type": "City",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-wildsunder",
+    "provinceId": "province-khorvaak",
+    "provinceName": "Khorvaak",
+    "name": "Wildsunder",
+    "type": "Township",
+    "biome": "Mountain",
+    "timeZone": "UTC+10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-pokbith",
+    "provinceId": "province-virelport",
+    "provinceName": "Virelport",
+    "name": "Pokbith",
+    "type": "Village",
+    "biome": "Mountain",
+    "timeZone": "UTC+6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-thoyndor",
+    "provinceId": "province-khorvaak",
+    "provinceName": "Khorvaak",
+    "name": "Thoyndor",
+    "type": "Village",
+    "biome": "Mountain",
+    "timeZone": "UTC+10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "kharvathen-hethsther",
+    "provinceId": "province-kharvathen",
+    "provinceName": "Kharvathen",
+    "name": "Heths’ther",
+    "type": "Township",
+    "biome": "Mountain",
+    "timeZone": "UTC-3",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "khorvaak-vorathun",
+    "provinceId": "province-khorvaak",
+    "provinceName": "Khorvaak",
+    "name": "Vorathûn",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "khorvaak-khazovar",
+    "provinceId": "province-khorvaak",
+    "provinceName": "Khorvaak",
+    "name": "Khazovar",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "luntharave-auralisthra",
+    "provinceId": "province-luntharave",
+    "provinceName": "Lun’tharavé",
+    "name": "Auralisthra",
+    "type": "Capital City",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "luntharave-seralun",
+    "provinceId": "province-luntharave",
+    "provinceName": "Lun’tharavé",
+    "name": "Seralun",
+    "type": "Township",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "luntharave-vireluna",
+    "provinceId": "province-luntharave",
+    "provinceName": "Lun’tharavé",
+    "name": "Vireluna",
+    "type": "Town",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "luntharave-sylmaris",
+    "provinceId": "province-luntharave",
+    "provinceName": "Lun’tharavé",
+    "name": "Sylmaris",
+    "type": "Township",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "luntharave-neruvea",
+    "provinceId": "province-luntharave",
+    "provinceName": "Lun’tharavé",
+    "name": "Neruvéa",
+    "type": "Village",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-stormharrow",
+    "provinceId": "province-marrowynd",
+    "provinceName": "Marrowynd",
+    "name": "Stormharrow",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-blacktide-reach",
+    "provinceId": "province-marrowynd",
+    "provinceName": "Marrowynd",
+    "name": "Blacktide Reach",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-thalmerrow",
+    "provinceId": "province-falthrakar",
+    "provinceName": "Falthrakar",
+    "name": "Thalmerrow",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-seawynd-hollow",
+    "provinceId": "province-marrowynd",
+    "provinceName": "Marrowynd",
+    "name": "Seawynd Hollow",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-myrkwake",
+    "provinceId": "province-marrowynd",
+    "provinceName": "Marrowynd",
+    "name": "Myrkwake",
+    "type": "Village",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-vaelshore",
+    "provinceId": "province-marrowynd",
+    "provinceName": "Marrowynd",
+    "name": "Vaelshore",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-cindervale-coast",
+    "provinceId": "province-valerune",
+    "provinceName": "Valerune",
+    "name": "Cindervale Coast",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "marrowynd-kharrowport",
+    "provinceId": "province-marrowynd",
+    "provinceName": "Marrowynd",
+    "name": "Kharrowport",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-greenmire",
+    "provinceId": "province-nalvessir",
+    "provinceName": "Nalvessir",
+    "name": "Greenmire",
+    "type": "Capital City",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-porthelis",
+    "provinceId": "province-nalvessir",
+    "provinceName": "Nalvessir",
+    "name": "Porthelis",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-briarwater",
+    "provinceId": "province-vuelmora",
+    "provinceName": "Vuelmora",
+    "name": "Briarwater",
+    "type": "City",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-bentharys",
+    "provinceId": "province-nalvessir",
+    "provinceName": "Nalvessir",
+    "name": "Bentharys",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-palevanna",
+    "provinceId": "province-nalvessir",
+    "provinceName": "Nalvessir",
+    "name": "Palevanna",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-balmire",
+    "provinceId": "province-gruddirynn",
+    "provinceName": "Gruddirynn",
+    "name": "Balmire",
+    "type": "Village",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-frostfen",
+    "provinceId": "province-nalvessir",
+    "provinceName": "Nalvessir",
+    "name": "Frostfen",
+    "type": "Village",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "nalvessir-pellavess",
+    "provinceId": "province-nalvessir",
+    "provinceName": "Nalvessir",
+    "name": "Pellavess",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "pelvoryn-belynthar",
+    "provinceId": "province-pelvoryn",
+    "provinceName": "Pelvoryn",
+    "name": "Belynthar",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "pelvoryn-gavaryn",
+    "provinceId": "province-pelvoryn",
+    "provinceName": "Pelvoryn",
+    "name": "Gavaryn",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "pelvoryn-lysvire",
+    "provinceId": "province-pelvoryn",
+    "provinceName": "Pelvoryn",
+    "name": "Lysvire",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "pelvoryn-fensylth",
+    "provinceId": "province-pelvoryn",
+    "provinceName": "Pelvoryn",
+    "name": "Fensylth",
+    "type": "Village",
+    "biome": "Swamp Marsh",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-vaelthyros",
+    "provinceId": "province-sylvaveryn",
+    "provinceName": "Sylvavéryn",
+    "name": "Vaelthyros",
+    "type": "Capital City",
+    "biome": "Forest",
+    "timeZone": "UTC-6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-elaravosk",
+    "provinceId": "province-sylvaveryn",
+    "provinceName": "Sylvavéryn",
+    "name": "Elaravosk",
+    "type": "City",
+    "biome": "Forest",
+    "timeZone": "UTC-6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-myrvaelun",
+    "provinceId": "province-sylvaveryn",
+    "provinceName": "Sylvavéryn",
+    "name": "Myrvaelûn",
+    "type": "City",
+    "biome": "Forest",
+    "timeZone": "UTC-6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-sylthados",
+    "provinceId": "province-luntharave",
+    "provinceName": "Lun’tharavé",
+    "name": "Sylthadös",
+    "type": "City",
+    "biome": "Forest",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-thalavaryn",
+    "provinceId": "province-sylvaveryn",
+    "provinceName": "Sylvavéryn",
+    "name": "Thalavaryn",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-vaerundell",
+    "provinceId": "province-sylvaveryn",
+    "provinceName": "Sylvavéryn",
+    "name": "Vaerundell",
+    "type": "Village",
+    "biome": "Forest",
+    "timeZone": "UTC-6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-lethyrvos",
+    "provinceId": "province-sylvaveryn",
+    "provinceName": "Sylvavéryn",
+    "name": "Lethyrvos",
+    "type": "Township",
+    "biome": "Forest",
+    "timeZone": "UTC-6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "sylvaveryn-aelmyrwald",
+    "provinceId": "province-iazethas",
+    "provinceName": "Iazethas",
+    "name": "Aelmyrwald",
+    "type": "Township",
+    "biome": "Forest",
+    "timeZone": "UTC-10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-skulltide-expanse",
+    "provinceId": "province-thalryss",
+    "provinceName": "Thalryss",
+    "name": "Skulltide Expanse",
+    "type": "Capital City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-leviamor",
+    "provinceId": "province-thalryss",
+    "provinceName": "Thalryss",
+    "name": "Leviamor",
+    "type": "Town",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-ocevaruun",
+    "provinceId": "province-el-dravire-riverrealm",
+    "provinceName": "El'dravire Riverrealm",
+    "name": "Ocevaruun",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-blackwake-isles",
+    "provinceId": "province-thalryss",
+    "provinceName": "Thalryss",
+    "name": "Blackwake Isles",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-thalkazuun",
+    "provinceId": "province-thalryss",
+    "provinceName": "Thalryss",
+    "name": "Thal’kazuun",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-dreadcurrent",
+    "provinceId": "province-aelwynora",
+    "provinceName": "Aelwynora",
+    "name": "Dreadcurrent",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-vorthalass",
+    "provinceId": "province-thalryss",
+    "provinceName": "Thalryss",
+    "name": "Vorthalass",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-abyrros",
+    "provinceId": "province-thalryss",
+    "provinceName": "Thalryss",
+    "name": "Abyrros",
+    "type": "Village",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-9",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "thalryss-grimwater-reach",
+    "provinceId": "province-valerune",
+    "provinceName": "Valerune",
+    "name": "Grimwater Reach",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vaelmyrith-eldryssar",
+    "provinceId": "province-vaelmyrith",
+    "provinceName": "Vaelmyrith",
+    "name": "Eldryssar",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vaelmyrith-lunethryl",
+    "provinceId": "province-vaelmyrith",
+    "provinceName": "Vaelmyrith",
+    "name": "Lunethryl",
+    "type": "City",
+    "biome": "Hill Plateau",
+    "timeZone": "UTC+2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vaelmyrith-velkynwood",
+    "provinceId": "province-vaelmyrith",
+    "provinceName": "Vaelmyrith",
+    "name": "Velkynwood",
+    "type": "Township",
+    "biome": "Forest",
+    "timeZone": "UTC+2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vaelmyrith-whispergrove",
+    "provinceId": "province-vaelmyrith",
+    "provinceName": "Vaelmyrith",
+    "name": "Whispergrove",
+    "type": "Township",
+    "biome": "Forest",
+    "timeZone": "UTC+2",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "virelport-bronzewake",
+    "provinceId": "province-virelport",
+    "provinceName": "Virelport",
+    "name": "Bronzewake",
+    "type": "Capital City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "virelport-veilstrand",
+    "provinceId": "province-virelport",
+    "provinceName": "Virelport",
+    "name": "Veilstrand",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "virelport-straithaven",
+    "provinceId": "province-virelport",
+    "provinceName": "Virelport",
+    "name": "Straithaven",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "virelport-stormgullet",
+    "provinceId": "province-virelport",
+    "provinceName": "Virelport",
+    "name": "Stormgullet",
+    "type": "Township",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC+6",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vuelmora-hyselva",
+    "provinceId": "province-vuelmora",
+    "provinceName": "Vuelmora",
+    "name": "Hyselva",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vuelmora-oelnoreu",
+    "provinceId": "province-vuelmora",
+    "provinceName": "Vuelmora",
+    "name": "Oelnoreu",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vuelmora-mornelya",
+    "provinceId": "province-vuelmora",
+    "provinceName": "Vuelmora",
+    "name": "Mornelya",
+    "type": "Town",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vuelmora-ithmora",
+    "provinceId": "province-vuelmora",
+    "provinceName": "Vuelmora",
+    "name": "Ithmora",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "vuelmora-glysera",
+    "provinceId": "province-vuelmora",
+    "provinceName": "Vuelmora",
+    "name": "Glysera",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-sszaruun",
+    "provinceId": "province-zaltharuun",
+    "provinceName": "Zal’tharuun",
+    "name": "Sszaruun",
+    "type": "Capital City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-thalzuroth",
+    "provinceId": "province-zaltharuun",
+    "provinceName": "Zal’tharuun",
+    "name": "Thal’zuroth",
+    "type": "City",
+    "biome": "Surface Docks Coastal",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-xalvoroq",
+    "provinceId": "province-zaltharuun",
+    "provinceName": "Zal’tharuun",
+    "name": "Xal’voroq",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-ithkazuun",
+    "provinceId": "province-iazethas",
+    "provinceName": "Iazethas",
+    "name": "Ithkazuun",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-10",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-varesh-ka",
+    "provinceId": "province-valerune",
+    "provinceName": "Valerune",
+    "name": "Varesh-Ka",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+5",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-zhurakthel",
+    "provinceId": "province-zaltharuun",
+    "provinceName": "Zal’tharuun",
+    "name": "Zhurak’thel",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-vaelzahara",
+    "provinceId": "province-zaltharuun",
+    "provinceName": "Zal’tharuun",
+    "name": "Vaelzahara",
+    "type": "Township",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-amazuul",
+    "provinceId": "province-zaltharuun",
+    "provinceName": "Zal’tharuun",
+    "name": "Amazuul",
+    "type": "Village",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC-7",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zaltharuun-kethmora",
+    "provinceId": "province-pelvoryn",
+    "provinceName": "Pelvoryn",
+    "name": "Keth’mora",
+    "type": "City",
+    "biome": "Grassland Plains",
+    "timeZone": "UTC+1",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zharvokh-karag-thul",
+    "provinceId": "province-zharvokh",
+    "provinceName": "Zharvokh",
+    "name": "Karag-Thûl",
+    "type": "Capital City",
+    "biome": "Mountain",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zharvokh-vulkradun",
+    "provinceId": "province-zharvokh",
+    "provinceName": "Zharvokh",
+    "name": "Vulkradûn",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zharvokh-tharvokar",
+    "provinceId": "province-zharvokh",
+    "provinceName": "Zharvokh",
+    "name": "Tharvokar",
+    "type": "City",
+    "biome": "Mountain",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zharvokh-moltharok",
+    "provinceId": "province-zharvokh",
+    "provinceName": "Zharvokh",
+    "name": "Moltharok",
+    "type": "Township",
+    "biome": "Mountain",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  },
+  {
+    "id": "zharvokh-drakzhul",
+    "provinceId": "province-zharvokh",
+    "provinceName": "Zharvokh",
+    "name": "Drakzhul",
+    "type": "Village",
+    "biome": "Mountain",
+    "timeZone": "UTC-4",
+    "sourceStatus": "named canonical settlement; details are game scaffold pending full original import"
+  }
+]
