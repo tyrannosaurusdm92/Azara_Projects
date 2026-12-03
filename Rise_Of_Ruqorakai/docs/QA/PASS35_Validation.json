@@ -1,0 +1,21 @@
+{
+  "pass": 35,
+  "settlementHtmlFiles": 189,
+  "maximumSettlementHtmlBytes": 782725,
+  "indoorLocations": 36459,
+  "outdoorNpcOnlyLocations": 1477,
+  "foundryIVLevelCProfilesOrCandidates": 1656,
+  "globalLocationsReconstructed": 37936,
+  "globalNpcsReconstructed": 38871,
+  "artModulesConvertedToImages": 170,
+  "originalArtModulesPreserved": 29,
+  "duplicateJsonOrDocumentationContent": 0,
+  "tests": [
+    "189 settlement archive integrity and location coverage",
+    "all settlement HTML under 10,000 KiB",
+    "Foundry 48 families, 12 biomes, deterministic unique rooms, accessible 9/9 Level C sample",
+    "all canonical registry objects and original order verified against source",
+    "Node syntax checks of runtime scripts"
+  ],
+  "browserIntegration": "Chromium executable unavailable in this environment; full visual browser interaction was not run."
+}

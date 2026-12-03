@@ -1,0 +1,28 @@
+{
+  "schema": "rise.classical.timeline.v1",
+  "sourceCommit": "61446428110100ccc419f342c9005c5984ac28d6",
+  "canon": {
+    "riseOfTheIronDominionCE": 65,
+    "influenceAcrossContinentsCE": [
+      102,
+      213
+    ],
+    "BelavadosDestroyedCE": 276,
+    "IronDominionFinalCollapseCE": 289,
+    "notDetonationTarget": "Tzaphaer",
+    "divineStandingBeforeTraditional": "Exiled, never diminished"
+  },
+  "gameStartYearCE": 213,
+  "playerSpoilerGate": 276,
+  "setting": "Before the destruction of Belavadós, the Iron Dominion has reached its arcano-industrial peak and seeks control, knowledge and resources across Aza’ra. The player may aid its expansion, resist its influence or find a third path.",
+  "otherContinents": [
+    "Dakaroth",
+    "Arzuhan",
+    "Tzaphaer"
+  ],
+  "sources": [
+    "AWS/json/azaraan-rules/continents.json",
+    "Aza’ra canonical timeline (Drive)",
+    "author correction dated 2026-11-21"
+  ]
+}
