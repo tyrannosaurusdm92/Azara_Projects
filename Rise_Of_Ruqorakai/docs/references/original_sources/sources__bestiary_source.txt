@@ -1,0 +1,3221 @@
+Bestiary
+
+
+
+
+
+
+
+
+Domesticated
+
+
+Name
+	Type
+	Description
+	Gentudae
+	Small Arboreal Mammal
+	A soft-bodied, three-limbed creature with translucent bioluminescent fur. Native to temperate forests, it curls around humanoid companions like a living scarf and communicates with gentle crying sounds.
+	Adresikhe
+	Amphibious Hopper
+	A semi-gelatinous creature covered in suction pads. Moves by rhythmic hopping and leaves trails of iridescent slime while following its owner between ponds and streams.
+	Jocyvia
+	Aquatic Companion
+	A flattened, finned disk-like creature with large reflective eyes that glides in water and responds to hand gestures with dorsal fin movements.
+	Geeranthiqi
+	Aviary Friend
+	A featherless winged creature with membranous sails that vibrate during slow, nearly silent flight. Often perches near ceilings or window ledges to observe below.
+	Thorneriqwa
+	Reptilian Pet
+	Features elongated limbs, a sinuous tail, and blue-silver gradient skin. Prefers crawling across furniture and wrapping around objects for balance.
+	Semetholxabe
+	Mammalian Scavenger Companion
+	A slender quadrupedal animal with long tactile ears used for sensing. Frequently explores nooks and brings found objects back to its caretaker.
+	Sabrevia
+	Semi-Aquatic Walker
+	Has webbed feet and a soft spongy hide. Moves between shallow banks and ponds and shows curious but calm behavior.
+	Temestavia
+	Miniature Flyer
+	Orb-shaped with very large eyes. Makes high-pitched trills and prefers hopping indoors rather than long flights.
+	Zeadoceros
+	Slender Reptile
+	Has translucent scales and long antenna-like limbs it waves slowly while exploring. Often rests draped over shoulders or chairs.
+	Zewarlimne
+	Amphibian Companion
+	Rounded gelatinous body with short legs and shifting pastel skin colors. Comfortable in terrariums and enjoys gentle handling.
+	Gatasezee
+	Mammalian Snuggler
+	Covered in silky fur with short limbs and a prehensile tail. Highly social and tends to follow household routines closely.
+	Zuloa
+	Aquatic Arboreal Hybrid
+	A semi-amphibious species with webbed clawed feet and thin fronds along its back. Thrives in moist environments and climbs low branches.
+	Puclikhae
+	Aviary Tracker
+	A long-legged featherless bird-like creature with membranous wings mainly for balance. Its reflective eyes track movement attentively.
+	
+
+Livestock
+
+
+
+
+Name
+	Type
+	Description
+	Aithisae
+	Mammalian Pack Animal
+	Broad-backed, four-limbed herbivore with semi-rigid, fiber-rich fur ideal for textile weaving. Used in plowing low-gravity plains and thrives in open alien savannas.
+	Reyvina
+	Amphibious Milk Producer
+	Gelatinous body with webbed limbs. Produces nutrient-dense milk for culinary and medicinal use. Iridescent skin changes slightly with diet.
+	Vulmibe
+	Aviary Egg-Layer
+	Long-necked, featherless bird with coiled spine. Lays thick-shelled protein-rich eggs; small flocks kept near settlements for food.
+	Heivea
+	Mammalian Wool Provider
+	Tall, lanky quadruped with layered fur for insulation. Soft hooves allow gentle grazing on fragile flora.
+	Myriiwee
+	Aquatic Meat Source
+	Flattened, finned species with firm, layered musculature. Farmed in shallow tidal basins and herded with low-pressure currents.
+	Wynvia
+	Amphibious Plow Worker
+	Four muscular limbs with paddle-like ends for dragging equipment through marshlands. Soft, waterproof hide allows wet-field work.
+	Vaalysheh
+	Reptilian Fiber Producer
+	Grows keratinized dorsal plates harvested for lightweight armor and textiles. Moves sinuously along cultivated terraces.
+	Elasiza
+	Mammalian Draft Animal
+	Barrel-shaped torso with flexible spine. Excellent for carrying goods or riders; soft, padded feet adapt to varied terrain.
+	Kindroclo
+	Aviary Feather Source
+	Semi-flight bird with long, flowing feathers collected for decorative textiles. Domesticated in small settlement flocks.
+	Crawehtho
+	Aquatic Milk and Meat Hybrid
+	Produces both high-fat milk and tender flesh. Thick flippers and buoyant body make herding in lagoons easy.
+	Evindiyasee
+	Mammalian Pack and Meat Creature
+	Three sturdy limbs and short tail, useful for plowing or pulling cargo. Dense, fatty flesh valued for energy-rich diets.
+	Torwavia
+	Reptilian Oil Producer
+	Secretes viscous oil from subdermal glands. Oil is refined for cooking or industrial use; moves in slow, rippling motions.
+	Morthimee
+	Amphibious Egg-Layer
+	Soft, gelatinous body depositing spherical eggs along shallow banks. Eggs used for food and protein extraction.
+	Presnevia
+	Aquatic Draft Animal
+	Flat-bodied, finned mammal with strong pectorals for towing barges or plowing aquatic fields. Prefers calm waters.
+	Zelfipae
+	Mammalian Wool and Meat Source
+	Layered, curly fur suitable for weaving and culinary purposes. Calm and easily herded in domesticated herds.
+	Virmenia
+	Reptilian Textile Provider
+	Skin produces durable scales harvested post-molt. Long neck and nimble limbs allow grazing on elevated foliage.
+	Gorvia
+	Aquatic Meat Companion
+	Elongated, slightly translucent body with dense musculature for protein-rich meals. Lives in enclosed tidal pools.
+	Luditha
+	Amphibious Draft Animal
+	Compact with webbed hooves and strong back for pulling carts or irrigation equipment. Slick but firm skin makes grooming simple.
+	Maradexadee
+	Aviary Egg-Layer and Feather Provider
+	Lays elongated eggs and molts long feathers for clothing. Social and thrives in controlled aviaries.
+	Enzumia
+	Mammalian Draft and Milk Provider
+	Three-limbed, thick-furred herbivore used for transport and milk. Docile and easy to herd across plains.
+	Ailreshu
+	Reptilian Wool-Like Fiber Producer
+	Body grows thin, fibrous filaments harvested for cloth production. Moves sinuously over terraced farmland.
+	
+
+Wild
+Aquatic
+
+
+Category
+	Name
+	Type
+	Description
+	Appetite / Feeding
+	Habitat
+	Deep Sea Predators
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Omaravia
+	Vertebrate
+	Broad, ribbon-bodied cartilaginous ray with semi-rigid lateral fins that ripple like silk. Translucent flesh pulses faintly blue.
+	Apex ambusher feeding on midwater swimmers
+	Mesopelagic thermal current fields; dark cobalt water with warm plumes and drifting detritus
+	
+
+	Folvia
+	Vertebrate
+	Long-bodied, oversized reflective eyes, sleek graphite skin, narrow blade-like fins.
+	Active hunter of mid-sized deep swimmers
+	Aphotic deep sea; absolute darkness with faint bioluminescence, black sediment seafloor
+	
+
+	Iarvena
+	Vertebrate
+	Eel-shaped, muscular, articulated jaw ridges flare when striking.
+	Swift trench predator feeding on crustaceans and fish
+	Deep trench channels; slow currents, vertical rock walls
+	
+
+	Coneya
+	Vertebrate
+	Broad-headed with trailing sensory barbels glowing faint violet.
+	Slow, patient hunter detecting prey via vibrations
+	Hadal trench plains with silty floors and scattered vent chimneys
+	
+
+	Qixalizu
+	Vertebrate
+	Massive-bodied apex predator with bioluminescent flank streaks and heavy jaws.
+	Top-level trench carnivore
+	Deep sea abyssal plains; sparse life, crushing pressure
+	Coastal & Reef Vertebrates
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Kearaanu
+	Vertebrate
+	Long-bodied predator with segmented jaw plates and sensory filaments.
+	Kelp forest ambush hunter
+	Dense kelp forests with filtered green light
+	
+
+	Tzyalobiwehwe
+	Vertebrate
+	Small, iridescent dart fish with quick flicking fins.
+	Plankton grazer
+	Shallow reef zones with coral towers and anemones
+	
+
+	Leliza
+	Vertebrate
+	Large-brained, wide-set eyes, smooth silver-blue scales.
+	Cooperative predator of reef fish
+	Complex reef labyrinths with arches and caverns
+	
+
+	Sheghawe
+	Vertebrate
+	Leaf-finned with layered membranes.
+	Reef algae feeder
+	Coastal rock reefs with mineral film and coral crust
+	Estuarine & River Vertebrates
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Fana
+	Vertebrate
+	Tall dorsal sail, bronze-green body.
+	Ambush carnivore
+	River delta marshes with reeds and shifting salinity
+	
+
+	Aerendibaemnee
+	Vertebrate
+	Slender river fish with trailing sensory filaments.
+	Microfauna feeder
+	Fast-moving freshwater rivers with smooth stone beds
+	
+
+	Venevia
+	Vertebrate
+	Wide-bodied herbivore with leaf-like fins.
+	Submerged vegetation grazer
+	Calm river shallows with aquatic grasses
+	
+
+	Ilfiqwee
+	Vertebrate
+	Jawless suction-mouthed filter fish.
+	Detritus and microbe feeder
+	Silty river bends and slow freshwater basins
+	Lake & Inland Sea Vertebrates
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Fernovia
+	Vertebrate
+	Heavy cartilaginous shark with layered ridges, independently rotating eyes.
+	Predator of murky basin swimmers
+	Dark inland seas or deep lakes with suspended sediment clouds
+	
+
+	Sadwethue
+	Vertebrate
+	Wide-bodied detritivore with stabilizing ventral fins.
+	Floating organic debris feeder
+	Slow freshwater lakes with suspended plant matter
+	Mollusks
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Eucolidashoo
+	Mollusk
+	Translucent midwater drifter with soft ventral folds.
+	Microorganism filter feeder
+	Open sea currents with plankton clouds
+	
+
+	Isilvora
+	Mollusk
+	Soft-bodied rock grazer with flexible muscular foot.
+	Algae scraper
+	Tidal rock shelves exposed to surf
+	
+
+	Elamibeh
+	Mollusk
+	Shell-backed reef mollusk with pale mineral spirals.
+	Reef algae grazer
+	Shallow coral reef systems
+	
+
+	Thalina
+	Mollusk
+	Low-profile reef crawler encrusted with mineral deposits.
+	Microfilm grazer
+	Coastal reef stone surfaces
+	Crustaceans
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Ambrovia
+	Crustacean
+	Burrow ambusher with plated cranial shield and grasping limbs.
+	Small fish and invertebrate feeder
+	Muddy river mouths and coastal sediment beds
+	
+
+	Alderiskih
+	Crustacean
+	Broad paddle-backed crawler with mineral shell plating.
+	Benthic scavenger
+	Lake floors and shallow coastal bottoms
+	
+
+	Barbavia
+	Crustacean
+	Flat-bodied detritivore with sweeping pectoral paddles.
+	Organic sediment feeder
+	Calm lakebeds and soft coastal sediment
+	
+
+	Aioxulme
+	Crustacean
+	Multi-limbed reef cleaner with narrow articulated claws.
+	Scavenger and parasite remover
+	Coral reef crevices
+	Cnidarians
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Eufima
+	Cnidarian
+	Bell-shaped medusa with trailing electric filaments.
+	Small swimmers and plankton
+	Open sea midwater zones with moonlight shafts
+	
+
+	Stelioishu
+	Cnidarian
+	Colonial siphonophore analog with glowing segmented nodes.
+	Passive drifting predator
+	Deep sea pelagic darkness
+	Microorganisms
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Bumelia
+	Microorganism
+	Planktonic sieve colony forming drifting nutrient webs.
+	Filter feeder
+	Sea and freshwater lakes
+	
+
+	Robinia
+	Microorganism
+	Reflective plankton bloom.
+	Photosynthetic / planktonic
+	Midwater sea layers
+	
+
+	Oenetha
+	Microorganism
+	Upwelling filter colony.
+	Filter feeder
+	Nutrient rise zones along continental shelves
+	
+
+	Difya
+	Microorganism
+	Chemosynthetic vent bacteria.
+	Chemosynthesis
+	Deep sea hydrothermal vents with mineral discharge
+	
+
+	Wisteria
+	Microorganism
+	Photosynthetic freshwater bloom.
+	Photosynthetic
+	Sunlit lake surfaces forming green microfilms
+	
+
+Avian
+
+
+
+
+Name
+	Type
+	Description
+	Feeding / Behavior
+	Phalija
+	Predator
+	Long-winged thermal glider with semi-translucent flight membranes. Circles high-altitude updrafts then dives onto marsh grazers.
+	High-altitude aerial predator
+	Arauvia
+	Prey
+	Reedland flocking species with elongated neck plumes.
+	Feeds on floating seed clusters in shallow floodplains
+	Fauria
+	Prey
+	Small canopy glider with iridescent throat patches.
+	Eats soft fruiting spores in humid forests
+	Melithai
+	Prey
+	Recognized by spiral tail fans, skims low over grasslands.
+	Captures airborne insects
+	Aereksoweh
+	Predator
+	Dense-muscled pursuit flyer with rigid, blade-like primaries.
+	Hunts smaller flocking birds via rapid chases
+	Tasiwesu
+	Prey
+	Layered crest feathers, hollow wing bones; migrates in V-formations.
+	Coastal cliff forager
+	Boexerumnee
+	Prey
+	Low-canopy hoverer.
+	Feeds on nectar-like secretions from tall flowers
+	Gargetia
+	Predator
+	Large, angular, forward-facing binocular vision; silent wingbeats.
+	Nocturnal forest strikes
+	Lotitasku
+	Prey
+	Marshland runner with small vestigial wings.
+	Feeds on sediment insects near shallow waters
+	Mervia
+	Prey
+	Flexible wing joints and long trailing feathers.
+	Glides between cliff ledges in arid highlands
+	Fisishumno
+	Predator
+	Compact, muscular; ambushes ground-nesting birds.
+	Short explosive flight bursts
+	Dysovia
+	Prey
+	Tall wader with elongated legs and flexible toes.
+	Mudflat forager
+	Balsikhow
+	Prey
+	Coastal wind corridor dweller.
+	Feeds on airborne plankton swarms
+	Kalidithih
+	Predator
+	Cliff-dwelling aerial diver.
+	Drops vertically onto shoreline prey
+	Suspira
+	Predator
+	Broad-winged, heavily boned; dominates high-altitude territories.
+	Displaces other raptors from nesting cliffs
+	Locusweh
+	Prey
+	Small canopy flitterer with reflective wing scales.
+	Confuses predators via light flashes
+	Vilusha
+	Prey
+	Dense wetland forager with long probing beak.
+	Extracts soft-bodied invertebrates
+	Ostulia
+	Prey
+	Dune-edge glider with broad thermal wings.
+	Feeds on airborne seed spores
+	Tuceava
+	Predator
+	Open-sky hunter with rigid tail vanes.
+	High-speed aerial maneuvers for prey
+	Sluvia
+	Predator
+	Twilight hunter with enlarged auditory cavities.
+	Detects prey via wingbeat echoes
+	Glulia
+	Prey
+	Forest understory glider.
+	Feeds on fungal growth along fallen trunks
+	Skoonia
+	Prey
+	Highland ridge flyer with narrow wings.
+	Reduces drag in thin atmospheres
+	Ostevia
+	Predator
+	Canopy ambusher with thickened talon ridges.
+	Hunts smaller birds in forest canopy
+	Albivia
+	Prey
+	Estuarine feeder with long throat sacs.
+	Filters nutrient-rich water insects
+	Alnifia
+	Sentient  -  Wild
+	Highly intelligent migratory sky-navigator. Constructs elaborate woven nests.
+	Memory, planning, cooperative flock communication; fully wild
+	Tanseme
+	Prey
+	Fast darting reedland flier.
+	Avoids predation through erratic movement
+	Anovia
+	Predator
+	Muscular aerial pursuit hunter.
+	Feeds on mid-sized flock species
+	Sageia
+	Prey
+	Coastal dune grazer.
+	Crushes hard seed pods with thick beak plates
+	Clovira
+	Predator
+	Open-plains sky raptor.
+	Broad visual range, strong soaring endurance
+	Nedinye
+	Predator
+	Nocturnal branch ambusher.
+	Uses retractable talon sheaths
+	Thisa
+	Prey
+	Lightweight canopy hoverer.
+	Feeds on nectar-rich blooms
+	Damacia
+	Prey
+	Rocky escarpment dweller.
+	Nests along vertical stone faces
+	Gordilo
+	Predator
+	High-altitude diver.
+	Reinforced sternum and strong pectorals for hunting
+	Pyrosia
+	Prey
+	Migratory grassland glider.
+	Feeds on airborne insect swarms
+	Casize
+	Predator
+	Marshland hunter with elongated legs.
+	Precision beak strikes on prey
+	Laurexu
+	Prey
+	Slender delta-region wader.
+	Feeds on shallow-water invertebrates
+	Cotisedo
+	Predator
+	Dense-forested canopy hunter.
+	Forward-set eyes, silent wingbeats
+	Boeya
+	Prey
+	Small-bodied tree dweller.
+	Rounded wings for tight maneuvering
+	Mapeliwehya
+	Prey
+	Highland forest flier.
+	Feeds on suspended fungal spores
+	Menodiwe
+	Prey
+	Desert-edge glider.
+	Broad wings reduce heat absorption during long glides
+	Kianiye
+	Prey
+	Agile underbrush glider.
+	Feeds on low shrub berries
+	Artemiyih
+	Prey
+	Short-distance cliff hopper.
+	Strong grasping talons
+	Fragiwadee
+	Prey
+	Twilight nectar feeder.
+	Elongated curved beak
+	Serula
+	Prey
+	Dense-forest canopy dweller.
+	Wide, rounded wings for precise aerial control
+	
+
+
+
+Mammals
+
+
+Name
+	Type
+	Description / Behavior
+	Feeding / Notes
+	Xelya
+	Predator
+	Long-limbed pursuit hunter of open basalt plains
+	Relies on stamina rather than bursts of speed
+	Xirevia
+	Prey
+	Burrowing grazer
+	Compresses into narrow mineral crevices
+	Veytho
+	Predator
+	Forest understory ambusher
+	Forward-set eyes, padded silent feet
+	Deryna
+	Prey
+	Ridge-dwelling herbivore
+	Layered dermal folds insulate against alpine winds
+	Desoria
+	Predator
+	Muscular marshland stalker
+	Flattened paws adapted to saturated terrain
+	Zerina
+	Predator
+	Canyon hunter
+	Cooperative pack formations during dusk
+	Syvela
+	Sentient
+	Small kin groups; territorial signaling
+	Demonstrates coordinated signaling
+	Menavia
+	Prey
+	Highland grazer
+	Feeds on windblown lichens
+	Laerishu
+	Predator
+	Delta predator
+	Swims between river channels in pursuit of shoreline prey
+	Anthyra
+	Predator
+	Cliff-edge stalker
+	Hunts smaller ridge herbivores
+	Erivia
+	Prey
+	Plains migrator
+	Feeds on fibrous reed analogues
+	Persimni
+	Predator
+	Dense-bodied ambusher
+	Low to the ground
+	Arausko
+	Prey
+	Mineral-rich moss grazer
+	High escarpments
+	Belya
+	Predator
+	Agile marshland leaper
+	Hunts amphibian species
+	Nandibasu
+	Prey
+	Compact and swift
+	Ground vegetation feeder
+	Acona
+	Sentient
+	Migratory memory and cooperative offspring care
+	Advanced social behaviors
+	Lilijaweh
+	Prey
+	Riverbank grazer
+	Semi-webbed forelimbs
+	Covena
+	Predator
+	Shoreline hunter
+	Feeds on smaller mammals
+	Mahovia
+	Predator
+	High-plateau pursuit hunter
+	Powerful hind limbs
+	Nonavia
+	Prey
+	Seasonal burrower
+	Extended nasal passages for dust filtration
+	Feloyamne
+	Sentient
+	Stone manipulation
+	Tool-like access to mineral deposits
+	Syrikhu
+	Prey
+	Mountain meadow herbivore
+	Forms large migratory herds
+	Sinoweshi
+	Predator
+	Dense brush ambusher
+	Camouflage coloration
+	Calendia
+	Predator
+	Canyon pack hunter
+	Coordinates group pursuit
+	Selona
+	Sentient
+	Seasonal movement signaling
+	Advanced vocal communication
+	Popina
+	Prey
+	Lowland grazer
+	Humid floodplains
+	Brisia
+	Predator
+	Semi-aquatic estuarine hunter
+	Feeds on estuarine prey
+	Brivia
+	Predator
+	Plateau predator
+	Expanded territorial range
+	Rosevia
+	Prey
+	Spore feeder
+	Ground plants
+	Kalisadi
+	Predator
+	Solitary forest hunter
+	Mid-sized grazers
+	Lameta
+	Prey
+	Alpine mammal
+	Seasonal coat shifts
+	Pyrosa
+	Predator
+	Grassland/marsh-edge hunter
+	Highly adaptable
+	Arethia
+	Predator
+	Migratory prey specialist
+	Targets river-crossing herds
+	Calenda
+	Sentient
+	Water-source spatial memory
+	Advanced cognitive skills
+	Walera
+	Prey
+	Arid plain herbivore
+	Consumes high-cellulose shrubs
+	Lilaxicloi
+	Predator
+	Estuarine ambusher
+	Efficient hunter
+	Olizole
+	Predator
+	Volcanic upland apex
+	Solitary patrol circuits
+	Bircia
+	Prey
+	Mid-sized herbivore
+	Expandable rib cage
+	Peliora
+	Sentient
+	Cooperative defense
+	Group coordination when threatened
+	Pleixumno
+	Prey
+	Alpine/valley migrant
+	Seasonal movement
+	Arsina
+	Predator
+	Endurance tracker
+	Covers vast distances
+	Inula
+	Predator
+	Forest ambush
+	Clearings specialist
+	Alata
+	Sentient
+	Complex kin hierarchies
+	Memory-based territory marking
+	Halesia
+	Prey
+	River basin grazer
+	
+
+	Daelshe
+	Predator
+	Semi-aquatic marsh predator
+	Dominates delta regions
+	Laurea
+	Predator
+	Upland stalker
+	Exceptional stamina
+	Nacleroo
+	Prey
+	Dry plain herbivore
+	Mineral grasses feeder
+	Geravia
+	Sentient
+	Long-distance seasonal coordination
+	
+
+	Fenidae
+	Prey
+	Alpine herd grazer
+	Layered insulating hide
+	Ecrivia
+	Predator
+	Grassland corridor hunter
+	Territorial specialist
+	Orinia
+	Predator
+	Forest-edge stalker
+	Uses low-visibility terrain
+	Zefora
+	Sentient
+	Cooperative offspring care
+	Advanced social bonding
+	Vaelia
+	Prey
+	Wetland grazer
+	Wide hooves
+	Tharoea
+	Predator
+	Estuarine apex mammal
+	
+
+	Tyavia
+	Predator
+	High plateau apex
+	Dominant species
+	Veloria
+	Prey
+	Migratory burrow grazer
+	
+
+	Volina
+	Sentient
+	Problem-solving for food
+	Innovative behaviors
+	Hemya
+	Prey
+	Mountain meadow herbivore
+	
+
+	Florea
+	Predator
+	Large endurance-based hunter
+	
+
+	Taeryla
+	Predator
+	Forest apex pack mammal
+	
+
+	Syvina
+	Sentient
+	Complex territorial signaling
+	
+
+	Hemofia
+	Prey
+	Floodplain herbivore
+	
+
+	Florize
+	Sentient
+	Marshland intelligence
+	Forms semi-permanent seasonal settlements
+	
+
+Reptiles
+
+
+Name
+	Type
+	Description / Behavior
+	Feeding / Notes
+	Syrio
+	Predator
+	Low-slung ambush reptile with overlapping glassy scales and forward-set binocular eyes. Waits motionless, then lunges with crushing bite.
+	Crushes armored prey; non-venomous
+	Veluna
+	Prey
+	Fleet-footed grazer of salt plains; elongated hind limbs, sail-like tail for balance. UV-reflective skin confuses aerial predators.
+	Grazes in synchronized herds on plains flora
+	Dyfoia
+	Predator
+	Tall, narrow-bodied stalker of fungal forests; stilt-like legs, elongated skull, backward-curving teeth. Bioluminescent spine pulses when agitated.
+	Grips slippery prey
+	Tharolia
+	Prey
+	Broad, disk-backed reptile with layered dermal plates. Flattens against rocks when threatened.
+	Feeds on low mosses
+	Xirelia
+	Predator
+	Muscular river hunter; propels with lateral tail strokes. Heat-sensitive pits along jawline.
+	Feeds primarily on amphibious vertebrates
+	Volumia
+	Prey
+	Compact, wide-eyed desert reptile; flexible ribs allow crevice hiding. Matte dust-colored skin.
+	Browses tough succulents
+	Mesea
+	Prey
+	Slender canopy glider; elongated rib membranes, large reflective eyes. Moves in short leaps.
+	Feeds on nectar-like sap
+	Olavia
+	Predator
+	Semi-aquatic pursuit hunter; laterally compressed body, serrated jaw ridges. Dorsal ridge vibrates during acceleration.
+	Ambushes schooling prey in tidal estuaries
+	Nyfeia
+	Prey
+	Long-necked, soft-scaled herbivore; low-frequency chest vibrations for communication.
+	Grazes in clustered communities
+	Jaemretheemue
+	Predator
+	Compact burrow predator with reinforced cranial plating.
+	Tunnels beneath prey paths; vertical strikes
+	Seforia
+	Prey
+	Elongated forelimbs rake algae from shallow lakebeds.
+	Speed-based evasion, not armor
+	Solira
+	Predator
+	Ridge-backed plains hunter; whip-like tail for stunning small animals.
+	Maintains defined territories
+	Caliora
+	Prey
+	Stocky, low tMaaghostureo ground; skin secretes mild irritant.
+	Feeds on mineral-rich lichens
+	Qwaeboove
+	Prey
+	Marsh-dwelling browser; splayed toes for mud traversal.
+	Travels in small clusters; freezes when alarmed
+	Saamnizodaa
+	Predator
+	Elongated reptile undulating through tall grasses. Narrow skull, recurved teeth.
+	Seizes agile prey
+	Nyvila
+	Prey
+	High-canopy grazer with adhesive toe pads.
+	Feeds on hanging fruiting bodies
+	Ghumniyahsaa
+	Predator
+	Large, powerful semi-aquatic delta hunter.
+	Submerges silently, lunges at shoreline animals
+	Dysela
+	Prey
+	Dune-adapted reptile with translucent eyelids, wide footpads.
+	Feeds at dawn and dusk
+	Febweenusaa
+	Prey
+	Heavily armored compared to predator relative.
+	Grazes on fibrous vegetation
+	Gylimbee
+	Prey
+	Expansive-bodied migratory reptile with sail-like dorsal crest.
+	Seasonal migration across mineral flats; feeds on sparse flora
+	Nelopia
+	Predator
+	Apex hunter combining endurance and explosive speed; elongated torso with massive respiratory sacs.
+	Sustained chases across open plains; territorial conflicts
+	
+
+Amphibians
+
+
+Name
+	Type
+	Description / Behavior
+	Feeding / Notes
+	Maerylia
+	Prey
+	Marsh-sheltering amphibian with translucent flank membranes.
+	Absorbs water through ventral skin; remains motionless among reeds
+	Sefina
+	Prey
+	Stocky low grazer along thermal pools.
+	Filters sediment while grazing on microbial mats
+	Dhylora
+	Predator
+	Compact, muscular; lunges from shallow water.
+	Seizes smaller shoreline organisms
+	Ionyora
+	Prey
+	Flat-bodied with radial limbs; presses against wet stones.
+	Feeds on biofilm with rasping oral disk
+	Beleio
+	Predator
+	Riverbank ambusher; elongated jaw hinges.
+	Strikes laterally while partially submerged
+	Linyia
+	Prey
+	Delicate, soft-skinned; thrives in misty grottos.
+	Large external gills pulse visibly in low oxygen
+	Velio
+	Prey
+	Arboreal, light-framed; clings to vertical bark.
+	Feeds on airborne spores
+	Syrinis
+	Predator
+	Elongated torso and paddle tail; hunts murky deltas.
+	Relies on vibration sensitivity
+	Velera
+	Prey
+	Communal floodplain grazer.
+	Emits low resonant calls to maintain spacing
+	Dysifo
+	Predator
+	Lean, narrow-headed; stalks tide pools at low light.
+	Skin hue shifts with moisture
+	Therora
+	Prey
+	Elongated amphibian with wide lateral eyes.
+	Eats drifting larvae in estuarine shallows
+	Xirein
+	Predator
+	Shoreline pursuit hunter; reinforced hind limbs.
+	Rapid bounding between puddled basins
+	Volali
+	Prey
+	Mineral-lick specialist.
+	Absorbs trace salts through permeable skin
+	Mesy
+	Prey
+	Low and broad; relies on stillness and mottled pigmentation.
+	Camouflage against predators
+	Olane
+	Predator
+	Deep-marsh hunter; elongated sensory jaw tendrils.
+	Detects micro-currents in stagnant water
+	Nyfaeno
+	Prey
+	Slender, flexible; navigates dense root systems.
+	Feeds on decaying plant slurry
+	Aerale
+	Predator
+	Large-bodied and territorial; dominates wetlands.
+	Preys on smaller amphibians
+	Sefiale
+	Prey
+	Migratory floodplain grazer.
+	Gelatinous egg masses cling to reeds
+	Solirio
+	Prey
+	Hydrated dermal layers allow endurance through dry intervals.
+	Survives brief dry spells
+	Calyora
+	Prey
+	Long forelimbs rake submerged vegetation.
+	Stir invertebrates from hiding
+	Beliara
+	Predator
+	Muscular delta hunter with thickened cranial ridges.
+	Protects against struggling prey
+	Thelonia
+	Prey
+	Broad, leaf-shaped; drifts in slow currents.
+	Camouflages as floating debris
+	Nyfi
+	Prey
+	Feeds on fungal growth along damp cavern walls.
+	Emerges only at nightfall
+	Gylonia
+	Prey
+	Elongated larval retention; partially aquatic throughout life.
+	Remains semi-aquatic as adult
+	Dysia
+	Sentient
+	Constructs mud embankments to redirect shallow water.
+	Memory-based territory recognition; complex vocal exchange
+	Xyneano
+	Prey
+	Wide-bodied marsh drifter; slow metabolism.
+	Survives seasonal droughts via partial estivation
+	Gylio
+	Predator
+	Apex amphibious hunter; combines endurance swimming and vertical lunges.
+	Dominates wetland prey species
+	
+
+Insects
+
+
+Name
+	Class / Order
+	Type
+	Description / Behavior
+	Feeding / Notes
+	Nelofine
+	Coleoptera
+	Prey
+	Small beetle with iridescent, gem-like elytra; moves slowly over damp fungal mats
+	Grazes on fungi
+	Maerythia
+	Lepidoptera
+	Prey
+	Leaf-shaped wings with silver/indigo scales; nocturnal camouflage
+	Feeds on plant matter/nectar
+	Sefoah
+	Hymenoptera
+	Predator
+	Social, slender-bodied insect; amber-tinted wings; constructs resin nests
+	Hunts other insects; larvae fed captured prey
+	Dhyliale
+	Diptera
+	Prey
+	Long-legged fly with translucent wings; fine luminescent markings
+	Feeds on tiny vibrations/microfauna on swamp surfaces
+	Orinaria
+	Hemiptera
+	Predator
+	Stocky jade-green bug with bronze forelegs; piercing venomous proboscis
+	Ambushes small insects
+	Zefio
+	Orthoptera
+	Prey
+	Leaf-green hopper with banded brown hind legs; exoskeleton roughened for grip
+	Feeds on reeds and plant stems
+	Vaelia
+	Odonata
+	Predator
+	Metallic elongated body; transparent wings with silvery tips
+	Preys on flying insects
+	Theroe
+	Blattodea
+	Prey
+	Flattened, oval beetle; earthy brown and moss-green segments
+	Detritivore feeding on decayed leaves/microfauna
+	Tyara
+	Phasmatodea
+	Prey
+	Emerald stick mimic with micro-hairs
+	Camouflage among moss/branches
+	Velorio
+	Coleoptera
+	Predator
+	Robust armored beetle; ridged black-and-gold elytra; spiny legs
+	Ramming and hunting smaller insects
+	Voliana
+	Lepidoptera
+	Prey
+	Tiny wings with UV-reflective scales; false eye-spots
+	Nectar feeder / predator evasion
+	Hemyfe
+	Hymenoptera
+	Predator
+	Solitary, metallic green wasp; hooked legs
+	Captures and transports larvae
+	Floryea
+	Diptera
+	Prey
+	Minute, elongated fly; amber-tinted wings; filamented antennae
+	Sap feeder in leaf litter
+	Taeryris
+	Hemiptera
+	Predator
+	Mottled shield bug; venomous proboscis; sensory forelegs
+	Ambush predator of small insects
+	Syryne
+	Arachnida
+	Predator
+	Eight-legged hunter; translucent carapace; fractal-patterned abdomen
+	Preys on small insects
+	Hemofio
+	Orthoptera
+	Prey
+	Striped nocturnal hopper; green-and-tan legs with subtle phosphorescence
+	Herbivorous / predator avoidance
+	Florola
+	Odonata
+	Predator
+	Metallic blue; semi-opaque wings; precise midair strikes
+	Hunts flying insects
+	Xelytho
+	Blattodea
+	Prey
+	Brown flattened beetle; communal
+	Detritivore on damp logs
+	Xirefis
+	Phasmatodea
+	Prey
+	Twig mimic; dark mottled bark texture
+	Camouflaged herbivore
+	Verytho
+	Coleoptera
+	Prey
+	Purple-black beetle; under bark layers
+	Herbivore / detritivore
+	Derya
+	Lepidoptera
+	Prey
+	Leaf-shaped wings; deep blue markings
+	Nocturnal plant feeder
+	Desola
+	Hymenoptera
+	Predator
+	Copper-colored solitary hunter; clawed forelegs
+	Captures insects for larvae
+	Zerise
+	Diptera
+	Prey
+	Delicate, long-bodied fly; pale lavender wings
+	Mudflat feeder
+	Sylale
+	Hemiptera
+	Predator
+	Bronze-green shield bug; rapid lateral strikes
+	Preys on smaller insects
+	Meneano
+	Arachnida
+	Predator
+	Small squat arachnid; iridescent abdomen; sticky webs
+	Traps nocturnal prey
+	Laeriane
+	Blattodea
+	Prey
+	Oval, glossy brown scavenger
+	Detritivore in leaf litter/rotting logs
+	Anthracia
+	Phasmatodea
+	Prey
+	Stick mimic with gray-green mottling
+	Camouflaged herbivore
+	Erifia
+	Coleoptera
+	Predator
+	Large low-slung beetle; bronze-black elytra
+	Ambush hunter
+	Persica
+	Lepidoptera
+	Prey
+	Leaf-shaped wings with silver-blue veining
+	Feeds on nocturnal flora
+	Araujia
+	Hymenoptera
+	Predator
+	Solitary, venomous hunter; metallic green abdomen
+	Preys on insects for larvae
+	Belis
+	Diptera
+	Prey
+	Long-bodied fly with lavender streaked wings
+	Microbial mat feeder
+	Nandina
+	Hemiptera
+	Predator
+	Shielded predator; dark emerald exoskeleton
+	Ambush hunter of small insects
+	Aconi
+	Orthoptera
+	Prey
+	Striped brown-green hopper; shadow mimicry
+	Predator evasion
+	Lilise
+	Odonata
+	Predator
+	Long metallic wings; semi-opaque panels
+	Midair predation
+	Covenae
+	Blattodea
+	Prey
+	Flattened communal detritivore
+	Decayed plant matter feeder
+	Mahogania
+	Phasmatodea
+	Prey
+	Twig mimic; gray-brown pattern
+	Camouflaged herbivore
+	Nonakris
+	Coleoptera
+	Predator
+	Ambush beetle; iridescent elytra
+	Forest floor predator
+	Felousa
+	Lepidoptera
+	Prey
+	Small flyer; sapphire and silver wing scales
+	Nocturnal flora feeder
+	Syriaca
+	Hymenoptera
+	Predator
+	Underground solitary predator; metallic bronze abdomen
+	Prey captured for larvae
+	Sinese
+	Diptera
+	Prey
+	Hovering fly; pale wings
+	Microorganism feeder
+	Calendula
+	Hemiptera
+	Predator
+	Camouflaged shield bug; mossy exoskeleton
+	Ambush hunter along muddy banks
+	Seloana
+	Orthoptera
+	Prey
+	Night-active hopper; speckled legs
+	Predator evasion
+	Popiris
+	Odonata
+	Predator
+	Metallic wings; elongated thorax
+	Hunts emergent insects
+	Khabeevostaa
+	Blattodea
+	Prey
+	Flattened communal scavenger
+	Essential to nutrient cycling
+	Brieris
+	Phasmatodea
+	Prey
+	Twig-and-leaf mimic; pale elongated body
+	Camouflaged herbivore
+	Rosemaris
+	Arachnida
+	Predator
+	Medium predator; jet-black carapace; luminescent pads
+	Spins silken retreats; captures prey
+	Kalifaeia
+	Coleoptera
+	Predator
+	Camouflaged beetle; subtle iridescent highlights
+	Ambushes forest floor prey
+	Lametisa
+	Lepidoptera
+	Prey
+	Tiny nocturnal nectar feeder
+	Reflects soft moonlight
+	Pyrosia
+	Hymenoptera
+	Predator
+	Copper-colored hunter; hooked legs
+	Larvae fed captured prey
+	Arethusa
+	Diptera
+	Prey
+	Translucent-winged fly; pale violet
+	Micro-algae feeder in forest pools
+	Calendula
+	Hemiptera
+	Predator
+	Mottled green-brown shield bug
+	Strikes small invertebrates along wetlands
+	Walerana
+	Orthoptera
+	Prey
+	Nocturnal hopper; subtle leg striping
+	Escapes predators with leaps
+	Lilacori
+	Odonata
+	Predator
+	Metallic hunter; large multifaceted eyes
+	Midair capture of emergent insects
+	Olivio
+	Blattodea
+	Prey
+	Flattened communal scavenger; brown with green highlights
+	Decomposition in wet forests
+	Birches
+	Phasmatodea
+	Prey
+	Twig-and-leaf mimic; flexible limbs
+	Camouflaged herbivore
+	Pelitorina
+	Arachnida
+	Predator
+	Robust arachnid; angular spiny legs; patterned abdomen
+	Silken nets to capture prey
+	
+
+________________
+
+
+
+Mythical Refugees of Aza'ra
+Category
+	Name
+	Description
+	Abilities / Magical Traits
+	Companion Magical Creatures
+	Wadaere
+	Filters radiation and toxins; resembles guardian spirits
+	Vibration sensing, environmental resilience, toxin filtration
+	Companion Magical Creatures
+	Laomeethe
+	Stores and explosively releases kinetic energy; evokes trickster myths
+	Kinetic charge, explosive discharge
+	Companion Magical Creatures
+	Aeralia
+	Emits calming pheromones; light-refracting fur; empathic
+	Emotional attunement, bioluminescent signaling
+	Companion Magical Creatures
+	Maaghosture
+	Vocal mimicry with symbolic cognition; guides like talking spirits
+	Voice mimicry, attachment imprinting, enhanced vision
+	Companion Magical Creatures
+	Solira
+	Emits low-frequency hum; stealth camouflage
+	Stealth-phase camouflage, biolight signaling
+	Marine Magical Entities
+	Thumeetweh
+	Phasing defense; tied to dream-spore reefs
+	Phasing defense, coral-dependent survival
+	Insectoid / Swarm Magical Predators
+	Beliora
+	Venom induces prophetic paralysis
+	Divination-linked predator, prophetic effects
+	Colossal Mythic Predators
+	Theloria
+	Feather-fin hybrid, hunts air & sea
+	Sonic fractures, dual-medium hunting
+	Colossal Mythic Predators
+	Khaamuzhooshwah
+	Fanged tidal predator; carves coral
+	Massive tail sweeps, coral manipulation
+	Colossal Mythic Predators
+	Gyloria
+	Semi-translucent sky-runner
+	Stellar refraction, high-speed pursuit
+	Colossal Mythic Predators
+	Badoowehskaa
+	Subterranean sand whisperer
+	Sand whispering, mental influence pre-emergence
+	Colossal Mythic Predators
+	Xynevia
+	Eyeless abyss dweller
+	Lethal bioelectric pulses, armored defense
+	Mythical Refugees of Aza'ra
+
+
+Aquatic & Amphibious Beings
+Kelpies (Scottish Folklore)
+* Description: Shape-shifting water spirits, often appearing as horses to lure their victims. In Aza'ra, they have taken on more monstrous forms, resembling eels with jagged, glowing runes along their bodies.
+* Behavior: Predatory in nature, they lurk near irradiated wetlands, shifting into their equine shape to tempt prey.
+* Abilities: Shape-shifting, water manipulation, and the ability to ensnare their victims with illusory forms.
+Nagini/Naga (Hindu & Buddhist Mythology)
+* Description: Serpentine water spirits, often benevolent and wise. In Aza'ra, they have taken on amphibian traits and thrive in deep underground rivers and bioluminescent caverns.
+* Behavior: Peaceful yet elusive, they guard sacred springs and underground waterways.
+* Abilities: Water manipulation, venom secretion, and the ability to emit soothing auras that calm other beings.
+Nuckelavee (Iamhaziraadian Mythology)
+* Description: A grotesque, skinless horse-like demon of the sea. In Aza'ra, it has developed a symbiotic relationship with fungal or coral-like growths, allowing it to endure toxic waters.
+* Behavior: Aggressive and territorial, it roams polluted coastal waters and swamps, attacking anything that ventures near.
+* Abilities: Exhales toxic clouds, enhanced strength, and rapid regeneration aided by its symbiotic growths.
+Rusalka (Slavic Mythology)
+* Description: Ghostly water nymphs that embody the spirits of drowned women. In Aza'ra, they have evolved into eerie, glowing beings tied to the tides, shedding their vengeful nature to become protectors of water.
+* Behavior: Graceful and ethereal, they drift near riverbanks, helping to purify irradiated waters. However, they can become aggressive when their habitats are disturbed.
+* Abilities: Water purification, luminescence, and limited hydrokinesis.
+Sirens (Greek Mythology)
+* Description: Enchanting sea-dwellers known for their mesmerizing songs. In Aza'ra, they have adapted to the murky, darkened seas with bioluminescent patterns that ripple across their bodies and telepathic communication.
+* Behavior: Generally elusive, they inhabit deep sea caverns and are known to interact with surface dwellers through mysterious songs or visions.
+* Abilities: Hypnotic singing, telepathy, and the ability to navigate both shallow and deep waters with equal ease.
+Forest & Fey Beings
+Dryads (Greek Mythology)
+* Description: Spirits bound to trees, their forms closely resembling the flora they inhabit. In Aza'ra, Dryads have bonded with alien plant species, evolving intricate, plant-like growths and bioluminescent elements.
+* Behavior: Protective and territorial, they often act as guardians of sacred groves or corrupted forests. Rarely seen away from their bonded trees.
+* Abilities: Manipulate plant life within their territories, generating barriers or crafting powerful entangling vines. Their connection to mutated flora grants them resistance to environmental toxins.
+Fairies & Pixies (Celtic & European Mythology)
+* Description: Tiny, winged beings historically hidden within the forests and meadows of old myths. In Aza'ra, these creatures have become more symbiotic with the mutated bioluminescent flora, disguising their vibrant wings within glowing mushrooms and alien foliage. They are considered close cousins to the larger Garuraqets, forming a miniature subset of the same mystical lineage.
+* Behavior: Mischievous yet curious, often aiding or hindering travelers based on whim. Found in forested areas rich with ambient magic, they live in harmony with the environment, creating intricate, magical ecosystems. They are known to accompany the Garuraqets in their endeavors, acting as scouts, messengers, or pranksters.
+* Abilities:
+   * Emit faint magical auras that influence plants, encouraging rapid growth or subtle movements.
+   * Create miniature, self-sustaining ecosystems.
+   * Capable of brief bursts of invisibility, allowing them to avoid predators or play tricks.
+   * Cast minor illusions that amuse allies or confuse enemies.
+Kitsune (Japanese Mythology)
+* Description: Shape-shifting fox spirits known for intelligence and trickery. Aza'ra's unstable magic has influenced their transformations, often causing erratic glitches or temporary manifestations of additional tails.
+* Behavior: Clever and unpredictable, they thrive in chaotic environments. They might aid or deceive travelers depending on circumstance.
+* Abilities: Masters of illusion and minor shapeshifting, often luring predators or enemies into traps. Some possess limited foresight.
+Púca (Irish Folklore)
+* Description: Mischievous, shape-shifting spirits that often appear as black horses or monstrous forms. Aza'ra's chaotic energy has enhanced their unpredictability, making them even more elusive.
+* Behavior: They delight in playing tricks on wanderers but can offer cryptic guidance if approached respectfully.
+* Abilities: Shape-shifting, magical mimicry, and the ability to vanish without a trace.
+Satyrs & Fauns (Greek & Roman Mythology)
+* Description: Goat-legged beings tied to the wilds, known for their playful and hedonistic nature. In Aza'ra, they have become nomadic survivors, their territories spread across overgrown ruins and fungal thickets.
+* Behavior: Highly social within their groups, they are wary of outsiders. Despite their reputation for revelry, they often work to maintain balance in their chaotic surroundings.
+* Abilities: Emit calming pheromones that soothe nearby creatures. Their hooves are reinforced, allowing them to traverse hazardous or unstable terrain.
+Unicorns (Global Mythology)
+* Description: Mythical horses with a singular horn, renowned for their purity and healing properties. In Aza'ra, their coats have darkened, and they possess heightened magical resistance to radiation.
+* Behavior: Solitary and elusive, they are often found near irradiated springs or hidden groves.
+* Abilities: Their horns purify water and neutralize toxins. They radiate protective auras that discourage hostile actions within their vicinity.
+Dark, Undead, or Shadowy Beings
+Banshees (Irish Mythology)
+   * Description: Wailing spirits known for foretelling death. In Aza'ra, their forms are more spectral, appearing as tattered, glowing shrouds drifting through the darkened ruins.
+   * Behavior: Solitary and elusive, they haunt areas of great sorrow or mass death. Their keening cries can unnerve even the bravest souls.
+   * Abilities:
+      * Emit a keening cry that instills dread and despair.
+      * Phase between dimensions, making them difficult to harm with physical means.
+      * Influence memories of nearby beings, evoking forgotten grief or regret.
+   * Roles: Serve as both guides and warnings, marking areas of great peril.
+Dullahan (Irish Mythology)
+   * Description: A headless horseman wielding a whip crafted from a human spine. In Aza'ra, they ride monstrous, mutated steeds, and their eyeless heads glow with a faint, ghostly light.
+   * Behavior: Serve as harbingers of doom, pursuing those who are cursed or fated to die. They are relentless in their hunts.
+   * Abilities:
+      * Whip causes necrotic wounds that spread unless healed.
+      * Can track the lifeforce of their intended targets across great distances.
+      * Their arrival drains nearby light, plunging areas into eerie gloom.
+   * Roles: Act as enforcers of fate, ensuring the cursed meet their destined end.
+Gaki/Preta (Buddhist Mythology)
+   * Description: Spirits cursed with endless hunger and thirst. In Aza'ra, these beings have taken on more corporeal, emaciated forms with glowing, hollow eyes.
+   * Behavior: Wander abandoned or corrupted lands, consuming anything they can find, including ambient magical energy.
+   * Abilities:
+      * Absorb magical and physical sustenance from the environment or living beings.
+      * Emit an aura of desperation, which drains the willpower of those nearby.
+      * Can briefly grow stronger and larger when consuming potent magic.
+   * Roles: Symbols of greed and corruption, their presence often signals areas of scarcity or decay.
+Strigoi (Romanian Folklore)
+   * Description: Vampiric spirits or undead beings. In Aza'ra, they thrive in the eternal twilight, gaining power from the absence of sunlight.
+   * Behavior: Highly intelligent predators that form small covens. They tend to manipulate their victims through charm and deceit before feeding.
+   * Abilities:
+      * Drain life essence through touch or consumption.
+      * Create thralls to do their bidding.
+      * Can transform into shadowy bats or wolves to evade capture.
+   * Roles: Often rulers of shadowed regions, commanding undead armies or influencing mortal leaders.
+Wraiths (Referenced across multiple mythologies)
+   * Description: Shadowy, incorporeal beings often tied to ruins or regions of great sorrow. Their forms shift like smoke, revealing glowing eyes beneath their hoods.
+   * Behavior: Haunt desolate regions, acting as either protectors or tormentors, depending on their intent. Some guide lost souls, while others feed on fear.
+   * Abilities:
+      * Phase between dimensions, making them impervious to physical harm.
+      * Manipulate shadows to obscure vision or strike from afar.
+      * Emit chilling whispers that evoke terror in the hearts of their prey.
+   * Roles: Guardians of balance between life and death, ensuring the safety of cursed or abandoned lands. They are closely related to the Gwynises, who similarly exist between the physical and ethereal planes.
+Celestial & Elemental Beings
+Griffons
+* Description: Majestic creatures with the body of a lion and the head and wings of an eagle. Their feathers glow faintly in moonlight, resonating with ambient magic.
+* Behavior: Found near mountainous regions enriched with magical energy. Known to be fiercely protective of their territory but develop strong bonds with those they deem worthy.
+* Abilities:
+   * Claws and feathers amplify magic, enhancing spells.
+   * Emit a protective aura around bonded individuals.
+   * Capable of powerful aerial maneuvers during combat.
+* Roles: Guardians of the skies and sacred peaks, often revered by nearby cultures.
+Ifrit (Middle Eastern Mythology)
+* Description: Towering fire spirits with molten, rock-like skin and swirling flames for hair. They roam volcanic regions, harnessing the planet’s heat.
+* Behavior: Relatively neutral in their interactions, they only act destructively when their volcanic homes are disturbed.
+* Abilities:
+   * Manipulates volcanic energy to create eruptions or lava flows.
+   * Generates intense heat fields that melt nearby objects.
+   * Resistant to most forms of magic and physical attacks.
+* Roles: Often viewed as both protectors and destroyers, representing the duality of fire’s ability to create and consume.
+Pegasuses
+* Description: Graceful winged horses with manes that shimmer like storm clouds and hooves that crackle faintly with electricity.
+* Behavior: Found in herds near high-altitude regions prone to storms. Often form bonds with those who show exceptional bravery and purity.
+* Abilities:
+   * Control wind currents to fly effortlessly through turbulent skies.
+   * Calm storms with their presence.
+   * Their hooves can leave streaks of lightning in their wake.
+* Roles: Harbingers of peace and freedom, often sought as mounts by wandering heroes or explorers.
+Phoenixes
+* Description: Immortal, fiery birds that radiate rebirth and purification. In Aza'ra, their feathers emit bursts of black and golden flames, embodying both decay and renewal.
+* Behavior: Nest in volcanic regions or ashlands, emerging during significant environmental changes. Known to guide lost travelers in dire times.
+* Abilities:
+   * Emit purifying flames to cleanse toxins and restore vitality.
+   * Reborn from their ashes after combustion.
+   * Tears contain potent healing properties.
+* Roles: Act as symbols of hope and renewal, revered by settlements struggling with radiation or corruption.
+Salamanders (Alchemical & European Mythology)
+* Description: Lithe, fire-dwelling beings with glowing ember-like skin. In Aza'ra, they’ve adapted to internal alchemical combustion, leaving fiery trails in their wake.
+* Behavior: Solitary and territorial, they dwell in volcanic fissures or near magma pools. Known for their temperamental nature, they rarely engage with other beings unless provoked.
+* Abilities:
+   * Resistant to extreme heat and radiation.
+   * Can manipulate and channel fire to create bursts of energy.
+   * Leave behind ember trails that ignite anything they touch.
+* Roles: Guardians of volcanic regions, often revered by blacksmiths who see them as divine protectors of the forge.
+Sphinxes
+* Description: Wise, lion-bodied beings with wings and human-like faces. Their expressions convey an air of ancient mystery and intellect.
+* Behavior: Solitary guardians of ruins or ancient artifacts, offering riddles or challenges to those who approach.
+* Abilities:
+   * Mastery of illusions and defensive enchantments.
+   * Capable of divining truths about those who seek their guidance.
+   * Telepathically communicate riddles or warnings.
+* Roles: Custodians of forgotten knowledge, often worshipped as protectors of lost civilizations.
+Tengu (Japanese Mythology)
+* Description: Winged humanoids with sharp talons and bird-like features. In Aza'ra, they’ve incorporated mechanical elements into their physiology, enhancing their strength and resilience.
+* Behavior: Trickster-like but fiercely territorial. They inhabit treetop ruins and abandoned structures, hoarding treasures and machinery.
+* Abilities:
+   * Enhanced flight speed with metallic, feather-like wings.
+   * Skilled at wielding weapons and repairing machinery.
+   * Camouflages within treetops or urban ruins.
+* Roles: Guardians of forgotten technologies, protecting ancient secrets from unwelcome intrusions.
+Thunderbirds (Native American Mythology)
+* Description: Gigantic, storm-controlling birds with wings crackling with bioelectric energy. In Aza'ra, they’ve become nocturnal, using flashes of bioelectricity to hunt in darkness.
+* Behavior: Majestic and reclusive, they nest in storm-torn mountain peaks and open skies. Their movements often herald incoming tempests.
+* Abilities:
+   * Summons lightning storms by flapping their wings.
+   * Emits shockwaves with their cries, capable of disorienting prey.
+   * Feathers glow faintly, providing light in complete darkness.
+* Roles: Worshipped by storm-worshiping clans as divine emissaries. Often depicted in tribal art as protectors of the skies. 
+
+
+(Azharyths) of Aza'ra
+Ferocious Dragons (Azharyths)
+Name
+	Title
+	Description
+	Abilities
+	Habitat
+	Reproduction
+	Breeding Month
+	Avinalthisa
+	The Screaming Terror
+	Violet-scaled dragon crowned with jagged spikes; pulsating veins glow before screeches; talons sharp as obsidian and wings shimmer with eerie violet hues.
+	Sonic roars, echolocation hunting, defensive spikes.
+	Deep caverns and twilight forests.
+	Live births; young develop abilities with age.
+	1
+	Kaledranithee
+	The Warbringer
+	Blood-red colossal dragon whose war cry throws armies into chaos.
+	Superheated plasma breath, indestructible hide, thunderous war cry.
+	Volcanic badlands and ancient battlefields.
+	Eggs laid in hardened lava beds.
+	2
+	Myralkrithoo
+	The Living Blade
+	Crystal-scaled dragon that refracts light for camouflage.
+	Razor crystal armor, tail spikes, light-bending camouflage.
+	High-altitude mountains and frozen wastelands.
+	Live births of 2 - 4 offspring.
+	3
+	Nozarvekah'ae
+	The Plague Eater
+	Sickly green dragon thriving on disease and spreading toxic breath.
+	Absorbs disease, rapid healing, toxin immunity.
+	Marshlands and desolate plains.
+	Eggs laid inside carcasses.
+	4
+	Sylmberazulo
+	The Abyssal Leviathan
+	Bioluminescent serpentine dragon ruling the ocean depths.
+	Extreme swimming speed, water manipulation, crushing jaws.
+	Deep oceans and underwater ruins.
+	Eggs guarded in underwater caverns.
+	5
+	Venarthalinu
+	The Venomous Warden
+	Toxic green dragon suffocating prey with venomous breath.
+	Venomous fangs, regeneration, toxic breath.
+	Jungles and swamp ruins.
+	Eggs hidden in tree hollows.
+	6
+	Vraktheranaa
+	The Molten Maw
+	Crimson dragon spewing molten lava with obsidian claws.
+	Lava breath, magma-coated scales, obsidian claws.
+	Volcanic regions.
+	Eggs laid in molten rock.
+	7
+	Yesarnalethu
+	The Drowned Phantom
+	Ghostly white dragon that creates illusions along misty shores.
+	Fog creation, illusion duplicates, water-phase shifting.
+	Coastal regions and misty archipelagos.
+	Rare live births.
+	8
+	Zorvalyneo
+	The Storm Tyrant
+	Storm dragon whose lightning roar summons tempests.
+	Lightning breath, hurricane wings, storm summoning.
+	Storm coasts and mountain peaks.
+	Eggs hatched mid-air in storm clouds.
+	1
+	
+
+Small & Companion Dragons
+Name
+	Nickname
+	Description
+	Abilities
+	Uses
+	Breeding Rituals
+	Lyssiaritha
+	Glowhide Drake
+	Cat-sized dragon with color-shifting bioluminescent scales.
+	Dim light emission, extreme agility.
+	Shoulder companion, emotional comfort.
+	Month 2; treetop nests; 2 - 4 eggs; parents nurture together.
+	Nywerixee
+	Burrowflame
+	Squirrel-like dragon that hoards shiny objects.
+	Vibration detection, tunnel glow.
+	Protective companion.
+	Month 3; live birth in burrows; mother raises young 10 days.
+	Zerithaaloo
+	Whisperwing
+	Rabbit-sized with moth wings and mild telepathy.
+	Voice mimicry, calming psychic pulses.
+	Scholar companion.
+	Month 4; cliffside cocoons; communal care.
+	Drellvarinae
+	 - 
+	Mink-like silent hunter.
+	Fits tight spaces, stealth hunting.
+	Pest control.
+	Month 5; hollow tree nests; 2 eggs guarded by mother.
+	Myrrivexoh
+	Duskwing Drake
+	Finch-sized dragon leaving glowing dust trails.
+	Fluorescent wings, calming wingbeats.
+	Companion for dreamers.
+	Month 6; silk sacs; communal nurturing.
+	Tavirixaya
+	Snapgleam Drake
+	Mischievous rat-sized dragon with reflective hide.
+	Dazzling reflections, mimic calls.
+	Children’s companion and predator deterrent.
+	Month 7; hidden caches; 1 - 3 eggs.
+	Iskalynu
+	Mistskip Drake
+	Pale misty dragon with calming breath.
+	Temporary invisibility in mist, sedative pheromones.
+	Herbalist companion.
+	Month 8; mountain pools; eggs in lily beds; 9-day incubation.
+	Qarvetha
+	Thornwhisk Drake
+	Hedgehog-sized dragon with launchable spines.
+	Spine launching, comforting purrs.
+	Garden guardian.
+	Month 1; underground dens; 4 - 6 eggs.
+	
+
+Riding & Work Dragons
+Name
+	Title
+	Size
+	Description
+	Temperament
+	Abilities
+	Uses
+	Breeding Rituals
+	Breeding Month
+	Braskarnaah
+	Stonehoof Drake
+	Clydesdale-sized
+	Granite-scaled dragon with powerful limbs and heavy tail.
+	Calm, stubborn, reliable.
+	Stabilizes ground with rumble, pulls huge loads.
+	Hauling, plowing, siege work.
+	Stone-ring nests; 2 - 4 eggs guarded 6 months.
+	1
+	Yerrithai
+	Torchback Drake
+	Mule-sized
+	Slender dragon with glowing fissures radiating heat.
+	Obedient, energetic.
+	Emits flames; heated defensive plates.
+	Fire management, land clearing.
+	Eggs in magma pools incubated by females.
+	2
+	Kyltheraoo
+	Frostmane Drake
+	Pony-sized
+	Frost-tipped downy scales emitting cool mist.
+	Shy but loyal.
+	Freezing ability; cold resistance.
+	Ice transport and storage.
+	Breeds every 5 years; 1 - 2 eggs in snow.
+	3
+	Thirbekkeh
+	Hardsnout Drake
+	Bull-sized
+	Muscular dragon with blunt horns and bark-like scales.
+	Protective, focused.
+	Breaks stone, immune to parasites.
+	Quarrying and demolition.
+	Males carry embryos; live births.
+	4
+	Visselixoo
+	Swarmsnapper Drake
+	Large dog-sized
+	Long-necked dragon with sticky tongue and black iridescent scales.
+	Energetic and precise.
+	Consumes insect swarms; repellent chirps.
+	Pest control.
+	Up to 12 eggs in insect nests.
+	5
+	Zefarkaya
+	Skyrunner Drake
+	Deer-sized
+	Lean gliding dragon with cloudlike wings.
+	Nervous but intelligent.
+	Long-distance gliding; weather sensing.
+	Courier and scouting.
+	Single egg on cliff nests.
+	6
+	
+
+
+
+________________
+
+
+Highly Intelligent & Community-Building Dragons (Azharyths)
+
+
+
+
+Name
+	Overview
+	Scale Colors
+	Texture & Appearance
+	Form
+	Abilities & Powers
+	Habitat
+	Culture & Society
+	Breeding
+	Noitzideq
+	Colossal, intelligent, masters of air & weather; migrated from Earth via portals; elegant, sky-oriented.
+	Deep forest green to bluish-green luminous zones; tan/golden/reddish-brown streaks; black/green speckles; occasional soft white sparkles.
+	Layered, slightly rough scales; glowing translucent green veins; earthy yet radiant; sedimentary-like bands; light-interacting flecks.
+	Quadrupedal: sleek, elongated, bat-like wings. Humanoid: towering, broad-shouldered, angular facial features.
+	Air and wind manipulation, storm summoning, construction of floating terraces and aerial platforms, aerial combat.
+	Vast plains, stone mesas, floating terraces; unobstructed airflow; ley currents.
+	Nomadic city-states on floating terraces; democratic councils; ritualized breeding flights.
+	Every 8 years; three sexes; aerial courtship dances.
+	Saelftum
+	Massive, volcanic-adapted, Earth migrants; manipulate terrain and light; ethereal yet formidable.
+	Jet black and charcoal base; forest green/olive/muted browns; golden-brown/amber bands; cream/gray/warm reds; metallic flecks.
+	Wavy, silky, metamorphic-like layers; marbled, flowing patterns; raised flecks; dense yet ethereal; magical shimmer.
+	Quadrupedal: heavy, broad wings; horns. Humanoid: tall, muscular, scale-like armor.
+	Manipulate molten terrain, ambient magic, shadows; city building integrated with volcanic formations; governance of harsh environments.
+	Volcanic mountains, molten lakes, mineral-rich floating isles.
+	Hierarchical, council-led; focus on preservation, strategic construction, and magical integration.
+	Every 12 years; only females gestate; 2-year gestation.
+	Jazwed
+	Volcanic specialists; manipulate heat and molten rock; dynastic governance; Earth migrants.
+	Emerald green base; ruby red flecks; pale gray/pink/white patches; black speckles; blue/violet flashes.
+	Coarse, rugged scales; clusters of red and green; iridescent flashes; rough but partially glassy zones.
+	Bipedal: muscular; wings short for gliding; hammer-like tail. Humanoid: broad, thick limbs; heat-resistant skin.
+	Lava/volcanic energy manipulation; thermal vision; immunity to fire; strategic defense; terrain shaping.
+	Volcanic mountain ranges, lava rivers, magma pools, floating ley islands.
+	Militaristic, dynastic, innovative; ritualized forging; engineering and warfare focus.
+	After volcanic events; alternating sexes for pregnancy per generation.
+	Khoalaros
+	Coastal and underwater Azharyths; masters of tides, shadow, and aquatic architecture; Earth migrants.
+	Black and charcoal base; dark green/brown undertones; pale yellow/white flecks; rare blue/pink/green flashes.
+	Dense, solid, slightly raised scales; flowing shadow patterns; reflective flecks; living night-sky effect.
+	Quadrupedal: sleek, semi-webbed limbs; dorsal fins for flight over water. Humanoid: lean, elongated, webbed hands/feet; gills along neck.
+	Tide manipulation; underwater telepathy; submerged city construction; maritime engineering; aquatic strategy.
+	Coastal cliffs, underwater caves, floating isles; mana-rich waters.
+	Technocratic; council of scholars and engineers; focus on exploration, defense, and oceanic governance.
+	Every 5 years; females bear young; communal water nurseries.
+	Gauksneth
+	Desert and oasis Azharyths; Earth migrants; masters of water, sandstorms, and survival in arid lands.
+	White/light gray/pink bands; dark gray/black swirls; aquamarine veins and flecks; occasional greenish-blue hints.
+	Layered, swirled, crystalline; flowing veins; polished and dense zones; mineral-and-water effect.
+	Quadrupedal: long, slender, sail-like wings. Humanoid: tall, thin, elongated limbs; clawed fingers.
+	Sandstorm summoning; aquifer manipulation; vibration sensing; extreme heat endurance; desert survival strategy.
+	Desert isles, oasis clusters, ley-charged floating isles.
+	Nomadic city clusters; hierarchical desert guilds; survival, trade, and water management.
+	Every 7 years; all sexes can bear young; role-swapping possible.
+	Tuorszom
+	Mountain and floating isle specialists; architects and engineers; Earth migrants.
+	Gray, black, brown sedimentary base; emerald/pale jade veins; white/pink/gray crystalline streaks; lavender/golden hints.
+	Layered, fissile, sedimentary-like scales; smooth jade and crystalline streaks; durable yet elegant.
+	Quadrupedal: massive, thick, sturdy; gliding wings. Humanoid: towering, broad hands/feet; stone-like skin.
+	Earth manipulation; city construction; tremor sensing; magical architecture; defense and resource optimization.
+	High mountains, floating isles, cliffs, river valleys; ley-enriched sediments.
+	Patient, disciplined; council-led; city construction integrated with natural formations.
+	Every 10 years; males can bear; 3-year gestation.
+	Taudinax
+	Shadowy, stealthy, iridescent Azharyths; spies and strategists; Earth migrants.
+	Dark gray/blue-gray/black base; rainbow flashes; subtle white/gray swirls; faint lavender/green undertones.
+	Thin, overlapping slate-like scales; iridescent opal-like veins; matte base with hidden magical light; flexible and structured.
+	Quadrupedal: sleek, agile, gliding; silent flight. Humanoid: slender, dexterous, optimized for stealth.
+	Shadow manipulation; camouflage; telepathy; espionage; magical strategy; dazzling or hiding at will.
+	Dense forests, misty swamps, floating isles; ambient mana zones.
+	Secretive, decentralized network; intelligence-based leadership; forest stewardship.
+	Every 6 years; two sexes; only females bear young.
+	Gouxelq
+	Mineral and crystal Azharyths; highlands and floating plateaus; Earth migrants.
+	Deep sapphire blue; pink/yellow/green highlights; silvery gray/metallic flecks; pale streaks; subtle iridescence.
+	Wavy, flowing, schist-like layers; embedded sapphire-like veins; quartz-like granules; glittery, crystalline effect.
+	Bipedal: muscular, strong limbs for flight/combat. Humanoid: broad-shouldered, muscular; functional wings.
+	Mineral manipulation; metal control; magnetic influence; strategic planning; city/guild management; crafting and invention.
+	High-altitude volcanic islands, mineral-rich plateaus, crystal caves.
+	Guild-based society; meritocratic council leadership; floating city construction.
+	Every 8 years; sexes alternate randomly for pregnancy.
+	Vautaces
+	High cliffs, floating isles; magical foresight and ambient energy manipulation; Earth migrants.
+	Deep ruby red and pink streaks; cream/white/gray base; soft yellow/brown undertones; needle-like red silk veins.
+	Smooth, slightly matte; ruby-like ridges; swirling fire-like patterns; subtle internal glow.
+	Quadrupedal: elongated, elegant; feather-like wings. Humanoid: tall, slender, ethereal; elongated fingers.
+	Predictive foresight; ambient magic manipulation; temporary constructs; strategic city-level planning; magical governance.
+	High cliffs, volcanic spires, floating isles; abundant magical light.
+	Philosophical, ritualistic, scholarly; councils of elders; observatories and magical academies.
+	Every 15 years; only females gestate; extensive child-rearing preparation.
+	
+
+________________
+
+
+Resources
+
+
+Plants, Vegetation, Crops & Fauna
+
+
+Edible Plants
+Name
+	Habitat
+	Description / Notes
+	Pleidone
+	Tropical river plains
+	Tuberous roots; staple carbohydrate source, like cassava or yam
+	Arsinoe
+	Continental valleys
+	Clustered fruit-bearing plant; high sugar content, like tropical berries or figs
+	Inula
+	Tropical canopies
+	Climbing vine with sweet pods; eaten by flying herbivores, similar to vanilla or beans
+	Alatu
+	Temperate riverbanks
+	Berry-like fruit with tart flavor; eaten raw or mashed, like cranberries
+	Halesia
+	Tropical wetlands
+	Bulbous plant; starchy roots, comparable to taro or water chestnuts
+	Daelbata
+	Mountain valleys
+	Fruiting shrub with small nutrient-dense berries, like bilberries or gooseberries
+	Laurea
+	Tropical forests
+	Clustered leaves/stems as fibrous food, like leafy greens or cassava leaves
+	Popiris
+	Tropical river plains
+	Long-tubed roots; staple food, similar to sweet potato or arrowroot
+	Geranori
+	Continental valleys
+	Shrub with clustered fruits; eaten by fauna, like currants or gooseberries
+	Fenelis
+	Tropical riverbanks
+	Edible pods high in sugar; consumed by flying herbivores, like vanilla bean pods
+	Ecrintia
+	Temperate rivers
+	Berry-like fruits, collected by fauna and locals; reminiscent of wild blueberries
+	Falysie
+	Tropical plains
+	Rooted tuber providing essential nutrients, like cassava or sweet potato
+	Araujio
+	Mountain fissures
+	Small fruiting shrub; fruits high in vitamins, similar to bilberries
+	Fauriea
+	Tropical rivers
+	Needle-like clustered pods; like legume pods or acacia seeds
+	Melio
+	Tropical river plains
+	Tubular roots; starchy staple, like cassava or arrowroot
+	Aerea
+	Mountain streams / crevices
+	Small succulent or fruiting shrub; nutritious, akin to desert tubers or bilberries
+	Taselis
+	Tropical forests / river valleys
+	Climbing or aromatic vines; pods or flowers edible; like vanilla or herbal teas
+	Bofawe
+	Plains
+	Clustered pod-like fruits, seasonal; like legumes or acacia seeds
+	Gargetio
+	Temperate rivers
+	Berry-like fruits; eaten raw or mashed, like cranberries or currants
+	Lotusia
+	Tropical wetlands
+	Large leafy plant with starchy tubers, like taro or water chestnut
+	Merya
+	Temperate plains
+	Low shrub; leaves and roots provide fiber, like spinach or root veggies
+	Fisylea
+	Continental valleys
+	Small shrub; nutrient-rich fruits, like currants or gooseberries
+	
+
+Medicinal Plants
+Name
+	Habitat
+	Description / Use
+	Dysodia
+	Arid plateaus
+	Flowering shrub; anti-inflammatory tonic, like willow or chamomile
+	Balsamina
+	Mountain streams
+	Leaves release mild analgesics, like willow bark or comfrey
+	Kalidingto
+	Arid canyons / plateaus
+	Succulent; sap for minor wounds/burns, like aloe vera
+	Suspiriaganti
+	Temperate hills
+	Herb with broad leaves; relieves respiratory congestion, like thyme or mint
+	Locuwo
+	Plains
+	Fragrant flowering plant; oil soothes skin, like lavender or calendula
+	Vilouxu
+	Continental deserts
+	Leaves crushed for antiseptic poultices, like aloe or sage
+	Ostuglau
+	Mountain streams
+	Soothing brewed leaves, akin to willow bark tea
+	Tuceasousee
+	Coastal cliffs / mountain valleys
+	Leaves used as mild sedatives, like valerian or coastal mint
+	Sluoteleo
+	Tropical river valleys
+	Aromatic vine used for mild teas, like hibiscus or mint
+	Glulibui
+	Plains
+	Soft layered leaves; soothe skin, like plantain or comfrey
+	
+
+Poisonous / Toxic Plants
+Name
+	Habitat
+	Description / Effects
+	Skoonishwe
+	Temperate hills
+	Vines secreting mild toxins; deterrent, like poison ivy or nightshade
+	Ostearekse
+	Tropical wetlands / desert foothills
+	Grass-like or spiny plants; sap mildly irritating, like stinging nettle or Euphorbia cacti
+	Albizia
+	Plains
+	Low shrubs; leaves contain mild alkaloids, like lupin or nightshade
+	Alnifolia
+	Continental deserts
+	Small shrubs; berries cause nausea or poisoning, like rhubarb leaves or desert alkaloid shrubs
+	Tanseia
+	Arid plateaus / springs
+	Rare desert shrub; berries toxic, similar to deadly nightshade
+	Anoris
+	Tropical rainforests
+	Tall vine; berries toxic to most wildlife, like deadly nightshade or rainforest legumes
+	
+
+
+
+Metals, Ores, Minerals, Stones & Precious Gems
+
+
+Minerals
+Name
+	Appearance / Traits
+	Earth Analog
+	Location
+	Hardness
+	Worth / Use
+	Sagea
+	Limestone-like, wavy sheen
+	Travertine / polished limestone
+	Coastal cliffs
+	5.2
+	Moderate; sculptural works
+	Cloverica
+	Iridescent teal-green, layered scales
+	Labradorite / bornite
+	Temperate river deltas
+	6.3
+	Highly valued for inlay
+	Nedalia
+	Soft silicate, subtle color shift
+	Serpentine / talc
+	Temperate wet plains
+	5.1
+	Mid-value; functional/ornamental
+	Thiseia
+	Dense metallic, silvery-gray
+	Iron / nickel alloy
+	Hot desert springs
+	6.8
+	Rare; specialized alloying
+	Damascena
+	Bright yellow with orange speckles
+	Yellow jasper / calcite
+	Tropical hills/riverbanks
+	5.9
+	Moderate; beads/ornaments
+	Gordonia
+	Tropical bright, needle-like clusters
+	Crocoite / red-orange vanadate
+	Tropical rivers
+	6.4
+	Decorative; highly valued
+	Pyrosia
+	Pale lilac with soft white streaks
+	Chalcedony / amethyst
+	Tropical coastal plains
+	6.0
+	Mid-range; carvings
+	Casia
+	Smooth metallic, heat-resistant
+	Nickel / silver alloy
+	Arid hot springs / vents
+	6.6
+	Rare; tools & crafting
+	Laurea
+	Deep emerald green, angular facets
+	Emerald / green tourmaline
+	Temperate mountain valleys
+	7.5
+	Highly valued for jewelry
+	Cotolis
+	Lavender with white bands; smooth
+	Chalcedony / pale amethyst
+	Tropical rainforests
+	5.8
+	Carvings; decorative
+	Bosheya
+	Transparent gem with faint blue glow
+	Aquamarine / blue topaz
+	Arid mountain valleys
+	7.7
+	Extremely valuable; ceremonial
+	Mapeloria
+	Layered sedimentary, soft undulations
+	Sandstone / siltstone
+	Coastal cliffs
+	5.3
+	Construction; mid-value
+	Menodicea
+	Pale gold with faint silver streaks
+	Gold-bearing calcite / citrine
+	Continental plains
+	5.6
+	Decorative; affordable
+	Kianise
+	Iridescent silver-blue
+	Hemimorphite / labradorite
+	Tropical riverbeds
+	6.2
+	Mid-value; decorative
+	Artemisia
+	Rust-colored oxide, earthy
+	Hematite / limonite
+	Mountain caves
+	5.3
+	Rare; artisan use
+	Fragaria
+	Red oxide with crystalline veins
+	Cinnabar / red vanadate
+	Mountain caves
+	6.5
+	Highly prized; collectors
+	Serulata
+	Soft pinkish hue, white veins
+	Rose quartz
+	Temperate hills
+	5.7
+	Decorative carvings; mid-value
+	Wisteria
+	Opaque reddish-brown, iridescent
+	Jasper / iron-rich agate
+	Continental canyons
+	6.0
+	Decorative; moderately valuable
+	Ambrosia
+	Indigo with silver glitter, angular
+	Kyanite / sapphire
+	Polar mountains
+	7.9
+	Rare; prized collector gem
+	Alderia
+	Light sky-blue with white streaks
+	Aquamarine / blue lace agate
+	Continental cliffs
+	7.1
+	High-demand jewelry
+	Barbarina
+	Soft cream-colored, wavy striations
+	Sandstone / calcite
+	Coastal cliffs
+	4.8
+	Decorative; moderate value
+	
+
+Ores
+Name
+	Appearance / Traits
+	Earth Analog
+	Location
+	Hardness
+	Worth / Use
+	Aioxutha
+	Dark bronze, jagged crystalline ridges
+	Chalcopyrite / bronze ore
+	Desert mesas
+	6.9
+	Durable; toolmaking
+	Eufymia
+	Dense volcanic metal, iridescent
+	Magnetite / titanomagnetite
+	Tropical volcanic slopes
+	6.8 - 6.6
+	Functional & decorative
+	Steliopeia
+	Clear gem, faint blue radiance
+	Blue topaz / aquamarine
+	Desert ridges
+	7.6
+	Highly prized; rare
+	Bumelia
+	Pale lilac, translucent
+	Chalcedony / amethyst
+	Tropical coasts / rainforests
+	5.8 - 6.0
+	Mid-value; carvings
+	Robinia
+	Deep red oxide, metallic sheen
+	Hematite / cuprite
+	Arid deserts
+	6.2
+	Moderate; ornaments & tools
+	Oenethera
+	Layered silicate, reflective
+	Mica / sericite
+	Temperate plains
+	5.2
+	Decorative & functional
+	Difyla
+	Opaque reddish-brown metallic
+	Jasper / iron oxide
+	Continental canyons
+	6.1
+	Decorative; moderate value
+	Fernosia
+	Dense metallic, silver-gray finish
+	Galena / argentiferous lead
+	Arid plateaus
+	6.7
+	Moderately valuable; metal source
+	Birchesa
+	Pale cream / honey-gold mineral
+	Limestone / gold-bearing calcite
+	Coastal cliffs / plains
+	5.0 - 5.6
+	Sculpting & decorative
+	Eucolonia
+	Bronze alloys, jagged
+	Bronze / copper-nickel
+	Wetlands, deserts
+	6.5 - 6.9
+	Tools, durable objects
+	Isilynora
+	Smoky gray metallic shimmer
+	Smoky quartz / hematite
+	Dry plateaus
+	6.8
+	Rare; collector value
+	
+
+Metals
+Name
+	Appearance / Traits
+	Location
+	Hardness
+	Worth / Use
+	Elamaria
+	Silvery metal; bluish sheen
+	Volcanic hills
+	6.5
+	Decorative & functional
+	Thalanila
+	Pale lilac-tinted alloy
+	Coastal plains
+	6.0
+	Ornaments; mid-value
+	Fana
+	Soft layered, reflective
+	Temperate plains
+	4.9
+	Crafting, construction
+	Aerendyla
+	Reddish-brown, crystalline shimmer
+	Tropical river plains
+	6.0
+	Jewelry & ornamentation
+	Veneirosa
+	Bronze/silver/greenish-blue alloys
+	Arid deserts, river margins
+	6.4 - 6.9
+	Durable tools, decorative & ritual
+	
+
+
+
+Igneous Rocks
+Name
+	Appearance
+	Location
+	Hardness
+	Worth / Popularity
+	Bimengoo
+	Coarse-grained dark gray rock with subtle metallic flecks; rough texture.
+	Continental volcanic plateaus.
+	6.3
+	Mid-range; commonly used for building and decorative stonework.
+	Zowfeewih
+	Dense volcanic metal with subtle iridescent reflections; smooth facets.
+	Tropical volcanic slopes.
+	6.8
+	Mid-high; used in tools and decorative applications.
+	Luqwizha
+	Pale lilac with soft white streaks; semi-translucent crystal clusters.
+	Tropical coastal plains.
+	6.0
+	Mid-value; locally popular for carvings.
+	Nawasheza
+	Dark volcanic rock with subtle orange-red veins; rough exterior.
+	Mountain fissures in tropical highlands.
+	6.1
+	Rare; prized by collectors and artisans.
+	Amzune
+	Opaque gray with reflective flecks; slightly layered texture.
+	Temperate riverbeds.
+	6.2
+	Moderate; commonly used in construction and ceremonial carving.
+	Uizretha
+	Smooth, dark basalt-like rock; faint metallic sheen.
+	Volcanic plains.
+	6.5
+	Mid-range; functional and decorative.
+	Jemnzavi
+	Metallic gray-green; resistant to oxidation; reflective surfaces.
+	Hot desert springs.
+	6.8
+	Rare; used in specialized alloying and ornamentation.
+	Eresifwa
+	Copper-red metallic sheen; smooth facets with slight reflective shimmer.
+	Arid desert dunes.
+	6.4
+	Moderate; ornamental and small toolmaking use.
+	Jobroocsitecyvia
+	Pale amber crystals with soft internal reflections; rounded cluster formations.
+	Temperate river valleys and plateaus.
+	5.9
+	Moderate; commonly used in carvings and jewelry.
+	Gabranbaapiethibe
+	Deep copper-red metallic luster; reflective smooth surfaces.
+	Dry arid deserts and canyons.
+	6.4
+	Moderate; used in decorative and ornamental applications.
+	Qwotsire
+	Green-blue needle-like crystal clusters; reflective under Duvaenoo moonlight.
+	Tropical river valleys and wetlands.
+	6.4
+	Highly valued; decorative and ritual use.
+	Malicashe
+	Iridescent teal-green crystals; thin layered, scale-like structure.
+	Temperate river deltas and coastal plains.
+	6.3
+	Highly prized for intricate inlay and ornamental work.
+	
+
+Sedimentary Rocks
+Name
+	Appearance
+	Location
+	Hardness
+	Worth / Popularity
+	Falcoosou
+	Light beige layered rock; smooth, slightly porous texture with fine sediment lines.
+	Temperate river valleys and plains.
+	5.2
+	Moderate; commonly used for construction and carvings.
+	Breersibia
+	Metallic gray-green mineral; resistant to corrosion; smooth surfaces.
+	Arid hot springs.
+	6.8
+	Rare; functional in alloys and decorative uses.
+	Alderalisha
+	Pale silicate-rich mineral; soft reflective sheen; layered structure.
+	Temperate plains and river deltas.
+	5.1
+	Mid-value; used in ornamentation and functional applications.
+	Neglaasto
+	Coppery-orange metallic sheen; smooth reflective surfaces; layered bands.
+	Dry desert dunes and arid canyons.
+	6.4
+	Moderate; decorative and jewelry use.
+	Waacoo
+	Pale cream mineral; subtle wave-like striations; smooth finish.
+	Coastal cliffs and continental valleys.
+	5.0
+	Moderate; favored for sculpting and decorative facades.
+	Fuloashwe
+	Dense reddish-brown mineral; subtle iridescent shimmer; opaque.
+	Continental canyon walls.
+	6.0
+	Decorative; moderately valuable.
+	Dukhlisho
+	Copper-red crystal embedded in layered sediment; reflective edges.
+	Dry desert canyons and valleys.
+	6.4
+	Moderate; used for ornamental carvings.
+	Ilyoza
+	Smooth volcanic alloy; reflective surface with faint iridescence.
+	Tropical volcanic plains.
+	6.5
+	Mid-high; practical and decorative metal source.
+	Beleira
+	Pale brown-beige layered ore; smooth sedimentary bands.
+	Temperate plains.
+	5.2
+	Moderate; used in construction and ornamentation.
+	Linovia
+	Bright green-blue crystal clusters embedded in fine-grained sediment; hexagonal formations.
+	Tropical riverbanks and wetlands.
+	6.4
+	High; decorative and ritual use.
+	Velina
+	Deep indigo crystals with glimmers of silver; angular but smooth edges.
+	Polar mountains and frozen riverbeds.
+	7.9
+	Highly prized; rare collector’s gem.
+	Gyliwedamno
+	Pale lilac with soft white streaks; translucent clusters; smooth surfaces.
+	Tropical coastal plains.
+	6.0
+	Mid-range; popular locally for small carvings.
+	Nelopia
+	Soft lavender with faint white bands; smooth matte crystal surfaces.
+	Tropical rainforest plateaus near rivers.
+	5.8
+	Mid-value; used for carvings and ornamental work.
+	Maerylia
+	Dark bronze crystal with subtle magnetic properties; jagged surfaces.
+	Tropical wetland edges.
+	6.8
+	Durable; valued for tools and decoration.
+	Sefina
+	Cream-toned limestone-like mineral; smooth texture.
+	Temperate hills and ridges.
+	5.3
+	Moderate; used in sculptural work.
+	Dhylora
+	Cream-toned mineral with flowing sediment lines; smooth finish.
+	Continental valleys.
+	5.3
+	Moderate; carving and decorative use.
+	Orinia
+	Layered coastal mineral; soft undulating surface; light cream color.
+	Coastal cliffs.
+	5.3
+	Mid-value; used in construction.
+	
+
+Metamorphic Rocks
+Name
+	Appearance
+	Location
+	Hardness
+	Worth / Popularity
+	Zefora
+	Dense layered silicate; subtle iridescence under Duvaenoo moonlight; slightly rough texture.
+	Temperate plains and river deltas.
+	5.2
+	Mid-value; used in ornamentation and construction.
+	Vaelia
+	Iridescent teal-green; thin layered scale-like crystals resembling fish scales.
+	Temperate river deltas and coastal plains.
+	6.3
+	Highly prized; used for intricate inlay work.
+	Tharoea
+	Pale cream with wavy striations; smooth, reflective surface.
+	Coastal cliffs and temperate valleys.
+	5.0
+	Moderate; favored for sculptural facades and decorative use.
+	Tyavia
+	Bronze-gold reflective shards; jagged, crystalline edges.
+	Arid deserts and canyon ridges.
+	6.9
+	High; valued for durable tools and decorative items.
+	Veloria
+	Soft silicate; reflective with slight translucence; layered structure.
+	Temperate plains.
+	4.9
+	Common; functional for building and crafting.
+	Volina
+	Dark bronze metallic crystal; slightly magnetic; jagged facets.
+	Wetland-adjacent rocky outcrops.
+	6.8
+	Used for tools; solid mid-tier value.
+	Hemya
+	Soft lavender with cloudy white bands; smooth matte edges.
+	Tropical rainforest plateaus, near riverbanks.
+	5.8
+	Popular for small carved pieces; mid-value.
+	Florea
+	Pale pink with faint white veins; rounded, smooth facets.
+	Temperate forested hills.
+	5.7
+	Mid-range; used for decorative carvings.
+	Taeryla
+	Bright tropical green needle-like crystal clusters; reflective surfaces.
+	Tropical riverbanks and wetlands.
+	6.4
+	Highly valued; decorative, ceremonial, and ritual use.
+	Syvina
+	Deep copper-red metallic luster; smooth reflective edges.
+	Dry arid deserts.
+	6.4
+	Moderate; used in ornamental carvings.
+	Hemofia
+	Pale gold with faint silvery streaks; smooth matte clusters.
+	Continental plains and plateaus.
+	5.6
+	Affordable; popular for decorative carving.
+	Florizujanyae
+	Iridescent teal-green; thin layered scale-like crystals.
+	Temperate river deltas.
+	6.3
+	Highly prized; inlay and decorative applications.
+	Xelya
+	Cream-colored silicate; fine layering with reflective sheen.
+	Temperate hills and river plains.
+	5.2
+	Mid-value; sculptural and functional uses.
+	Xirevia
+	Pale lavender mineral with subtle white veining; smooth texture.
+	Tropical coastal plains.
+	6.0
+	Moderate; local decorative use.
+	Veytho
+	Dense layered rock; slightly iridescent; rough facets.
+	Tropical river valleys.
+	6.1
+	Mid-value; ornamentation and ceremonial use.
+	Deryna
+	Soft silicate; reflective, slightly porous, light gray.
+	Plains; temperate zones.
+	4.8
+	Moderate; functional and accessible.
+	Desoria
+	Coppery-orange metallic sheen; reflective smooth facets.
+	Dry deserts and arid canyons.
+	6.4
+	Moderate; ornamental and decorative use.
+	Zerina
+	Dark violet with subtle iridescence; rough exterior, smooth crystal cores.
+	Continental mountain valleys; fissures and crevices.
+	7.8
+	Rare; high value for mystical carvings.
+	Syvela
+	Pale cream mineral with fine wavy striations; smooth surface.
+	Coastal cliffs.
+	5.0
+	Moderate; sculptural and decorative.
+	                                                                     
+________________
+Elements From Aza’ra’s Periodic Table
+Aza’raan Name
+	Category / State
+	Appearance (Short)
+	Typical Location on Aza’ra
+	Earth Analog / Notes
+	Erivia
+	Ore / Crystal
+	Lilac crystalline blooms
+	Coastal plateaus, clay seams
+	Emotional-balance ore
+	Persiqwesa
+	Gas
+	Colorless light gas
+	Upper atmosphere, vents
+	Helium analog
+	Araukhe
+	Crystal
+	Golden-green glassy shards
+	Coastal bluffs, mesas
+	Eye-support crystal
+	Belya
+	Crystal / Stone
+	Ivory geode crystal
+	Limestone plateaus
+	Skeletal support
+	Nandishu
+	Ore / Crystal
+	Gold-flecked crystal ore
+	Upland plains
+	Tissue regeneration
+	Acona
+	Crystal
+	Clear spiral geodes
+	River plateaus
+	Energy recalibration
+	Lilimnoidu
+	Ore
+	Amber nodular ore
+	River plains
+	Mood elevation
+	Covena
+	Crystal
+	Sky-blue jagged formations
+	Coastal caverns
+	Communication
+	Mahovia
+	Metal
+	Silvery-white ductile metal
+	River terraces, veins
+	Platinum analog
+	Nonavia
+	Ore
+	Pale aqua banded ore
+	River valleys
+	Kidney support
+	Felolmeu
+	Crystal
+	Green-gold jagged geodes
+	Plateaus
+	Rejuvenation
+	Syrighowe
+	Gas
+	Radioactive colorless gas
+	Volcanic slopes
+	Radon analog
+	Sinoxuwe
+	Metal
+	Silvery-gray metallic mineral
+	Mountain zones
+	Manganese analog
+	Calendia
+	Metal
+	Silvery-blue metal
+	River deltas
+	Indium analog
+	Selona
+	Metalloid / Mineral
+	Gray metallic crystal
+	Plains, mineral veins
+	Germanium analog
+	Tamnuethe
+	Metal
+	Strong silver-gray ore
+	Volcanic highlands
+	Titanium analog
+	Brisia
+	Metal
+	Soft silvery metal
+	Volcanic slopes
+	Lanthanum analog
+	Brivia
+	Metal
+	Highly reflective silver
+	Volcanic plateaus
+	Rhodium analog
+	Rosevia
+	Metal / Ore
+	Brass-toned nodules
+	Plateau regions
+	Motivation crystal metal
+	Kalishae
+	Crystal
+	Milky green crystal sheets
+	River terraces
+	Immune support
+	Lameta
+	Crystal
+	Silver-white microcrystals
+	Chalk cliffs
+	Pineal alignment
+	Pyrosa
+	Crystal
+	White prismatic columns
+	Mountain spines
+	Energy amplification
+	Arethia
+	Ore
+	Black metallic basalt nodules
+	Volcanic ridges
+	Grounding ore
+	Calenda
+	Metal / Crystal
+	Copper-orange sheets
+	Volcanic gravel fields
+	Metabolism
+	Walera
+	Crystal
+	Chalk-white geode crystals
+	Limestone hills
+	Bone strengthening
+	Lilacida
+	Crystal Matrix
+	Star-veined crystal matrix
+	Granite uplands
+	Amplifier mineral
+	Olilmoruse
+	Crystal
+	Pale jade crystal fans
+	Volcanic foothills
+	Hormonal balance
+	Gashwehnee
+	Metal / Crystal
+	Black metallic plates
+	Mountain cores
+	Protective alloy crystal
+	Peliora
+	Metal
+	Soft silvery metal
+	Volcanic plateaus
+	Ytterbium analog
+	Pleinyu
+	Metal
+	Pink-sheen silver metal
+	Mountain ridges
+	Erbium analog
+	Arsina
+	Metal
+	Dense silver metal
+	Rare mountain veins
+	Rhenium analog
+	Inula
+	Metal
+	Radioactive silvery metal
+	Polar plateaus
+	Polonium analog
+	Alata
+	Metal
+	High-melting silver metal
+	Volcanic slopes
+	Molybdenum analog
+	Halesia
+	Radioactive Metal
+	Silvery metal
+	Volcanic mineral beds
+	Americium analog
+	Daelwehsaa
+	Metal
+	Silvery-white crystal metal
+	Riverbanks
+	Barium analog
+	Laurea
+	Metal
+	Soft gray metal
+	Mountain ores
+	Niobium analog
+	Deamethashe
+	Metal
+	Soft magnetic metal
+	Rare-earth veins
+	Gadolinium analog
+	Geravia
+	Metal / Mineral
+	Silvery metal / limestone rock
+	Hills and ridges
+	Calcium analog
+	Fenighoi
+	Radioactive Metal
+	Soft reactive metal
+	Volcanic fissures
+	Francium analog
+	Ecrivia
+	Metal
+	Soft golden metal
+	Salt flats
+	Cesium analog
+	Falisaenaa
+	Gas
+	Colorless atmospheric gas
+	Plains & wetlands
+	Nitrogen analog
+	Arauvia
+	Metal
+	Soft dense metal
+	Coastal cliffs
+	Thulium analog
+	Fauria
+	Radioactive Metal
+	Silvery metal
+	Deep veins
+	Technetium analog
+	Melilmoi
+	Metal
+	Steel-gray metallic mineral
+	Mountain streams
+	Chromium analog
+	Aerebaemo
+	Gas
+	Heavy noble gas
+	Crater atmospheres
+	Xenon analog
+	Tasida
+	Metal / Crystal
+	Yellow metallic druses
+	Plateau caverns
+	Prosperity ore
+	Boebethu
+	Metal
+	Silvery iron-forming metal
+	Rivers & caves
+	Iron analog
+	Gargetia
+	Metal
+	Bright silver metal
+	Alluvial veins
+	Silver analog
+	Lotikhu
+	Metalloid
+	Gray-red mineral
+	Volcanic plains
+	Selenium analog
+	Mervia
+	Metal
+	Yellow-silver metal
+	Rare earth veins
+	Praseodymium analog
+	Fisixomne
+	Crystal
+	Clear hexagonal crystals
+	Alpine ridges
+	Clarity crystal
+	Dysovia
+	Crystal
+	Pink-green mass crystals
+	Coastal hills
+	Heart balance
+	Balsine
+	Crystal
+	Violet lattice geodes
+	Plateaus
+	Arcane communication
+	Kalidijulmi
+	Crystal
+	Black obsidian fans
+	Deserts
+	Emotional protection
+	Suspira
+	Crystal
+	Teal crystalline lattice
+	Tidal flats
+	Endocrine balance
+	Loxushu
+	Ore
+	Coral-pink ore
+	Coastal plains
+	Fertility mineral
+	Viluclaalmo
+	Ore
+	Rose-blue layered ore
+	Rolling hills
+	Emotional alignment
+	Ostulia
+	Crystal
+	Golden sunburst geodes
+	Dune plateaus
+	Solar plexus
+	Tuceasoi
+	Crystal Bed
+	Moss-green crystal beds
+	Flood basins
+	Joint relief
+	Sluvia
+	Crystal
+	Rose geodes
+	Forest hills
+	Heart healing
+	Glulia
+	Mineral
+	Pale green crystals
+	Desert salts
+	Borate analog
+	Skoonia
+	Metal
+	Silvery oxidizing metal
+	Volcanic plains
+	Cerium analog
+	Ostevia
+	Metal
+	Soft silver mineral
+	Riverbeds
+	Strontium analog
+	Albivia
+	Metal
+	Dark gray metal
+	Highlands
+	Tantalum analog
+	Alnifia
+	Metalloid
+	Gray brittle cubic mineral
+	Volcanic plains
+	Arsenic analog
+	Tanseda
+	Metal
+	Corrosion-resistant metal
+	Volcanic cores
+	Hafnium analog
+	Anovia
+	Metal
+	Light reflective metal
+	Plateaus
+	Aluminum analog
+	Sageia
+	Metal
+	Dense silver-gray metal
+	Highlands
+	Dysprosium analog
+	Clovira
+	Metal
+	Soft gray metal
+	Hills & streams
+	Tin analog
+	Nediboqiya
+	Metal
+	Dense blue-silver metal
+	Deep mountain veins
+	Osmium analog
+	Thisa
+	Metal
+	Bluish silver metal
+	Riverbeds
+	Zinc analog
+	Damacia
+	Metal
+	Iridescent white metal
+	Plains
+	Bismuth analog
+	Gordimangi
+	Radioactive Metal
+	Glowing silver metal
+	Deep fissures
+	Actinium analog
+	Pyrosia
+	Metal
+	Soft reactive metal
+	Rare veins
+	Europium analog
+	Casifumni
+	Metal
+	Soft silvery metal
+	Salt flats
+	Lithium analog
+	Laureseni
+	Metal
+	Light silver metal
+	Plains & cliffs
+	Magnesium analog
+	Cotisheyomne
+	Metal
+	Hard corrosion-resistant metal
+	Mountain fissures
+	Iridium analog
+	Boengwehdaa
+	Metal
+	Dense gray metal
+	Mountains
+	Lead analog
+	Mapelikhu
+	Metal
+	Soft gray metal
+	Desert veins
+	Thallium analog
+	Menodiqwe
+	Metal
+	Hard brittle metal
+	Volcanic slopes
+	Samarium analog
+	Kianisaamne
+	Metal
+	Soft yellow-tint metal
+	Volcanic slopes
+	Terbium analog
+	Artemizumni
+	Liquid
+	Reddish-brown volatile liquid
+	Desert springs
+	Bromine analog
+	Fragipoiwehya
+	Radioactive Metal
+	Dense brittle metal
+	Mountain fissures
+	Protactinium analog
+	Serula
+	Metal
+	Silvery mineral
+	Plateaus
+	Nickel analog
+	Wisteria
+	Gas
+	Glowing noble gas
+	Upper atmosphere
+	Neon analog
+	Ambrovia
+	Mineral
+	Quartz-like crystal
+	Mountain ridges
+	Silicon / quartz analog
+	Alderishumnaa
+	Metal
+	Hard metallic mineral
+	Plateaus
+	Tungsten analog
+	Barbavia
+	Gas
+	Combustion-supporting gas
+	Forests & oceans
+	Oxygen analog
+	Aioxulataa
+	Radioactive Halogen
+	Dark metallic halogen
+	Desert salts
+	Astatine analog
+	Eufima
+	Metal
+	Soft magnetic metal
+	River valleys
+	Holmium analog
+	Stelioiweh
+	Gas
+	Noble gas glow
+	Upper atmosphere
+	Krypton analog
+	Bumelia
+	Radioactive Metal
+	Green-oxidizing metal
+	Plains
+	Uranium analog
+	Robinia
+	Metal
+	Soft low-melting metal
+	Cliffs
+	Gallium analog
+	Oenetha
+	Metal
+	Soft shiny metal
+	Plains
+	Rubidium analog
+	Difya
+	Metal
+	Blue-gray hard metal
+	Mountain ridges
+	Cobalt analog
+	Fernovia
+	Metalloid
+	Silvery brittle mineral
+	Highlands
+	Tellurium analog
+	Dazweeno
+	Metal
+	Hard gray metal
+	Mountain peaks
+	Beryllium analog
+	Eucoliyawih
+	Mineral
+	Bright yellow crystal
+	Volcanic vents
+	Sulfur analog
+	Isilvora
+	Metal
+	Yellow metallic mineral
+	Rivers
+	Gold analog
+	Elamidaju
+	Crystal / Metal
+	Ruby metallic shards
+	Granite mountains
+	Circulation crystal
+	Thalina
+	Crystal
+	Frost-blue clusters
+	Caverns
+	Thyroid support
+	Fana
+	Crystal
+	Amber spiral geodes
+	Plateau caverns
+	Creativity
+	Aerendimnee
+	Metal
+	Dense silver-gray metal
+	Mountain valleys
+	Lutetium analog
+	Venevia
+	Metal
+	Silvery metal
+	Volcanic highlands
+	Yttrium analog
+	Ilfivasaa
+	Metal
+	Steel-gray metal
+	Slopes & ridges
+	Vanadium analog
+	Maewaiwe
+	Gas
+	Light colorless gas
+	Upper atmosphere
+	Hydrogen analog
+	Sylvishai
+	Crystal
+	Violet-black blades
+	Ash beds
+	Awareness
+	Kheliska
+	Crystal
+	Crimson clusters
+	Plateaus
+	Vitality
+	Alasea
+	Crystal
+	Rust-red ridges
+	Slopes
+	Muscle support
+	Onabawu
+	Metal / Crystal
+	Amber metal plates
+	Lava ridges
+	Courage
+	Dothwebia
+	Liquid Metal
+	Silvery liquid
+	Hot springs
+	Mercury analog
+	Teeemnlaa
+	Mineral
+	White-red crystal
+	Wetlands
+	Phosphate analog
+	Khoshatu
+	Ore
+	Green-veined ore
+	Coastal cliffs
+	Digestive support
+	Tziwalita
+	Crystal
+	Emerald towers
+	Basalt plains
+	Consciousness
+	Ideejifa
+	Metallic Ore
+	Green-black metallic veins
+	Volcanic plains
+	Vitality
+	Tzeshima
+	Crystal
+	Turquoise crystal fans
+	Coastal cliffs
+	Lung support
+	Qwulmiza
+	Crystal
+	Lavender geodes
+	Hills
+	Sleep aid
+	Wediea
+	Crystal
+	Indigo needle crystals
+	Plateaus
+	Nervous system
+	Nyriwzae
+	Crystal
+	Indigo star geodes
+	Plateaus
+	Intuition
+	Kashwemboo
+	Metal
+	Soft silvery metal
+	Volcanic zones
+	Palladium analog
+	Shemsozwe
+	Metal
+	Magnetic silver metal
+	Rare earth veins
+	Neodymium analog
+	Utangibi
+	Metal
+	Soft reactive silver metal
+	Salt flats
+	Potassium analog
+	Fimrosma
+	Metal
+	Bluish white metal
+	River valleys
+	Cadmium analog
+	Clebwa
+	Metal
+	Hard white metal
+	Mountain ridges
+	Ruthenium analog
+	Wehaesimdiqwa
+	Gas / Salt Former
+	Green gas forming white salts
+	Coasts & deltas
+	Chlorine analog
+	Tzorbania
+	Metal
+	Reddish malleable metal
+	Highlands
+	Copper analog
+	Norcliewa
+	Radioactive Metal
+	Golden-tinted metal
+	Volcanic slopes
+	Thorium analog
+	Peshnebu
+	Metal
+	Reactive silver metal
+	Coastal regions
+	Sodium analog
+	Qweximnu
+	Mineral
+	Zircon crystal mineral
+	Mountain valleys
+	Zirconium analog

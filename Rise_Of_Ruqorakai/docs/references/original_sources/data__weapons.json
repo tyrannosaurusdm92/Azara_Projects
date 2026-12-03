@@ -1,0 +1,2720 @@
+{
+  "schemaVersion": "1.2.0",
+  "records": [
+    {
+      "id": "weapon-canal-needler",
+      "name": "Canal Needler",
+      "category": "shortsword",
+      "inspiration": "European side swords",
+      "description": "A thin single-edge work blade with a needle point.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "near",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "on decisive contact, mark offbalance",
+      "decisiveEffect": "on decisive contact, mark offbalance",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "feint",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 66,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 66,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-glassbank-foil",
+      "name": "Glassbank Foil",
+      "category": "rapier",
+      "inspiration": "European thrusting swords",
+      "description": "Long narrow piercer with a basket around the hand.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "near",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "bypass 1 physical absorb when aiming at a seam",
+      "decisiveEffect": "bypass 1 physical absorb when aiming at a seam",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "riposte",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wire"
+      ],
+      "rarity": "common",
+      "valueCopper": 66,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 66,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-ironwake-greatblade",
+      "name": "Ironwake Greatblade",
+      "category": "greatsword",
+      "inspiration": "two-handed European blades",
+      "description": "Broad two-hand cleaver with offset balance.",
+      "impact": 7,
+      "speed": 0,
+      "reach": "reach",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "might",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "spend 1 Breath to push target one band on decisive contact",
+      "decisiveEffect": "spend 1 Breath to push target one band on decisive contact",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "cleave",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 133,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 133,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-harbor-crescent",
+      "name": "Harbor Crescent",
+      "category": "cutlass",
+      "inspiration": "maritime cutlasses",
+      "description": "Short curved deck blade for tight passages.",
+      "impact": 5,
+      "speed": 2,
+      "reach": "near",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "no close-quarter penalty aboard a vessel",
+      "decisiveEffect": "no close-quarter penalty aboard a vessel",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "deck sweep",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "leather"
+      ],
+      "rarity": "common",
+      "valueCopper": 86,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 86,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-tidehook-sabre",
+      "name": "Tidehook Sabre",
+      "category": "sabre",
+      "inspiration": "historical cavalry sabres",
+      "description": "Curved light blade with a hooked guard.",
+      "impact": 5,
+      "speed": 2,
+      "reach": "near",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "on decisive contact mark offbalance",
+      "decisiveEffect": "on decisive contact mark offbalance",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "draw cut",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "leather"
+      ],
+      "rarity": "common",
+      "valueCopper": 86,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 86,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-hearthline-longsword",
+      "name": "Hearthline Longsword",
+      "category": "longsword",
+      "inspiration": "European long swords",
+      "description": "Versatile straight double-edge blade.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "near",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "may use finesse instead of might on precise thrust",
+      "decisiveEffect": "may use finesse instead of might on precise thrust",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "half-grip",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 93,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 93,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-saltpiercer-knife",
+      "name": "Saltpiercer Knife",
+      "category": "knife",
+      "inspiration": "utility knives",
+      "description": "Stout multipurpose blade carried by port workers.",
+      "impact": 3,
+      "speed": 3,
+      "reach": "near",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "tool edge +1 for cutting rope, no extra combat edge",
+      "decisiveEffect": "tool edge +1 for cutting rope, no extra combat edge",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "rope cut",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 46,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 46,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-ledger-thorn",
+      "name": "Ledger Thorn",
+      "category": "concealed dagger",
+      "inspiration": "historical stilettos",
+      "description": "Slim triangular spike hidden in a seal case.",
+      "impact": 3,
+      "speed": 3,
+      "reach": "near",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "first unseen contact adds 1 impact, once per scene",
+      "decisiveEffect": "first unseen contact adds 1 impact, once per scene",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "seam strike",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel"
+      ],
+      "rarity": "common",
+      "valueCopper": 46,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 46,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-marshwake-twinblade",
+      "name": "Marshwake Twinblade",
+      "category": "shortsword",
+      "inspiration": "twin short blades",
+      "description": "A paired light-blade design with dissimilar guards.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "near",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "paired use costs 1 Breath, adds 1 prep if both hands free",
+      "decisiveEffect": "paired use costs 1 Breath, adds 1 prep if both hands free",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "cross bind",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel"
+      ],
+      "rarity": "common",
+      "valueCopper": 73,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 73,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-foundry-splitter",
+      "name": "Foundry Splitter",
+      "category": "axe",
+      "inspiration": "working axes",
+      "description": "Heavy single-head splitting axe.",
+      "impact": 6,
+      "speed": 1,
+      "reach": "near",
+      "mass": 5,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "might",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "+1 impact on unattended wooden structure",
+      "decisiveEffect": "+1 impact on unattended wooden structure",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "sundering cut",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 113,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 113,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-ridgetop-beak",
+      "name": "Ridgetop Beak",
+      "category": "battleaxe",
+      "inspiration": "bearded axes",
+      "description": "Long-bearded axe designed to hook a guard.",
+      "impact": 6,
+      "speed": 1,
+      "reach": "reach",
+      "mass": 5,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "might",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "decisive contact lowers shield absorb by 1 for next beat",
+      "decisiveEffect": "decisive contact lowers shield absorb by 1 for next beat",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "hook guard",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 113,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 113,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-foremast-pike",
+      "name": "Foremast Pike",
+      "category": "spear",
+      "inspiration": "pikes and spears",
+      "description": "Long thrusting point on a jointed wooden haft.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "reach",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "closing from distant to near adds 2 pressure to attacker",
+      "decisiveEffect": "closing from distant to near adds 2 pressure to attacker",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "hold line",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 93,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 93,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-wayfarer-spear",
+      "name": "Wayfarer Spear",
+      "category": "spear",
+      "inspiration": "short spears",
+      "description": "Travel spear with a detachable weather hook.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "reach",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "can cast into distant band once then retrieve",
+      "decisiveEffect": "can cast into distant band once then retrieve",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "cast spear",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 73,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 73,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-gatejaw-halberd",
+      "name": "Gatejaw Halberd",
+      "category": "halberd",
+      "inspiration": "historical halberds",
+      "description": "Axe, spike and hook on a reinforced pole.",
+      "impact": 7,
+      "speed": 0,
+      "reach": "reach",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "might",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "on decisive contact pull one target from mounted band",
+      "decisiveEffect": "on decisive contact pull one target from mounted band",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "unseat",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 133,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 133,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-reedbank-glaive",
+      "name": "Reedbank Glaive",
+      "category": "glaive",
+      "inspiration": "historic glaives",
+      "description": "Slim blade on a flexible springwood haft.",
+      "impact": 6,
+      "speed": 1,
+      "reach": "reach",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "safe line-control if allies are adjacent",
+      "decisiveEffect": "safe line-control if allies are adjacent",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "line sweep",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 106,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 106,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-harbor-lance",
+      "name": "Harbor Lance",
+      "category": "lance",
+      "inspiration": "mounted lances",
+      "description": "Tapered shaft with breakaway ferrule.",
+      "impact": 7,
+      "speed": 0,
+      "reach": "reach",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "might",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "mounted approach adds 1 impact once per encounter",
+      "decisiveEffect": "mounted approach adds 1 impact once per encounter",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "couched drive",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "wood",
+        "iron"
+      ],
+      "rarity": "common",
+      "valueCopper": 133,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 133,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-weatherbound-staff",
+      "name": "Weatherbound Staff",
+      "category": "staff",
+      "inspiration": "quarterstaves",
+      "description": "Oiled travel staff with calibrated ends.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "reach",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "can brace a balance hazard with tool edge +1",
+      "decisiveEffect": "can brace a balance hazard with tool edge +1",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "brace",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 73,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 73,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-quay-hammer",
+      "name": "Quay Hammer",
+      "category": "hammer",
+      "inspiration": "work hammers",
+      "description": "Short faced iron mallet for joints and rivets.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "near",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "+1 impact against machinery, not flesh",
+      "decisiveEffect": "+1 impact against machinery, not flesh",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "pin blow",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 93,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 93,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-tollhouse-maul",
+      "name": "Tollhouse Maul",
+      "category": "warhammer",
+      "inspiration": "hafted hammers",
+      "description": "Long hammer with broad impact face.",
+      "impact": 7,
+      "speed": 0,
+      "reach": "reach",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "might",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "ignore 1 physical absorb once per scene at Breath cost 2",
+      "decisiveEffect": "ignore 1 physical absorb once per scene at Breath cost 2",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "joint crush",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 133,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 133,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-lichen-mace",
+      "name": "Lichen Mace",
+      "category": "mace",
+      "inspiration": "historical maces",
+      "description": "Flanged head on a short sprung haft.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "near",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "ignore 1 shield absorb on decisive contact",
+      "decisiveEffect": "ignore 1 shield absorb on decisive contact",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "flange press",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 93,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 93,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-skyhook-bow",
+      "name": "Skyhook Bow",
+      "category": "bow",
+      "inspiration": "self bows",
+      "description": "Tall ash bow fitted for signal fletching.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "distant",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "signal shot opens a route without damaging a target",
+      "decisiveEffect": "signal shot opens a route without damaging a target",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "signal shot",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "wood",
+        "string"
+      ],
+      "rarity": "common",
+      "valueCopper": 86,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 86,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-tidesail-bow",
+      "name": "Tidesail Bow",
+      "category": "bow",
+      "inspiration": "composite bows",
+      "description": "Compact lamination wrapped against seawater.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "distant",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "no vessel movement penalty after preparation",
+      "decisiveEffect": "no vessel movement penalty after preparation",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "deck shot",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "wood",
+        "horn"
+      ],
+      "rarity": "common",
+      "valueCopper": 73,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 73,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-spindle-crossbow",
+      "name": "Spindle Crossbow",
+      "category": "crossbow",
+      "inspiration": "windlass crossbows",
+      "description": "Lever-spanned bow with protected string track.",
+      "impact": 6,
+      "speed": 0,
+      "reach": "distant",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "requires one beat to reload after each shot",
+      "decisiveEffect": "requires one beat to reload after each shot",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "loaded bolt",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 120,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 120,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-fogbank-thrower",
+      "name": "Fogbank Thrower",
+      "category": "throwing knife",
+      "inspiration": "throwing blades",
+      "description": "Balanced leaf blade with dull recovery hook.",
+      "impact": 3,
+      "speed": 2,
+      "reach": "reach",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "retrieve after encounter if location accessible",
+      "decisiveEffect": "retrieve after encounter if location accessible",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "distraction cast",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel"
+      ],
+      "rarity": "common",
+      "valueCopper": 46,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 46,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-dockline-sling",
+      "name": "Dockline Sling",
+      "category": "sling",
+      "inspiration": "historical slings",
+      "description": "Folded cord with a weighted cup.",
+      "impact": 3,
+      "speed": 2,
+      "reach": "distant",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "stones are locally available at suitable shore",
+      "decisiveEffect": "stones are locally available at suitable shore",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "warning cast",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "fiber"
+      ],
+      "rarity": "common",
+      "valueCopper": 46,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 46,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-ferryhook",
+      "name": "Ferryhook",
+      "category": "improvised tool",
+      "inspiration": "boat hooks",
+      "description": "Hook on a handled shaft used in boarding.",
+      "impact": 3,
+      "speed": 1,
+      "reach": "reach",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "pull unsecured cargo one band",
+      "decisiveEffect": "pull unsecured cargo one band",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "drag line",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "common",
+      "valueCopper": 60,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 60,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-ropecoil",
+      "name": "Ropecoil",
+      "category": "improvised",
+      "inspiration": "weighted ropes",
+      "description": "Rescue rope weighted with knotted ends.",
+      "impact": 2,
+      "speed": 2,
+      "reach": "reach",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "on decisive contact restrain until target breaks free",
+      "decisiveEffect": "on decisive contact restrain until target breaks free",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "tangle cast",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "fiber"
+      ],
+      "rarity": "common",
+      "valueCopper": 40,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 40,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-archive-staff",
+      "name": "Archive Staff",
+      "category": "ritual staff",
+      "inspiration": "ceremonial staves",
+      "description": "Non-bladed staff with witness marks.",
+      "impact": 3,
+      "speed": 2,
+      "reach": "reach",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "attunement",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "+1 tool edge for one Arcane ritual, not a combat bonus",
+      "decisiveEffect": "+1 tool edge for one Arcane ritual, not a combat bonus",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "ward trace",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "wood",
+        "glass"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 60,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 60,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-ashmender-wand",
+      "name": "Ashmender Wand",
+      "category": "ritual focus",
+      "inspiration": "historic charms and staffs broadly",
+      "description": "Handheld ceramic aperture for controlled flame.",
+      "impact": 2,
+      "speed": 3,
+      "reach": "near",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "attunement",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "+1 tool edge for one Elemental spell if dry",
+      "decisiveEffect": "+1 tool edge for one Elemental spell if dry",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "kiln focus",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "clay",
+        "copper"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 33,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 33,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-oathbound-shield",
+      "name": "Oathbound Shield",
+      "category": "shield",
+      "inspiration": "historical round shields",
+      "description": "Layered round shield with an open center handle.",
+      "impact": 3,
+      "speed": 1,
+      "reach": "near",
+      "mass": 5,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "resolve",
+        "minimum": 3,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "brace grants absorb +1 against one frontal hit at Breath cost 2",
+      "decisiveEffect": "brace grants absorb +1 against one frontal hit at Breath cost 2",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "shield brace",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "wood",
+        "iron"
+      ],
+      "rarity": "common",
+      "valueCopper": 74,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 74,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-quayside-buckler",
+      "name": "Quayside Buckler",
+      "category": "shield",
+      "inspiration": "historical bucklers",
+      "description": "Small steel hand guard for rapid parries.",
+      "impact": 2,
+      "speed": 3,
+      "reach": "near",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "riposte may follow a successful cover without extra contact",
+      "decisiveEffect": "riposte may follow a successful cover without extra contact",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "buckler turn",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel"
+      ],
+      "rarity": "common",
+      "valueCopper": 40,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 40,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-storm-warrant",
+      "name": "Storm Warrant",
+      "category": "magical sword",
+      "inspiration": "original Aza’ra tool-forge design",
+      "description": "Sabre bearing a measurable electric grounding groove.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "near",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "attunement",
+        "minimum": 2,
+        "fallback": "Use it below minimum at +2 pressure and +1 Breath cost."
+      },
+      "specialProperty": "at 1 Aether cost, decisive contact applies shocked one beat",
+      "decisiveEffect": "at 1 Aether cost, decisive contact applies shocked one beat",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "grounding cut",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 durability maximum",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "steel",
+        "glass"
+      ],
+      "rarity": "rare",
+      "valueCopper": 173,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "NEW_GAME_DESIGN",
+      "valueMinorUnits": 173,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-sicklehook-guardblade",
+      "name": "Sicklehook Guardblade",
+      "category": "khopesh",
+      "inspiration": "Card compendium historical weapon family W001; redesigned for pre-276 Aza’ra technology",
+      "description": "Sicklehook Guardblade is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "near",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Catch a lever or hook a dropped tool; on decisive contact, disarm only if the scene allows.",
+      "decisiveEffect": "Catch a lever or hook a dropped tool; on decisive contact, disarm only if the scene allows.",
+      "techniqueId": "tech-untie-hand",
+      "signatureTechniqueName": "Catch a lever or hook a dropped tool",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 92,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W001",
+      "valueMinorUnits": 92,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-passward-shortblade",
+      "name": "Passward Shortblade",
+      "category": "xiphos",
+      "inspiration": "Card compendium historical weapon family W002; redesigned for pre-276 Aza’ra technology",
+      "description": "Passward Shortblade is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 3,
+      "reach": "near",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Balanced grip permits a safe close withdrawal when cover exists.",
+      "decisiveEffect": "Balanced grip permits a safe close withdrawal when cover exists.",
+      "techniqueId": "tech-low-slip",
+      "signatureTechniqueName": "Balanced grip permits a safe close withdrawal when cover exists.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 92,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W002",
+      "valueMinorUnits": 92,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-warden-curvesaber",
+      "name": "Warden Curvesaber",
+      "category": "kopis",
+      "inspiration": "Card compendium historical weapon family W003; redesigned for pre-276 Aza’ra technology",
+      "description": "Warden Curvesaber is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 5,
+      "speed": 2,
+      "reach": "near",
+      "mass": 3,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Hook a hanging cable while the blade remains sheathed; not a free attack.",
+      "decisiveEffect": "Hook a hanging cable while the blade remains sheathed; not a free attack.",
+      "techniqueId": "tech-committed-break",
+      "signatureTechniqueName": "Hook a hanging cable while the blade remains sheathed",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 118,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W003",
+      "valueMinorUnits": 118,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-rivet-splitter",
+      "name": "Rivet Splitter",
+      "category": "pata",
+      "inspiration": "Card compendium historical weapon family W017; redesigned for pre-276 Aza’ra technology",
+      "description": "Rivet Splitter is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "near",
+      "mass": 4,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Encased hand helps guard against untrained grabs; deliberate grip prevents fine tool use.",
+      "decisiveEffect": "Encased hand helps guard against untrained grabs; deliberate grip prevents fine tool use.",
+      "techniqueId": "tech-hold-fast",
+      "signatureTechniqueName": "Encased hand helps guard against untrained grabs",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 124,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W017",
+      "valueMinorUnits": 124,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-twin-prong-workknife",
+      "name": "Twin-Prong Workknife",
+      "category": "katar",
+      "inspiration": "Card compendium historical weapon family W018; redesigned for pre-276 Aza’ra technology",
+      "description": "Twin-Prong Workknife is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 3,
+      "speed": 3,
+      "reach": "near",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Pointed tool can score a thin hinge at an appropriate risk.",
+      "decisiveEffect": "Pointed tool can score a thin hinge at an appropriate risk.",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "Pointed tool can score a thin hinge at an appropriate risk.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 66,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W018",
+      "valueMinorUnits": 66,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-ridge-poleblade",
+      "name": "Ridge Poleblade",
+      "category": "naginata",
+      "inspiration": "Card compendium historical weapon family W023; redesigned for pre-276 Aza’ra technology",
+      "description": "Ridge Poleblade is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "reach",
+      "mass": 5,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Keep a dangerous animal at distance during evacuation.",
+      "decisiveEffect": "Keep a dangerous animal at distance during evacuation.",
+      "techniqueId": "tech-split-reach",
+      "signatureTechniqueName": "Keep a dangerous animal at distance during evacuation.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 130,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W023",
+      "valueMinorUnits": 130,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-ferry-signal-javelin",
+      "name": "Ferry Signal Javelin",
+      "category": "throwing spear",
+      "inspiration": "Card compendium historical weapon family W043; redesigned for pre-276 Aza’ra technology",
+      "description": "Ferry Signal Javelin is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "far",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "A marked shaft signals a safe bank; recover only after scene.",
+      "decisiveEffect": "A marked shaft signals a safe bank; recover only after scene.",
+      "techniqueId": "tech-measured-shot",
+      "signatureTechniqueName": "A marked shaft signals a safe bank",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 92,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W043",
+      "valueMinorUnits": 92,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-stonecord-sling",
+      "name": "Stonecord Sling",
+      "category": "sling",
+      "inspiration": "Card compendium historical weapon family W036; redesigned for pre-276 Aza’ra technology",
+      "description": "Stonecord Sling is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 3,
+      "speed": 3,
+      "reach": "far",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Use blunt pellets to distract rather than injure when appropriate.",
+      "decisiveEffect": "Use blunt pellets to distract rather than injure when appropriate.",
+      "techniqueId": "tech-measured-shot",
+      "signatureTechniqueName": "Use blunt pellets to distract rather than injure when appropriate.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 66,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W036",
+      "valueMinorUnits": 66,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-riverbank-thrower",
+      "name": "Riverbank Thrower",
+      "category": "atlatl",
+      "inspiration": "Card compendium historical weapon family W034; redesigned for pre-276 Aza’ra technology",
+      "description": "Riverbank Thrower is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "far",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Long flight requires open line of sight; throwing shaft consumed per shot.",
+      "decisiveEffect": "Long flight requires open line of sight; throwing shaft consumed per shot.",
+      "techniqueId": "tech-measured-shot",
+      "signatureTechniqueName": "Long flight requires open line of sight",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 92,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W034",
+      "valueMinorUnits": 92,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-stormline-composite-bow",
+      "name": "Stormline Composite Bow",
+      "category": "composite bow",
+      "inspiration": "Card compendium historical weapon family W038; redesigned for pre-276 Aza’ra technology",
+      "description": "Stormline Composite Bow is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "far",
+      "mass": 3,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Weatherproof carry case reduces string damage at a cost of one extra mass.",
+      "decisiveEffect": "Weatherproof carry case reduces string damage at a cost of one extra mass.",
+      "techniqueId": "tech-hidden-angle",
+      "signatureTechniqueName": "Weatherproof carry case reduces string damage at a cost of one extra mass.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 98,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W038",
+      "valueMinorUnits": 98,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-tether-cast-bolas",
+      "name": "Tether Cast-Bolas",
+      "category": "bolas",
+      "inspiration": "Card compendium historical weapon family W035; redesigned for pre-276 Aza’ra technology",
+      "description": "Tether Cast-Bolas is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 2,
+      "speed": 2,
+      "reach": "far",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "On decisive contact apply restrained only to a physically eligible target and free on next beat if countered.",
+      "decisiveEffect": "On decisive contact apply restrained only to a physically eligible target and free on next beat if countered.",
+      "techniqueId": "tech-untie-hand",
+      "signatureTechniqueName": "On decisive contact apply restrained only to a physically eligible target and free on next beat if countered.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 46,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W035",
+      "valueMinorUnits": 46,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-harbor-crossbow",
+      "name": "Harbor Crossbow",
+      "category": "crossbow",
+      "inspiration": "Card compendium historical weapon family W041; redesigned for pre-276 Aza’ra technology",
+      "description": "Harbor Crossbow is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 5,
+      "speed": 0,
+      "reach": "far",
+      "mass": 4,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Requires a full preparatory exchange to reload between shots.",
+      "decisiveEffect": "Requires a full preparatory exchange to reload between shots.",
+      "techniqueId": "tech-measured-shot",
+      "signatureTechniqueName": "Requires a full preparatory exchange to reload between shots.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 124,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W041",
+      "valueMinorUnits": 124,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-ironworks-guardpole",
+      "name": "Ironworks Guardpole",
+      "category": "pollaxe",
+      "inspiration": "Card compendium historical weapon family W047; redesigned for pre-276 Aza’ra technology",
+      "description": "Ironworks Guardpole is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 6,
+      "speed": 0,
+      "reach": "reach",
+      "mass": 6,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "A blunt striking head can interrupt a machine latch; large mass limits mobility.",
+      "decisiveEffect": "A blunt striking head can interrupt a machine latch; large mass limits mobility.",
+      "techniqueId": "tech-committed-break",
+      "signatureTechniqueName": "A blunt striking head can interrupt a machine latch",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 156,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W047",
+      "valueMinorUnits": 156,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-dockside-billhook",
+      "name": "Dockside Billhook",
+      "category": "billhook",
+      "inspiration": "Card compendium historical weapon family W049; redesigned for pre-276 Aza’ra technology",
+      "description": "Dockside Billhook is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "reach",
+      "mass": 3,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Useful for pulling floating debris and keeping rope clear.",
+      "decisiveEffect": "Useful for pulling floating debris and keeping rope clear.",
+      "techniqueId": "tech-unseat",
+      "signatureTechniqueName": "Useful for pulling floating debris and keeping rope clear.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 98,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W049",
+      "valueMinorUnits": 98,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-canal-fender-mace",
+      "name": "Canal Fender-Mace",
+      "category": "club",
+      "inspiration": "Card compendium historical weapon family W052; redesigned for pre-276 Aza’ra technology",
+      "description": "Canal Fender-Mace is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 4,
+      "speed": 2,
+      "reach": "near",
+      "mass": 3,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Weighted strike can disable a fitting in an authored salvage scene.",
+      "decisiveEffect": "Weighted strike can disable a fitting in an authored salvage scene.",
+      "techniqueId": "tech-grounded-brace",
+      "signatureTechniqueName": "Weighted strike can disable a fitting in an authored salvage scene.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 98,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W052",
+      "valueMinorUnits": 98,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-adapt-waveshield-spear",
+      "name": "Waveshield Spear",
+      "category": "pike",
+      "inspiration": "Card compendium historical weapon family W044; redesigned for pre-276 Aza’ra technology",
+      "description": "Waveshield Spear is a fictional local workshop pattern with plausible practical noncombat handling.",
+      "impact": 5,
+      "speed": 1,
+      "reach": "reach",
+      "mass": 4,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "might",
+        "minimum": 2,
+        "fallback": "At lower facet use +2 pressure and +1 Breath, as in the foundation."
+      },
+      "specialProperty": "Useful at a narrow ferry gangway but poor in an enclosed cabin.",
+      "decisiveEffect": "Useful at a narrow ferry gangway but poor in an enclosed cabin.",
+      "techniqueId": "tech-split-reach",
+      "signatureTechniqueName": "Useful at a narrow ferry gangway but poor in an enclosed cabin.",
+      "upgradePaths": [
+        "balance: +1 speed up to 3",
+        "reinforcement: +2 max durability",
+        "temper: +1 impact up to 8, +1 mass"
+      ],
+      "craftRequirements": [
+        "iron",
+        "wood"
+      ],
+      "rarity": "uncommon",
+      "valueCopper": 124,
+      "compatibleEnhancements": [
+        "one etched enchantment",
+        "one temporary oil"
+      ],
+      "sourceStatus": "ADAPTED_CARD_SOURCE_NEW_GAME_DESIGN",
+      "adaptedFrom": "W044",
+      "valueMinorUnits": 124,
+      "currencyId": "azara-six-tier-radix10",
+      "legacyValueCopperDeprecated": true
+    },
+    {
+      "id": "weapon-thundercoil-pocket-pistol",
+      "name": "Cinderglass Pocket Pistol",
+      "category": "thundercoil-pistol",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Single-handed low-pulse precision; no extra attack",
+      "impact": 3,
+      "speed": 3,
+      "reach": "distant",
+      "mass": 2,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 2,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "bowcraft",
+      "specialProperty": "warning and calibrated shock",
+      "decisiveEffect": "One target mark visible for a beat OR offbalance 1, choose",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "warning and calibrated shock",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 162,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 6,
+        "standardCostCU": 1,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 1,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "point / one narrow liquid-lightning trace",
+        "powerModes": "warning and calibrated shock",
+        "unpoweredAllowed": false,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "point-arc",
+            "costCU": 1,
+            "impact": 3,
+            "areaOfEffect": "point one legal target",
+            "specialEffect": "charged contact",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "warning",
+            "costCU": 1,
+            "impact": 0,
+            "areaOfEffect": "point or empty visible surface",
+            "specialEffect": "warn without damage",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "shock",
+            "costCU": 2,
+            "impact": 0,
+            "areaOfEffect": "point one legal target",
+            "specialEffect": "shocked 1 only after defender failure",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-service-handgun",
+      "name": "Quayline Service Handgun",
+      "category": "thundercoil-handgun",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Reliable medium-load sidearm",
+      "impact": 4,
+      "speed": 2,
+      "reach": "distant",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 2,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "bowcraft",
+      "specialProperty": "precision channel 2 CU bypasses 1 soft cover only",
+      "decisiveEffect": "Settled hand offbalance 1 OR trace, choose",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "precision channel 2 CU bypasses 1 soft cover only",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 205,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 10,
+        "standardCostCU": 1,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 1,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "point / focused arc",
+        "powerModes": "precision channel 2 CU bypasses 1 soft cover only",
+        "unpoweredAllowed": false,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "standard",
+            "costCU": 1,
+            "impact": 4,
+            "areaOfEffect": "point one legal target",
+            "specialEffect": "charged contact",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "precision",
+            "costCU": 2,
+            "impact": 4,
+            "areaOfEffect": "point one target",
+            "specialEffect": "reduce exactly 1 soft-cover pressure",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "signal",
+            "costCU": 1,
+            "impact": 0,
+            "areaOfEffect": "line one visible site",
+            "specialEffect": "trace signal",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-needle-rifle",
+      "name": "Stormline Needle Rifle",
+      "category": "thundercoil-rifle",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Two-hand precision, preparation required for aim",
+      "impact": 6,
+      "speed": 1,
+      "reach": "distant",
+      "mass": 5,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 3,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "bowcraft",
+      "specialProperty": "focused fitting interrupt 3 CU",
+      "decisiveEffect": "One exposed machine fitting sundered 1 OR authored cover break",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "focused fitting interrupt 3 CU",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 271,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 8,
+        "standardCostCU": 2,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 2,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "line / one sighted target",
+        "powerModes": "focused fitting interrupt 3 CU",
+        "unpoweredAllowed": false,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "standard",
+            "costCU": 2,
+            "impact": 6,
+            "areaOfEffect": "one distant sightline",
+            "specialEffect": "precision target",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "fitting",
+            "costCU": 3,
+            "impact": 5,
+            "areaOfEffect": "point exposed mechanical fitting",
+            "specialEffect": "sundered 1 machine fitting on success",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-fancaster",
+      "name": "Breakwater Fancaster",
+      "category": "thundercoil-shotgun",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "One shared current, independent defenses; allies are eligible",
+      "impact": 5,
+      "speed": 0,
+      "reach": "reach",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 3,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "bowcraft",
+      "specialProperty": "Fan mode impact 4; push mode no damage; doorway ribbon 3 CU",
+      "decisiveEffect": "Reveal one safe gap in the fan path",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "Fan mode impact 4; push mode no damage; doorway ribbon 3 CU",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 262,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 6,
+        "standardCostCU": 2,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 2,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "cone 60 degrees to reach band, max 3 actual occupants",
+        "powerModes": "Fan mode impact 4; push mode no damage; doorway ribbon 3 CU",
+        "unpoweredAllowed": false,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "fan",
+            "costCU": 2,
+            "impact": 4,
+            "areaOfEffect": "60 degree cone near/reach max 3 occupants",
+            "specialEffect": "all actual occupants independently resist same current",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "push",
+            "costCU": 2,
+            "impact": 0,
+            "areaOfEffect": "60 degree cone near/reach max 3 occupants",
+            "specialEffect": "offbalance 1, no Vitality damage",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "ribbon",
+            "costCU": 3,
+            "impact": 0,
+            "areaOfEffect": "one anchored doorway line for one beat",
+            "specialEffect": "warned temporary area-control line",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-four-spur-clingmine",
+      "name": "Four-Spur Clingmine",
+      "category": "thundercoil-anchored-charge",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Replaces grenade; one expendable charge, cannot pulse twice",
+      "impact": 0,
+      "speed": 2,
+      "reach": "distant",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "reason",
+        "minimum": 2,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "engineering",
+      "specialProperty": "Four tiny deployable arms with fictional drilling anchor; machine interrupt or nonlethal control pulse",
+      "decisiveEffect": "Stable deployment reveals one machinery fault",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "Four tiny deployable arms with fictional drilling anchor; machine interrupt or nonlethal control pulse",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 163,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 4,
+        "standardCostCU": 4,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 2,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "sphere radius 2 m OR ring 0.5–2 m, requires anchoring",
+        "powerModes": "Four tiny deployable arms with fictional drilling anchor; machine interrupt or nonlethal control pulse",
+        "unpoweredAllowed": false,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "anchored-sphere",
+            "costCU": 4,
+            "impact": 4,
+            "areaOfEffect": "sphere radius 2 m, anchored center",
+            "specialEffect": "one pulse then exhausted",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "anchored-ring",
+            "costCU": 4,
+            "impact": 4,
+            "areaOfEffect": "ring 0.5 to 2 m from anchored center",
+            "specialEffect": "one pulse then exhausted",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "machine-interrupt",
+            "costCU": 4,
+            "impact": 0,
+            "areaOfEffect": "one anchored exposed fitting",
+            "specialEffect": "interrupt service safely when valid",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+      "directContactImpact": 0,
+      "anchoredPulseImpact": 4,
+      "deployment": "Four hinged anchors grip a compatible surface before one regulated pulse; replaces grenade class"
+    },
+    {
+      "id": "weapon-thundercoil-coilblade",
+      "name": "Vantage Coilblade",
+      "category": "thundercoil-sword",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Powered and physical impact are never added twice",
+      "impact": 5,
+      "speed": 1,
+      "reach": "near",
+      "mass": 4,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "edgecraft",
+      "specialProperty": "unpowered blade OR single powered edge; Arc-Guard costs 2 CU",
+      "decisiveEffect": "Reduce one conductor stability, if exposed",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "unpowered blade OR single powered edge; Arc-Guard costs 2 CU",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 236,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 8,
+        "standardCostCU": 1,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 1,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "one melee-contact arc at near",
+        "powerModes": "unpowered blade OR single powered edge; Arc-Guard costs 2 CU",
+        "unpoweredAllowed": true,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "physical",
+            "costCU": 0,
+            "impact": 5,
+            "areaOfEffect": "one melee target near",
+            "specialEffect": "physical armor mitigation",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "powered",
+            "costCU": 1,
+            "impact": 5,
+            "areaOfEffect": "one melee target near",
+            "specialEffect": "arc ward mitigation, no double damage",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "arc-guard",
+            "costCU": 2,
+            "impact": 0,
+            "areaOfEffect": "self against one observed arc",
+            "specialEffect": "absorb two of one appropriate contact",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-coildagger",
+      "name": "Whisperpin Coildagger",
+      "category": "thundercoil-dagger",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Quiet handling, not invisible, no guaranteed nonlethal lock",
+      "impact": 3,
+      "speed": 3,
+      "reach": "near",
+      "mass": 1,
+      "durabilityMax": 8,
+      "handling": {
+        "facet": "finesse",
+        "minimum": 2,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "edgecraft",
+      "specialProperty": "unpowered knife OR powered interrupt",
+      "decisiveEffect": "Mark one engineering trace rather than extra attack",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "unpowered knife OR powered interrupt",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 143,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 4,
+        "standardCostCU": 1,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 1,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "point / one touched exposed conductor",
+        "powerModes": "unpowered knife OR powered interrupt",
+        "unpoweredAllowed": true,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "physical",
+            "costCU": 0,
+            "impact": 3,
+            "areaOfEffect": "one melee target near",
+            "specialEffect": "physical contact",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "powered",
+            "costCU": 1,
+            "impact": 3,
+            "areaOfEffect": "one melee target near",
+            "specialEffect": "single powered contact",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "conductive-trace",
+            "costCU": 1,
+            "impact": 0,
+            "areaOfEffect": "one touched exposed fitting",
+            "specialEffect": "reveal one energy trace",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "Totoafi charge CU; no separate physical projectile",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-charge-bow",
+      "name": "Skythread Charge Bow",
+      "category": "thundercoil-bow",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "Arrow ammunition and Totoafi charge tracked separately",
+      "impact": 5,
+      "speed": 1,
+      "reach": "distant",
+      "mass": 3,
+      "durabilityMax": 12,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 2,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "bowcraft",
+      "specialProperty": "uncharged 0 CU, charged 1 CU, tracing arrow 2 CU",
+      "decisiveEffect": "Trace a seen route rather than additional damage",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "uncharged 0 CU, charged 1 CU, tracing arrow 2 CU",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 221,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 8,
+        "standardCostCU": 1,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 1,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "line / physically fired arrow and optional charge",
+        "powerModes": "uncharged 0 CU, charged 1 CU, tracing arrow 2 CU",
+        "unpoweredAllowed": true,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "normal-arrow",
+            "costCU": 0,
+            "impact": 5,
+            "areaOfEffect": "one ranged target",
+            "specialEffect": "spend one arrow only",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "charged-arrow",
+            "costCU": 1,
+            "impact": 5,
+            "areaOfEffect": "one ranged target",
+            "specialEffect": "spend arrow AND Totoafi CU",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "trace-arrow",
+            "costCU": 2,
+            "impact": 0,
+            "areaOfEffect": "one visible route line",
+            "specialEffect": "spend arrow and 2 CU to create trace",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "arrow",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "weapon-thundercoil-latch-coilbow",
+      "name": "Harbour-Latch Coilbow",
+      "category": "thundercoil-crossbow",
+      "inspiration": "Aza’ran sealed Totoafi/Dothwebia liquid-lightning mechanics",
+      "description": "One prep beat reload between bolts, one shot tactic",
+      "impact": 6,
+      "speed": 0,
+      "reach": "distant",
+      "mass": 6,
+      "durabilityMax": 16,
+      "handling": {
+        "facet": "awareness",
+        "minimum": 3,
+        "fallback": "Use below minimum facet at +2 pressure and +1 Breath; no unconditional hit bonus"
+      },
+      "skillId": "bowcraft",
+      "specialProperty": "uncharged 0 CU; powered 2 CU",
+      "decisiveEffect": "Expose a mechanically weak seam, no extra bolt",
+      "techniqueId": "tech-plain-contact",
+      "signatureTechniqueName": "uncharged 0 CU; powered 2 CU",
+      "upgradePaths": [
+        "governor: reduce one scene heat by 1 after calibration",
+        "lens: situational +1 preparation only with declared aim/medium",
+        "housing: +2 durability for +1 mass"
+      ],
+      "craftRequirements": [
+        "Totoafi charge stock",
+        "Dothwebia coupling stock",
+        "separated sealed cell",
+        "governor and coil/coupling housing"
+      ],
+      "rarity": "uncommon",
+      "valueMinorUnits": 290,
+      "currencyId": "azara-six-tier-radix10",
+      "compatibleEnhancements": [
+        "one trained mechanical attachment",
+        "one temporary coating when physically appropriate"
+      ],
+      "powered": {
+        "fuelSourceId": "resource-totoafi",
+        "couplerId": "resource-azaraan-periodic-table-elements-dothwebia",
+        "separatedCellChambers": true,
+        "capacityCU": 10,
+        "standardCostCU": 2,
+        "shotCostOnMiss": true,
+        "heatDebtCUOnChargedUse": 2,
+        "heatSafetyLimitCU": 6,
+        "coolCUPerIdleBeat": 1,
+        "deliveryGeometry": "line / physically fired bolt and optional powered pulse",
+        "powerModes": "uncharged 0 CU; powered 2 CU",
+        "unpoweredAllowed": true,
+        "rechargeRequiresNewTotoafi": true,
+        "safety": "Dothwebia is not free fuel; overheating forces quench, not automatic explosion",
+        "modeRecords": [
+          {
+            "id": "normal-bolt",
+            "costCU": 0,
+            "impact": 6,
+            "areaOfEffect": "one distant target",
+            "specialEffect": "spend one bolt; reload separate beat",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          },
+          {
+            "id": "charged-bolt",
+            "costCU": 2,
+            "impact": 6,
+            "areaOfEffect": "one distant target",
+            "specialEffect": "spend bolt + 2 CU; reload separate beat",
+            "uniqueTactic": true,
+            "coverAndResist": "source combat rules, one shared current for area"
+          }
+        ],
+        "dothwebiaServiceStatus": "functional required for any charged mode; depletion blocks safe release, not fuel creation",
+        "energySourceId": "resource-totoafi"
+      },
+      "ammoType": "bolt",
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    }
+  ]
+}

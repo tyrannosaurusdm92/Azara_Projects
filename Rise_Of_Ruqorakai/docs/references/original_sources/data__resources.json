@@ -1,0 +1,3254 @@
+{
+  "schemaVersion": "1.1.0",
+  "records": [
+    {
+      "id": "resource-edible-plants-pleidone",
+      "name": "Pleidone",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Pleidone",
+        "Habitat": "Tropical river plains",
+        "Description / Notes": "Tuberous roots; staple carbohydrate source, like cassava or yam"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-arsinoe",
+      "name": "Arsinoe",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Arsinoe",
+        "Habitat": "Continental valleys",
+        "Description / Notes": "Clustered fruit-bearing plant; high sugar content, like tropical berries or figs"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-inula",
+      "name": "Inula",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Inula",
+        "Habitat": "Tropical canopies",
+        "Description / Notes": "Climbing vine with sweet pods; eaten by flying herbivores, similar to vanilla or beans"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-alatu",
+      "name": "Alatu",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Alatu",
+        "Habitat": "Temperate riverbanks",
+        "Description / Notes": "Berry-like fruit with tart flavor; eaten raw or mashed, like cranberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-halesia",
+      "name": "Halesia",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Halesia",
+        "Habitat": "Tropical wetlands",
+        "Description / Notes": "Bulbous plant; starchy roots, comparable to taro or water chestnuts"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-daelbata",
+      "name": "Daelbata",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Daelbata",
+        "Habitat": "Mountain valleys",
+        "Description / Notes": "Fruiting shrub with small nutrient-dense berries, like bilberries or gooseberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-laurea",
+      "name": "Laurea",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Laurea",
+        "Habitat": "Tropical forests",
+        "Description / Notes": "Clustered leaves/stems as fibrous food, like leafy greens or cassava leaves"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-popiris",
+      "name": "Popiris",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Popiris",
+        "Habitat": "Tropical river plains",
+        "Description / Notes": "Long-tubed roots; staple food, similar to sweet potato or arrowroot"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-geranori",
+      "name": "Geranori",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Geranori",
+        "Habitat": "Continental valleys",
+        "Description / Notes": "Shrub with clustered fruits; eaten by fauna, like currants or gooseberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-fenelis",
+      "name": "Fenelis",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Fenelis",
+        "Habitat": "Tropical riverbanks",
+        "Description / Notes": "Edible pods high in sugar; consumed by flying herbivores, like vanilla bean pods"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-ecrintia",
+      "name": "Ecrintia",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Ecrintia",
+        "Habitat": "Temperate rivers",
+        "Description / Notes": "Berry-like fruits, collected by fauna and locals; reminiscent of wild blueberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-falysie",
+      "name": "Falysie",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Falysie",
+        "Habitat": "Tropical plains",
+        "Description / Notes": "Rooted tuber providing essential nutrients, like cassava or sweet potato"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-araujio",
+      "name": "Araujio",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Araujio",
+        "Habitat": "Mountain fissures",
+        "Description / Notes": "Small fruiting shrub; fruits high in vitamins, similar to bilberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-fauriea",
+      "name": "Fauriea",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Fauriea",
+        "Habitat": "Tropical rivers",
+        "Description / Notes": "Needle-like clustered pods; like legume pods or acacia seeds"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-melio",
+      "name": "Melio",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Melio",
+        "Habitat": "Tropical river plains",
+        "Description / Notes": "Tubular roots; starchy staple, like cassava or arrowroot"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-aerea",
+      "name": "Aerea",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Aerea",
+        "Habitat": "Mountain streams / crevices",
+        "Description / Notes": "Small succulent or fruiting shrub; nutritious, akin to desert tubers or bilberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-taselis",
+      "name": "Taselis",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Taselis",
+        "Habitat": "Tropical forests / river valleys",
+        "Description / Notes": "Climbing or aromatic vines; pods or flowers edible; like vanilla or herbal teas"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-bofawe",
+      "name": "Bofawe",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Bofawe",
+        "Habitat": "Plains",
+        "Description / Notes": "Clustered pod-like fruits, seasonal; like legumes or acacia seeds"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-gargetio",
+      "name": "Gargetio",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Gargetio",
+        "Habitat": "Temperate rivers",
+        "Description / Notes": "Berry-like fruits; eaten raw or mashed, like cranberries or currants"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-lotusia",
+      "name": "Lotusia",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Lotusia",
+        "Habitat": "Tropical wetlands",
+        "Description / Notes": "Large leafy plant with starchy tubers, like taro or water chestnut"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-merya",
+      "name": "Merya",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Merya",
+        "Habitat": "Temperate plains",
+        "Description / Notes": "Low shrub; leaves and roots provide fiber, like spinach or root veggies"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-edible-plants-fisylea",
+      "name": "Fisylea",
+      "category": "Edible Plants",
+      "fields": {
+        "Name": "Fisylea",
+        "Habitat": "Continental valleys",
+        "Description / Notes": "Small shrub; nutrient-rich fruits, like currants or gooseberries"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-dysodia",
+      "name": "Dysodia",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Dysodia",
+        "Habitat": "Arid plateaus",
+        "Description / Use": "Flowering shrub; anti-inflammatory tonic, like willow or chamomile"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-balsamina",
+      "name": "Balsamina",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Balsamina",
+        "Habitat": "Mountain streams",
+        "Description / Use": "Leaves release mild analgesics, like willow bark or comfrey"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-kalidingto",
+      "name": "Kalidingto",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Kalidingto",
+        "Habitat": "Arid canyons / plateaus",
+        "Description / Use": "Succulent; sap for minor wounds/burns, like aloe vera"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-suspiriaganti",
+      "name": "Suspiriaganti",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Suspiriaganti",
+        "Habitat": "Temperate hills",
+        "Description / Use": "Herb with broad leaves; relieves respiratory congestion, like thyme or mint"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-locuwo",
+      "name": "Locuwo",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Locuwo",
+        "Habitat": "Plains",
+        "Description / Use": "Fragrant flowering plant; oil soothes skin, like lavender or calendula"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-vilouxu",
+      "name": "Vilouxu",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Vilouxu",
+        "Habitat": "Continental deserts",
+        "Description / Use": "Leaves crushed for antiseptic poultices, like aloe or sage"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-ostuglau",
+      "name": "Ostuglau",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Ostuglau",
+        "Habitat": "Mountain streams",
+        "Description / Use": "Soothing brewed leaves, akin to willow bark tea"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-tuceasousee",
+      "name": "Tuceasousee",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Tuceasousee",
+        "Habitat": "Coastal cliffs / mountain valleys",
+        "Description / Use": "Leaves used as mild sedatives, like valerian or coastal mint"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-sluoteleo",
+      "name": "Sluoteleo",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Sluoteleo",
+        "Habitat": "Tropical river valleys",
+        "Description / Use": "Aromatic vine used for mild teas, like hibiscus or mint"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-medicinal-plants-glulibui",
+      "name": "Glulibui",
+      "category": "Medicinal Plants",
+      "fields": {
+        "Name": "Glulibui",
+        "Habitat": "Plains",
+        "Description / Use": "Soft layered leaves; soothe skin, like plantain or comfrey"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-poisonous-toxic-plants-skoonishwe",
+      "name": "Skoonishwe",
+      "category": "Poisonous / Toxic Plants",
+      "fields": {
+        "Name": "Skoonishwe",
+        "Habitat": "Temperate hills",
+        "Description / Effects": "Vines secreting mild toxins; deterrent, like poison ivy or nightshade"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-poisonous-toxic-plants-ostearekse",
+      "name": "Ostearekse",
+      "category": "Poisonous / Toxic Plants",
+      "fields": {
+        "Name": "Ostearekse",
+        "Habitat": "Tropical wetlands / desert foothills",
+        "Description / Effects": "Grass-like or spiny plants; sap mildly irritating, like stinging nettle or Euphorbia cacti"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-poisonous-toxic-plants-albizia",
+      "name": "Albizia",
+      "category": "Poisonous / Toxic Plants",
+      "fields": {
+        "Name": "Albizia",
+        "Habitat": "Plains",
+        "Description / Effects": "Low shrubs; leaves contain mild alkaloids, like lupin or nightshade"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-poisonous-toxic-plants-alnifolia",
+      "name": "Alnifolia",
+      "category": "Poisonous / Toxic Plants",
+      "fields": {
+        "Name": "Alnifolia",
+        "Habitat": "Continental deserts",
+        "Description / Effects": "Small shrubs; berries cause nausea or poisoning, like rhubarb leaves or desert alkaloid shrubs"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-poisonous-toxic-plants-tanseia",
+      "name": "Tanseia",
+      "category": "Poisonous / Toxic Plants",
+      "fields": {
+        "Name": "Tanseia",
+        "Habitat": "Arid plateaus / springs",
+        "Description / Effects": "Rare desert shrub; berries toxic, similar to deadly nightshade"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-poisonous-toxic-plants-anoris",
+      "name": "Anoris",
+      "category": "Poisonous / Toxic Plants",
+      "fields": {
+        "Name": "Anoris",
+        "Habitat": "Tropical rainforests",
+        "Description / Effects": "Tall vine; berries toxic to most wildlife, like deadly nightshade or rainforest legumes"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-sagea",
+      "name": "Sagea",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Sagea",
+        "Appearance / Traits": "Limestone-like, wavy sheen",
+        "Earth Analog": "Travertine / polished limestone",
+        "Location": "Coastal cliffs",
+        "Hardness": "5.2",
+        "Worth / Use": "Moderate; sculptural works"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-cloverica",
+      "name": "Cloverica",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Cloverica",
+        "Appearance / Traits": "Iridescent teal-green, layered scales",
+        "Earth Analog": "Labradorite / bornite",
+        "Location": "Temperate river deltas",
+        "Hardness": "6.3",
+        "Worth / Use": "Highly valued for inlay"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-nedalia",
+      "name": "Nedalia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Nedalia",
+        "Appearance / Traits": "Soft silicate, subtle color shift",
+        "Earth Analog": "Serpentine / talc",
+        "Location": "Temperate wet plains",
+        "Hardness": "5.1",
+        "Worth / Use": "Mid-value; functional/ornamental"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-thiseia",
+      "name": "Thiseia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Thiseia",
+        "Appearance / Traits": "Dense metallic, silvery-gray",
+        "Earth Analog": "Iron / nickel alloy",
+        "Location": "Hot desert springs",
+        "Hardness": "6.8",
+        "Worth / Use": "Rare; specialized alloying"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-damascena",
+      "name": "Damascena",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Damascena",
+        "Appearance / Traits": "Bright yellow with orange speckles",
+        "Earth Analog": "Yellow jasper / calcite",
+        "Location": "Tropical hills/riverbanks",
+        "Hardness": "5.9",
+        "Worth / Use": "Moderate; beads/ornaments"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-gordonia",
+      "name": "Gordonia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Gordonia",
+        "Appearance / Traits": "Tropical bright, needle-like clusters",
+        "Earth Analog": "Crocoite / red-orange vanadate",
+        "Location": "Tropical rivers",
+        "Hardness": "6.4",
+        "Worth / Use": "Decorative; highly valued"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-pyrosia",
+      "name": "Pyrosia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Pyrosia",
+        "Appearance / Traits": "Pale lilac with soft white streaks",
+        "Earth Analog": "Chalcedony / amethyst",
+        "Location": "Tropical coastal plains",
+        "Hardness": "6.0",
+        "Worth / Use": "Mid-range; carvings"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-casia",
+      "name": "Casia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Casia",
+        "Appearance / Traits": "Smooth metallic, heat-resistant",
+        "Earth Analog": "Nickel / silver alloy",
+        "Location": "Arid hot springs / vents",
+        "Hardness": "6.6",
+        "Worth / Use": "Rare; tools & crafting"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-laurea",
+      "name": "Laurea",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Laurea",
+        "Appearance / Traits": "Deep emerald green, angular facets",
+        "Earth Analog": "Emerald / green tourmaline",
+        "Location": "Temperate mountain valleys",
+        "Hardness": "7.5",
+        "Worth / Use": "Highly valued for jewelry"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-cotolis",
+      "name": "Cotolis",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Cotolis",
+        "Appearance / Traits": "Lavender with white bands; smooth",
+        "Earth Analog": "Chalcedony / pale amethyst",
+        "Location": "Tropical rainforests",
+        "Hardness": "5.8",
+        "Worth / Use": "Carvings; decorative"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-bosheya",
+      "name": "Bosheya",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Bosheya",
+        "Appearance / Traits": "Transparent gem with faint blue glow",
+        "Earth Analog": "Aquamarine / blue topaz",
+        "Location": "Arid mountain valleys",
+        "Hardness": "7.7",
+        "Worth / Use": "Extremely valuable; ceremonial"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-mapeloria",
+      "name": "Mapeloria",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Mapeloria",
+        "Appearance / Traits": "Layered sedimentary, soft undulations",
+        "Earth Analog": "Sandstone / siltstone",
+        "Location": "Coastal cliffs",
+        "Hardness": "5.3",
+        "Worth / Use": "Construction; mid-value"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-menodicea",
+      "name": "Menodicea",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Menodicea",
+        "Appearance / Traits": "Pale gold with faint silver streaks",
+        "Earth Analog": "Gold-bearing calcite / citrine",
+        "Location": "Continental plains",
+        "Hardness": "5.6",
+        "Worth / Use": "Decorative; affordable"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-kianise",
+      "name": "Kianise",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Kianise",
+        "Appearance / Traits": "Iridescent silver-blue",
+        "Earth Analog": "Hemimorphite / labradorite",
+        "Location": "Tropical riverbeds",
+        "Hardness": "6.2",
+        "Worth / Use": "Mid-value; decorative"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-artemisia",
+      "name": "Artemisia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Artemisia",
+        "Appearance / Traits": "Rust-colored oxide, earthy",
+        "Earth Analog": "Hematite / limonite",
+        "Location": "Mountain caves",
+        "Hardness": "5.3",
+        "Worth / Use": "Rare; artisan use"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-fragaria",
+      "name": "Fragaria",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Fragaria",
+        "Appearance / Traits": "Red oxide with crystalline veins",
+        "Earth Analog": "Cinnabar / red vanadate",
+        "Location": "Mountain caves",
+        "Hardness": "6.5",
+        "Worth / Use": "Highly prized; collectors"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-serulata",
+      "name": "Serulata",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Serulata",
+        "Appearance / Traits": "Soft pinkish hue, white veins",
+        "Earth Analog": "Rose quartz",
+        "Location": "Temperate hills",
+        "Hardness": "5.7",
+        "Worth / Use": "Decorative carvings; mid-value"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-wisteria",
+      "name": "Wisteria",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Wisteria",
+        "Appearance / Traits": "Opaque reddish-brown, iridescent",
+        "Earth Analog": "Jasper / iron-rich agate",
+        "Location": "Continental canyons",
+        "Hardness": "6.0",
+        "Worth / Use": "Decorative; moderately valuable"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-ambrosia",
+      "name": "Ambrosia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Ambrosia",
+        "Appearance / Traits": "Indigo with silver glitter, angular",
+        "Earth Analog": "Kyanite / sapphire",
+        "Location": "Polar mountains",
+        "Hardness": "7.9",
+        "Worth / Use": "Rare; prized collector gem"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-alderia",
+      "name": "Alderia",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Alderia",
+        "Appearance / Traits": "Light sky-blue with white streaks",
+        "Earth Analog": "Aquamarine / blue lace agate",
+        "Location": "Continental cliffs",
+        "Hardness": "7.1",
+        "Worth / Use": "High-demand jewelry"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-minerals-barbarina",
+      "name": "Barbarina",
+      "category": "Minerals",
+      "fields": {
+        "Name": "Barbarina",
+        "Appearance / Traits": "Soft cream-colored, wavy striations",
+        "Earth Analog": "Sandstone / calcite",
+        "Location": "Coastal cliffs",
+        "Hardness": "4.8",
+        "Worth / Use": "Decorative; moderate value"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-aioxutha",
+      "name": "Aioxutha",
+      "category": "Ores",
+      "fields": {
+        "Name": "Aioxutha",
+        "Appearance / Traits": "Dark bronze, jagged crystalline ridges",
+        "Earth Analog": "Chalcopyrite / bronze ore",
+        "Location": "Desert mesas",
+        "Hardness": "6.9",
+        "Worth / Use": "Durable; toolmaking"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-eufymia",
+      "name": "Eufymia",
+      "category": "Ores",
+      "fields": {
+        "Name": "Eufymia",
+        "Appearance / Traits": "Dense volcanic metal, iridescent",
+        "Earth Analog": "Magnetite / titanomagnetite",
+        "Location": "Tropical volcanic slopes",
+        "Hardness": "6.8 - 6.6",
+        "Worth / Use": "Functional & decorative"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-steliopeia",
+      "name": "Steliopeia",
+      "category": "Ores",
+      "fields": {
+        "Name": "Steliopeia",
+        "Appearance / Traits": "Clear gem, faint blue radiance",
+        "Earth Analog": "Blue topaz / aquamarine",
+        "Location": "Desert ridges",
+        "Hardness": "7.6",
+        "Worth / Use": "Highly prized; rare"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-bumelia",
+      "name": "Bumelia",
+      "category": "Ores",
+      "fields": {
+        "Name": "Bumelia",
+        "Appearance / Traits": "Pale lilac, translucent",
+        "Earth Analog": "Chalcedony / amethyst",
+        "Location": "Tropical coasts / rainforests",
+        "Hardness": "5.8 - 6.0",
+        "Worth / Use": "Mid-value; carvings"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-robinia",
+      "name": "Robinia",
+      "category": "Ores",
+      "fields": {
+        "Name": "Robinia",
+        "Appearance / Traits": "Deep red oxide, metallic sheen",
+        "Earth Analog": "Hematite / cuprite",
+        "Location": "Arid deserts",
+        "Hardness": "6.2",
+        "Worth / Use": "Moderate; ornaments & tools"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-oenethera",
+      "name": "Oenethera",
+      "category": "Ores",
+      "fields": {
+        "Name": "Oenethera",
+        "Appearance / Traits": "Layered silicate, reflective",
+        "Earth Analog": "Mica / sericite",
+        "Location": "Temperate plains",
+        "Hardness": "5.2",
+        "Worth / Use": "Decorative & functional"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-difyla",
+      "name": "Difyla",
+      "category": "Ores",
+      "fields": {
+        "Name": "Difyla",
+        "Appearance / Traits": "Opaque reddish-brown metallic",
+        "Earth Analog": "Jasper / iron oxide",
+        "Location": "Continental canyons",
+        "Hardness": "6.1",
+        "Worth / Use": "Decorative; moderate value"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-fernosia",
+      "name": "Fernosia",
+      "category": "Ores",
+      "fields": {
+        "Name": "Fernosia",
+        "Appearance / Traits": "Dense metallic, silver-gray finish",
+        "Earth Analog": "Galena / argentiferous lead",
+        "Location": "Arid plateaus",
+        "Hardness": "6.7",
+        "Worth / Use": "Moderately valuable; metal source"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-birchesa",
+      "name": "Birchesa",
+      "category": "Ores",
+      "fields": {
+        "Name": "Birchesa",
+        "Appearance / Traits": "Pale cream / honey-gold mineral",
+        "Earth Analog": "Limestone / gold-bearing calcite",
+        "Location": "Coastal cliffs / plains",
+        "Hardness": "5.0 - 5.6",
+        "Worth / Use": "Sculpting & decorative"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-eucolonia",
+      "name": "Eucolonia",
+      "category": "Ores",
+      "fields": {
+        "Name": "Eucolonia",
+        "Appearance / Traits": "Bronze alloys, jagged",
+        "Earth Analog": "Bronze / copper-nickel",
+        "Location": "Wetlands, deserts",
+        "Hardness": "6.5 - 6.9",
+        "Worth / Use": "Tools, durable objects"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-ores-isilynora",
+      "name": "Isilynora",
+      "category": "Ores",
+      "fields": {
+        "Name": "Isilynora",
+        "Appearance / Traits": "Smoky gray metallic shimmer",
+        "Earth Analog": "Smoky quartz / hematite",
+        "Location": "Dry plateaus",
+        "Hardness": "6.8",
+        "Worth / Use": "Rare; collector value"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metals-elamaria",
+      "name": "Elamaria",
+      "category": "Metals",
+      "fields": {
+        "Name": "Elamaria",
+        "Appearance / Traits": "Silvery metal; bluish sheen",
+        "Location": "Volcanic hills",
+        "Hardness": "6.5",
+        "Worth / Use": "Decorative & functional"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metals-thalanila",
+      "name": "Thalanila",
+      "category": "Metals",
+      "fields": {
+        "Name": "Thalanila",
+        "Appearance / Traits": "Pale lilac-tinted alloy",
+        "Location": "Coastal plains",
+        "Hardness": "6.0",
+        "Worth / Use": "Ornaments; mid-value"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metals-fana",
+      "name": "Fana",
+      "category": "Metals",
+      "fields": {
+        "Name": "Fana",
+        "Appearance / Traits": "Soft layered, reflective",
+        "Location": "Temperate plains",
+        "Hardness": "4.9",
+        "Worth / Use": "Crafting, construction"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metals-aerendyla",
+      "name": "Aerendyla",
+      "category": "Metals",
+      "fields": {
+        "Name": "Aerendyla",
+        "Appearance / Traits": "Reddish-brown, crystalline shimmer",
+        "Location": "Tropical river plains",
+        "Hardness": "6.0",
+        "Worth / Use": "Jewelry & ornamentation"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metals-veneirosa",
+      "name": "Veneirosa",
+      "category": "Metals",
+      "fields": {
+        "Name": "Veneirosa",
+        "Appearance / Traits": "Bronze/silver/greenish-blue alloys",
+        "Location": "Arid deserts, river margins",
+        "Hardness": "6.4 - 6.9",
+        "Worth / Use": "Durable tools, decorative & ritual"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-bimengoo",
+      "name": "Bimengoo",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Bimengoo",
+        "Appearance": "Coarse-grained dark gray rock with subtle metallic flecks; rough texture.",
+        "Location": "Continental volcanic plateaus.",
+        "Hardness": "6.3",
+        "Worth / Popularity": "Mid-range; commonly used for building and decorative stonework."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-zowfeewih",
+      "name": "Zowfeewih",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Zowfeewih",
+        "Appearance": "Dense volcanic metal with subtle iridescent reflections; smooth facets.",
+        "Location": "Tropical volcanic slopes.",
+        "Hardness": "6.8",
+        "Worth / Popularity": "Mid-high; used in tools and decorative applications."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-luqwizha",
+      "name": "Luqwizha",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Luqwizha",
+        "Appearance": "Pale lilac with soft white streaks; semi-translucent crystal clusters.",
+        "Location": "Tropical coastal plains.",
+        "Hardness": "6.0",
+        "Worth / Popularity": "Mid-value; locally popular for carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-nawasheza",
+      "name": "Nawasheza",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Nawasheza",
+        "Appearance": "Dark volcanic rock with subtle orange-red veins; rough exterior.",
+        "Location": "Mountain fissures in tropical highlands.",
+        "Hardness": "6.1",
+        "Worth / Popularity": "Rare; prized by collectors and artisans."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-amzune",
+      "name": "Amzune",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Amzune",
+        "Appearance": "Opaque gray with reflective flecks; slightly layered texture.",
+        "Location": "Temperate riverbeds.",
+        "Hardness": "6.2",
+        "Worth / Popularity": "Moderate; commonly used in construction and ceremonial carving."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-uizretha",
+      "name": "Uizretha",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Uizretha",
+        "Appearance": "Smooth, dark basalt-like rock; faint metallic sheen.",
+        "Location": "Volcanic plains.",
+        "Hardness": "6.5",
+        "Worth / Popularity": "Mid-range; functional and decorative."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-jemnzavi",
+      "name": "Jemnzavi",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Jemnzavi",
+        "Appearance": "Metallic gray-green; resistant to oxidation; reflective surfaces.",
+        "Location": "Hot desert springs.",
+        "Hardness": "6.8",
+        "Worth / Popularity": "Rare; used in specialized alloying and ornamentation."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-eresifwa",
+      "name": "Eresifwa",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Eresifwa",
+        "Appearance": "Copper-red metallic sheen; smooth facets with slight reflective shimmer.",
+        "Location": "Arid desert dunes.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Moderate; ornamental and small toolmaking use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-jobroocsitecyvia",
+      "name": "Jobroocsitecyvia",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Jobroocsitecyvia",
+        "Appearance": "Pale amber crystals with soft internal reflections; rounded cluster formations.",
+        "Location": "Temperate river valleys and plateaus.",
+        "Hardness": "5.9",
+        "Worth / Popularity": "Moderate; commonly used in carvings and jewelry."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-gabranbaapiethibe",
+      "name": "Gabranbaapiethibe",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Gabranbaapiethibe",
+        "Appearance": "Deep copper-red metallic luster; reflective smooth surfaces.",
+        "Location": "Dry arid deserts and canyons.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Moderate; used in decorative and ornamental applications."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-qwotsire",
+      "name": "Qwotsire",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Qwotsire",
+        "Appearance": "Green-blue needle-like crystal clusters; reflective under Duvaenoo moonlight.",
+        "Location": "Tropical river valleys and wetlands.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Highly valued; decorative and ritual use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-igneous-rocks-malicashe",
+      "name": "Malicashe",
+      "category": "Igneous Rocks",
+      "fields": {
+        "Name": "Malicashe",
+        "Appearance": "Iridescent teal-green crystals; thin layered, scale-like structure.",
+        "Location": "Temperate river deltas and coastal plains.",
+        "Hardness": "6.3",
+        "Worth / Popularity": "Highly prized for intricate inlay and ornamental work."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-falcoosou",
+      "name": "Falcoosou",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Falcoosou",
+        "Appearance": "Light beige layered rock; smooth, slightly porous texture with fine sediment lines.",
+        "Location": "Temperate river valleys and plains.",
+        "Hardness": "5.2",
+        "Worth / Popularity": "Moderate; commonly used for construction and carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-breersibia",
+      "name": "Breersibia",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Breersibia",
+        "Appearance": "Metallic gray-green mineral; resistant to corrosion; smooth surfaces.",
+        "Location": "Arid hot springs.",
+        "Hardness": "6.8",
+        "Worth / Popularity": "Rare; functional in alloys and decorative uses."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-alderalisha",
+      "name": "Alderalisha",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Alderalisha",
+        "Appearance": "Pale silicate-rich mineral; soft reflective sheen; layered structure.",
+        "Location": "Temperate plains and river deltas.",
+        "Hardness": "5.1",
+        "Worth / Popularity": "Mid-value; used in ornamentation and functional applications."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-neglaasto",
+      "name": "Neglaasto",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Neglaasto",
+        "Appearance": "Coppery-orange metallic sheen; smooth reflective surfaces; layered bands.",
+        "Location": "Dry desert dunes and arid canyons.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Moderate; decorative and jewelry use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-waacoo",
+      "name": "Waacoo",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Waacoo",
+        "Appearance": "Pale cream mineral; subtle wave-like striations; smooth finish.",
+        "Location": "Coastal cliffs and continental valleys.",
+        "Hardness": "5.0",
+        "Worth / Popularity": "Moderate; favored for sculpting and decorative facades."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-fuloashwe",
+      "name": "Fuloashwe",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Fuloashwe",
+        "Appearance": "Dense reddish-brown mineral; subtle iridescent shimmer; opaque.",
+        "Location": "Continental canyon walls.",
+        "Hardness": "6.0",
+        "Worth / Popularity": "Decorative; moderately valuable."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-dukhlisho",
+      "name": "Dukhlisho",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Dukhlisho",
+        "Appearance": "Copper-red crystal embedded in layered sediment; reflective edges.",
+        "Location": "Dry desert canyons and valleys.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Moderate; used for ornamental carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-ilyoza",
+      "name": "Ilyoza",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Ilyoza",
+        "Appearance": "Smooth volcanic alloy; reflective surface with faint iridescence.",
+        "Location": "Tropical volcanic plains.",
+        "Hardness": "6.5",
+        "Worth / Popularity": "Mid-high; practical and decorative metal source."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-beleira",
+      "name": "Beleira",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Beleira",
+        "Appearance": "Pale brown-beige layered ore; smooth sedimentary bands.",
+        "Location": "Temperate plains.",
+        "Hardness": "5.2",
+        "Worth / Popularity": "Moderate; used in construction and ornamentation."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-linovia",
+      "name": "Linovia",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Linovia",
+        "Appearance": "Bright green-blue crystal clusters embedded in fine-grained sediment; hexagonal formations.",
+        "Location": "Tropical riverbanks and wetlands.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "High; decorative and ritual use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-velina",
+      "name": "Velina",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Velina",
+        "Appearance": "Deep indigo crystals with glimmers of silver; angular but smooth edges.",
+        "Location": "Polar mountains and frozen riverbeds.",
+        "Hardness": "7.9",
+        "Worth / Popularity": "Highly prized; rare collector’s gem."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-gyliwedamno",
+      "name": "Gyliwedamno",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Gyliwedamno",
+        "Appearance": "Pale lilac with soft white streaks; translucent clusters; smooth surfaces.",
+        "Location": "Tropical coastal plains.",
+        "Hardness": "6.0",
+        "Worth / Popularity": "Mid-range; popular locally for small carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-nelopia",
+      "name": "Nelopia",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Nelopia",
+        "Appearance": "Soft lavender with faint white bands; smooth matte crystal surfaces.",
+        "Location": "Tropical rainforest plateaus near rivers.",
+        "Hardness": "5.8",
+        "Worth / Popularity": "Mid-value; used for carvings and ornamental work."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-maerylia",
+      "name": "Maerylia",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Maerylia",
+        "Appearance": "Dark bronze crystal with subtle magnetic properties; jagged surfaces.",
+        "Location": "Tropical wetland edges.",
+        "Hardness": "6.8",
+        "Worth / Popularity": "Durable; valued for tools and decoration."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-sefina",
+      "name": "Sefina",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Sefina",
+        "Appearance": "Cream-toned limestone-like mineral; smooth texture.",
+        "Location": "Temperate hills and ridges.",
+        "Hardness": "5.3",
+        "Worth / Popularity": "Moderate; used in sculptural work."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-dhylora",
+      "name": "Dhylora",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Dhylora",
+        "Appearance": "Cream-toned mineral with flowing sediment lines; smooth finish.",
+        "Location": "Continental valleys.",
+        "Hardness": "5.3",
+        "Worth / Popularity": "Moderate; carving and decorative use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-sedimentary-rocks-orinia",
+      "name": "Orinia",
+      "category": "Sedimentary Rocks",
+      "fields": {
+        "Name": "Orinia",
+        "Appearance": "Layered coastal mineral; soft undulating surface; light cream color.",
+        "Location": "Coastal cliffs.",
+        "Hardness": "5.3",
+        "Worth / Popularity": "Mid-value; used in construction."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-zefora",
+      "name": "Zefora",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Zefora",
+        "Appearance": "Dense layered silicate; subtle iridescence under Duvaenoo moonlight; slightly rough texture.",
+        "Location": "Temperate plains and river deltas.",
+        "Hardness": "5.2",
+        "Worth / Popularity": "Mid-value; used in ornamentation and construction."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-vaelia",
+      "name": "Vaelia",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Vaelia",
+        "Appearance": "Iridescent teal-green; thin layered scale-like crystals resembling fish scales.",
+        "Location": "Temperate river deltas and coastal plains.",
+        "Hardness": "6.3",
+        "Worth / Popularity": "Highly prized; used for intricate inlay work."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-tharoea",
+      "name": "Tharoea",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Tharoea",
+        "Appearance": "Pale cream with wavy striations; smooth, reflective surface.",
+        "Location": "Coastal cliffs and temperate valleys.",
+        "Hardness": "5.0",
+        "Worth / Popularity": "Moderate; favored for sculptural facades and decorative use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-tyavia",
+      "name": "Tyavia",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Tyavia",
+        "Appearance": "Bronze-gold reflective shards; jagged, crystalline edges.",
+        "Location": "Arid deserts and canyon ridges.",
+        "Hardness": "6.9",
+        "Worth / Popularity": "High; valued for durable tools and decorative items."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-veloria",
+      "name": "Veloria",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Veloria",
+        "Appearance": "Soft silicate; reflective with slight translucence; layered structure.",
+        "Location": "Temperate plains.",
+        "Hardness": "4.9",
+        "Worth / Popularity": "Common; functional for building and crafting."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-volina",
+      "name": "Volina",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Volina",
+        "Appearance": "Dark bronze metallic crystal; slightly magnetic; jagged facets.",
+        "Location": "Wetland-adjacent rocky outcrops.",
+        "Hardness": "6.8",
+        "Worth / Popularity": "Used for tools; solid mid-tier value."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-hemya",
+      "name": "Hemya",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Hemya",
+        "Appearance": "Soft lavender with cloudy white bands; smooth matte edges.",
+        "Location": "Tropical rainforest plateaus, near riverbanks.",
+        "Hardness": "5.8",
+        "Worth / Popularity": "Popular for small carved pieces; mid-value."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-florea",
+      "name": "Florea",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Florea",
+        "Appearance": "Pale pink with faint white veins; rounded, smooth facets.",
+        "Location": "Temperate forested hills.",
+        "Hardness": "5.7",
+        "Worth / Popularity": "Mid-range; used for decorative carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-taeryla",
+      "name": "Taeryla",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Taeryla",
+        "Appearance": "Bright tropical green needle-like crystal clusters; reflective surfaces.",
+        "Location": "Tropical riverbanks and wetlands.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Highly valued; decorative, ceremonial, and ritual use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-syvina",
+      "name": "Syvina",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Syvina",
+        "Appearance": "Deep copper-red metallic luster; smooth reflective edges.",
+        "Location": "Dry arid deserts.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Moderate; used in ornamental carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-hemofia",
+      "name": "Hemofia",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Hemofia",
+        "Appearance": "Pale gold with faint silvery streaks; smooth matte clusters.",
+        "Location": "Continental plains and plateaus.",
+        "Hardness": "5.6",
+        "Worth / Popularity": "Affordable; popular for decorative carving."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-florizujanyae",
+      "name": "Florizujanyae",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Florizujanyae",
+        "Appearance": "Iridescent teal-green; thin layered scale-like crystals.",
+        "Location": "Temperate river deltas.",
+        "Hardness": "6.3",
+        "Worth / Popularity": "Highly prized; inlay and decorative applications."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-xelya",
+      "name": "Xelya",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Xelya",
+        "Appearance": "Cream-colored silicate; fine layering with reflective sheen.",
+        "Location": "Temperate hills and river plains.",
+        "Hardness": "5.2",
+        "Worth / Popularity": "Mid-value; sculptural and functional uses."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-xirevia",
+      "name": "Xirevia",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Xirevia",
+        "Appearance": "Pale lavender mineral with subtle white veining; smooth texture.",
+        "Location": "Tropical coastal plains.",
+        "Hardness": "6.0",
+        "Worth / Popularity": "Moderate; local decorative use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-veytho",
+      "name": "Veytho",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Veytho",
+        "Appearance": "Dense layered rock; slightly iridescent; rough facets.",
+        "Location": "Tropical river valleys.",
+        "Hardness": "6.1",
+        "Worth / Popularity": "Mid-value; ornamentation and ceremonial use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-deryna",
+      "name": "Deryna",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Deryna",
+        "Appearance": "Soft silicate; reflective, slightly porous, light gray.",
+        "Location": "Plains; temperate zones.",
+        "Hardness": "4.8",
+        "Worth / Popularity": "Moderate; functional and accessible."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-desoria",
+      "name": "Desoria",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Desoria",
+        "Appearance": "Coppery-orange metallic sheen; reflective smooth facets.",
+        "Location": "Dry deserts and arid canyons.",
+        "Hardness": "6.4",
+        "Worth / Popularity": "Moderate; ornamental and decorative use."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-zerina",
+      "name": "Zerina",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Zerina",
+        "Appearance": "Dark violet with subtle iridescence; rough exterior, smooth crystal cores.",
+        "Location": "Continental mountain valleys; fissures and crevices.",
+        "Hardness": "7.8",
+        "Worth / Popularity": "Rare; high value for mystical carvings."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-metamorphic-rocks-syvela",
+      "name": "Syvela",
+      "category": "Metamorphic Rocks",
+      "fields": {
+        "Name": "Syvela",
+        "Appearance": "Pale cream mineral with fine wavy striations; smooth surface.",
+        "Location": "Coastal cliffs.",
+        "Hardness": "5.0",
+        "Worth / Popularity": "Moderate; sculptural and decorative."
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-erivia",
+      "name": "Erivia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Erivia",
+        "Category / State": "Ore / Crystal",
+        "Appearance (Short)": "Lilac crystalline blooms",
+        "Typical Location on Aza’ra": "Coastal plateaus, clay seams",
+        "Earth Analog / Notes": "Emotional-balance ore"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-persiqwesa",
+      "name": "Persiqwesa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Persiqwesa",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Colorless light gas",
+        "Typical Location on Aza’ra": "Upper atmosphere, vents",
+        "Earth Analog / Notes": "Helium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-araukhe",
+      "name": "Araukhe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Araukhe",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Golden-green glassy shards",
+        "Typical Location on Aza’ra": "Coastal bluffs, mesas",
+        "Earth Analog / Notes": "Eye-support crystal"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-belya",
+      "name": "Belya",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Belya",
+        "Category / State": "Crystal / Stone",
+        "Appearance (Short)": "Ivory geode crystal",
+        "Typical Location on Aza’ra": "Limestone plateaus",
+        "Earth Analog / Notes": "Skeletal support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-nandishu",
+      "name": "Nandishu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Nandishu",
+        "Category / State": "Ore / Crystal",
+        "Appearance (Short)": "Gold-flecked crystal ore",
+        "Typical Location on Aza’ra": "Upland plains",
+        "Earth Analog / Notes": "Tissue regeneration"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-acona",
+      "name": "Acona",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Acona",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Clear spiral geodes",
+        "Typical Location on Aza’ra": "River plateaus",
+        "Earth Analog / Notes": "Energy recalibration"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-lilimnoidu",
+      "name": "Lilimnoidu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Lilimnoidu",
+        "Category / State": "Ore",
+        "Appearance (Short)": "Amber nodular ore",
+        "Typical Location on Aza’ra": "River plains",
+        "Earth Analog / Notes": "Mood elevation"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-covena",
+      "name": "Covena",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Covena",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Sky-blue jagged formations",
+        "Typical Location on Aza’ra": "Coastal caverns",
+        "Earth Analog / Notes": "Communication"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-mahovia",
+      "name": "Mahovia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Mahovia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery-white ductile metal",
+        "Typical Location on Aza’ra": "River terraces, veins",
+        "Earth Analog / Notes": "Platinum analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-nonavia",
+      "name": "Nonavia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Nonavia",
+        "Category / State": "Ore",
+        "Appearance (Short)": "Pale aqua banded ore",
+        "Typical Location on Aza’ra": "River valleys",
+        "Earth Analog / Notes": "Kidney support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-felolmeu",
+      "name": "Felolmeu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Felolmeu",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Green-gold jagged geodes",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Rejuvenation"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-syrighowe",
+      "name": "Syrighowe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Syrighowe",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Radioactive colorless gas",
+        "Typical Location on Aza’ra": "Volcanic slopes",
+        "Earth Analog / Notes": "Radon analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-sinoxuwe",
+      "name": "Sinoxuwe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Sinoxuwe",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery-gray metallic mineral",
+        "Typical Location on Aza’ra": "Mountain zones",
+        "Earth Analog / Notes": "Manganese analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-calendia",
+      "name": "Calendia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Calendia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery-blue metal",
+        "Typical Location on Aza’ra": "River deltas",
+        "Earth Analog / Notes": "Indium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-selona",
+      "name": "Selona",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Selona",
+        "Category / State": "Metalloid / Mineral",
+        "Appearance (Short)": "Gray metallic crystal",
+        "Typical Location on Aza’ra": "Plains, mineral veins",
+        "Earth Analog / Notes": "Germanium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tamnuethe",
+      "name": "Tamnuethe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tamnuethe",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Strong silver-gray ore",
+        "Typical Location on Aza’ra": "Volcanic highlands",
+        "Earth Analog / Notes": "Titanium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-brisia",
+      "name": "Brisia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Brisia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft silvery metal",
+        "Typical Location on Aza’ra": "Volcanic slopes",
+        "Earth Analog / Notes": "Lanthanum analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-brivia",
+      "name": "Brivia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Brivia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Highly reflective silver",
+        "Typical Location on Aza’ra": "Volcanic plateaus",
+        "Earth Analog / Notes": "Rhodium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-rosevia",
+      "name": "Rosevia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Rosevia",
+        "Category / State": "Metal / Ore",
+        "Appearance (Short)": "Brass-toned nodules",
+        "Typical Location on Aza’ra": "Plateau regions",
+        "Earth Analog / Notes": "Motivation crystal metal"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-kalishae",
+      "name": "Kalishae",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Kalishae",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Milky green crystal sheets",
+        "Typical Location on Aza’ra": "River terraces",
+        "Earth Analog / Notes": "Immune support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-lameta",
+      "name": "Lameta",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Lameta",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Silver-white microcrystals",
+        "Typical Location on Aza’ra": "Chalk cliffs",
+        "Earth Analog / Notes": "Pineal alignment"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-pyrosa",
+      "name": "Pyrosa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Pyrosa",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "White prismatic columns",
+        "Typical Location on Aza’ra": "Mountain spines",
+        "Earth Analog / Notes": "Energy amplification"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-arethia",
+      "name": "Arethia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Arethia",
+        "Category / State": "Ore",
+        "Appearance (Short)": "Black metallic basalt nodules",
+        "Typical Location on Aza’ra": "Volcanic ridges",
+        "Earth Analog / Notes": "Grounding ore"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-calenda",
+      "name": "Calenda",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Calenda",
+        "Category / State": "Metal / Crystal",
+        "Appearance (Short)": "Copper-orange sheets",
+        "Typical Location on Aza’ra": "Volcanic gravel fields",
+        "Earth Analog / Notes": "Metabolism"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-walera",
+      "name": "Walera",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Walera",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Chalk-white geode crystals",
+        "Typical Location on Aza’ra": "Limestone hills",
+        "Earth Analog / Notes": "Bone strengthening"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-lilacida",
+      "name": "Lilacida",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Lilacida",
+        "Category / State": "Crystal Matrix",
+        "Appearance (Short)": "Star-veined crystal matrix",
+        "Typical Location on Aza’ra": "Granite uplands",
+        "Earth Analog / Notes": "Amplifier mineral"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-olilmoruse",
+      "name": "Olilmoruse",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Olilmoruse",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Pale jade crystal fans",
+        "Typical Location on Aza’ra": "Volcanic foothills",
+        "Earth Analog / Notes": "Hormonal balance"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-gashwehnee",
+      "name": "Gashwehnee",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Gashwehnee",
+        "Category / State": "Metal / Crystal",
+        "Appearance (Short)": "Black metallic plates",
+        "Typical Location on Aza’ra": "Mountain cores",
+        "Earth Analog / Notes": "Protective alloy crystal"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-peliora",
+      "name": "Peliora",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Peliora",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft silvery metal",
+        "Typical Location on Aza’ra": "Volcanic plateaus",
+        "Earth Analog / Notes": "Ytterbium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-pleinyu",
+      "name": "Pleinyu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Pleinyu",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Pink-sheen silver metal",
+        "Typical Location on Aza’ra": "Mountain ridges",
+        "Earth Analog / Notes": "Erbium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-arsina",
+      "name": "Arsina",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Arsina",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Dense silver metal",
+        "Typical Location on Aza’ra": "Rare mountain veins",
+        "Earth Analog / Notes": "Rhenium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-inula",
+      "name": "Inula",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Inula",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Radioactive silvery metal",
+        "Typical Location on Aza’ra": "Polar plateaus",
+        "Earth Analog / Notes": "Polonium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-alata",
+      "name": "Alata",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Alata",
+        "Category / State": "Metal",
+        "Appearance (Short)": "High-melting silver metal",
+        "Typical Location on Aza’ra": "Volcanic slopes",
+        "Earth Analog / Notes": "Molybdenum analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-halesia",
+      "name": "Halesia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Halesia",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Silvery metal",
+        "Typical Location on Aza’ra": "Volcanic mineral beds",
+        "Earth Analog / Notes": "Americium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-daelwehsaa",
+      "name": "Daelwehsaa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Daelwehsaa",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery-white crystal metal",
+        "Typical Location on Aza’ra": "Riverbanks",
+        "Earth Analog / Notes": "Barium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-laurea",
+      "name": "Laurea",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Laurea",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft gray metal",
+        "Typical Location on Aza’ra": "Mountain ores",
+        "Earth Analog / Notes": "Niobium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-deamethashe",
+      "name": "Deamethashe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Deamethashe",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft magnetic metal",
+        "Typical Location on Aza’ra": "Rare-earth veins",
+        "Earth Analog / Notes": "Gadolinium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-geravia",
+      "name": "Geravia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Geravia",
+        "Category / State": "Metal / Mineral",
+        "Appearance (Short)": "Silvery metal / limestone rock",
+        "Typical Location on Aza’ra": "Hills and ridges",
+        "Earth Analog / Notes": "Calcium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fenighoi",
+      "name": "Fenighoi",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fenighoi",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Soft reactive metal",
+        "Typical Location on Aza’ra": "Volcanic fissures",
+        "Earth Analog / Notes": "Francium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-ecrivia",
+      "name": "Ecrivia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Ecrivia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft golden metal",
+        "Typical Location on Aza’ra": "Salt flats",
+        "Earth Analog / Notes": "Cesium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-falisaenaa",
+      "name": "Falisaenaa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Falisaenaa",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Colorless atmospheric gas",
+        "Typical Location on Aza’ra": "Plains & wetlands",
+        "Earth Analog / Notes": "Nitrogen analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-arauvia",
+      "name": "Arauvia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Arauvia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft dense metal",
+        "Typical Location on Aza’ra": "Coastal cliffs",
+        "Earth Analog / Notes": "Thulium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fauria",
+      "name": "Fauria",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fauria",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Silvery metal",
+        "Typical Location on Aza’ra": "Deep veins",
+        "Earth Analog / Notes": "Technetium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-melilmoi",
+      "name": "Melilmoi",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Melilmoi",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Steel-gray metallic mineral",
+        "Typical Location on Aza’ra": "Mountain streams",
+        "Earth Analog / Notes": "Chromium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-aerebaemo",
+      "name": "Aerebaemo",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Aerebaemo",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Heavy noble gas",
+        "Typical Location on Aza’ra": "Crater atmospheres",
+        "Earth Analog / Notes": "Xenon analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tasida",
+      "name": "Tasida",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tasida",
+        "Category / State": "Metal / Crystal",
+        "Appearance (Short)": "Yellow metallic druses",
+        "Typical Location on Aza’ra": "Plateau caverns",
+        "Earth Analog / Notes": "Prosperity ore"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-boebethu",
+      "name": "Boebethu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Boebethu",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery iron-forming metal",
+        "Typical Location on Aza’ra": "Rivers & caves",
+        "Earth Analog / Notes": "Iron analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-gargetia",
+      "name": "Gargetia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Gargetia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Bright silver metal",
+        "Typical Location on Aza’ra": "Alluvial veins",
+        "Earth Analog / Notes": "Silver analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-lotikhu",
+      "name": "Lotikhu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Lotikhu",
+        "Category / State": "Metalloid",
+        "Appearance (Short)": "Gray-red mineral",
+        "Typical Location on Aza’ra": "Volcanic plains",
+        "Earth Analog / Notes": "Selenium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-mervia",
+      "name": "Mervia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Mervia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Yellow-silver metal",
+        "Typical Location on Aza’ra": "Rare earth veins",
+        "Earth Analog / Notes": "Praseodymium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fisixomne",
+      "name": "Fisixomne",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fisixomne",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Clear hexagonal crystals",
+        "Typical Location on Aza’ra": "Alpine ridges",
+        "Earth Analog / Notes": "Clarity crystal"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-dysovia",
+      "name": "Dysovia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Dysovia",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Pink-green mass crystals",
+        "Typical Location on Aza’ra": "Coastal hills",
+        "Earth Analog / Notes": "Heart balance"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-balsine",
+      "name": "Balsine",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Balsine",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Violet lattice geodes",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Arcane communication"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-kalidijulmi",
+      "name": "Kalidijulmi",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Kalidijulmi",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Black obsidian fans",
+        "Typical Location on Aza’ra": "Deserts",
+        "Earth Analog / Notes": "Emotional protection"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-suspira",
+      "name": "Suspira",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Suspira",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Teal crystalline lattice",
+        "Typical Location on Aza’ra": "Tidal flats",
+        "Earth Analog / Notes": "Endocrine balance"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-loxushu",
+      "name": "Loxushu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Loxushu",
+        "Category / State": "Ore",
+        "Appearance (Short)": "Coral-pink ore",
+        "Typical Location on Aza’ra": "Coastal plains",
+        "Earth Analog / Notes": "Fertility mineral"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-viluclaalmo",
+      "name": "Viluclaalmo",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Viluclaalmo",
+        "Category / State": "Ore",
+        "Appearance (Short)": "Rose-blue layered ore",
+        "Typical Location on Aza’ra": "Rolling hills",
+        "Earth Analog / Notes": "Emotional alignment"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-ostulia",
+      "name": "Ostulia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Ostulia",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Golden sunburst geodes",
+        "Typical Location on Aza’ra": "Dune plateaus",
+        "Earth Analog / Notes": "Solar plexus"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tuceasoi",
+      "name": "Tuceasoi",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tuceasoi",
+        "Category / State": "Crystal Bed",
+        "Appearance (Short)": "Moss-green crystal beds",
+        "Typical Location on Aza’ra": "Flood basins",
+        "Earth Analog / Notes": "Joint relief"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-sluvia",
+      "name": "Sluvia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Sluvia",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Rose geodes",
+        "Typical Location on Aza’ra": "Forest hills",
+        "Earth Analog / Notes": "Heart healing"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-glulia",
+      "name": "Glulia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Glulia",
+        "Category / State": "Mineral",
+        "Appearance (Short)": "Pale green crystals",
+        "Typical Location on Aza’ra": "Desert salts",
+        "Earth Analog / Notes": "Borate analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-skoonia",
+      "name": "Skoonia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Skoonia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery oxidizing metal",
+        "Typical Location on Aza’ra": "Volcanic plains",
+        "Earth Analog / Notes": "Cerium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-ostevia",
+      "name": "Ostevia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Ostevia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft silver mineral",
+        "Typical Location on Aza’ra": "Riverbeds",
+        "Earth Analog / Notes": "Strontium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-albivia",
+      "name": "Albivia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Albivia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Dark gray metal",
+        "Typical Location on Aza’ra": "Highlands",
+        "Earth Analog / Notes": "Tantalum analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-alnifia",
+      "name": "Alnifia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Alnifia",
+        "Category / State": "Metalloid",
+        "Appearance (Short)": "Gray brittle cubic mineral",
+        "Typical Location on Aza’ra": "Volcanic plains",
+        "Earth Analog / Notes": "Arsenic analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tanseda",
+      "name": "Tanseda",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tanseda",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Corrosion-resistant metal",
+        "Typical Location on Aza’ra": "Volcanic cores",
+        "Earth Analog / Notes": "Hafnium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-anovia",
+      "name": "Anovia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Anovia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Light reflective metal",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Aluminum analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-sageia",
+      "name": "Sageia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Sageia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Dense silver-gray metal",
+        "Typical Location on Aza’ra": "Highlands",
+        "Earth Analog / Notes": "Dysprosium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-clovira",
+      "name": "Clovira",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Clovira",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft gray metal",
+        "Typical Location on Aza’ra": "Hills & streams",
+        "Earth Analog / Notes": "Tin analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-nediboqiya",
+      "name": "Nediboqiya",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Nediboqiya",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Dense blue-silver metal",
+        "Typical Location on Aza’ra": "Deep mountain veins",
+        "Earth Analog / Notes": "Osmium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-thisa",
+      "name": "Thisa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Thisa",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Bluish silver metal",
+        "Typical Location on Aza’ra": "Riverbeds",
+        "Earth Analog / Notes": "Zinc analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-damacia",
+      "name": "Damacia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Damacia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Iridescent white metal",
+        "Typical Location on Aza’ra": "Plains",
+        "Earth Analog / Notes": "Bismuth analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-gordimangi",
+      "name": "Gordimangi",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Gordimangi",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Glowing silver metal",
+        "Typical Location on Aza’ra": "Deep fissures",
+        "Earth Analog / Notes": "Actinium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-pyrosia",
+      "name": "Pyrosia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Pyrosia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft reactive metal",
+        "Typical Location on Aza’ra": "Rare veins",
+        "Earth Analog / Notes": "Europium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-casifumni",
+      "name": "Casifumni",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Casifumni",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft silvery metal",
+        "Typical Location on Aza’ra": "Salt flats",
+        "Earth Analog / Notes": "Lithium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-laureseni",
+      "name": "Laureseni",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Laureseni",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Light silver metal",
+        "Typical Location on Aza’ra": "Plains & cliffs",
+        "Earth Analog / Notes": "Magnesium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-cotisheyomne",
+      "name": "Cotisheyomne",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Cotisheyomne",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Hard corrosion-resistant metal",
+        "Typical Location on Aza’ra": "Mountain fissures",
+        "Earth Analog / Notes": "Iridium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-boengwehdaa",
+      "name": "Boengwehdaa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Boengwehdaa",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Dense gray metal",
+        "Typical Location on Aza’ra": "Mountains",
+        "Earth Analog / Notes": "Lead analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-mapelikhu",
+      "name": "Mapelikhu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Mapelikhu",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft gray metal",
+        "Typical Location on Aza’ra": "Desert veins",
+        "Earth Analog / Notes": "Thallium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-menodiqwe",
+      "name": "Menodiqwe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Menodiqwe",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Hard brittle metal",
+        "Typical Location on Aza’ra": "Volcanic slopes",
+        "Earth Analog / Notes": "Samarium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-kianisaamne",
+      "name": "Kianisaamne",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Kianisaamne",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft yellow-tint metal",
+        "Typical Location on Aza’ra": "Volcanic slopes",
+        "Earth Analog / Notes": "Terbium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-artemizumni",
+      "name": "Artemizumni",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Artemizumni",
+        "Category / State": "Liquid",
+        "Appearance (Short)": "Reddish-brown volatile liquid",
+        "Typical Location on Aza’ra": "Desert springs",
+        "Earth Analog / Notes": "Bromine analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fragipoiwehya",
+      "name": "Fragipoiwehya",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fragipoiwehya",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Dense brittle metal",
+        "Typical Location on Aza’ra": "Mountain fissures",
+        "Earth Analog / Notes": "Protactinium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-serula",
+      "name": "Serula",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Serula",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery mineral",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Nickel analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-wisteria",
+      "name": "Wisteria",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Wisteria",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Glowing noble gas",
+        "Typical Location on Aza’ra": "Upper atmosphere",
+        "Earth Analog / Notes": "Neon analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-ambrovia",
+      "name": "Ambrovia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Ambrovia",
+        "Category / State": "Mineral",
+        "Appearance (Short)": "Quartz-like crystal",
+        "Typical Location on Aza’ra": "Mountain ridges",
+        "Earth Analog / Notes": "Silicon / quartz analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-alderishumnaa",
+      "name": "Alderishumnaa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Alderishumnaa",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Hard metallic mineral",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Tungsten analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-barbavia",
+      "name": "Barbavia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Barbavia",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Combustion-supporting gas",
+        "Typical Location on Aza’ra": "Forests & oceans",
+        "Earth Analog / Notes": "Oxygen analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-aioxulataa",
+      "name": "Aioxulataa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Aioxulataa",
+        "Category / State": "Radioactive Halogen",
+        "Appearance (Short)": "Dark metallic halogen",
+        "Typical Location on Aza’ra": "Desert salts",
+        "Earth Analog / Notes": "Astatine analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-eufima",
+      "name": "Eufima",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Eufima",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft magnetic metal",
+        "Typical Location on Aza’ra": "River valleys",
+        "Earth Analog / Notes": "Holmium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-stelioiweh",
+      "name": "Stelioiweh",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Stelioiweh",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Noble gas glow",
+        "Typical Location on Aza’ra": "Upper atmosphere",
+        "Earth Analog / Notes": "Krypton analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-bumelia",
+      "name": "Bumelia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Bumelia",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Green-oxidizing metal",
+        "Typical Location on Aza’ra": "Plains",
+        "Earth Analog / Notes": "Uranium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-robinia",
+      "name": "Robinia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Robinia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft low-melting metal",
+        "Typical Location on Aza’ra": "Cliffs",
+        "Earth Analog / Notes": "Gallium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-oenetha",
+      "name": "Oenetha",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Oenetha",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft shiny metal",
+        "Typical Location on Aza’ra": "Plains",
+        "Earth Analog / Notes": "Rubidium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-difya",
+      "name": "Difya",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Difya",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Blue-gray hard metal",
+        "Typical Location on Aza’ra": "Mountain ridges",
+        "Earth Analog / Notes": "Cobalt analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fernovia",
+      "name": "Fernovia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fernovia",
+        "Category / State": "Metalloid",
+        "Appearance (Short)": "Silvery brittle mineral",
+        "Typical Location on Aza’ra": "Highlands",
+        "Earth Analog / Notes": "Tellurium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-dazweeno",
+      "name": "Dazweeno",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Dazweeno",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Hard gray metal",
+        "Typical Location on Aza’ra": "Mountain peaks",
+        "Earth Analog / Notes": "Beryllium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-eucoliyawih",
+      "name": "Eucoliyawih",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Eucoliyawih",
+        "Category / State": "Mineral",
+        "Appearance (Short)": "Bright yellow crystal",
+        "Typical Location on Aza’ra": "Volcanic vents",
+        "Earth Analog / Notes": "Sulfur analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-isilvora",
+      "name": "Isilvora",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Isilvora",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Yellow metallic mineral",
+        "Typical Location on Aza’ra": "Rivers",
+        "Earth Analog / Notes": "Gold analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-elamidaju",
+      "name": "Elamidaju",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Elamidaju",
+        "Category / State": "Crystal / Metal",
+        "Appearance (Short)": "Ruby metallic shards",
+        "Typical Location on Aza’ra": "Granite mountains",
+        "Earth Analog / Notes": "Circulation crystal"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-thalina",
+      "name": "Thalina",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Thalina",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Frost-blue clusters",
+        "Typical Location on Aza’ra": "Caverns",
+        "Earth Analog / Notes": "Thyroid support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fana",
+      "name": "Fana",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fana",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Amber spiral geodes",
+        "Typical Location on Aza’ra": "Plateau caverns",
+        "Earth Analog / Notes": "Creativity"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-aerendimnee",
+      "name": "Aerendimnee",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Aerendimnee",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Dense silver-gray metal",
+        "Typical Location on Aza’ra": "Mountain valleys",
+        "Earth Analog / Notes": "Lutetium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-venevia",
+      "name": "Venevia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Venevia",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Silvery metal",
+        "Typical Location on Aza’ra": "Volcanic highlands",
+        "Earth Analog / Notes": "Yttrium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-ilfivasaa",
+      "name": "Ilfivasaa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Ilfivasaa",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Steel-gray metal",
+        "Typical Location on Aza’ra": "Slopes & ridges",
+        "Earth Analog / Notes": "Vanadium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-maewaiwe",
+      "name": "Maewaiwe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Maewaiwe",
+        "Category / State": "Gas",
+        "Appearance (Short)": "Light colorless gas",
+        "Typical Location on Aza’ra": "Upper atmosphere",
+        "Earth Analog / Notes": "Hydrogen analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-sylvishai",
+      "name": "Sylvishai",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Sylvishai",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Violet-black blades",
+        "Typical Location on Aza’ra": "Ash beds",
+        "Earth Analog / Notes": "Awareness"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-kheliska",
+      "name": "Kheliska",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Kheliska",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Crimson clusters",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Vitality"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-alasea",
+      "name": "Alasea",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Alasea",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Rust-red ridges",
+        "Typical Location on Aza’ra": "Slopes",
+        "Earth Analog / Notes": "Muscle support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-onabawu",
+      "name": "Onabawu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Onabawu",
+        "Category / State": "Metal / Crystal",
+        "Appearance (Short)": "Amber metal plates",
+        "Typical Location on Aza’ra": "Lava ridges",
+        "Earth Analog / Notes": "Courage"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-dothwebia",
+      "name": "Dothwebia",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Dothwebia",
+        "Category / State": "Liquid Metal",
+        "Appearance (Short)": "Silvery liquid",
+        "Typical Location on Aza’ra": "Hot springs",
+        "Earth Analog / Notes": "Mercury analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-teeemnlaa",
+      "name": "Teeemnlaa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Teeemnlaa",
+        "Category / State": "Mineral",
+        "Appearance (Short)": "White-red crystal",
+        "Typical Location on Aza’ra": "Wetlands",
+        "Earth Analog / Notes": "Phosphate analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-khoshatu",
+      "name": "Khoshatu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Khoshatu",
+        "Category / State": "Ore",
+        "Appearance (Short)": "Green-veined ore",
+        "Typical Location on Aza’ra": "Coastal cliffs",
+        "Earth Analog / Notes": "Digestive support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tziwalita",
+      "name": "Tziwalita",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tziwalita",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Emerald towers",
+        "Typical Location on Aza’ra": "Basalt plains",
+        "Earth Analog / Notes": "Consciousness"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-ideejifa",
+      "name": "Ideejifa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Ideejifa",
+        "Category / State": "Metallic Ore",
+        "Appearance (Short)": "Green-black metallic veins",
+        "Typical Location on Aza’ra": "Volcanic plains",
+        "Earth Analog / Notes": "Vitality"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tzeshima",
+      "name": "Tzeshima",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tzeshima",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Turquoise crystal fans",
+        "Typical Location on Aza’ra": "Coastal cliffs",
+        "Earth Analog / Notes": "Lung support"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-qwulmiza",
+      "name": "Qwulmiza",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Qwulmiza",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Lavender geodes",
+        "Typical Location on Aza’ra": "Hills",
+        "Earth Analog / Notes": "Sleep aid"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-wediea",
+      "name": "Wediea",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Wediea",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Indigo needle crystals",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Nervous system"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-nyriwzae",
+      "name": "Nyriwzae",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Nyriwzae",
+        "Category / State": "Crystal",
+        "Appearance (Short)": "Indigo star geodes",
+        "Typical Location on Aza’ra": "Plateaus",
+        "Earth Analog / Notes": "Intuition"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-kashwemboo",
+      "name": "Kashwemboo",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Kashwemboo",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft silvery metal",
+        "Typical Location on Aza’ra": "Volcanic zones",
+        "Earth Analog / Notes": "Palladium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-shemsozwe",
+      "name": "Shemsozwe",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Shemsozwe",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Magnetic silver metal",
+        "Typical Location on Aza’ra": "Rare earth veins",
+        "Earth Analog / Notes": "Neodymium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-utangibi",
+      "name": "Utangibi",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Utangibi",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Soft reactive silver metal",
+        "Typical Location on Aza’ra": "Salt flats",
+        "Earth Analog / Notes": "Potassium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-fimrosma",
+      "name": "Fimrosma",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Fimrosma",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Bluish white metal",
+        "Typical Location on Aza’ra": "River valleys",
+        "Earth Analog / Notes": "Cadmium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-clebwa",
+      "name": "Clebwa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Clebwa",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Hard white metal",
+        "Typical Location on Aza’ra": "Mountain ridges",
+        "Earth Analog / Notes": "Ruthenium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-wehaesimdiqwa",
+      "name": "Wehaesimdiqwa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Wehaesimdiqwa",
+        "Category / State": "Gas / Salt Former",
+        "Appearance (Short)": "Green gas forming white salts",
+        "Typical Location on Aza’ra": "Coasts & deltas",
+        "Earth Analog / Notes": "Chlorine analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-tzorbania",
+      "name": "Tzorbania",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Tzorbania",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Reddish malleable metal",
+        "Typical Location on Aza’ra": "Highlands",
+        "Earth Analog / Notes": "Copper analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-norcliewa",
+      "name": "Norcliewa",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Norcliewa",
+        "Category / State": "Radioactive Metal",
+        "Appearance (Short)": "Golden-tinted metal",
+        "Typical Location on Aza’ra": "Volcanic slopes",
+        "Earth Analog / Notes": "Thorium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-peshnebu",
+      "name": "Peshnebu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Peshnebu",
+        "Category / State": "Metal",
+        "Appearance (Short)": "Reactive silver metal",
+        "Typical Location on Aza’ra": "Coastal regions",
+        "Earth Analog / Notes": "Sodium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-azaraan-periodic-table-elements-qweximnu",
+      "name": "Qweximnu",
+      "category": "Aza’raan Periodic Table / Elements",
+      "fields": {
+        "Aza’raan Name": "Qweximnu",
+        "Category / State": "Mineral",
+        "Appearance (Short)": "Zircon crystal mineral",
+        "Typical Location on Aza’ra": "Mountain valleys",
+        "Earth Analog / Notes": "Zirconium analog"
+      },
+      "sourceStatus": "PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE"
+    },
+    {
+      "id": "resource-totoafi",
+      "name": "Totoafi",
+      "category": "Naturally Occurring Psionic Elements",
+      "fields": {
+        "Name": "Totoafi",
+        "Known Property": "Mineable element with finite psionic energy potential",
+        "English Translation": "Ichor (interpretation only; NOT blood of deities)",
+        "Typical Location": "Aza’ran geological deposits; precise mapped provinces/mines not asserted",
+        "Applications": "Primary actual energy source of ALL Thundercoil devices and ALL powered engines; also alchemical compounds",
+        "Charge Cell": "Kept isolated from Dothwebia until governed coupling; mixed field appears as liquid lightning",
+        "Form": "Mineral charge stock. No canon claim about universal crystal/liquid/gas natural phase.",
+        "Caution": "Fictional high-energy material; Dothwebia remains coupling medium, not independent fuel"
+      },
+      "sourceStatus": "USER_APPROVED_CANON_2026_11_21"
+    }
+  ],
+  "scope": "separated from creature registry; source content preserved"
+}
