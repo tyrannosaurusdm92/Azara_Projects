@@ -1,0 +1,29 @@
+{
+  "n": 499,
+  "fail": [],
+  "renderChecks": {
+    "total": 59,
+    "issues": [],
+    "ownedNoRegister": true,
+    "deterministic": true
+  },
+  "registerImportedRecord": true,
+  "zipExport": {
+    "entries": [
+      "scene.json",
+      "scene.svg",
+      "index.html",
+      "README.txt",
+      "licenses/",
+      "licenses/immediate-LICENSE.txt",
+      "licenses/lie-LICENSE.txt",
+      "licenses/setimmediate-LICENSE.txt",
+      "licenses/D3-LICENSE.txt",
+      "licenses/readable-stream-LICENSE.txt",
+      "licenses/pako-LICENSE.txt",
+      "licenses/JSZip-LICENSE.md"
+    ],
+    "integrity": true
+  },
+  "browserErrors": []
+}

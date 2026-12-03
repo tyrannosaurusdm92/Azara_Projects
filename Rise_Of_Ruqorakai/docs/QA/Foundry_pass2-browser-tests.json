@@ -1,0 +1,22 @@
+{
+  "sourceOffer": {
+    "id": "aelvanyr-drakesylva-loc-002-item-01",
+    "name": "Herbal poultice",
+    "price": "1 \ud83d\udfe4 Eucolonia",
+    "category": "apothecary",
+    "source": "prototype game economy, not confirmed local price",
+    "legacyPrice": "1 sp",
+    "minorUnits": 10
+  },
+  "sourceRecords": 347,
+  "sourceRoutes": 48,
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "reachable": 2,
+    "total": 2
+  },
+  "exportedOptions": 7,
+  "rasterImages": 0,
+  "browserErrors": []
+}

@@ -1,0 +1,26 @@
+{
+  "compressed_resources_verified": 223,
+  "province_archive_members": 189,
+  "root_missing_static_references": [],
+  "syntax_checked": [
+    "app.js",
+    "campaign-hud.js",
+    "studio.js",
+    "resource-mount.js",
+    "resource-map.js",
+    "character-sheet.js",
+    "current-sheet-bridge.js",
+    "avatar_app.js",
+    "ending_integration.js",
+    "atlas.js",
+    "classical.js",
+    "hud-shell.js",
+    "hud-chronicle-host.js",
+    "chronicle-frame.js",
+    "catalog.js",
+    "archive91.js"
+  ],
+  "syntax_errors": [],
+  "browser_end_to_end": "blocked by administrator policy; localhost and synthetic HTTPS attempted",
+  "file_count": 2376
+}

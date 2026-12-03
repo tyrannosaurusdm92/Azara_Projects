@@ -1,0 +1,11 @@
+Rise of Ruqorakai — directional art validation
+
+Run python tools/validate_complete_art.py from the extracted package root.
+It audits all 54 lineage entries, 672 presentation/armor/aquatic WebP sheets,
+372 named bestiary sheets, and 59 bodyless weapon/shield sheets. It also
+checks the 4x6 layout, transparent pixels, and path integrity.
+
+Four walk phases and front, back, and side views are present in each sheet.
+The movement phases and right-facing pose are derived from the supplied
+source views. Flight/swimming cells are populated where capability metadata
+allows them. Gameplay preview and export use the same atlas index.
