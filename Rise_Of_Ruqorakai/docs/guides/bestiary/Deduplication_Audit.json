@@ -1,0 +1,51 @@
+{
+  "uniqueRegistryEntries": 372,
+  "sourceTableRows": 319,
+  "folkloreEntries": 24,
+  "combatEntries": 30,
+  "exactNormalizedNameMerges": [
+    {
+      "name": "Calendula",
+      "canonicalId": "creature-calendula",
+      "mergedFrom": "supplied combined Bestiary and Resource Guide; Wild / Insects",
+      "originalReferences": [
+        "supplied combined Bestiary and Resource Guide; Wild / Insects",
+        "supplied combined Bestiary and Resource Guide; Wild / Insects"
+      ],
+      "action": "single registry identity; preserve all nonidentical field details"
+    }
+  ],
+  "normalization": "Unicode-normalized case-insensitive punctuation-insensitive name key; no unsupported identity merges",
+  "caveats": [
+    "Shared creature family/theme does not prove two differently named species are identical.",
+    "Sapient Azrahai bloodlines are linked to race data, not monsterized.",
+    "Old original source stays in references/original_sources for audit."
+  ],
+  "homonymsKeptSeparate": [
+    {
+      "name": "Vaelia",
+      "sections": [
+        "mammal",
+        "insect"
+      ],
+      "reason": "Conflicting taxonomy/biology; do not erase a creature by name-only normalization"
+    },
+    {
+      "name": "Pyrosia",
+      "sections": [
+        "avian",
+        "insect"
+      ],
+      "reason": "Conflicting taxonomy/biology; do not erase a creature by name-only normalization"
+    },
+    {
+      "name": "Solira",
+      "sections": [
+        "reptile",
+        "magical companion"
+      ],
+      "reason": "Conflicting taxonomy/biology; do not erase a creature by name-only normalization"
+    }
+  ],
+  "resolutionRule": "Merge documented same-taxonomy duplicate descriptions with shared identity. Do not merge same-name different taxa; distinguish canonical IDs."
+}
