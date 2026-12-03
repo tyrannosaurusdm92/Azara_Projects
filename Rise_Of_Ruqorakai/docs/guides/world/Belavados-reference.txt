@@ -1,0 +1,1583 @@
+BELAVADÖS LIFE SIMULATOR — COMBINED LOCATION & NPC REFERENCE
+REVISED CANON EDITION — 27 November 2026
+
+This edition supersedes the previous location/NPC reference. It uses the attached Aza’ra Unified Peoples, Appearance, Bloodlines, Heritage and Naming Canon (11 October 2026 source revision) as the exclusive population registry, and the following twelve biome and five settlement values as the exclusive generation taxonomy. All percentages are generator defaults, not a census or a guarantee of biological capabilities.
+
+AUTHORITATIVE BIOMES (names before em dash are exact stored values)
+1. Valley
+2. Grassland
+3. Deep Ocean
+4. Ocean Surface
+5. Coastal
+6. Mountainside
+7. Cavern — inside mountains
+8. Hills — primarily dugout homes
+9. Riverside
+10. Wetland — swamp and marsh
+11. Forest
+12. Jungle
+
+AUTHORITATIVE SETTLEMENT TYPES (exact stored values)
+Village | Town | Township | City | Capital City
+
+Township is treated as a settlement tier between Town and City for interpolation. Districts, buildings, landmarks and other locations remain subordinate location entities, not additional settlement types. Terrain features (such as reef, canopy, geothermal vents, cultivated fields, streams, or floating platforms) may be tags, never additional biome values. Bloodline labels remain verbatim even when they resemble terrain names.
+
+==============================================================================
+PART 1 — LOCATION, NPC DEMOGRAPHICS AND TRAVEL REFERENCE
+==============================================================================
+
+1. Source Summary and Use Rules
+The previous reference supplied 22 location percentage tables based on 73 settlement pools. The new profiles consolidate those numerical tables into twelve biomes. The underlying individual location JSON was not supplied in this revision; recalculation uses the displayed percentages and reported sample sizes, not a new count of individual locations. Source values are weighted by original location count where direct coverage exists. Missing sizes are estimated from the nearest directly covered size adjusted by the ratio of all-source category averages for the target and nearest sizes. Hills and Riverside are new blended estimates. Township is the midpoint of Town and City. All displayed location columns are normalized to 100.0% using largest-remainder rounding to one decimal.
+
+Location counts per settlement (reference ranges, not mandatory building counts):
+Settlement Type	Minimum	Maximum	Average
+Village	59	71	64.9
+Town	135	151	143.0
+Township	186	202	193.5 (interpolated)
+City	236	252	244.0
+Capital City	327	342	335.0
+
+2. Canonical Location Type Definitions
+Location Type	What It Covers
+Government & Civic	Town halls, courts, permits, registry offices, guard headquarters, ministries, civic bureaus, customs, command offices.
+Religious & Spiritual	Temples, shrines, cathedrals, monasteries, funerary sites, memorial necropolises, worship offices, divine containment liaison sites.
+Medical, Alchemy & Ichor	Apothecaries, clinics, hospitals, potion exchanges, alchemy stores, ichor-regulated medical offices, sanitariums.
+Commercial & Retail	Markets, general stores, provisioning, furniture, jewelry, exchanges, bazaars, supply counters, pawnshops, merchant streets.
+Food, Drink & Hospitality	Taverns, inns, hostels, hotels, bakeries, butcher shops, restaurants, tea houses, bathhouses, common houses.
+Education, Archives & Lore	Schools, universities, libraries, archives, museums, scroll offices, research districts, cartographers, newspapers.
+Industry & Crafting	Blacksmiths, foundries, workshops, mills, ropeworks, clockwork halls, engine works, shipwrights, forges, repair yards.
+Agriculture, Animals & Food Supply	Farms, stables, orchards, greenhouses, kennels, hunting lodges, fisheries, kelp farms, familiar breeders, granaries.
+Nature & Wilderness	Parks, gardens, groves, ranger sites, wilderness preserves, forest pools, sanctuaries, moss gardens.
+Maritime & Waterfront	Harbors, docks, piers, wharves, fishing sites, lighthouses, sailmakers, reef sites, coastal and water-facing places.
+Residential & Social Care	Houses, apartments, boarding houses, orphanages, poorhouses, refugee quarters, worker housing, tenements.
+Noble, Elite & Prestige	Palaces, noble estates, royal quarters, luxury districts, grand hotels, prestige institutions.
+Criminal, Vice & Underground	Black markets, smugglers, pirate sites, lawless alleys, undercities, gambling dens, hidden rebel platforms.
+Transportation & Logistics	Rail, caravan, ferry, steamship, skyship, submarine, portals, freight, warehouses, stations, terminals, route offices.
+Special, Hazards & Adventure Sites	Ruins, divine prison rumor-sites, storm shelters, disaster shelters, haunted pools, ancient hazards, unique hooks.
+Other / Flexible	Locations that can be assigned by DM or by additional rules based on settlement context.
+
+3. Traveling NPC Percentages by Settlement Type
+Percentages are mutually exclusive shares of resident NPCs, not daily departures. Township interpolates the Town and City travel distributions; the other four tiers retain their original totals.
+Movement Category	Village	Town	Township	City	Capital City
+Settlement-bound residents	82%	72%	67%	62%	52%
+Local district / daily commuters	7%	12%	14.5%	17%	18%
+Same-province routine travelers	5%	8%	9%	10%	12%
+Inter-province travelers	1%	3%	4%	5%	8%
+Seasonal / itinerant travelers	4%	4%	4%	4%	5%
+Elite, faction, or restricted-route travelers	1%	1%	1.5%	2%	5%
+
+Interpretation: settlement-bound residents are effectively local unless a quest, disaster, migration, war, or family crisis changes their pattern. Local district commuters move inside the same settlement or immediate outskirts. Same-province routine travelers move between settlements in the same province. Inter-province travelers regularly cross province boundaries by rail, skyship, steamship, submarine, caravan, or restricted portal authority. Seasonal/itinerant travelers include harvest hands, traveling performers, route crews, pilgrims, caravan labor, and rotating guild workers. Elite/faction/restricted-route travelers include diplomats, ATA-cleared portal users, major faction agents, noble delegations, military couriers, and high-value merchants.
+
+4. Visitor and Transient Population Pressure
+Visitor estimates are relative to resident population and may overlap if a route worker is also an overnight visitor. Township estimates interpolate Town and City ranges. Transit modes require actual infrastructure and route eligibility; no settlement gets a transport service merely because of its tier.
+Settlement Type	Day Visitors	Overnight Visitors	Transient / Route Workforce	Most Likely Transit Modes
+Village	0.25–1%	0.05–0.25%	0.1–0.5%	Caravan, ferry, local foot/animal routes if suitable
+Town	1–3%	0.25–0.75%	0.5–1.5%	Caravan, ferry if connected; other modes only with a canonical route
+Township	1.5–4%	0.5–1.125%	0.75–2%	Caravan, ferry if connected; other modes only with a canonical route
+City	2–5%	0.75–1.5%	1–2.5%	Rail, caravan, ferry, skyship, submarine if connected and suitable
+Capital City	4–8%	1.5–3%	2–4%	Rail, caravan, ferry, skyship, submarine; portal only for authorized officials and where present
+
+5. Travel Frequency Guidance
+Movement Category	Frequency	Best Uses
+Settlement-bound residents	Rarely leave settlement; may visit nearby outskirts monthly or seasonally.	Most homes, local shops, civic labor, elderly households, dependent households.
+Local district / daily commuters	Daily or weekly movement inside the settlement, district, harbor, rail stop, worksite, mine, farm, or shrine area.	Workers, students, guards, service staff, market workers, healers, apprentices.
+Same-province routine travelers	Weekly, monthly, or seasonal movement between settlements in one province.	Merchants, guild workers, clergy, couriers, artisans, caravan crews, fishers, harvest workers.
+Inter-province travelers	Monthly to quarterly, or whenever duty demands.	Faction agents, trade officers, diplomats, skyship crews, rail command, major clergy, nobles, expedition workers.
+Seasonal / itinerant travelers	Arrive for routes, harvests, storms, trade seasons, festivals, pilgrimages, repairs, and crisis work.	Performers, migrant labor, pilgrims, salvage crews, caravan workers, monster hunters, mercenary labor.
+Elite, faction, or restricted-route travelers	Irregular but high-impact; movement creates records, rumors, and faction consequences.	Tiered faction officers, ATA-cleared travelers, ambassadors, sanctioned couriers, high merchants, divine heralds.
+
+6. Location Type Percentages by Biome and Settlement Type
+These are baseline location-category allocation weights, not mandatory counts. For inland profiles, Maritime & Waterfront defaults to zero unless a verified navigable water feature supports it. In that case assign a positive feature-specific weight before renormalizing; multiplying the zero baseline alone cannot enable it. For Hills, residential, agriculture and industry weights are multiplied by 1.30, 1.12 and 1.08. For Riverside, waterfront, agriculture and logistics weights are multiplied by 1.25, 1.10 and 1.08. For Deep Ocean, waterfront, logistics and aquatic food weights are multiplied by 1.25, 1.15 and 1.20; for Ocean Surface, waterfront and logistics by 1.35 and 1.10. These adjustments are already incorporated in the following tables; do not apply them a second time. Renormalize after any additional runtime modifiers. In aquatic or subterranean settings, food production means suitable aquaculture, fungi, or imported provisions rather than open-field farming. Never infer facilities or transport from a percentage alone.
+
+VALLEY
+Source profile, with missing village extrapolated.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.9%	8.9%	9.4%	9.8%	11.5%
+Religious & Spiritual	7.6%	6.7%	6.3%	6.0%	6.2%
+Medical, Alchemy & Ichor	5.2%	4.5%	5.4%	6.4%	6.5%
+Commercial & Retail	12.7%	17.0%	16.2%	15.4%	13.6%
+Food, Drink & Hospitality	12.6%	11.8%	10.4%	9.0%	7.1%
+Education, Archives & Lore	2.0%	4.5%	5.9%	7.3%	7.1%
+Industry & Crafting	14.0%	11.1%	10.1%	9.0%	8.4%
+Agriculture, Animals & Food Supply	12.8%	7.4%	6.1%	4.7%	3.4%
+Nature & Wilderness	0.6%	0.7%	0.8%	0.8%	0.9%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	7.2%	6.7%	6.5%	6.4%	4.9%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.7%
+Criminal, Vice & Underground	1.0%	2.2%	2.8%	3.4%	3.7%
+Transportation & Logistics	6.2%	6.6%	7.8%	9.0%	10.6%
+Special, Hazards & Adventure Sites	1.6%	1.5%	1.6%	1.8%	2.5%
+Other / Flexible	11.6%	10.4%	10.1%	9.8%	9.9%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+GRASSLAND
+Four open-land profiles combined, including agricultural use.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	3.7%	7.5%	8.3%	9.0%	10.8%
+Religious & Spiritual	6.7%	6.3%	6.0%	5.8%	6.0%
+Medical, Alchemy & Ichor	5.2%	4.8%	5.7%	6.6%	6.6%
+Commercial & Retail	14.8%	17.9%	16.9%	16.0%	14.1%
+Food, Drink & Hospitality	11.1%	11.1%	9.9%	8.6%	6.9%
+Education, Archives & Lore	1.5%	4.5%	5.9%	7.2%	7.1%
+Industry & Crafting	16.3%	11.5%	10.3%	9.2%	8.6%
+Agriculture, Animals & Food Supply	8.9%	6.5%	5.3%	4.2%	3.1%
+Nature & Wilderness	1.5%	1.3%	1.2%	1.1%	1.2%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	6.6%	6.8%	6.7%	6.5%	5.0%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.7%
+Criminal, Vice & Underground	0.0%	2.3%	2.9%	3.5%	3.7%
+Transportation & Logistics	8.9%	6.6%	7.8%	8.9%	10.4%
+Special, Hazards & Adventure Sites	1.5%	1.3%	1.4%	1.6%	2.4%
+Other / Flexible	13.3%	11.6%	11.1%	10.6%	10.4%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+DEEP OCEAN
+Two submerged profiles combined; underwater food supply and submarine access emphasized.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	2.8%	6.6%	7.5%	8.3%	10.2%
+Religious & Spiritual	6.4%	5.6%	5.5%	5.3%	5.6%
+Medical, Alchemy & Ichor	7.1%	5.9%	6.5%	7.2%	7.0%
+Commercial & Retail	12.1%	16.2%	15.5%	14.9%	13.3%
+Food, Drink & Hospitality	12.8%	11.2%	10.0%	8.7%	7.0%
+Education, Archives & Lore	2.8%	4.7%	5.9%	7.2%	7.0%
+Industry & Crafting	10.6%	9.5%	8.9%	8.1%	7.7%
+Agriculture, Animals & Food Supply	8.5%	4.8%	3.8%	2.9%	2.1%
+Nature & Wilderness	0.0%	0.7%	0.5%	0.4%	0.6%
+Maritime & Waterfront	7.0%	5.8%	5.1%	4.4%	3.7%
+Residential & Social Care	6.4%	6.3%	6.2%	6.1%	4.8%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.2%
+Criminal, Vice & Underground	0.7%	2.3%	2.9%	3.4%	3.7%
+Transportation & Logistics	6.5%	7.6%	8.7%	9.8%	11.5%
+Special, Hazards & Adventure Sites	1.4%	1.3%	1.4%	1.6%	2.3%
+Other / Flexible	14.9%	11.5%	11.0%	10.5%	10.3%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+OCEAN SURFACE
+Floating settlement source; town and village extrapolated; waterfront and transit emphasized.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.0%	7.3%	8.0%	8.7%	10.4%
+Religious & Spiritual	6.7%	5.9%	5.7%	5.4%	5.8%
+Medical, Alchemy & Ichor	5.7%	4.9%	5.6%	6.3%	6.3%
+Commercial & Retail	11.6%	15.6%	14.9%	14.1%	12.7%
+Food, Drink & Hospitality	10.7%	10.1%	9.0%	7.9%	6.3%
+Education, Archives & Lore	1.9%	4.2%	5.5%	6.7%	6.6%
+Industry & Crafting	12.8%	10.2%	9.2%	8.3%	7.8%
+Agriculture, Animals & Food Supply	7.2%	4.2%	3.4%	2.7%	2.1%
+Nature & Wilderness	0.7%	0.8%	0.8%	0.8%	0.9%
+Maritime & Waterfront	10.7%	8.5%	7.7%	6.8%	5.4%
+Residential & Social Care	6.7%	6.2%	6.0%	5.8%	4.6%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.5%
+Criminal, Vice & Underground	1.2%	2.8%	3.3%	3.9%	4.0%
+Transportation & Logistics	7.3%	7.8%	9.1%	10.4%	11.7%
+Special, Hazards & Adventure Sites	1.4%	1.3%	1.4%	1.6%	2.3%
+Other / Flexible	11.4%	10.2%	9.8%	9.4%	9.6%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+COASTAL
+Two shore profiles combined.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	3.7%	7.1%	7.9%	8.7%	10.5%
+Religious & Spiritual	5.9%	5.5%	5.4%	5.2%	5.6%
+Medical, Alchemy & Ichor	3.7%	4.4%	5.4%	6.3%	6.4%
+Commercial & Retail	8.9%	15.0%	14.6%	14.2%	12.7%
+Food, Drink & Hospitality	8.9%	9.6%	8.6%	7.7%	6.2%
+Education, Archives & Lore	1.5%	4.1%	5.5%	6.9%	6.8%
+Industry & Crafting	12.6%	10.6%	9.6%	8.7%	8.1%
+Agriculture, Animals & Food Supply	6.7%	3.8%	3.2%	2.7%	2.0%
+Nature & Wilderness	0.7%	1.0%	1.0%	1.0%	1.1%
+Maritime & Waterfront	23.0%	12.6%	10.5%	8.3%	6.4%
+Residential & Social Care	6.7%	6.5%	6.4%	6.3%	4.9%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.6%
+Criminal, Vice & Underground	2.2%	3.1%	3.5%	3.8%	4.0%
+Transportation & Logistics	6.7%	7.2%	8.0%	8.9%	10.4%
+Special, Hazards & Adventure Sites	0.7%	1.0%	1.2%	1.4%	2.3%
+Other / Flexible	8.1%	8.5%	8.6%	8.7%	9.0%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+MOUNTAINSIDE
+Exposed mountain profile; missing village extrapolated.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.0%	7.2%	8.0%	8.8%	10.6%
+Religious & Spiritual	7.5%	6.5%	6.2%	5.8%	6.1%
+Medical, Alchemy & Ichor	5.8%	5.0%	5.8%	6.7%	6.7%
+Commercial & Retail	12.4%	16.5%	15.8%	15.1%	13.4%
+Food, Drink & Hospitality	11.5%	10.8%	9.6%	8.4%	6.7%
+Education, Archives & Lore	2.3%	5.0%	6.3%	7.5%	7.3%
+Industry & Crafting	12.7%	10.1%	9.2%	8.4%	8.0%
+Agriculture, Animals & Food Supply	10.1%	5.8%	4.8%	3.8%	2.8%
+Nature & Wilderness	0.6%	0.7%	0.8%	0.8%	0.9%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	7.0%	6.5%	6.4%	6.3%	4.9%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.7%
+Criminal, Vice & Underground	1.0%	2.2%	2.8%	3.4%	3.7%
+Transportation & Logistics	8.1%	8.6%	9.5%	10.5%	11.5%
+Special, Hazards & Adventure Sites	1.6%	1.4%	1.5%	1.6%	2.5%
+Other / Flexible	15.4%	13.7%	12.7%	11.7%	11.2%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+CAVERN
+Interior mountain profile; missing village extrapolated.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.6%	8.2%	8.8%	9.4%	11.1%
+Religious & Spiritual	7.2%	6.2%	5.9%	5.7%	6.0%
+Medical, Alchemy & Ichor	5.7%	4.8%	5.7%	6.5%	6.6%
+Commercial & Retail	13.0%	17.1%	16.3%	15.4%	13.8%
+Food, Drink & Hospitality	11.0%	10.3%	9.2%	8.2%	6.6%
+Education, Archives & Lore	2.2%	4.8%	6.1%	7.4%	7.1%
+Industry & Crafting	14.0%	11.0%	10.0%	9.0%	8.4%
+Agriculture, Animals & Food Supply	9.6%	5.4%	4.6%	3.7%	2.7%
+Nature & Wilderness	0.6%	0.7%	0.8%	0.8%	0.9%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	7.5%	6.9%	6.7%	6.5%	5.1%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.6%
+Criminal, Vice & Underground	1.2%	2.8%	3.2%	3.7%	3.9%
+Transportation & Logistics	7.1%	7.5%	8.4%	9.4%	10.8%
+Special, Hazards & Adventure Sites	1.5%	1.3%	1.5%	1.6%	2.3%
+Other / Flexible	14.8%	13.0%	12.2%	11.5%	11.1%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+HILLS
+New blended estimate (50% Valley, 30% Grassland, 20% Mountainside before adjustments); dugout housing emphasized.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.2%	7.9%	8.5%	9.1%	10.8%
+Religious & Spiritual	7.0%	6.3%	6.0%	5.7%	5.9%
+Medical, Alchemy & Ichor	5.1%	4.5%	5.4%	6.3%	6.4%
+Commercial & Retail	12.7%	16.6%	15.8%	15.0%	13.4%
+Food, Drink & Hospitality	11.4%	11.0%	9.7%	8.5%	6.8%
+Education, Archives & Lore	1.8%	4.4%	5.8%	7.1%	7.0%
+Industry & Crafting	14.9%	11.5%	10.4%	9.3%	8.8%
+Agriculture, Animals & Food Supply	11.9%	7.3%	6.0%	4.8%	3.4%
+Nature & Wilderness	0.8%	0.9%	0.9%	0.9%	1.0%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	8.7%	8.4%	8.2%	8.1%	6.3%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.6%
+Criminal, Vice & Underground	0.6%	2.1%	2.7%	3.3%	3.6%
+Transportation & Logistics	7.1%	6.8%	7.9%	9.0%	10.5%
+Special, Hazards & Adventure Sites	1.5%	1.3%	1.5%	1.6%	2.4%
+Other / Flexible	12.3%	11.0%	10.6%	10.1%	10.1%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+RIVERSIDE
+New blended estimate (55% source river-facing shore profile, 45% Valley before adjustments); river trade and food supply emphasized.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	3.5%	7.3%	8.0%	8.7%	10.5%
+Religious & Spiritual	6.1%	5.7%	5.5%	5.3%	5.7%
+Medical, Alchemy & Ichor	3.6%	4.0%	5.0%	5.9%	6.1%
+Commercial & Retail	10.5%	15.4%	14.8%	14.3%	12.8%
+Food, Drink & Hospitality	10.4%	10.4%	9.2%	8.1%	6.5%
+Education, Archives & Lore	1.6%	4.0%	5.4%	6.8%	6.7%
+Industry & Crafting	13.3%	10.8%	9.8%	8.8%	8.2%
+Agriculture, Animals & Food Supply	9.9%	5.8%	4.8%	3.9%	2.8%
+Nature & Wilderness	1.0%	1.0%	1.0%	1.0%	1.0%
+Maritime & Waterfront	15.6%	9.6%	8.1%	6.7%	5.3%
+Residential & Social Care	6.7%	6.4%	6.3%	6.1%	4.8%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.5%
+Criminal, Vice & Underground	1.1%	2.3%	2.9%	3.4%	3.6%
+Transportation & Logistics	6.8%	7.3%	8.4%	9.5%	11.1%
+Special, Hazards & Adventure Sites	1.4%	1.3%	1.5%	1.6%	2.4%
+Other / Flexible	8.5%	8.7%	8.7%	8.7%	9.0%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+WETLAND
+Two marsh/swamp profiles combined.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	5.5%	8.0%	8.6%	9.3%	11.0%
+Religious & Spiritual	7.8%	6.3%	6.0%	5.7%	6.1%
+Medical, Alchemy & Ichor	8.6%	6.6%	7.1%	7.5%	7.4%
+Commercial & Retail	12.5%	16.8%	16.0%	15.2%	13.4%
+Food, Drink & Hospitality	12.5%	11.2%	9.9%	8.6%	6.8%
+Education, Archives & Lore	1.5%	4.2%	5.6%	7.0%	6.8%
+Industry & Crafting	12.5%	10.5%	9.6%	8.6%	8.0%
+Agriculture, Animals & Food Supply	9.4%	4.9%	4.1%	3.3%	2.5%
+Nature & Wilderness	0.0%	0.7%	0.7%	0.8%	0.9%
+Maritime & Waterfront	3.2%	3.5%	3.2%	2.9%	2.6%
+Residential & Social Care	7.0%	6.6%	6.5%	6.3%	4.8%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.2%	3.5%
+Criminal, Vice & Underground	1.5%	2.8%	3.2%	3.7%	3.9%
+Transportation & Logistics	3.9%	5.9%	7.2%	8.4%	9.9%
+Special, Hazards & Adventure Sites	2.4%	1.8%	1.8%	1.8%	2.6%
+Other / Flexible	11.7%	10.2%	9.9%	9.7%	9.8%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+FOREST
+Four woodland profiles combined.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.4%	7.8%	8.5%	9.2%	11.0%
+Religious & Spiritual	7.2%	6.2%	6.0%	5.7%	6.0%
+Medical, Alchemy & Ichor	5.7%	5.5%	6.3%	7.0%	6.8%
+Commercial & Retail	12.9%	17.6%	16.7%	15.8%	13.9%
+Food, Drink & Hospitality	11.3%	11.0%	9.7%	8.5%	6.8%
+Education, Archives & Lore	2.4%	4.8%	6.1%	7.4%	7.2%
+Industry & Crafting	14.9%	11.7%	10.5%	9.3%	8.7%
+Agriculture, Animals & Food Supply	11.3%	5.7%	4.7%	3.7%	2.8%
+Nature & Wilderness	1.2%	1.1%	1.1%	1.0%	1.1%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	8.5%	7.5%	7.2%	6.9%	5.3%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.3%	3.7%
+Criminal, Vice & Underground	1.2%	2.8%	3.2%	3.7%	3.9%
+Transportation & Logistics	6.5%	6.9%	8.0%	9.1%	10.7%
+Special, Hazards & Adventure Sites	1.2%	1.2%	1.4%	1.6%	2.3%
+Other / Flexible	11.3%	10.2%	10.0%	9.8%	9.8%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+JUNGLE
+Four tropical woodland profiles combined.
+Location Type	Village	Town	Township	City	Capital City
+Government & Civic	4.5%	7.9%	8.6%	9.3%	11.1%
+Religious & Spiritual	7.4%	6.3%	6.0%	5.7%	6.2%
+Medical, Alchemy & Ichor	7.0%	6.1%	6.7%	7.4%	7.1%
+Commercial & Retail	13.5%	17.6%	16.6%	15.7%	13.7%
+Food, Drink & Hospitality	11.8%	10.9%	9.7%	8.4%	6.5%
+Education, Archives & Lore	2.0%	4.6%	6.0%	7.4%	7.1%
+Industry & Crafting	13.9%	11.3%	10.2%	9.1%	8.5%
+Agriculture, Animals & Food Supply	9.4%	4.8%	4.0%	3.2%	2.8%
+Nature & Wilderness	0.8%	1.1%	1.0%	0.9%	1.1%
+Maritime & Waterfront	0.0%	0.0%	0.0%	0.0%	0.0%
+Residential & Social Care	7.8%	7.2%	7.0%	6.7%	5.0%
+Noble, Elite & Prestige	0.0%	0.0%	0.6%	1.3%	3.7%
+Criminal, Vice & Underground	1.2%	2.8%	3.3%	3.7%	4.0%
+Transportation & Logistics	6.1%	6.8%	8.0%	9.2%	10.8%
+Special, Hazards & Adventure Sites	1.6%	1.5%	1.6%	1.7%	2.4%
+Other / Flexible	13.0%	11.1%	10.7%	10.3%	10.0%
+TOTAL	100.0%	100.0%	100.0%	100.0%	100.0%
+
+7. Biome Travel Adjustments
+Apply the following conditional percentage-point transfers from Settlement-bound residents to the stated travel classes. Do not add points without subtracting them elsewhere. If a route does not exist, do not apply its transfer; cap transfers at the available donor share. Adjust visitor pressure separately without altering resident percentages.
+Biome	Conditional adjustments and constraints
+Valley	+2 local, +2 same-province for connected trade corridors.
+Grassland	+2 seasonal during harvest, herd movement or fairs; +2 same-province for caravan routes.
+Deep Ocean	+3 restricted, +2 same-province where submarine routes operate; lower casual visitors; support depth, breathing and pressure requirements.
+Ocean Surface	+3 same-province, +3 inter-province for connected floating settlements; limit arrivals to actual routes and weather.
+Coastal	+3 same-province, +3 inter-province for active water trade and connections.
+Mountainside	+3 same-province where passes, tunnels or eligible transit exist; reduce casual visitors in dangerous terrain.
+Cavern	+2 restricted, +2 same-province for secured tunnels; no assumption of open-air flight inside.
+Hills	+2 local, +1 seasonal when paths or agricultural work support it; primarily dugout housing.
+Riverside	+3 same-province, +1 local for navigable crossings, trade and riverside workplaces.
+Wetland	+3 same-province for safe ferries or raised routes; +1 restricted if genuinely controlled routes exist.
+Forest	+2 local, +2 same-province on established woodland paths; canopy paths are optional features.
+Jungle	+2 local, +2 same-province for maintained trails and navigable connections; adjust for weather and hazards.
+
+8. Implementation Notes for the Simulator
+1. Choose one of the twelve biome values and one of the five settlement types; validate map features.
+2. Allocate location category weights, filter invalid specific locations, redistribute removed weights across feasible categories and round using the largest-remainder method.
+3. Pull names from the matching canonical JSON pool when available; otherwise generate appropriate names using the actual world data. Do not import invalid races or biome values as new options.
+4. Apply danger, alignment phase, faction pressure, demographics, available infrastructure and resource constraints as modifiers, then normalize again.
+5. Assign resident travel behavior by settlement type; apply conditional biome transfers. Generate visitor schedules separately.
+6. Ensure food supply, housing, medical access, civic order and an appropriate transit path, accounting for species-specific support and biome conditions.
+7. Preserve canonical named settlements and populations when already documented; these defaults fill missing data rather than overwrite explicit canon.
+
+9. Exclusive Peoples and Bloodline Registry
+The only permitted base race choices are the following sixteen documented peoples. Twelve have strict-registry status; the four additional peoples retain their documented status. Three of the four are pending strict-registry reconciliation in the attached canon; their physical appearances are approved and they are included here because the user supplied them in the authoritative peoples file. Mixed-community choices are recorded separately as heritage, never counted as extra biological species. No custom race, custom bloodline, external species or imported unknown race may enter the generator.
+
+STRICT-REGISTRY SPECIES (12)
+- Dril'thar: Grassland, Lush Forest, Marsh, Rainforest, Ocean, Reef
+- Kaluseban: Psionic, Swamp, Arcane, Dark, Stone, Oceanic
+- Azrahai: Noitzideq, Saelftum, Jazwed, Khoalaros, Gauksneth, Tuorszom, Taudinax, Gouxelq, Vautaces
+- Panolima: Earth, Fire, Water, Air, Aether
+- Jaspey: Mosscap, Gloomtail, Rotcap
+- Deorbasun: Open Soul-Animal
+- Gandirosha — no named biological subtype in the attached registry
+- Gwynis — no named biological subtype in the attached registry
+- Geisamahi — no named biological subtype in the attached registry
+- Tamhiogal — no named biological subtype in the attached registry
+- Aburata — no named biological subtype in the attached registry
+- Volsarii — no named biological subtype in the attached registry
+
+OTHER DOCUMENTED PEOPLES (4)
+- Aza’raan — no named biological subtype in the attached registry
+- Zirramunis — no named biological subtype in the attached registry
+- Garuraqets: Butterfly-winged, Dragonfly-winged, Leafwoven-winged, Bioluminescent-winged
+- Iamhazira — no named biological subtype in the attached registry
+
+MIXED COMMUNITIES / HERITAGES (6)
+- Kalus’aan: Arcane, Starborne, Wildroot, Tideborn, Stonebound, Umbral
+- Kalusogal — no named biological subtype in the attached registry
+- Aza’zira — no named biological subtype in the attached registry
+- Aza’raan with Deorbasun ancestry — no named biological subtype in the attached registry
+- Aza’raan with Zirramunis ancestry — no named biological subtype in the attached registry
+- Aza’raan with Gandirosha ancestry — no named biological subtype in the attached registry
+
+Heritage parent constraints:
+Kalus’aan = Aza’raan + Kaluseban; six documented expressions, not separate species.
+Kalusogal = Tamhiogal + Kaluseban; the source describes Tideborn Kaluseban ancestry, while the strict Kaluseban water-related bloodline is Oceanic. Do not invent a Kaluseban Tideborn bloodline or silently resolve this terminology. Retain the source heritage wording and flag the distinction for author review.
+Aza’zira = Aza’raan + Iamhazira.
+Aza’raan with Deorbasun ancestry = Aza’raan + Deorbasun.
+Aza’raan with Zirramunis ancestry = Aza’raan + Zirramunis.
+Aza’raan with Gandirosha ancestry = Aza’raan + Gandirosha.
+Azh’raim is the historical name of Azrahai, not another race; the transition date is unspecified. Preserve historical naming in canonical records and map both to one internal species ID. Retain Dril'thar's sole species identity and the source naming/phonology; use approved appearance options, not newly invented ones. Proposed names remain proposals and may be used as generator suggestions only. Do not alter Aza’raan grammar, glyphs or script.
+
+10. Bloodline and Heritage Habitat Percentages
+These are proposed conditional residence probabilities P(biome | people/form) for missing demographic data. They are inferred from the attached physical descriptions, not previously established population statistics. Each row sums to exactly 100%; — indicates no named subtype. A zero means no default random placement, not an absolute prohibition on travel, immigration or supported residence. A positive number is not evidence of survival without support. The twelve columns use exactly the authoritative biome values. Bloodline names such as Lush Forest, Marsh and Rainforest are retained solely as bloodline names, not selectable biomes.
+
+People / heritage	Bloodline / expression	Valley	Grassland	Deep Ocean	Ocean Surface	Coastal	Mountainside	Cavern	Hills	Riverside	Wetland	Forest	Jungle	Total	Habitat rationale
+Dril'thar	Grassland	16%	40%	0%	0%	4%	0%	0%	4%	21%	12%	3%	0%	100%	Open wet meadows, shallow water and hydration.
+Dril'thar	Lush Forest	8%	3%	0%	0%	2%	0%	2%	2%	12%	15%	48%	8%	100%	Shaded wet woodland and freshwater.
+Dril'thar	Marsh	3%	2%	0%	0%	7%	0%	0%	0%	18%	65%	2%	3%	100%	Stagnant wetlands and river margins.
+Dril'thar	Rainforest	3%	0%	0%	0%	3%	0%	0%	0%	10%	12%	12%	60%	100%	Humid tropical canopy and watercourses.
+Dril'thar	Ocean	0%	0%	58%	25%	15%	0%	0%	0%	2%	0%	0%	0%	100%	Strong swimming profile; marine habitat.
+Dril'thar	Reef	0%	0%	50%	32%	18%	0%	0%	0%	0%	0%	0%	0%	100%	Reef waters, submerged communities and floating settlements with reef access.
+Kaluseban	Psionic	24%	18%	0%	5%	9%	10%	5%	8%	9%	2%	7%	3%	100%	Broad distribution; magical infrastructure matters more than terrain.
+Kaluseban	Swamp	6%	2%	0%	0%	5%	0%	0%	2%	20%	50%	10%	5%	100%	Wetland and woodland-linked ancestry.
+Kaluseban	Arcane	20%	12%	1%	6%	10%	10%	10%	6%	8%	3%	9%	5%	100%	Magic-rich communities, including adapted infrastructure.
+Kaluseban	Dark	5%	3%	0%	1%	3%	9%	34%	9%	4%	9%	17%	6%	100%	Low-light habitats; shadow affinity is not an occupation or alignment.
+Kaluseban	Stone	8%	4%	0%	1%	3%	32%	30%	16%	2%	0%	3%	1%	100%	Mineral and stone environments.
+Kaluseban	Oceanic	1%	0%	39%	28%	24%	0%	0%	0%	6%	2%	0%	0%	100%	Water-adapted accents; submerged residence conditional on breathing and pressure support.
+Azrahai	Noitzideq	15%	12%	0%	3%	7%	18%	1%	7%	5%	2%	17%	13%	100%	Aerodynamic wings; open flight routes and green landscapes.
+Azrahai	Saelftum	5%	6%	0%	1%	3%	43%	28%	11%	2%	0%	1%	0%	100%	Volcanic-adapted; hot mountain and cavern features, not a separate biome.
+Azrahai	Jazwed	7%	18%	0%	1%	4%	37%	15%	14%	2%	0%	1%	1%	100%	Heat and mineral affinity; warm exposed terrain.
+Azrahai	Khoalaros	0%	0%	55%	25%	17%	0%	0%	0%	2%	1%	0%	0%	100%	Aquatic anatomy and swimming-capable wings.
+Azrahai	Gauksneth	9%	38%	0%	1%	3%	22%	3%	22%	1%	0%	1%	0%	100%	Dry open grassland, exposed slopes and dry hills; no additional biome.
+Azrahai	Tuorszom	8%	4%	0%	1%	3%	38%	26%	14%	2%	0%	3%	1%	100%	Protective mineral plates and climbing limbs.
+Azrahai	Taudinax	5%	3%	0%	1%	2%	10%	31%	8%	4%	7%	18%	11%	100%	Silent wings and low-light environments; inferred, not exclusive.
+Azrahai	Gouxelq	8%	7%	0%	2%	4%	37%	25%	12%	2%	0%	2%	1%	100%	Heavy crystalline body and flight-capable mountain routes.
+Azrahai	Vautaces	21%	17%	0%	4%	10%	19%	6%	8%	7%	1%	5%	2%	100%	Broad distribution; bright open habitats inferred from morphology.
+Panolima	Earth	13%	10%	0%	0%	3%	21%	23%	17%	3%	1%	7%	2%	100%	Earth and stone affinity, including wooded soil.
+Panolima	Fire	10%	21%	0%	1%	4%	34%	18%	9%	1%	0%	1%	1%	100%	Warm, dry or geothermal features; do not infer immunity.
+Panolima	Water	3%	0%	27%	23%	19%	0%	1%	0%	16%	9%	1%	1%	100%	Water affinity; breathing and depth support still required.
+Panolima	Air	16%	28%	0%	9%	9%	22%	0%	7%	5%	0%	3%	1%	100%	Open air and windswept settlements.
+Panolima	Aether	19%	13%	1%	6%	9%	12%	10%	6%	7%	3%	9%	5%	100%	Magical affinity; broad habitat possibilities.
+Jaspey	Mosscap	7%	2%	0%	0%	2%	4%	7%	6%	8%	13%	39%	12%	100%	Moss, moisture and shade; inferred from appearance.
+Jaspey	Gloomtail	4%	1%	0%	0%	1%	5%	38%	10%	3%	7%	23%	8%	100%	Low-light markings favor sheltered environments.
+Jaspey	Rotcap	4%	1%	0%	0%	1%	2%	18%	4%	7%	24%	25%	14%	100%	Fungal/decay-associated patterning; damp sheltered sites.
+Deorbasun	Open Soul-Animal	13%	14%	1%	2%	5%	12%	6%	10%	8%	6%	15%	8%	100%	Generic fallback; individual soul bond, physiology and family location override it.
+Gandirosha	—	19%	21%	0%	5%	10%	7%	3%	9%	10%	3%	9%	4%	100%	Broad land and trade-route distribution; no named biological forms.
+Gwynis	—	12%	9%	1%	4%	6%	11%	15%	7%	7%	6%	14%	8%	100%	Broad magical and low-light settings; physical needs individual.
+Geisamahi	—	15%	15%	0%	2%	5%	10%	9%	24%	6%	3%	8%	3%	100%	Compact agile build; sheltered hills and workshops plausible.
+Tamhiogal	—	1%	0%	45%	28%	20%	0%	0%	0%	4%	2%	0%	0%	100%	Amphibious, hydration and tidal energy needs.
+Aburata	—	12%	19%	0%	1%	5%	27%	19%	12%	2%	0%	2%	1%	100%	Infernal/equine-inspired anatomy; warm land and accessible spaces.
+Volsarii	—	18%	14%	1%	5%	9%	12%	7%	7%	8%	3%	10%	6%	100%	Broad magical settings; life-stage wings do not create a bloodline.
+Aza’raan	—	23%	21%	0%	6%	12%	9%	3%	9%	9%	2%	4%	2%	100%	Broad settlement distribution; no assumed aquatic breathing.
+Zirramunis	—	10%	6%	0%	1%	3%	30%	25%	19%	2%	0%	3%	1%	100%	Dense mineral-associated build; mountain and dugout housing plausible.
+Garuraqets	Butterfly-winged	10%	15%	0%	1%	3%	6%	0%	5%	7%	6%	28%	19%	100%	Wing morphology; open glades and vegetation inferred.
+Garuraqets	Dragonfly-winged	8%	6%	0%	3%	8%	3%	0%	2%	27%	30%	7%	6%	100%	Water margins and clear flight space inferred.
+Garuraqets	Leafwoven-winged	6%	3%	0%	0%	2%	3%	1%	4%	7%	8%	40%	26%	100%	Botanical wing morphology; woodland and jungle inferred.
+Garuraqets	Bioluminescent-winged	5%	3%	0%	1%	2%	5%	22%	5%	5%	12%	24%	16%	100%	Low-light and dense vegetation inferred; flight clearance required.
+Iamhazira	—	18%	26%	0%	1%	5%	17%	7%	17%	4%	1%	3%	1%	100%	Endurance and broad land distribution; no named biological forms.
+Kalus’aan	Arcane	21%	15%	0%	5%	10%	10%	8%	7%	8%	3%	8%	5%	100%	Magic-rich communities and parental heritage.
+Kalus’aan	Starborne	18%	20%	0%	6%	9%	19%	3%	8%	7%	1%	6%	3%	100%	Open skies and magical infrastructure inferred from appearance.
+Kalus’aan	Wildroot	9%	5%	0%	0%	2%	4%	2%	6%	9%	12%	33%	18%	100%	Botanical features and woodland-linked ancestry.
+Kalus’aan	Tideborn	3%	1%	18%	24%	29%	1%	0%	1%	15%	6%	1%	1%	100%	Water-adapted features; deep residence conditional on individual capability/support.
+Kalus’aan	Stonebound	11%	6%	0%	1%	3%	29%	25%	18%	3%	0%	3%	1%	100%	Mineral features; stone interiors and mountain settlements.
+Kalus’aan	Umbral	8%	5%	0%	1%	4%	9%	29%	9%	5%	8%	16%	6%	100%	Shadow-associated appearance; low-light locations inferred.
+Kalusogal	—	1%	0%	40%	29%	24%	0%	0%	0%	4%	2%	0%	0%	100%	Documented land and aquatic forms; verify depth support.
+Aza’zira	—	21%	24%	0%	3%	7%	15%	6%	14%	5%	1%	3%	1%	100%	Parental distribution; open land and sturdy housing.
+Aza’raan with Deorbasun ancestry	—	15%	15%	0%	3%	6%	12%	5%	10%	8%	5%	14%	7%	100%	Individual soul-animal-linked family traits; do not assume transformation.
+Aza’raan with Zirramunis ancestry	—	14%	9%	0%	2%	5%	25%	20%	17%	4%	0%	3%	1%	100%	Mineral traits and family settlement ties.
+Aza’raan with Gandirosha ancestry	—	20%	22%	0%	5%	10%	7%	3%	10%	10%	3%	7%	3%	100%	Broad settlement and trade-route distribution.
+
+Habitat selection and demographic generation rules:
+- Start with an explicitly documented population if available. Otherwise choose a prior population weight for each approved people and conditional weights for their documented forms. If no prior data is supplied, use equal base-people weights as a neutral provisional default, then equal form weights within each people; do not make a people more common simply because it has more forms. Mixed heritage frequency is a separate configurable input; without an explicit rate, use a clearly marked provisional 5% combined heritage pool, divided equally among the six documented entries, and 95% base-people pool. For Kalus’aan split its share equally among six expressions unless specified otherwise. These are design defaults, not canon census totals.
+- For each settlement biome b, compute weight for each eligible people/form/heritage = prior people/form/heritage share × habitat probability for b × local historical/family/infrastructure modifiers. Remove ineligible placements, then divide each weight by the sum of eligible weights to obtain P(people/form | biome). Use largest-remainder rounding for exact NPC totals. No row in the habitat table is itself a percentage of the biome's entire population. Mixed people counted in the heritage pool are not counted again in the base pool; ancestry tallies are a separate optional statistic.
+- When generating a new homeland from a people/form, filter the twelve habitat weights to actual available settlements and normalize. Keep each NPC's birthplace, current residence, workplace, visitation and migration records separate. Existing named NPCs retain their canonical identities and homes.
+- For Deorbasun, Open Soul-Animal is the only registered form; once an individual's bond and capabilities are documented, adjust habitat weighting accordingly. Do not generate a new biological subtype or assume the bond grants breathing, flight or any other ability.
+- Deep Ocean is submerged settlement space, including reef-bearing sites at suitable depths; Ocean Surface is floating or water-surface settlement space. Reef habitat requires an actual reef feature. Verify breathing, hydration, salinity, depth/pressure tolerance, magical supply and accessible routes before placement. Where not confirmed, require protected habitats or equipment; no invented immunity. Dril'thar need moisture; Tamhiogal need hydration and tidal energy. Water-linked bloodline appearance alone is not proof of underwater breathing.
+- Verify suitable space for wings, tails, four arms, variable body sizes and alternate forms; provide appropriate collision, doors, furniture and access. Do not infer personal occupation, alignment, wealth, personality or faction from ancestry. Migration, mixed households, accessible infrastructure and individual preferences may override default habitat weights without creating a new race or biome.
+- If all eligible weights are zero, do not invent a race or biome; flag the missing infrastructure or population data for manual correction.
+
+11. Biome-specific Location Eligibility
+Biome	Examples and placement requirements
+Valley	Farms, marketplaces, housing and road links; docks only with navigable water.
+Grassland	Open fields, stables, caravan stops and mills; provide water access where needed.
+Deep Ocean	Submarine docks, reef markets and temples where reef exists, aquaculture, sealed/pressure-appropriate interiors; no land stables or open-field farms.
+Ocean Surface	Floating housing, mooring and ferry platforms, marine farms, repair docks; no unsupported land foundations.
+Coastal	Harbors, fisheries, lighthouses, coastal shops and housing; match actual shoreline.
+Mountainside	Mines, smithies, quarries, monasteries and slope-safe paths; no ungrounded harbor.
+Cavern	Inside-mountain homes, mushroom farms, mines, crystal chambers and galleries; verify ventilation, routes and light; water access only if mapped.
+Hills	Primarily dugout homes and shops, hillside paths, gardens and workshops; ensure safe structural clearance.
+Riverside	River crossings, ferries, mills, river markets and fisheries; verify navigability before docks.
+Wetland	Raised walkways, stilt buildings, reed markets, wetland farms and ferries where navigable; match swamp/marsh conditions.
+Forest	Woodland homes, ranger lodges, lumber camps and herbalist shops; canopy architecture only if supported.
+Jungle	Humid forest homes, herbalists, ranger stations, elevated paths and covered markets; accommodate weather and drainage.
+
+12. Location Generating and Editing Addendum
+
+Location Generating
+The system should generate an entire set of connected locations as part of a living world, not as isolated entries.
+
+What a generated location can be
+Village
+Town
+Township
+City
+Capital City
+District
+Individual building
+Business
+Landmark
+Quest location
+Dungeon
+Faction headquarters
+
+What each location should include
+Name
+Description
+Purpose
+Ownership
+Employees
+Visitors
+Services
+Pricing
+Reputation
+Story hooks
+Relationships
+Tags
+Biome assignment
+
+Location generation rules
+Location generation must be based on:
+Canonical people, bloodline and heritage
+Biome
+Settlement type
+Geography
+Culture
+Economy
+Government
+Religion
+Population
+Local resources
+The generator should avoid invalid combinations and keep locations biome-appropriate.
+Examples:
+Docks near water
+Farms on open land
+Mines in mountains
+Coral temples underwater
+Ranger lodges in forests
+
+Biome-aware generation
+The biome selection should strongly influence what locations can appear.
+Examples:
+Deep Ocean: submarine docks, reef temples, coral markets, kelp farms
+Mountainside: mines, smithies, quarries, monasteries
+Forest: lumber camps, ranger lodges, hunting cabins, herbalist shops
+Cavern: mushroom farms, crystal chambers, buried ruins inside mountains
+The system should never generate locations that conflict with the selected biome.
+
+Map integration
+The location system should also support map-building and external map generators.
+It should provide:
+Location placement recommendations
+Pin placement data
+District allocation
+Terrain requirements
+Building placement suggestions
+Pins and visitable locations should be positioned logically based on the environment.
+
+Location validation
+Every generated location should be checked for consistency.
+Invalid examples:
+Land-animal stable in Deep Ocean (not a default location; only explicitly documented special facilities may override)
+Harbor in Cavern without navigable water access
+Open-field farm in Cavern without suitable soil/light infrastructure
+Coral reef building in Mountainside without a suitable aquatic habitat
+Valid examples:
+Mine in Mountainside or Cavern
+Harbor in Coastal with navigable water
+Reef market in Deep Ocean with a reef feature
+Lumber camp in Forest or Jungle where appropriate
+The system should repair invalid placements whenever possible.
+
+Location Editing
+Users must be able to fully edit generated and imported locations.
+
+Editable location fields
+Name
+Description
+Ownership
+Employees
+Services
+Pricing
+Relationships
+Hours
+Tags
+Biome assignment
+Location type
+Purpose
+Reputation
+Story hooks
+
+Editing behavior
+Edits should update connected systems immediately, including:
+NPC assignments
+Ownership records
+Relationships
+Pin placement
+Settlement logic
+Exported documents
+Search and indexing
+
+Editing goals
+The editor should let users:
+Rename locations
+Reassign owners
+Change services
+Add or remove employees
+Adjust prices
+Rewrite descriptions
+Change categories
+Reclassify biome relevance
+Move or remove pins
+Save all changes persistently
+
+Automatic detection on import
+When importing templates or existing worlds, the system should:
+Detect existing settlement structures
+Suggest likely location categories
+Detect pin positions
+Allow manual override
+
+Location Import and Export Support
+
+Import
+The system should accept imported files containing location data in any usable format, including:
+JSON
+HTML
+DOCX
+Images
+ZIP packages
+Asset references
+Imported content should be scanned, indexed, and validated.
+
+Export
+Location data should be exportable in:
+JSON
+HTML
+DOCX
+Exports should preserve:
+Location data
+NPC connections
+Relationships
+Pins
+Descriptions
+Ownership
+Services
+Pricing
+Story hooks
+
+Location and NPC Connection
+Locations should not exist separately from NPCs.
+Each location should connect to:
+Owners
+Staff
+Residents
+Visitors
+Related businesses
+Related factions
+Story hooks
+Schedules
+Examples:
+Tavern owner assigned to a tavern
+Harbor master assigned to docks
+Priest assigned to a temple
+Stable master assigned to a stable
+
+Core design rule
+The location system should feel like a real, functioning world:
+location type must match biome
+NPC jobs must match location type
+pins must match terrain
+editing must preserve internal consistency
+importing must keep data usable
+exporting must preserve everything needed to rebuild the location later
+
+==============================================================================
+PART 2 — NPC ACTIVITIES BY SCHEDULE TYPE
+==============================================================================
+NPC ACTIVITIES BY SCHEDULE TYPE
+
+A broad, reusable list of NPC activities by schedule type. Activities can be mixed into daily routines, work shifts, special cases, and seasonal behavior.
+
+SLEEP / REST
+- Sleeping
+- Napping
+- Resting in bed
+- Waking up
+- Going to sleep
+- Recuperating from injury
+- Recovering from illness
+- Meditating
+- Daydreaming
+- Sitting quietly
+- Reading before bed
+
+MORNING ROUTINE
+- Waking late or early
+- Washing up
+- Brushing hair
+- Shaving
+- Bathing
+- Dressing
+- Making breakfast
+- Feeding pets
+- Checking messages
+- Preparing tools or supplies
+- Opening a shop
+- Locking or unlocking doors
+- Leaving home
+- Taking a morning walk
+
+WORK / PROFESSIONAL DUTIES
+- Working at a desk
+- Crafting
+- Smithing
+- Sewing
+- Cooking
+- Cleaning
+- Farming
+- Fishing
+- Mining
+- Guard duty
+- Patrolling
+- Teaching
+- Healing patients
+- Researching
+- Trading
+- Bargaining
+- Counting inventory
+- Delivering goods
+- Repairing equipment
+- Building
+- Managing staff
+- Supervising workers
+- Filing paperwork
+- Collecting taxes
+- Performing inspections
+- Writing reports
+- Meeting clients
+- Serving customers
+- Hosting patrons
+- Taking orders
+- Loading cargo
+- Unloading cargo
+- Maintaining machinery
+- Training apprentices
+- Studying magical texts
+- Performing rituals
+- Guarding a location
+- Escorting someone
+- Traveling for business
+
+MIDDAY / ACTIVE HOURS
+- Eating lunch
+- Taking a break
+- Running errands
+- Shopping
+- Socializing
+- Meeting friends
+- Visiting family
+- Attending appointments
+- Praying
+- Attending school
+- Practicing a trade
+- Practicing combat
+- Practicing magic
+- Practicing music
+- Performing street work
+- Visiting public places
+- Gambling
+- Gossiping
+- People-watching
+- Collecting supplies
+- Inspecting property
+- Checking on animals
+- Delivering messages
+- Negotiating deals
+
+AFTERNOON ROUTINE
+- Continuing work
+- Visiting a second job
+- Banking money
+- Attending council meetings
+- Training
+- Exercising
+- Patrolling
+- Escorting goods
+- Restocking shelves
+- Making deliveries
+- Doing repairs
+- Preparing dinner ingredients
+- Studying
+- Conducting research
+- Meeting with clients
+- Meeting with a faction
+- Visiting a tavern
+- Taking children home
+- Running family errands
+
+EVENING ROUTINE
+- Returning home
+- Cooking dinner
+- Eating dinner
+- Visiting the tavern
+- Attending dinner gatherings
+- Attending social events
+- Going to church or temple
+- Attending a lecture or performance
+- Relaxing
+- Reading
+- Gambling
+- Drinking
+- Singing
+- Dancing
+- Playing games
+- Spending time with family
+- Talking with neighbors
+- Locking up shops
+- Closing stalls
+- Checking on livestock
+- Walking pets
+- Patrolling streets
+- Starting night shift
+- Preparing for bed
+
+NIGHT ROUTINE
+- Sleeping
+- Night patrol
+- Watching over property
+- Guard duty
+- Smuggling
+- Sneaking around
+- Stealing
+- Secret meetings
+- Illegal dealings
+- Shadowing someone
+- Hunting
+- Stargazing
+- Researching
+- Working late
+- Tending a sick person
+- Keeping watch
+- Traveling under cover of darkness
+- Spying
+- Performing rituals
+- Visiting hidden contacts
+- Restless wandering
+
+DAYS OFF / LEISURE
+- Visiting friends
+- Going to the market
+- Attending festivals
+- Hunting for fun
+- Fishing for fun
+- Drinking
+- Gambling
+- Playing games
+- Reading
+- Studying
+- Shopping
+- Traveling
+- Walking
+- Exercising
+- Visiting scenic spots
+- Gardening
+- Crafting personal items
+- Practicing a hobby
+- Visiting family
+- Sleeping in
+- Attending performances
+
+SOCIAL / RELATIONSHIP ACTIVITIES
+- Dating
+- Courting
+- Meeting a partner
+- Spending time with spouse
+- Visiting family
+- Caring for children
+- Babysitting
+- Arguing
+- Reconciliation
+- Attending weddings
+- Attending funerals
+- Visiting the sick
+- Hosting guests
+- Having meals together
+- Celebrating birthdays
+- Sending letters
+- Exchanging gifts
+- Making apologies
+- Breaking up
+- Secret affairs
+- Mentoring
+- Apprenticing
+- Supporting a friend
+- Settling disputes
+
+FACTION / POLITICAL ACTIVITIES
+- Attending meetings
+- Voting
+- Lobbing support
+- Spreading propaganda
+- Spying
+- Forming alliances
+- Making threats
+- Negotiating treaties
+- Planning raids
+- Organizing protests
+- Enforcing laws
+- Collecting bribes
+- Investigating crimes
+- Covering up crimes
+- Holding court
+- Issuing orders
+- Recruiting members
+- Debating policy
+- Writing decrees
+- Delivering speeches
+
+TRAVEL / TRANSIT
+- Walking
+- Riding horseback
+- Driving a cart
+- Sailing
+- Flying
+- Teleporting
+- Taking a caravan
+- Boarding a train
+- Crossing a river
+- Entering a port
+- Arriving in town
+- Departing town
+- Delivering cargo
+- Escorting travelers
+- Camping
+- Navigating roads
+- Searching for a route
+- Waiting for transport
+
+EMERGENCY / CRISIS
+- Fleeing
+- Hiding
+- Fighting
+- Defending others
+- Searching for someone
+- Treating injuries
+- Locking down a building
+- Sounding an alarm
+- Evacuating civilians
+- Putting out fires
+- Rescuing animals
+- Protecting valuables
+- Reporting danger
+- Looting
+- Loot recovery
+- Rebuilding
+- Mourning
+- Investigating damage
+
+CRIMINAL / SECRET ACTIVITIES
+- Pickpocketing
+- Smuggling
+- Lying low
+- Meeting an accomplice
+- Selling contraband
+- Breaking into buildings
+- Forging documents
+- Hiding evidence
+- Bribing officials
+- Threatening witnesses
+- Laundering money
+- Spying
+- Tailing targets
+- Running a black market
+- Interrogating someone
+- Making escape plans
+
+MAGIC / RELIGIOUS ACTIVITIES
+- Casting spells
+- Studying spellbooks
+- Brewing potions
+- Enchanting items
+- Performing rituals
+- Making offerings
+- Praying
+- Leading worship
+- Blessing others
+- Exorcising spirits
+- Divining omens
+- Consulting prophecy
+- Training apprentices
+- Protecting sacred spaces
+- Attending ceremonies
+
+MAINTENANCE / DOMESTIC ACTIVITIES
+- Cleaning
+- Sweeping
+- Laundry
+- Repairing clothing
+- Fixing furniture
+- Cooking
+- Gardening
+- Caring for animals
+- Fetching water
+- Collecting firewood
+- Restocking supplies
+- Organizing storage
+- Tending the hearth
+- Mending tools
+- Painting walls
+- Renovating rooms
+
+SPECIAL STATES
+- Sick
+- Injured
+- Exhausted
+- Hungover
+- Distracted
+- Angry
+- Grieving
+- Celebrating
+- Waiting
+- Lost
+- Confused
+- Suspicious
+- Scared
+- Injured but working
+- Overworked
+- Undercover
+- Missing
+- Imprisoned
+- Missing work
+- On leave
+
+==============================================================================
+PART 3 — LOCATION GENERATING AND EDITING
+==============================================================================
+LOCATION GENERATING AND EDITING
+
+LOCATION GENERATING
+
+The system should generate an entire set of connected locations as part of a living world, not as isolated entries.
+
+WHAT A GENERATED LOCATION CAN BE
+- Village
+- Town
+- Township
+- City
+- Capital City
+- District
+- Individual building
+- Business
+- Landmark
+- Quest location
+- Dungeon
+- Faction headquarters
+
+WHAT EACH LOCATION SHOULD INCLUDE
+- Name
+- Description
+- Purpose
+- Ownership
+- Employees
+- Visitors
+- Services
+- Pricing
+- Reputation
+- Story hooks
+- Relationships
+- Tags
+- Biome assignment
+
+LOCATION GENERATION RULES
+Location generation must be based on:
+- Canonical people, bloodline and heritage
+- Biome
+- Settlement type
+- Geography
+- Culture
+- Economy
+- Government
+- Religion
+- Population
+- Local resources
+
+The generator should avoid invalid combinations and keep locations biome-appropriate.
+
+Examples:
+- Docks near water
+- Farms on open land
+- Mines in Mountainside or Cavern
+- Coral temples in Deep Ocean with suitable reef features
+- Ranger lodges in forests
+
+BIOME-AWARE GENERATION
+The biome selection should strongly influence what locations can appear.
+
+Examples:
+- Deep Ocean: submarine docks, reef temples, coral markets, kelp farms
+- Mountainside: mines, smithies, quarries, monasteries
+- Forest: lumber camps, ranger lodges, hunting cabins, herbalist shops
+- Cavern: mushroom farms, crystal chambers, buried ruins inside mountains
+
+The system should never generate locations that conflict with the selected biome.
+
+MAP INTEGRATION
+The location system should also support map-building and external map generators.
+
+It should provide:
+- Location placement recommendations
+- Pin placement data
+- District allocation
+- Terrain requirements
+- Building placement suggestions
+
+Pins and visitable locations should be positioned logically based on the environment.
+
+LOCATION VALIDATION
+Every generated location should be checked for consistency.
+
+Invalid examples:
+- Land-animal stable in Deep Ocean (not a default location; only explicitly documented special facilities may override)
+- Harbor in Cavern without navigable water access
+- Open-field farm in Cavern without suitable soil/light infrastructure
+- Coral reef building in Mountainside without a suitable aquatic habitat
+
+Valid examples:
+- Mine in Mountainside or Cavern
+- Harbor in Coastal with navigable water
+- Reef market in Deep Ocean with a reef feature
+- Lumber camp in Forest or Jungle where appropriate
+
+The system should repair invalid placements whenever possible.
+
+LOCATION EDITING
+
+Users must be able to fully edit generated and imported locations.
+
+EDITABLE LOCATION FIELDS
+- Name
+- Description
+- Ownership
+- Employees
+- Services
+- Pricing
+- Relationships
+- Hours
+- Tags
+- Biome assignment
+- Location type
+- Purpose
+- Reputation
+- Story hooks
+
+EDITING BEHAVIOR
+Edits should update connected systems immediately, including:
+- NPC assignments
+- Ownership records
+- Relationships
+- Pin placement
+- Settlement logic
+- Exported documents
+- Search and indexing
+
+EDITING GOALS
+The editor should let users:
+- Rename locations
+- Reassign owners
+- Change services
+- Add or remove employees
+- Adjust prices
+- Rewrite descriptions
+- Change categories
+- Reclassify biome relevance
+- Move or remove pins
+- Save all changes persistently
+
+AUTOMATIC DETECTION ON IMPORT
+When importing templates or existing worlds, the system should:
+- Detect existing settlement structures
+- Suggest likely location categories
+- Detect pin positions
+- Allow manual override
+
+LOCATION IMPORT AND EXPORT SUPPORT
+
+IMPORT
+The system should accept imported files containing location data in any usable format, including:
+- JSON
+- HTML
+- DOCX
+- Images
+- ZIP packages
+- Asset references
+
+Imported content should be scanned, indexed, and validated.
+
+EXPORT
+Location data should be exportable in:
+- JSON
+- HTML
+- DOCX
+
+Exports should preserve:
+- Location data
+- NPC connections
+- Relationships
+- Pins
+- Descriptions
+- Ownership
+- Services
+- Pricing
+- Story hooks
+
+LOCATION AND NPC CONNECTION
+Locations should not exist separately from NPCs.
+
+Each location should connect to:
+- Owners
+- Staff
+- Residents
+- Visitors
+- Related businesses
+- Related factions
+- Story hooks
+- Schedules
+
+Examples:
+- Tavern owner assigned to a tavern
+- Harbor master assigned to docks
+- Priest assigned to a temple
+- Stable master assigned to a stable
+
+CORE DESIGN RULE
+The location system should feel like a real, functioning world:
+- Location type must match biome
+- NPC jobs must match location type
+- Pins must match terrain
+- Editing must preserve internal consistency
+- Importing must keep data usable
+- Exporting must preserve everything needed to rebuild the location later
+
+==============================================================================
+PART 4 — ALL-IN-ONE LOCATION & NPC GENERATOR DEVELOPMENT REQUIREMENTS
+==============================================================================
+ALL-IN-ONE LOCATION & NPC GENERATOR — DEVELOPMENT REQUIREMENTS
+
+PRIMARY OBJECTIVE
+
+Transform the application into a unified worldbuilding generator that combines settlement generation, location generation, NPC generation, map integration, editing, importing, exporting, and simulation tools into a single workflow.
+
+The system should function as a living world-generation platform where locations, NPCs, businesses, factions, relationships, schedules, and settlements are generated together and remain interconnected.
+
+The generator must prevent illogical content generation by using race, biome, settlement type, geography, culture, economy, and environmental constraints.
+
+Examples:
+- Horse stables should not appear underwater.
+- Docks must not appear in Mountainside or Cavern without navigable water access.
+- Open-field farms must not appear in Deep Ocean; suitable aquaculture is allowed.
+- Fishing villages should favor Coastal, Riverside, Ocean Surface or suitable Deep Ocean settlements.
+- Suitable mushroom farms should appear in Cavern.
+- Skyship ports should only appear in settlements capable of supporting them.
+
+All generated content must be biome-aware and simulation-aware.
+
+UNIFIED GENERATOR INTERFACE
+
+The entire system should operate from a single generation screen.
+
+GENERATION WORKFLOW
+
+STEP 1: RACE SELECTION
+Primary Dropdown: base race (only the sixteen entries in Part 1, Section 9). Show strict or documented status. For historical records, preserve the historical name of Azrahai without adding a second race option.
+
+STEP 2: BLOODLINE / HERITAGE SELECTION
+Secondary dropdown: only the documented forms, bloodlines or expressions belonging to the chosen people (Section 9). If none exist, leave the subtype unset. For a documented mixed community, select its approved parent ancestries and heritage expression where applicable. Store heritage separately from base race; for mixed records use explicit parent fields and a single population-counting identity. No free-text race, variant or heritage creation. Unknown imports are quarantined, not promoted to dropdown options.
+
+STEP 3: BIOME SELECTION
+Dropdown: exactly Valley, Grassland, Deep Ocean, Ocean Surface, Coastal, Mountainside, Cavern, Hills, Riverside, Wetland, Forest, Jungle. Filter or rank by habitat probability and suitability, without preventing supported migration. Never create extra biome entries.
+
+STEP 4: SETTLEMENT TYPE SELECTION
+Dropdown: Village, Town, Township, City, Capital City. Use the matching Part 1 percentages. Optional environmental feature tags describe local conditions only; they do not create new biomes or settlement types. Validate against the canonical map and choose actual settlements where available.
+
+BIOME-AWARE GENERATION ENGINE
+
+The selected biome must influence all generation systems.
+
+The generator should determine:
+- Available businesses
+- Available industries
+- Available transportation
+- Available resources
+- Available housing styles
+- Available NPC professions
+- Available wildlife
+- Available landmarks
+- Available quest locations
+
+Examples:
+Deep Ocean:
+- Coral Markets
+- Submarine Docks
+- Kelp Farms
+- Reef Temples
+
+Mountainside:
+- Mines
+- Smithies
+- Quarry Operations
+- Mountain Monasteries
+
+Forest:
+- Lumber Camps
+- Ranger Lodges
+- Hunting Cabins
+- Herbalist Shops
+
+The system should never generate locations that conflict with biome logic.
+
+UNIFIED LOCATION GENERATOR
+
+Generate:
+- Village
+- Town
+- Township
+- City
+- Capital City
+- Districts
+- Individual Buildings
+- Businesses
+- Landmarks
+- Quest Locations
+- Dungeons
+- Faction Headquarters
+
+Each location receives:
+- Name
+- Description
+- Purpose
+- Ownership
+- Employees
+- Visitors
+- Services
+- Pricing
+- Reputation
+- Story Hooks
+- Relationships
+
+UNIFIED NPC GENERATOR
+
+NPC generation occurs alongside location generation.
+
+Every NPC receives:
+- Name
+- Age
+- Base race or documented mixed identity
+- Parent ancestries / heritage if applicable
+- Canonical bloodline, form or expression if applicable
+- Birthplace and current habitat suitability
+- Gender Identity
+- Occupation
+- Residence
+- Workplace
+- Schedule
+- Personality
+- Alignment
+- Goals
+- Motivations
+- Reputation
+- Relationships
+- Faction Membership
+- Wealth Status
+- Biography
+
+NPCs should automatically connect to generated locations.
+
+Examples:
+- Tavern owner assigned to tavern.
+- Stable master assigned to stable.
+- Harbor master assigned to docks.
+- Priest assigned to temple.
+
+SIMULATION LOGIC
+
+Generated locations should function as part of a living settlement.
+
+The system should automatically generate:
+- Employers
+- Employees
+- Families
+- Business relationships
+- Trade connections
+- Political structures
+- Social groups
+- Rivalries
+- Alliances
+
+NPC schedules should reflect:
+- Workplace
+- Settlement time
+- Business hours
+- Personal relationships
+- Local events
+
+MAP INTEGRATION SYSTEM
+
+The biome system exists primarily to support external D&D map generators.
+
+The generator should create:
+- Location placement recommendations
+- Pin placement data
+- District allocation
+- Terrain requirements
+- Building placement suggestions
+
+Output should remain compatible with externally generated maps.
+
+Generated pin placement must respect biome restrictions.
+
+Examples:
+- Docks near water.
+- Farms on open land.
+- Mines in Mountainside or Cavern.
+- Coral temples in Deep Ocean with suitable reef features.
+- Ranger lodges in Forest or Jungle.
+
+IMPORT SYSTEM
+
+The system must support importing any user-provided file type.
+
+Examples include:
+- JSON
+- DOCX
+- HTML
+- TXT
+- CSV
+- XML
+- PNG
+- JPG
+- WEBP
+- SVG
+- PDF
+- ZIP
+- Nested folder structures
+
+Import processing should:
+1. Scan contents.
+2. Extract metadata.
+3. Detect worldbuilding data.
+4. Identify settlements.
+5. Identify NPCs.
+6. Identify locations.
+7. Build internal indexes.
+8. Flag unsupported content without crashing.
+
+Corrupted files should fail gracefully.
+
+EXPORT SYSTEM
+
+Exports should be intentionally simplified.
+
+Supported export formats:
+
+JSON
+Contains:
+- Settlements
+- Locations
+- NPCs
+- Relationships
+- Factions
+- Schedules
+- Plot Hooks
+
+HTML
+Contains:
+- Interactive settlement viewer
+- Location pages
+- NPC pages
+- Searchable references
+
+DOCX
+Contains:
+- Printable campaign guide
+- Settlement reference
+- NPC directory
+- Location directory
+- Plot and intrigue sections
+
+No other export formats are required.
+
+EDITING SYSTEM
+
+Users must be able to edit:
+
+LOCATIONS
+- Names
+- Descriptions
+- Ownership
+- Employees
+- Services
+- Pricing
+- Tags
+- Biome assignments
+
+NPCs
+- Identity (validated race, bloodline and heritage)
+- Occupation
+- Alignment
+- Relationships
+- Schedule
+- Biography
+- Residence
+- Workplace
+
+SETTLEMENTS
+- Demographics (validated population registry and normalized weights)
+- Settlement type (five tiers only)
+- Government
+- Economy
+- Geography
+- Transportation
+- Factions
+
+Changes should immediately update all connected systems.
+
+VALIDATION SYSTEM
+
+Every generation cycle, import, edit and export must enforce the exact allowlists and parentage rules in Part 1. Reject unknown races/forms and biome values; require explicit mapping to an approved value before accepting legacy records. Validate location and travel totals, residence support, route eligibility, terrain, and settlement tier. Repair placements only if the resulting record remains canonical; never fabricate ancestry.
+
+Invalid:
+- Horse Stable in Deep Ocean
+- Coral reef in Mountainside without aquatic habitat
+- Deep mine in Ocean Surface without a supported solid geological substrate
+- Harbor without water access
+
+Valid:
+- Mine in Mountainside or Cavern
+- Harbor in Coastal with navigable water
+- Reef market in Deep Ocean with a reef feature
+- Lumber Camp in Forest
+
+The system should automatically repair invalid generations whenever possible.
+
+QUALITY ASSURANCE REQUIREMENTS
+
+Verify:
+- Generation accuracy
+- Race, bloodline and heritage allowlist enforcement (all imports and edits)
+- Exactly twelve biome values and five settlement tiers; normalized percentages
+- Cascading menu behavior
+- Import reliability
+- Export reliability
+- NPC generation
+- Location generation
+- Relationship generation
+- Map integration
+- Editing workflows
+- Large dataset performance
+- Browser compatibility
+- Mobile responsiveness
+- Accessibility compliance
+- Error recovery
+
+The application should not be considered complete until all generation, editing, importing, exporting, validation, and simulation systems have been tested under realistic and extreme usage conditions.
+
+FINAL DESIGN GOAL
+
+The application should behave as a complete fantasy world generation platform where:
+- Race influences culture.
+- Biome influences geography.
+- Geography influences available locations.
+- Locations influence NPC occupations.
+- NPCs influence relationships.
+- Relationships influence stories.
+- Stories influence settlement activity.
+
+Every generated element should feel connected to a coherent living world rather than a collection of random tables.
