@@ -1,0 +1,1517 @@
+AZA’RA — BELAVADÓS
+TOTOAFI, DOTHWEBIA & THUNDERCOIL MATHEMATICAL COMPENDIUM
+Revised for RISE OF RUQORAKAI • 21 November 2026
+==========================================================
+
+DOCUMENT STATUS
+Author-approved canon from this revision: Totoafi is a naturally occurring, mineable psionic element native to Aza’ra; it is NOT deity blood. Totoafi supplies the usable energy for ALL Thundercoil weapons and ALL powered engines. Dothwebia is an established silvery liquid-metal element associated with hot springs; the two elements are kept in separate chambers of charged cells until the device intentionally couples them, generating the Aza’raan phenomenon popularly described as “liquid lightning.” The old word “Ichor” is an English-language interpretation of Totoafi, not a literal claim of divine origin. This specification supersedes incompatible Ichor/blood-of-deities passages in the supplied older math file.
+
+OTHER SOURCE STATUS
+• PRESERVED SOURCE: the uploaded Rise of Ruqorakai document pack’s resources guide, rules, stats, combat engine, skills, and preexisting bow/blade/crossbow balance.
+• NEW CANON-DIRECTED DESIGN: Thundercoil device family, two-element energy equations, weapon identities and attachment modes, engineering grades, safety rules, transport computations, and all numbers marked “PROPOSED.” These additions are designed to fit the game but are not falsely represented as already present in its data files.
+• ENGINEERING ANALOGY: the equations involving electrical circuits, heat, mass flow, momentum and lift use real dimensional forms as explanatory scaffolding. Totoafi’s psionic output and its coupling to Dothwebia are purely fictional. No real-world explosive, propellant, weapon or mercury-handling instructions are intended.
+
+READING GUIDE
+00. One-page canon and change ledger
+01. Elements, etymology, geology and sourcing
+02. Reaction principle and the architecture of a power cell
+03. Measurement system and dimensional consistency
+04. Mathematical power model, efficiencies and charge bookkeeping
+05. Reaction kinetics and containment, reinterpreted fictionally
+06. Conductivity, current, thermal debt and safe overload
+07. Discharge geometries, the appearance of liquid lightning
+08. Combat integration with Rise of Ruqorakai
+09. The nine Thundercoil weapon families
+10. Anchored “sticky bomb” / four-arm drill deployment specification
+11. Power-cell grading, inventory, repair and upgrades
+12. Engine families and transportation math
+13. Worked energy, weapon, vehicle and skyship examples
+14. Mining, refining, trade and environmental consequences
+15. Alchemy, medical applications and psionic exposure
+16. Safety, failure conditions, reliability and inspection
+17. Civil grid and infrastructure sizing
+18. Crosswalk: replace outdated Ichor material without changing lore identities
+19. Implementation-ready weapon stat index and data-contract notes
+20. Original-equation migration index
+21. Quality assurance and balance acceptance tests
+22. Glossary, scope caveats and source provenance
+Appendix A. Formula catalog
+Appendix B. Device-design worksheet
+Appendix C. Route-design worksheet
+Appendix D. Quick narrative signs, gameplay consequences and hazards
+
+
+00. CANON AND CHANGE LEDGER
+---------------------------
+
+Six non-negotiable facts govern every section:
+
+1. Totoafi is a naturally occurring element with a psionic energy potential. It exists in Aza’ra’s geology, may be prospected and mined, and may be refined or incorporated into fictional alchemical compounds. It is never harvested as blood from gods. If a character calls it “godsblood,” that is a superstition, propaganda, mistaken translation, or historical claim by that character, not the text’s scientific definition.
+2. “Totoafi” is the in-world name. “Ichor” is a loose English rendering used by some translated works. The author devised the name from *toto* (“blood” or “sap”) and *afi* (“fire”), drawing on Proto-Polynesian roots as an out-of-world naming inspiration. The linguistic inspiration does not establish Polynesian ancestry for Aza’raan speakers.
+3. Dothwebia is a separate naturally occurring material: a liquid metal with a silvery appearance, commonly associated with Aza’ran hot springs. Its Earth analogy is mercury, not a declaration that Dothwebia IS terrestrial mercury or that it has mercury’s precise chemical behavior.
+4. A working Thundercoil cell has two isolated reservoirs, one containing Totoafi-bearing charge medium and the other containing Dothwebia-bearing coupling medium. A controlled energy-transfer interface joins their effects only while producing a commanded discharge. Accidental common contact produces uncontrolled fluid lightning.
+5. Totoafi is the actual energy supplied to every Thundercoil weapon and every powered engine. Dothwebia does not independently fuel an engine; it functions as a fictional coupling/reaction partner that enables Totoafi’s potential to be released in a controlled manner. No “optional Totoafi catalyst,” deity-fed auxiliary battery, perpetual aether motor or self-powered Dothwebia replacement is valid under this revision.
+6. Magic, psionics, enchantments and engine power are related in the setting but remain different game systems. Aether powers spells, Focus powers psionic disciplines, Breath powers bodily effort, and Totoafi is the consumable physical energy supply of Thundercoils and engines. The Aza’raan inherited Uxrowoiye psionic gift is real, but it does not mean an Aza’raan provides free electrical fuel to a machine.
+
+Consequences for old documents: “divine ichor,” “fresh godblood,” “prayer resonance,” “hunger ash,” “divine voltage,” “god-source multiplier,” “god-specific ichor coefficients” and “harvest from imprisoned deities” must not describe this material as objective fact. Replace with mineral grade, lattice coherence, psionic response, waste residue, cell potential, ore provenance, batch variability and resource extraction. The larger world’s deities, religious practices, moral choices and Iron Dominion remain relevant, but none is chemically necessary to produce Totoafi.
+
+THE TECHNOLOGY FAMILY
+
+Totoafi ore -> refined Totoafi charge stock -> isolated Totoafi chamber
+Dothwebia ore/spring recovery -> purified Dothwebia stock -> isolated Dothwebia chamber
+Two chambers -> governed coupling interface -> energetic “liquid lightning” state
+                             |-> Thundercoil barrel / conductive edge / arrow field
+                             |-> stationary generator / traction engine / ship propulsion
+                             |-> lift lattice / industrial actuator / transit power grid
+
+A “cell” is not merely a conventional battery that happens to use a colorful additive: it is a two-element assembly whose usable charge originates with Totoafi and whose stable operation depends on controlling its interaction with Dothwebia. Device chemistry remains fictional; this is not a recipe.
+
+
+01. ELEMENTS, ETYMOLOGY, GEOLOGY AND SOURCING
+--------------------------------------------
+
+1.1 TOTOAFI — NATURAL PSIONIC ELEMENT
+
+Classification: native Aza’ran psionically active element. Its mundane room-temperature state, exact crystal structure, periodic-table position and spectral data are not specified in the supplied resource guide. Until author-approved, describe refined Totoafi as “mineral stock” or “charge-bearing compound,” rather than asserting that every deposit is crystalline, liquid or metallic. Mining and alchemical incorporation ARE specified. Its defining property is a stored/reactive psionic energy potential that technology converts to current, pressure, coherent arcs or powered fields.
+
+Authorial origin of name: *toto* + *afi*; interpreted evocatively as blood/sap + fire. Because “Ichor” is an English interpretation of Totoafi, a translator might write “Ichor-powered engines.” That sentence refers to mined Totoafi, never to a god’s bodily fluids. In-world scholars may dispute metaphor and etymology without changing the resource’s physical nature.
+
+Ore model (PROPOSED): Totoafi-rich strata occur in geologically meaningful veins, seams and pockets in Aza’ra; mine value depends on extractable concentration, stability, accessibility and the cost of remediation. This is a design framework, not a newly canonized map of deposits. Actual occurrence by province must await a verified resource/geography index; do not fabricate named mines or historical monopolies.
+
+Physical and fictional signatures (PROPOSED): inactive rough ore may be visually ordinary; refined charge stock responds to a calibrated psionic test field. Proximity to active equipment may induce a faint pressure behind the ears, a threadlike cyan flicker in nearby conductive ornaments, or a low tactile hum. Those signals are not proof of supernatural sentience. Grades vary in lattice coherence, purity, inclusion density and response latency. Neither normal emotions nor worship directly create fuel.
+
+1.2 DOTHWEBIA — ESTABLISHED RESOURCE GUIDE ENTRY
+
+Aza’raan name: Dothwebia
+Category / State: Liquid Metal
+Appearance (Short): Silvery liquid
+Typical Location on Aza’ra: Hot springs
+Earth Analog / Notes: Mercury analog
+Resource ID in the attached dataset: resource-azaraan-periodic-table-elements-dothwebia
+Source status there: PRESERVED_FROM_ORIGINAL_RESOURCE_GUIDE.
+
+The mercury comparison is useful for visual style: dense-seeming silver pools, shimmering droplets, reflective movements, and specialized containment. It is NOT authority to substitute elemental mercury in real life. For gameplay, treat uncontained Dothwebia as a hazardous industrial material with fictional exposure rules. Its literal terrestrial density, boiling point, toxicity and electrical resistance are unspecified.
+
+1.3 DIFFERENCE BETWEEN FUEL AND COUPLING MEDIUM
+
+Totoafi supplies finite potential energy; Dothwebia enables a precise reaction channel. When engineers state “the cell has run out of power,” they mean its Totoafi charge capacity has been consumed or cannot be safely extracted. When they state “the silver side is exhausted,” they mean its Dothwebia coupling stock has been fouled, dispersed or reached a service limit. Dothwebia can be recycled in some models, subject to loss and maintenance; that recovery is NOT infinite creation of Totoafi energy.
+
+The visually liquid lightning generated at contact is a hybrid fictional state: bright flowing fluid or pseudofluid with a luminous current sheath and a short-lived, visibly crawling charge path. It may cling to a shaped field, spray as droplets, or remain concentrated as a narrow arc. It is not necessarily bottled lightning, electrical plasma alone or molten Dothwebia alone.
+
+1.4 PROVENANCE AND OWNERSHIP
+
+Each charge lot retains: deposit or vendor provenance; refining batch; tested coherence; tested Totoafi purity; Dothwebia phase quality; contaminant rating; safety certification; inspection date; disposal requirements; current owner. These fields support trade, theft, corruption, labor stories and technical investigation. The author has not assigned mine monopolies or exact commodity prices here; those require economic and geographic approval.
+
+
+02. REACTION PRINCIPLE AND POWER-CELL ARCHITECTURE
+-------------------------------------------------
+
+2.1 REQUIRED CHAMBERS
+
+A standard Thundercoil cell consists of: (A) a Totoafi charge reservoir; (B) a physically separated Dothwebia reservoir; (C) an isolation barrier and metering governor; (D) a sealed fictional transduction chamber; (E) a power-output path feeding a coil, field channel or engine; (F) heat management; (G) a quench/isolation path; and (H) a maintenance indicator. None of these components permits bulk Totoafi/Dothwebia contact while the weapon is idle. At firing, only the governed functional portion becomes reactive. This description defines fictional architecture, not practical construction dimensions.
+
+            [TOTOAFI CHAMBER]      [DOTHWEBIA CHAMBER]
+               potential                 coupler
+                    |                       |
+                [meter]                 [meter]
+                    \                     /
+                     [governed interface]
+                               |
+                     [liquid-lightning core]
+                               |
+                     [coil / lens / lattice]
+                               |
+                       useful output
+                           + heat
+
+2.2 THREE VALID OPERATING STATES
+
+IDLE: substances segregated; meters sealed; minimal standing power. No discharge. A damaged casing still presents contamination risks.
+
+ACTIVE: the governor admits calibrated portions into a restricted coupling field. Totoafi energy is released through Dothwebia-enabled conversion; the output is conducted to a Thundercoil, blade, generator, pump or propulsion lattice. The cell loses usable charge and accumulates heat debt.
+
+BREACH: separation fails, internal field containment collapses, or the controller demands more than the rated load. Liquid lightning escapes its intended circuit. The fictional result depends on stored charge, geometry and protection: flash, localized shock, bursting housing, ruined coil, or hazardous spill. Never assume a universal lethal detonation.
+
+2.3 WHY ALL ENGINES USE TOTOAFI
+
+A sail, wheel, oar and spring are not independent powered engines. A gear-driven system can transmit force mechanically, but when a setting machine is called a powered engine, the force-producing energy comes from Totoafi. Steam, compressed working fluid, flywheels, shafts, pistons and lattice fields may be intermediate forms of work; they are not alternative primary fuels in the current canon. A locomotive may still look and sound like steam engineering, because Totoafi heats, drives and stabilizes its working cycle. A skyship’s sails may catch actual wind and reduce energy demand, but its engine’s power still comes from Totoafi. Design all propulsion records so that the fuel-source field reads Totoafi; if a system uses Dothwebia it is a coupling input, not a second fuel-source line.
+
+2.4 CELL VS ENGINE
+
+CELL: finite reserve and maximum safe rate of conversion.
+ENGINE: the machine that uses cell or tank energy to supply mechanical, electrical or psionic-field work.
+DISCHARGE: the selected output effect (arc, projectile acceleration, lift, light, traction, heat, etc.).
+
+A ship could carry a large twin-reservoir reactor rather than hundreds of tiny cartridges. It still obeys the same Totoafi/Dothwebia isolation rule wherever the direct liquid-lightning coupling interface is used.
+
+
+03. MEASUREMENT SYSTEM AND DIMENSIONAL CONSISTENCY
+--------------------------------------------------
+
+Use SI-like engineering units behind the scenes, but keep most player-facing numbers small and game-readable. Values marked “J-eq” or “MJ-eq/kg” are hypothetical Aza’ran energy equivalents; they do not identify an actual substance or provide an experimentally real reaction energy. The fiction need not claim Earth chemistry reproduces them.
+
+SYMBOL / MEANING / UNITS
+m_T       mass of usable Totoafi charge stock             kg
+m_D       mass of usable Dothwebia coupling stock          kg
+r_D       fictional Dothwebia requirement per Totoafi mass  kg D/kg T
+m_T,act   Totoafi mass able to participate in this cycle   kg
+u_T       modeled Totoafi grade energy density             J-eq/kg
+p_T       effective purity / recoverable fraction          0..1
+c_T       lattice coherence / calibrated response factor    0..1
+eta_r     release / transduction efficiency                 0..1
+eta_o     output-stage efficiency                           0..1
+eta_c     pack and governor efficiency                      0..1
+E_T       total available raw Totoafi potential             J-eq
+E_use     useful delivered energy                            J-eq
+P         delivered power                                    W-eq = J-eq/s
+V_c       fictional cell potential                           V-equivalent
+I_c       circuit charge current                             A-equivalent
+sigma     effective path conductivity                        S/m-equivalent
+R         electrical path resistance                         ohm-equivalent
+L         current path length                                m
+A_cond    conducting cross-section                           m^2
+H         accumulated thermal debt                            J-eq
+Q_heat    heat rejected by converter                          J-eq
+C_th      heat capacitance for machine subsystem             J-eq/K
+T         temperature proxy                                   K-equivalent
+P_cool    heat rejection rate                                 W-eq
+F         force, thrust or recoil                             N-equivalent
+v         travel speed                                        m/s
+m_dot     mass flow rate                                      kg/s
+rho       working-fluid density                               kg/m^3
+A_exit    nozzle / thrust reference area                     m^2
+p         pressure                                            Pa
+W         craft weight                                        N
+L_a       aerodynamic lift                                    N
+L_ps      powered psionic-lattice lift                        N
+B         buoyant force                                       N
+D         drag                                               N
+S         exposed wing, sail or hull reference area          m^2
+C_L,C_D   lift/drag coefficients                              dimensionless
+alpha     conversion or coupling efficiency                  dimensionless
+R_b       game burst radius                                   m of narrative space
+Exposure  scene risk counter from Rise combat rules          0..6
+
+Never use Pi to mean both purity and potency. In this revision p_T means purity; a separate grade score G_T denotes the ordinal index. Use Q_heat for heat and q_e for charge so they cannot be confused. A quantity named Risk is a dimensionless score, not a pressure/force unit. Mathematical coefficients with invented psionic meaning must be labeled fictional; real formulas alone do not predict them.
+
+03.1 SMALL-POOLED RISE GAME RESOURCES
+
+Vitality = 18 + 3*Vigor + 2*Resolve.
+Breath = 5 + 2*Vigor + Finesse.
+Aether = 4 + 2*Attunement + Resolve.
+Focus = 4 + 2*Resolve + Awareness.
+
+No device silently spends Focus or Aether simply because it uses Totoafi. A player may consciously combine a trained spell or psionic technique with a tool; the separate costs are explicitly declared. The four energy systems are not synonyms.
+
+
+04. MATHEMATICAL ENERGY MODEL AND CHARGE BOOKKEEPING
+----------------------------------------------------
+
+4.1 THE CELL’S AVAILABLE CHARGE
+
+m_T,act = min(m_T, m_D / r_D)
+E_T = m_T,act * u_T * p_T * c_T
+E_use = E_T * eta_r * eta_c * eta_o
+P_use = E_use / t_discharge
+
+Here r_D is a fictional bookkeeping requirement for the selected converter architecture. It is NOT a real chemical mixing ratio; all numerical values in the worked examples are arbitrary game simulation coefficients. If Dothwebia is reused by a reversible coupling interface, its stock is a service-capacity constraint rather than permanently burned fuel, but m_T,act still may not exceed Totoafi physically on hand. In particular, setting m_T = 0 makes E_use = 0 in ALL valid powered-device models.
+
+Example for illustrative scaling (PROPOSED, game-only): m_T = 0.050 kg; u_T = 1.0 MJ-eq/kg; p_T = 0.90; c_T = 0.95; eta_r = 0.75; eta_c = 0.85; eta_o = 0.70; adequate Dothwebia. Raw grade potential 50 kJ-eq; quality-adjusted potential 42.75 kJ-eq; delivered useful energy ~19.08 kJ-eq. The device may spend that on several weaker pulses or fewer powerful shots, never on unlimited simultaneous outputs.
+
+4.2 DOTHWEBIA IS THE COUPLER, NOT FREE ENERGY
+
+When Dothwebia becomes too scarce or too degraded to maintain an interface, the usable Totoafi share is throttled, even if the cell contains untouched Totoafi. A silver-side failure may therefore cause a jam rather than an immediate catastrophic discharge. Restoring functional Dothwebia access recovers remaining usable Totoafi potential; it does not create new Totoafi. A spent Totoafi cell cannot be refilled by swapping only the Dothwebia sleeve.
+
+4.3 GRADE INDEX (PROPOSED)
+
+G_T is an inspection shorthand, not an immutable periodic property:
+G_T = 10 * clamp(p_T * c_T * s_T, 0, 1)
+where s_T is tested stability (0..1).
+
+Grade 1–2: low-intensity lamps, record readers, field diagnostics.
+Grade 3–4: civilian heating, water pumps, small clinic devices.
+Grade 5–6: ordinary Thundercoil cells, tram drives and craft engines.
+Grade 7–8: expedition cells, industrial cranes, rail traction, skyship banks.
+Grade 9–10: highly demanding military/experimental engines; certification intensive.
+
+High purity never means automatic safety: a coherent, exceptionally high-output charge may exceed a weak housing’s designed current and cooling. Grade does not add direct attack damage by itself; a device must have an approved power mode and a matching service rating.
+
+4.4 LIMITS: ENERGY, POWER, RATE AND BURST
+
+E_cell = energy inventory, J-eq.
+P_rated = maximum continuous output, W-eq.
+P_peak = maximum brief output, W-eq.
+t_fire = duration of one output pulse, seconds.
+E_shot = P_shot * t_fire, J-eq.
+N_safe = floor(E_remaining / E_shot), before heat limits.
+
+These are independent. A high-capacity tram tank cannot necessarily make an instant artillery discharge; an extremely powerful small cell may deliver only one controlled pulse. Every power mode must satisfy BOTH energy inventory and rated release constraints.
+
+4.5 CHARGE CONSUMPTION RULE
+
+On declaring a powered shot or strike, reserve its stated charge units. On a successful or failed contact contest, the charge is spent; a miss is not a refund. On a deliberate unpowered melee strike or ordinary arrow shot, spend zero Totoafi charge. Mechanical projectile ammunition and Totoafi charge are separately tracked. A hybrid hit never receives two free full-strength damage instances just because it has a metal blade and a luminous edge.
+
+4.6 PACK SIZE MODEL
+
+A compact pack might carry multiple small pulses, while a sword hilt or compact bow grip uses a slim module. Charge unit (CU) is a PROPOSED game accounting unit, not a standardized mass of ore or a real-world joule. Any accepted device record stores capacityCU and costCU, and the game also stores its optional behind-the-scenes J-eq values. These two scales must be internally reconciled before production but can remain hidden in the character sheet.
+
+
+05. CONTROLLED COUPLING AND FICTIONAL REACTION KINETICS
+------------------------------------------------------
+
+The older compendium uses an Arrhenius chemical-reaction analogy. The new material is not real hypergolic chemistry; interpret a reaction rate as a fictional psionic energy-transfer intensity. Avoid presenting precise reagent concentrations or physical manufacture steps as achievable real science.
+
+R_TD = k_grade * f_T * f_D * A_interface * M_governor * (1 + chi_psi) * (1 - B_block)
+
+R_TD: arbitrary energy-release intensity rating.
+f_T,f_D: normalized availability of each component, each 0..1.
+A_interface: normalized effective active interface area.
+M_governor: commanded opening fraction 0..1.
+chi_psi: fictional bounded local psionic coherence response.
+B_block: blockage, fouling, safety throttling, 0..1.
+
+For game safety, cap R_TD by the installed device’s rated transfer and by remaining Totoafi energy. Temperature and stress may increase uncontrolled intensity on breach, but never permit free energy. The first-order question is not “what proportions make lightning?” but “how much of the stored potential has the game engine authorized for this event?”
+
+An isolating membrane/gate is valuable because it can transfer or condition the charge field while preventing uncontrolled coalescence. A failed seal can create accidental surface arcs that bypass the intended output lens. Storm-brass, rune engraving and other legacy equipment terms may remain aesthetic or fabrication classes if accepted in the resource guide; they cannot supersede Totoafi as the source of energy.
+
+5.1 STATUS BEHAVIOR
+
+Stable isolation: c_T stable; B_block near zero; no outside discharge.
+Dothwebia depletion: f_D falls; output throttles; silver-side service warning.
+Totoafi exhaustion: f_T falls; output fades regardless of how full Dothwebia remains.
+Membrane crossover: insulation quality falls; unpredictable idle leakage; mandatory service.
+Control overload: M_governor above rated control; heat and Exposure rise.
+Cross-contamination: both qualities fall; the resulting fluid lightning loses precision.
+
+5.2 MULTIPLE CELL ARRAYS
+
+P_bank = eta_sync * SUM_i(P_cell_i)
+E_bank = SUM_i(E_remaining_i) - conversion_loss
+
+eta_sync (0..1) represents matching, grounding and governance. Cells do not acquire a “team resonance” infinite multiplier. An emergency bank that isolates one compromised cell loses that cell’s power and stays functional if surviving power meets essential load.
+
+
+06. CONDUCTIVITY, THERMAL DEBT AND OVERLOAD
+-----------------------------------------
+
+6.1 ELECTRICAL ANALOGUES
+
+R_path = L / (sigma * A_cond)
+P_resistive = I_c^2 * R_path
+P_output = V_c * I_c * eta_output
+E_pulse = P_output * t_pulse
+
+The expressions clarify three different faults. Narrow/corroded conductors raise loss and heat; excessive current heats the circuit quadratically; a bright visible arc does not prove that the target received high useful impulse. Use a current-equivalent within Aza’ran fiction where the psionic medium is not ordinary electron flow.
+
+6.2 HEAT INSTEAD OF ARBITRARY COOLDOWN
+
+Q_heat = E_released - E_useful - E_stored_elsewhere
+H_next = max(0, H_prev + Q_heat - P_cool * delta_t)
+DeltaT_proxy = Q_heat / C_th
+Cooling_beats = ceil(H_excess / (P_cool * 5 s))
+
+When a device operates for one combat beat, count five fictional seconds ONLY if exact timing matters. There is no real-time button pressing. A heavier weapon can store or dissipate more heat, but it also weighs more and may cost Breath to reposition. Small dagger modules are therefore nimble but not high-capacity artillery.
+
+6.3 OVERLOAD INDEX AND STATE (PROPOSED)
+
+O = P_requested / max(P_rated, tiny_positive_number)
+S_heat = H / H_warning
+HazardIndex = max(O, S_heat) * (1 + contamination + seal_damage)
+
+HazardIndex < 0.8: normal operation.
+0.8–1.0: warmer operation; displayed caution.
+1.0–1.25: power limiter cuts optional modes; no invisible failure.
+1.25–1.5: possible lost shot and local sparking after an announced risk.
+1.5+: emergency quench or containment-breach scene, with an alternative retreat or shutdown method.
+
+These thresholds are game-tuning proposals; the source archive contains no Totoafi-specific tested failure chart. An overload never secretly rolls a standard tabletop d20: if uncertain it uses the existing visible current deck and clearly previewed pressure, or a deterministic hazard threshold for an automatic protective shutdown.
+
+6.4 RELIABILITY
+
+If the pack’s total cycle rating is C_max and it has suffered c_eff weighted cycles, its estimated remaining service fraction is max(0,1-c_eff/C_max). Additional heat, fouling and seal impacts increase c_eff. The engine records specific damaged components instead of granting a permanent generic “curse.” Restoring durability requires approved resources and a repair scene, not a raw Totoafi dose.
+
+6.5 SAFE FAILURE DESIGN
+
+A fail-safe governor defaults to segregating Totoafi from Dothwebia. A heat-quench event spends stored energy to neutralize a local field and can leave an otherwise intact cell unusable until service. Emergency venting is a fiction-level narrative effect; do not define practical, dangerous chemical release methods. Only a destroyed or sabotaged system bypasses this protection without warning.
+
+
+07. LIQUID LIGHTNING: DISCHARGE GEOMETRIES AND VISIBLE PHYSICS
+-------------------------------------------------------------
+
+Liquid lightning is a controlled reactive medium shaped by a Thundercoil or engine lens. It does not have to look like a thin jagged bolt: its masslike flow, persistence, luminous sheath and ability to follow a confined field distinguish the technology visually from conventional electricity and magical spellcasting. Default color for stable standard discharge is vivid cyan (#00FFFF); extra-bright load has a blue-white core. Color is a machine/grade symptom, not proof of a god’s involvement.
+
+DISCHARGE MODES
+• Needle: a tight channel; precision and line-of-sight control, minimal area.
+• Filament: a slender, flexible strand; tethering, work tools and defensive warning arcs.
+• Ribbon: a flat broad sheet; powered sword edge or short defensive curtain.
+• Branch: a main beam that forks toward eligible nearby conductive anchors; use authored target limits.
+• Spray: several contained luminous droplets; close-range shotgun cone or industrial cleaning field.
+• Ring: surface discharge around an established anchor point; board-control and perimeter marking.
+• Pulse: a brief sphere or hemispherical area centered on a mount or location, with defined occlusion.
+• Column: engine exhaust analogue or powered lift discharge; directional force rather than gunfire.
+• Lattice: many coordinated emitters; skyship levitation, factory lift and city grid power transfer.
+
+GEOMETRY AND GAME AREA
+A point selects one target. A line has named endpoint and width. A cone has a stated angle and range band. A sphere has a center and radius. A ring has inner and outer radius; its interior is unaffected unless specified. A path follows a contiguous powered conductor; it cannot jump through every wall. An aura moves with its source; an anchored field stays where installed. A target on an edge counts. Solid obstacles ordinarily interrupt direct arcs; insulated barriers or active wards may reduce impact or prevent contact. These geometric definitions follow the supplied psionics document’s area vocabulary without reclassifying Thundercoil technology as Focus-based psionics.
+
+OPTIONAL FICTIONAL FIELD INDICES
+E_field = V_c / gap (voltage-equivalent per distance).
+JetIndex = (rho * v_jet^2 * d_path) / K_cohesion.
+ArcIndex = max(0, FieldDemand / FieldRating - GroundingQuality).
+GlowIndex = ActiveCharge * IonizationProxy * LensClarity.
+
+The last three are non-dimensional, deliberately fictional worldbuilding proxies. Never calculate real dielectric breakdown or skin penetration from them. They merely answer why a mist disperses, a needle beam reaches farther, or an overloaded coil sheds visible lightning along its case.
+
+PRESENTATION BY STATE
+Idle cell: no large visible arc; perhaps a small indicator.
+Powered but safe: smooth cyan filament, quiet mechanical hum, modest vents.
+Low charge: thinning filament, irregular pulse; accuracy or mode availability falls before sudden total shutdown.
+Dothwebia fault: scattered silver-blue beads along the field, erratic output.
+Heat warning: bright edge fading to cloudy white, bell-like casing vibration.
+Full breach: uncontrolled spidering cyan-white liquid-lightning discharge, scorched fittings and material leakage.
+
+
+08. COMBAT INTEGRATION WITH THE DOCUMENT PACK
+---------------------------------------------
+
+The attached game does NOT use D&D 5e spell slots, initiative, attack rolls, dice damage, or a conventional six-attribute progression. Its relevant anchors are the eight facets (Might, Finesse, Vigor, Awareness, Reason, Resolve, Presence and Attunement), sixteen trained mundane skills, a deterministic 12-token current deck, and one simultaneous coherent tactic per combat beat. Thundercoil weapons must respect that engine.
+
+8.1 UNIVERSAL CONTEST RULE
+
+Current deck = [-2,-2,-1,-1,-1,0,0,0,+1,+1,+1,+2].
+Effort = facet(1..6) + trained skill(0..5) + tool edge(0..2)
+       + genuine preparation(0..2) + committed risk(0..2).
+Margin = effort + revealed current - pressure.
+
+Margin >= 0: bounded declared contact or action succeeds.
+Margin 0..2: narrow result.
+Margin 3..5: clean result.
+Margin >= 6: decisive result; only the specified one decisive bonus is allowed.
+Margin -1 or -2: miss; revised approach available with +1 Exposure.
+Margin <= -3: the announced scene setback applies.
+
+Committed risk costs 1 Breath per point and adds Exposure on failure. The player cannot repeat an identical failed tactic without meaningful change in method, position, information, time or tools. A ready Thundercoil is a tool, not an extra character; it does not fire autonomously in addition to the player’s tactic. Results from all declared opposing tactics are applied simultaneously.
+
+8.2 TARGETING PRESSURE
+
+Physical targeting = 4 + chosen defender stance facet + cover(0..2) + footing(0..1), normally <=13. Moving defenders often choose Finesse; braced defenders might choose Resolve; an unaware immobile target uses stance facet 1. Other engineered problems use authored pressure 4–13. An exceptional pressure of 14+ must be conspicuously identified with an alternate approach available.
+
+For a sticky bomb’s anchor deployment, attacking an enemy with the canister and securing it to the enemy’s gear are TWO distinct questions: the thrown contact must succeed, and the scene must allow the legs to find a viable surface. The player is never guaranteed to affix drills to living skin or magically override armor. A failed surface attachment may leave the device grounded as an ordinary nearby anchored hazard, depending on the announced stakes.
+
+8.3 IMPACT, ARMOR AND CONDITIONS
+
+The source game starts a successful damaging contact with fixed impact 2..8, then adds min(2, floor(max(margin,0)/3)). Apply explicit technique modifiers before defenses. Ward buffers apply first. For mundane physical harm, effective physical absorb plus eligible shield absorb is capped at 5; for arc/field effects apply the appropriate equipment magic ward (not both kinds by default), unless the described output is a purely physical projectile. Damage is max(1, raw impact - effective absorb) for an uncancelled damaging contact. A nondamaging control effect deals 0 damage unless its record explicitly adds impact.
+
+The existing condition IDs to reuse include shocked, stunned, burning, slowed, offbalance, restrained, bound, sundered and protected. Effects must have bounded severity, duration, resistance and removal fields. “Shock” is not automatically paralysis or instant unconsciousness. A target cannot be forced into an irreversible disability by the electrical nature of one weapon hit; that would contradict the document pack’s controlled conditions.
+
+8.4 SKILL SELECTION
+
+• Bow and powered crossbow: Bowcraft + Awareness for aiming, unless a documented alternate physical method justifies Finesse.
+• Conventional sword or dagger: Edgecraft + Finesse, or Edgecraft + Might for a power-driven committed cleave.
+• Thundercoil pistol / handgun / rifle / shotgun: Bowcraft + Awareness for ranged sight-and-release as an explicit proposed skill mapping; the source pack has no separate firearms skill. Any future engineering-specific marksmanship skill requires a documented data migration, not a hidden extra stat.
+• Field deployment and sticky bomb anchoring: Engineering + Reason for deliberate emplacement, or Bowcraft + Awareness for a thrown placement against a moving target. Choose ONE primary comparison for the declared tactic, not one free roll in every relevant skill.
+• Device repair, governor calibration, cooling, fail-safe diagnosis: Engineering + Reason.
+• Fictional Totoafi compound study: Mixtures + Reason; identification and research can use Inquiry as appropriate.
+• Powered grapples or heavy blade leverage: Might + Forcecraft if the scene actually uses the weapon as a lever rather than a blade cut.
+
+8.5 NON-PSIONIST ACCESS
+
+Thundercoil devices can be used by trained people of any ancestry, subject to handling, licensing, resources and access. Uxrowoiye-descended Aza’raans possess innate Uxrowo Palm and Pattern Sense according to the racial documents; they do NOT receive free cartridges, unlimited shock damage or a monopoly on operation. A Psionist may use its separate trained Focus technique alongside machinery only when the technique’s own rules allow it; the combination costs a normal coherent tactic and has both resource ledgers clearly displayed.
+
+8.6 SIMULTANEOUS EXCHANGE EXAMPLE
+
+Attacker: Awareness 3 + Bowcraft 2 + tool edge 1 + preparation 1 = effort 7.
+Target: stance Finesse 2, cover 1, footing 0 -> pressure = 7.
+Current token = +1 -> margin = 1; clean enough for contact, not decisive.
+Powered handgun impact = 4. Enemy magic ward = 1. Actual contact damage = 3 Vitality. One charged pulse is consumed even if the opponent’s simultaneous move prevents a follow-up shot in the next beat. If the weapon’s mode specifies shocked severity 1, resolve the listed target resistance and duration; do not add the condition automatically to every successful hit.
+
+8.7 RANGE VOCABULARY
+
+Near = immediate hand contact; Reach = polearm range or a few steps; Distant = clear line across a site; Scene = whole bounded location. The archive has a few converted weapons with “far”; normalize those to the approved ranged vocabulary at implementation rather than introducing an undocumented fourth range tier. A Thundercoil rifle can distinguish itself from a pistol with authored precision/cover behavior and tool edge, not by declaring a universal real-world maximum range.
+
+8.8 DAMAGE TYPE PHILOSOPHY
+
+A coil-assisted mundane arrow is a physical projectile and faces physical absorb. A purely luminous discharge faces arc/magic ward as appropriate to an engineered energy field. A hybrid sword uses one chosen resolved output: ordinary physical cutting OR a powered electrical mode with its authored ward interaction. Do not apply the full base impact of the steel blade and full powered impact separately, and do not give all Thundercoils an automatic “ignore armor” exception.
+
+8.9 COSTS, RELOADS AND TIMES
+
+The user can see capacity, charged pulses remaining, separate physical ammo, heat, durability, current mode, and whether the device is safe to fire. A crossbow must use a preparatory exchange to reload between bolts, as existing bow rules already require. Changing a sealed cell during a dangerous exchange is itself a coherent preparation tactic. Powered melee devices remain usable as ordinary blades if the power cell is empty, provided their physical edge is intact. The difference is an explicit mode, not a forced dead weapon.
+
+
+09. NINE THUNDERCOIL WEAPON FAMILIES
+-----------------------------------
+
+All weapon numbers in this chapter are PROPOSED expansions designed for the documented 2–8 impact / 0–3 speed / near-reach-distant range scale. All powered modes consume finite Totoafi charge from physically segregated Totoafi/Dothwebia cells. Art direction emphasizes Aza’ran copper/brass/steel, characteristic cyan liquid lightning and original mechanical design; no external franchise objects or gemstone symbols are copied into canon.
+
+09.1 THUNDERCOIL PISTOL — “CINDERGLASS POCKET PISTOL” (working item name)
+
+Identity: smallest one-handed discharge sidearm, intended for stealthy carrying, rapid presentation, and short precision contacts. It is DISTINCT from the heavier standard handgun. A narrow forward guide and compact double-reservoir magazine create a thin droplet-bearing arc. The grip shows TWO slim windows: pale cyan Totoafi reserve and reflective silver Dothwebia reserve, visibly separated by a dark band. The front coil resembles a polished copper spiral around a needle-length muzzle lens, not a conventional firearm chamber.
+
+Base game profile (PROPOSED): impact 3; speed 3; reach distant; mass 2; durability 8; comfortable facet Awareness 2; charge capacity 6 CU; standard pulse cost 1 CU; baseline tool edge 1 while maintained. Normal Fire is one targeted line/point contact. On decisive margin 6+, allow the player to choose a narrow signal trace (mark revealed for one beat) OR a momentary offbalance severity 1 where applicable, not both. A shock-control dial trades damage for a shocked condition with listed resistance. The shot does not pass through solid scenery without an explicit special mode.
+
+Balance: lower base impact than bows and crossbows, minimal carry burden, little cooldown, inexpensive charge per contact; no automatic second attack from speed 3. The source archive’s speed-3 rule gives +1 preparation for a defensive tactic when ready, not bonus shots. The pistol can have a cosmetic holster or concealed compartment, but concealment is a contested Stealth situation.
+
+Energy character: thin fast pulse, small HeatDebt per shot, low stored capacity. A player may fire standard, warning (non-damaging) or calibrated shock modes; each uses a record-specific charge cost. A warning shot cannot gain combat damage simply because a target is nearby. Tool/repair interactions: clean lens, inspect cell segregation, replace worn governor, check grip seal after immersion.
+
+09.2 THUNDERCOIL HANDGUN — “QUAYLINE SERVICE HANDGUN”
+
+Identity: the standard sidearm. Compared with the pocket pistol, it has more coil length, more reserve, a stable two-hand bracing option, and a visible heat sink behind the barrel. It is a single-hand weapon when used normally; braced use is a different coherent tactic offering actual preparation, not a free damage multiplier. It is not just a renamed pistol skin.
+
+Proposed profile: impact 4; speed 2; reach distant; mass 3; durability 12; Awareness minimum 2; 10 CU capacity; standard shot 1 CU; precision channel 2 CU. A normal shot is one narrow point/line effect. Precision channel can reduce an authored soft-cover penalty by 1 at the cost of +1 CU and 1 HeatDebt, never reduce all armor to zero. On a decisive contact, “settled hand” may apply offbalance 1 to an eligible target or leave a visible conductive trail usable as evidence for one scene; choose once.
+
+Firing aesthetic: cyan liquid-lightning is squeezed along three helical rings, exits as a coherent luminous bolt and briefly threads back into the muzzle lens. The rail catches a silver reflection from Dothwebia without spraying the actual silver liquid into every shot. Exhaust is a controlled halo. It is not Dothwebia ammunition; the reactive charge is created by the Totoafi-powered interface.
+
+Operational role: reliable city watch or expedition arm, higher shot economy than pistol, moderate repair burden. Low-charge mode is usable for signaling or nonlethal equipment interruption; a bare success cannot permanently damage complex life support unless the scene has disclosed that objective and its risks.
+
+09.3 THUNDERCOIL RIFLE — “STORMLINE NEEDLE RIFLE”
+
+Identity: long two-hand precision channel for distant threats, technical sabotage targets and high-cover engagements. A larger guide lattice stabilizes liquid-lightning streams without making the projectile a conventional bullet. A long barrel does NOT confer unlimited power; it improves coherence, sight geometry and cooling length. A finned shoulder rest steadies the user, while a silver feedback sight warns of Dothwebia-side contamination.
+
+Proposed profile: impact 6; speed 1; reach distant; mass 5; durability 16; Awareness minimum 3; 8 CU capacity; shot cost 2 CU; focused penetration mode cost 3 CU. Two hands occupied. Aimed-fire preparation may be earned by actually spending a beat observing or bracing; it is not always-on +2. Decisive effect: choose target an exposed fitting to mark sundered severity 1 on an eligible MACHINE, or cause a brief partial cover collapse if the site description explicitly allows it. No free pass-through of people and armor.
+
+Differentiation: fewer shots per cell, more predictable target channel, worse quick repositioning. Attempting a close-range shot into a grappling enemy must declare a valid line and accept applicable positional pressure. The rifle’s visual discharge resembles a bound cyan thread that tightens at successive barrel rings then pulses toward the aim point.
+
+09.4 THUNDERCOIL SHOTGUN — “BREAKWATER FANCASTER”
+
+Identity: close-to-mid-range broad liquid-lightning projection, valued for door control, ward clearing, defensive crowd dispersal and fighting threats that approach in groups. Instead of shooting real pellets, the device divides one Totoafi discharge into several short-lived luminous lobes directed by a forked manifold. It is not eight separate attack actions.
+
+Proposed profile: impact 5 against one legal target; speed 0; reach distant but effective cone occupies the near-to-reach bands by default; mass 6; durability 16; minimum Might 3 or Awareness 3 when braced; 6 CU capacity; cone blast costs 2 CU. Cone: 60 degrees from the muzzle to the near/reach boundary within the same scene; user can select a narrower, point-mode pulse instead. The authored cone can affect at most THREE independently eligible occupants at full strength; each target uses its own defense and line-of-sight, with the same declared technique and a deterministic single shared current token. This is a balance proposal, not an extra deck rule canonically established for all weapons.
+
+Mode A — Fan: impact 4 to each contacted occupant, no target beyond permitted cone. Mode B — Push: no Vitality damage; eligible contacted targets suffer offbalance 1, or one large target is displaced one narrated step if its resistance fails. Mode C — Saturation: a short ribbon across a doorway, creating a one-beat hazardous line; it requires a physically possible anchor and 3 CU.
+
+No friendly-fire immunity: allies within a dangerous area are valid occupants unless behind an actual barrier or the device’s explicitly paid controlled shaping effect applies. Recoil and hot manifold require recovery; repeated use adds heat. It is not superior to the rifle at long range or to the dagger for concealed work.
+
+09.5 THUNDERCOIL STICKY BOMB — “FOUR-SPUR CLINGMINE”
+
+Identity: SMALL thrown anchored field device REPLACING a grenade, not an additional grenade class. It descends as a compact sealed capsule. On impact, FOUR hinged arms spring outward and use fictional microdrilling tips to grip the struck compatible surface. The arms are stabilizing anchors; they are not independent attack drones, spider legs for locomotion, or a spreading minefield. After the anchored state is confirmed, the device can produce one contained Totoafi-powered liquid-lightning discharge in an authored spherical, ring or targeted machinery-disruption mode. Full design in Section 10.
+
+Proposed profile: impact 0 on impact if deployed as a hazard; speed of thrown handling 2; range distant when thrown by skilled user, but final effect centered on anchored site; mass 1 each; durability 8; expendable unit with a separate Totoafi compartment and Dothwebia chamber; reserve 4 CU; primary triggered pulse costs all 4 CU. In a deliberately direct hit with the canister, treat impact 2 as an ordinary thrown object INSTEAD of the later field if the player elects not to arm; this does not double-dip.
+
+Primary effect: a sphere of radius 2 m-equivalent narrative scale around an actually secured mounting point, lasting one beat, with either damage impact 4 OR shocked severity 1. A ring variant (0.5 to 2 m inner-to-outer) protects the immediate central pocket from the field, useful for immobilizing a small machine without harming its internal operator when the scene geometry permits. These are game geometry labels, not estimates of a real explosive blast. An unattended device can be located, disarmed or isolated by multiple approaches. The decision to deploy into a crowded scene previews bystander risk.
+
+09.6 THUNDERCOIL SWORD — “VANTAGE COILBLADE”
+
+Identity: full-length steel blade, conventional physical strike when unpowered, with a hollow decorative spine containing two separately sealed slim stocks and a serpentine field rail. When powered, controlled cyan liquid-lightning runs OVER the edge like a luminous second profile, not through the wielder’s hand or through an invented gem in the pommel. A segmented guard routes accidental charge away from the user's grip in fiction.
+
+Proposed profile: physical impact 5; speed 1; reach near; mass 4; durability 12; minimum Might 2 or Finesse 2 depending on handling; charged capacity 8 CU. Power mode Edge: spend 1 CU on the declared strike, replacing its ordinary profile with impact 5 arc/contact and one possible shocked 1 rider on a decisive margin, subject to resistance. Power mode Arc-Guard: spend 2 CU and a defensive tactic, gaining a protected severity-1 contact buffer against one directed charged strike for that beat; no free attack. Power mode Sever Line: spend 2 CU for an Engineering-assisted cut of an eligible conductor or weak machine fitting at an authored pressure.
+
+Design principle: neither swords nor daggers become lightning guns by swinging; they apply only within reach and cannot create free ranged arcs. An empty cell leaves a fully usable, repairable sword. Power modes require a functioning insulator, intact Dothwebia separation and available Totoafi.
+
+09.7 THUNDERCOIL DAGGER — “WHISPERPIN COILDAGGER”
+
+Identity: compact edge and puncture tool with an extremely short field guide along one side. A textured dark-metal hilt hides TWO slivers separated by a visible insulated seam. Its powered state produces a quiet beadlike cyan edge capable of tracing circuit faults and making precise contact, not a large glowing machete. Useful for stealth or the engineer's emergency line-break tool.
+
+Proposed profile: physical impact 3; speed 3; reach near; mass 1; durability 8; minimum Finesse 2; capacity 4 CU; powered contact 1 CU. Charged mode has impact 3 and chooses either shocked 1 on a decisive eligible contact OR a detectable conductive signature for a subsequent Inquiry action. A deliberate device-service mode can interrupt one exposed conductor for a beat at pressure shown by the scene; this is a problem-solving tool, not an automatic anti-machine kill.
+
+Tiny reserve means bursts are expensive and close-range risk is high. Compared with a sword it offers portability, concealment and fine control; compared with a pistol it cannot strike at distant range. Its existence does not remove ordinary knives from the item catalogue.
+
+09.8 THUNDERCOIL BOW — “SKYTHREAD CHARGE BOW”
+
+Identity: a mechanically recognizable bow that uses string tension to propel a REAL arrow. Totoafi does not replace drawing, arrow supply or the user's Bowcraft. A compact two-reservoir cell in the grip energizes filigreed limb rails; during a powered release, the arrow receives a brief cyan sheath and an electrically coherent path of travel. The power-cell and Dothwebia stock remain on the bow, not inside every arrow.
+
+Proposed profile: normal unpowered arrow impact 5; speed 1; reach distant; mass 3 (plus a cell module); durability 12; minimum Awareness 2; 8 CU reserve. Normal shot costs one arrow and 0 CU. Charged shot costs one arrow and 1 CU, replacing the hit's damage handling with a charge-assisted impact 5 field/physical hybrid as designated on the selected ammunition; the player cannot apply both full physical and full arc impacts. Tether-mark shot: 2 CU and a specially compatible arrow, on decisive contact briefly reveals a trace or aids one following engineering interaction instead of dealing extra damage.
+
+Bow identity is preserved by its lower material complexity, ability to function without Totoafi, recoverable arrows when narratively possible, and dependence on actual bow draw. The power boost affects precision, stable arc, or control—not effortless homing missiles or infinite ammo. The source archive’s Skyhook Bow and Tidesail Bow remain valid mundane alternatives and balancing anchors.
+
+09.9 THUNDERCOIL CROSSBOW — “HARBOUR-LATCH COILBOW”
+
+Identity: rigid stock, mechanical bow limbs and a spring/spindle spanning system, augmented by separated Totoafi and Dothwebia chambers and a coil sleeve along the bolt track. The bolt is tangible and can be recovered or broken, and an empty cell still permits unpowered firing. Its engineering style emphasizes deliberate loading and high-stability delivery rather than automatic repeating fire.
+
+Proposed profile: ordinary impact 6; speed 0; reach distant; mass 6; durability 16; minimum Awareness 3; reserve 10 CU. Ordinary shot: one bolt, 0 CU. Powered shot: one bolt, 2 CU, impact 6 with a field rider on an explicitly compatible tip; charged suppression mode: one bolt, 3 CU and a declared one-target machine-interruption outcome instead of extra damage. On decisive contact, eligible target becomes offbalance 1 or the bolt anchors a thin trace to an exposed machine part; choose one.
+
+RELOAD RULE: exactly as the source game states for crossbows, a preparatory exchange is required between shots. The Totoafi-powered track does not waive this for free. A special future rapid-spanning upgrade would have to show its actual tradeoff and still obey the one coherent tactic per beat; it cannot create a free attack stream. The Spindle Crossbow and Harbor Crossbow remain separate existing catalogue records.
+
+09.10 QUICK COMPARISON
+
+Type                 Impact  Speed  Reach                  CU/cell  CU/powered attack  Physical ammo
+Pocket pistol          3      3    distant                    6          1             no
+Service handgun        4      2    distant                   10          1             no
+Needle rifle           6      1    distant                    8          2             no
+Fancaster shotgun      4/5    0    near/reach cone            6          2             no
+Four-spur clingmine    0/4    2    thrown; 2m field          4          4             no
+Coilblade sword        5      1    near                       8          1             no
+Coildagger             3      3    near                       4          1             no
+Chargethread bow       5      1    distant                    8          1             yes, arrow
+Latch coilbow          6      0    distant                   10          2             yes, bolt
+
+For all profiles: impact is the starting record impact, not final damage; armor applies; margin may add up to 2; speed is not shots/beat; range is abstract unless an area template needs spatial measurements; counts are proposed balance data; all powered attacks ultimately require Totoafi. A clingmine does not directly deal its effect at time of surface contact if its deployment/arming has not yet completed.
+
+
+10. FOUR-SPUR CLINGMINE: VISUAL AND BEHAVIORAL DESIGN
+----------------------------------------------------
+
+10.1 REFERENCE ANALYSIS
+
+The reference is the Kindergarten injector from the animation Steven Universe: tall articulated structures, a slender main body, drilling/penetrating elements and spiderlike jointed appendages. The source material compares the silhouette to a bacteriophage, with a central drill and smaller drills near the limbs. The movie’s separate large injector has a different silhouette; do not import its pink gem cap, storytelling purpose or alien chemical payload. For this game, borrow only the idea of a device that lands, unfurls multiple stabilizing appendages, takes hold, and performs a localized energy-delivery event. The result must read as original Aza’ran technology, not an exact miniature of a recognizable television prop.
+
+Research used for appearance (noncanonical external design references):
+https://steven-universe.fandom.com/wiki/Injectors
+https://steven-universe.fandom.com/wiki/Injectors/Gallery
+https://steven-universe.fandom.com/wiki/Spinel%27s_Injector
+
+10.2 DISTINCTIVE AZA’RAN VISUAL SPECIFICATION
+
+Body: palm-sized elongated hexagonal brass/black-steel sealed pod, not a grenade sphere. Its eight-sided collar echoes the segmented ribbing of a ship’s galvanic keel. A narrow cyan vertical gauge shows Totoafi reserve; a narrow silver second gauge shows the Dothwebia service side. Between them a visibly unlit dark seam indicates isolation. A bevelled triangular front face provides a direction-of-attachment indicator. The top has a low flat industrial cap; absolutely no faceted magical gemstone.
+
+Four arms: exactly FOUR, folded diagonally along four of the pod’s sides at rest. Each has one elbow joint and a short fictional drilling foot. When unfolded, they form an asymmetrical mechanical flower/X shape that presses the pod body toward the contacted surface. On hard stone the tips leave short curling spiral score marks; on iron fittings they enter existing seams where plausible. They are not tentacles, living limbs, traction legs or autonomous hunters.
+
+Surface behavior: thrown pod strikes a surface; a permitted surface-contact event latches the first two arms as a stabilizing pair, then the remaining two brace. The arms drill into the surface on which it landed—wall, hull, door, floor, roof or appropriately described armor—only if that surface is drillable under scene rules. Impossible materials can resist; moving targets may shake it loose. The arms do not indiscriminately burrow into creatures. The drill effect is an abstract gameplay state and visual motif, not a real drill design specification.
+
+Center: a sealed arc well illuminates just before pulse discharge. Liquid lightning bulges into a contained cyan ring around the pod, then spreads into its selected geometry. Normal operation leaves the Totoafi and Dothwebia still within their separate cartridge systems until the governed internal interface calls for the single output event.
+
+Scale: small enough for a character to throw or conceal among ordinary gear, not a tall injector, portable turret or explosive barrel. A damaged unit may display a silver weep and a cyan unsteady flicker; that visual warning gives nearby characters a chance to retreat or disable it.
+
+Sound: soft arm-opening clack, four distinct scratch-drill ticks, a sustained narrow hum during arming, and one rounded crackle at discharge. Visual effects should not copy Steven Universe logos, silhouettes, gemstone housings or sound assets.
+
+10.3 DEPLOYMENT STATE MACHINE
+
+STATE 0 — STOWED: arms folded; coupled output disabled; safe transport.
+STATE 1 — THROWN: one coherent combat tactic targets a valid location; thrown ammunition/item leaves inventory hand.
+STATE 2 — LANDING: test/resolve the declared landing contact; location is fixed unless the impact carries the pod onward.
+STATE 3 — FOUR-SPUR EXTENSION: the four arms unfurl and attempt to drill into the impacted surface. A viable attachment requires an authored drillable anchor, not an invisible automatic success.
+STATE 4 — ANCHORED/ARMED: fixed center, visible indicator, possible interaction to disarm, relocate, cover, wait or move clear.
+STATE 5 — DISCHARGE: on the selected authorized trigger event, Totoafi and Dothwebia are coupled inside the regulated output stage and ONE selected effect is resolved.
+STATE 6 — EXHAUSTED: reserve 0 CU, discharge disabled, housing salvage/contamination rules apply.
+STATE X — JAMMED / SHED / DEFUSED: when failure or counterplay intervenes, no automatic damage; display exact state and object location.
+
+The trigger is a fiction/UI state selection (immediate on the next available exchange; programmed scene condition; deliberate operator command when supported). No instructions for actual detonators, remote triggering electronics or explosive compounds are provided. An anchored device is a counterable game object, not an unpreventable area damage marker. In stealth scenes, drilling noise may reveal its location before firing.
+
+10.4 AREA EFFECTS AND BOUNDARIES (PROPOSED)
+
+Default sphere: 2m-equivalent radius; every eligible occupant with a physical line into the field is a candidate. A user choosing damaging arc gets impact 4; a user choosing control gets shocked severity 1 on a successful/resisted outcome and zero automatic Vitality damage. An actor behind a substantial uninterrupted wall is not affected just because it is mathematically close.
+
+Disc/ring: interior radius 0.5m, exterior radius 2m. Occupants inside the inner radius are unaffected by the designed ring; any uncontrolled breach overrides that shape and triggers a separate announced hazard. A ring may cut a conductive line across a doorframe while leaving a sealed central mechanism readable.
+
+Equipment pulse: target one connected eligible exposed machine assembly rather than living occupants; if successful, impose one-beat interrupted or sundered-1 effect; the machine retains alternate shutdown, manual bypass or replacement routes. A vehicle hit does not instantly explode, lose all lift or become totally disabled unless the quest author deliberately sets and warns that stake.
+
+10.5 SITE PRESSURES (PROPOSED)
+
+A stable timber wall with visible grain and accessible beam: anchor pressure 6.
+Exposed ordinary masonry with a clear joint: pressure 7.
+Hard industrial plate with a documented seam or fitting: pressure 9.
+A shaking vehicle, flooded wall, slanted slick hull or dodging shield: pressure 10–12, modified by disclosed footing/cover and real approach.
+Sealed, highly resistant or magically protected armor with no foothold: the anchor may be impossible; require new method, not secretly pressure 30.
+
+These pressures are illustrative and must be overridden by specific authored scene conditions. On a miss, describe bouncing, skid, arm slip or guard closure, not arbitrary damage to every creature.
+
+10.6 DISARMING AND FAIR PLAY
+
+Counterplay must include at least two of: notice indicator; retreat from area; shelter behind grounded nonconductive cover; engineer/quench it using proper tools; jam the arms; remove a mounting panel; disable the operating character; wait out a visible warning. Engineering dismantling uses one tactic with a stated pressure and exposure. A failed disarm cannot silently trigger an unseen world-ending blast; the prior UI should describe escalating field instability, which is an ordinary scene hazard.
+
+10.7 ADVERSARIAL DEPLOYMENT AND CONSENT
+
+Do not attach this device to a civilian or animal without reflecting appropriate consequence, autonomy and intervention routes. An armed opponent can attempt to shake, cut, wedge, unbolt or hide it. If players choose a pacifist route, using the field only to shut a machine is genuinely viable. It cannot bypass the game’s “alternative objective/retreat” encounter design merely because it is powerful technology.
+
+
+11. CELL GRADES, EQUIPMENT, MAINTENANCE AND UPGRADES
+---------------------------------------------------
+
+11.1 THREE DISTINCT REPLACEABLE STOCKS
+
+Totoafi stock: finite charge fuel. Its field is `fuelAmount` and `remainingEnergy`.
+Dothwebia stock: coupling/working material; its field is `couplerHealth` and `serviceRemaining`.
+Mechanical cell housing: durable assembly; its fields are `durability`, `sealIntegrity`, `heatDebt`, `ratedPower` and `certification`.
+
+Purchasing a replacement housing does not necessarily refill its Totoafi. Installing more Dothwebia without Totoafi never charges a weapon. An enchanted sword is not automatically an engine and must not be assigned free Totoafi by virtue of its Aether. These distinctions prevent double-counting inventory and artificial resource conversion exploits.
+
+11.2 RECOMMENDED CERTIFICATION FAMILIES (PROPOSED)
+
+Civic Blue: low-output indoor and emergency-cell equipment; routine inspection, shallow pulse limits.
+Guild Cyan: shop, transport and ordinary field tools; tested midrange output.
+Port Silver: vehicle auxiliary engines, bulk power distribution and marine service; dock inspection.
+Rail Copper: railway traction banks and industrial generators; line and cooling inspection.
+Skywake Teal: skyship lift, cruise and emergency hover; redundant reservoir and ground-fault review.
+Crown Storm: high-output military and dangerous experimental drives; operator certification, strict power/heat logging.
+Quarantined Fault: any grade showing seal breach, contamination or unverified provenance; not a secret “ultra-pure” premium tier.
+
+Labels are administrative proposals, NOT evidence that a particular settlement, government or guild already adopted them in the lore.
+
+11.3 UPGRADES COMPATIBLE WITH THE EXISTING WEAPON SYSTEM
+
+Existing mundane weapon upgrade ceilings: temper +1 impact (cap 8) and +1 mass; balance +1 speed (cap 3); reinforcement +2 maximum durability. A weapon may have one permanent etched enchantment and one temporary oil. A Thundercoil upgrade occupies a separate *technology module slot* only if an item record explicitly has that slot; it must not manufacture extra enchantment sockets.
+
+Suggested technology modules:
+- Cooler fins: +heat threshold, +1 mass or bulk penalty.
+- Stable governor: reduce contamination/hazard escalation, cost maintenance materials.
+- Precision lens: +1 appropriate tool edge (respect tool edge cap 2), +shorter safe run time or +CU cost.
+- Larger cell: +capacityCU, +mass and vulnerability to theft; never increases raw damage for free.
+- Shielded wiring: reduces environmental shock conduction, increases upkeep.
+- Quick-swap cartridge cradle: cell change may be easier in a safe scene; no automatic extra action under combat rules.
+- Range lattice: better performance against specified weather/obstructions, not infinite range.
+
+An “overcharger” is an optional unsafe configuration whose benefits and risk are previewed; it does not break the 8-impact base scale without explicitly exceptional scenario balancing.
+
+11.4 INVENTORY RECORD
+
+Every item instance must retain unique instanceId, catalogId, owner, mass, count, durability, provenance and possible enchantment ID, per the source. Add optional energy record nested under the instance rather than overwriting identity:
+
+  technology: {
+    fuelSource: "totoafi",
+    coupler: "dothwebia",
+    remainingCU: integer,
+    capacityCU: integer,
+    heatDebt: integer,
+    heatWarning: integer,
+    sealIntegrity: integer,
+    ratedOutput: integer,
+    mode: string,
+    lastServiceEventId: string|null
+  }
+
+This is a SCHEMA PROPOSAL illustrated as pseudodata, not a claim that the supplied production schema already includes these fields. Keep separate ammunition inventory for arrows and bolts; count one unit for each normal or powered shot. Logging source event IDs prevents reload exploits and duplicated firing on save replays.
+
+11.5 REPAIR
+
+A maintenance scene identifies a named failed component. Normal weapon repair uses the source’s rule of restoring 2 durability with listed materials, capped at max. Cell resealing, charge refill and Dothwebia stock service are different service operations with potentially different suppliers. No repair grants infinite Totoafi. Engineering failures expose safe alternate paths: buy replacement, salvage, switch to mundane mode, bargain for help, retreat or use another tool.
+
+
+12. ENGINES, PUBLIC TRANSPORT AND TRANSPORTATION MATHEMATICS
+-----------------------------------------------------------
+
+12.1 GLOBAL ENERGY-LAW FOR TRANSPORT
+
+Every powered vehicle engine is supplied by Totoafi. This includes powered road transport, rail traction, powered boats and ferries, industrial haulers, mechanized elevators, skyship propulsion and the engines of other powered vessels. Dothwebia may be the second element in the converter/reaction cell, especially in direct Thundercoil-derived engines, but it is not an independently fueled motor. Passive sails, river currents, animal traction and gravity can lower load without becoming a competing powered-engine fuel.
+
+A transport record must show: category; era; route ID; origin and destination; vehicle class; Totoafi fuel inventory; converter health; Dothwebia service rating; payload mass; intended speed; terrain/wind/current; distance; reserve policy; exact fare in the approved economy when supplied; accessibility; hazards; witnesses; and sourceKind/serviceStatus. The attached `Geography_Travel_and_Ecology.md` warns that older sample fares and schedules are prototypes. Therefore this document does NOT invent official travel schedules, canonical fares or named routes.
+
+12.2 FORCE BALANCE AND ENERGY
+
+F_drive = m_vehicle * a + F_rolling + F_gradient + D_aero + F_other
+D_aero = 0.5 * rho_air * v^2 * S * C_D
+F_gradient = m_vehicle * g * sin(theta)
+P_wheel = F_drive * v
+P_engine = P_wheel / eta_drive
+E_route = integral(P_engine dt) + E_aux
+m_T,required = E_route / (u_T * p_T * c_T * eta_r * eta_c)
+
+These equations assume the travel engine’s mechanical efficiency eta_drive is already included in P_engine and therefore MUST NOT be multiplied again into the final denominator. If using the alternative direct equation m_T = E_wheel / (u_T*p_T*c_T*eta_r*eta_c*eta_drive), do not include eta_drive twice. Every conversion contributes its efficiency at exactly one point in the chain.
+
+12.3 ROAD VEHICLES AND MOBILE MACHINES
+
+For a level route at constant speed (a=0, theta=0), the engine needs enough force to cancel rolling resistance and aerodynamic drag. A slow armored carriage spends more energy hauling its mass; a lighter courier spends more energy at high speed because aerodynamic drag rises as v^2 and aerodynamic power as approximately v^3. Stops, grades and congestion add energy demand and journey time. A human-pulled cart or animal-driven wagon has no Totoafi engine if it has no powered engine installed. It can still have lighting or another powered accessory with its own Totoafi cell.
+
+Rolling resistance model: F_rolling = C_rr*m*g*cos(theta). Use a fictional game-calibrated C_rr for road state; mud and broken pavement increase it. Damage to a traction engine is one specific service problem, not a universal vehicle explosion. A low-fuel trip can be completed slower, with repairs, by arranging cargo relief, or by locating another valid route.
+
+12.4 RAIL TRANSPORT
+
+Rail engines use Totoafi-powered traction. A steamlike aesthetic is preserved if the Totoafi engine moves pistons or heats a contained working fluid; the steam is an intermediary, not an alternate fuel. Rail energy consists of start/stop effort, grade, rolling resistance, aerodynamic drag, and auxiliary ward/lighting load. A train that brakes on a descent may recover a portion of mechanical energy into an intermediate store; recovered energy can reduce Totoafi expenditure on the next movement but cannot exceed what the train previously spent or recovered from gravity.
+
+E_brake,recovered <= eta_regen * 0.5*m*(v_before^2 - v_after^2).
+E_T,net = max(0, E_engine,demand - E_brake,recovered).
+
+When a rail ward is connected to a city distribution network, the city’s energy still originated in Totoafi. A rail connection out of chronological reach or an unverified timetable must not be invented to simplify travel. Public transit can be a legitimate stealth, trade, disability-accessibility, and faction-choice system.
+
+12.5 RIVER BARGES, FERRIES AND SEAGOING VESSELS
+
+A barge can drift with river current while its Totoafi motor is idle; a powered ferry crossing against current consumes energy to reach the opposite bank. The boat’s motion relative to water determines propulsive demand. The water velocity relative to shore determines actual route time. They are not interchangeable.
+
+v_ground = v_through_water + v_current (signed along route).
+t_route = distance / abs(v_ground), when constant and nonzero.
+P_propulsive = F_water_resistance * v_through_water / eta_propeller.
+
+A sail-only craft does not claim a second fuel source; wind is environmental work captured passively. A hybrid powered sailing craft still uses Totoafi for its engines, and weather simply changes how often they are needed. Seagoing ships require reserve for adverse current, navigation, storms and docking. Hull damage affects drag and stability; a dropped Dothwebia service rating may force the engine to lower output before the Totoafi tank is empty.
+
+12.6 SKYSHIPS: ONE TOTOAFI ENGINE FAMILY WITH MULTIPLE EFFECTS
+
+Skyships retain their metal-galleon aesthetic, sails, keel/lift lattice, venting, pressure chambers and directional exhaust. Their lift is not explained by one decorative jet. Total vertical force is the sum of aerodynamic, buoyant, powered-lattice and vertical-thrust contributions, minus weight:
+
+W = m_ship * g_A
+L_aero = 0.5 * rho_air * v_air^2 * S_sail * C_L
+B_buoy = rho_air * g_A * V_displaced * phi_buoy
+L_ps = lambda_ps * P_lattice / v_field
+F_vertical,net = L_aero + B_buoy + L_ps + T_vertical - W
+a_vertical = F_vertical,net / m_ship
+
+lambda_ps is a dimensionless fictional keel-lattice coupling factor, P_lattice in watts, and v_field is an EFFECTIVE field-flow velocity in m/s chosen by the setting’s engineering calibration. Thus lambda_ps*P/v_field has force units (newtons). It is a fantasy lift model, NOT an actual electromagnetic device construction formula. P_lattice ultimately derives from Totoafi, never an unstated aether battery.
+
+Use L_aero only when wind-relative motion and suitable surfaces support it. Do not claim a ship can hover from aerodynamic sails with zero airspeed. Buoyancy is limited by actual displaced volume and any fictional buoyant enhancement that is explicitly approved; do not give a heavy armored ship an unlimited lift-gas multiplier. Vertical thrusters assist maneuvering at a real cost in Totoafi charge and thermal debt. The lift lattice carries the steady heavy load when operating, making the vessels visually naval but physically consistent with setting rules.
+
+12.7 SKYSHIP HORIZONTAL TRAVEL AND RANGE
+
+D = 0.5 * rho_air * v_air^2 * S_hull * C_D
+T_required = D + m_ship * a_horizontal + other_drag
+P_cruise = T_required * v_ship / eta_propulsion + P_lattice + P_hotel
+E_leg = P_cruise * t_leg + E_maneuver
+m_T,leg = E_leg / (u_T * p_T * c_T * eta_r * eta_c)
+
+P_hotel means nonpropulsive power for lights, water, workshops, communications and passenger facilities. One converter may share fuel across these systems, but the ledger may not spend the same Totoafi energy twice. Sailing with a helpful current can lower the demanded propulsive term; it cannot replace active lattice power where hovering is necessary.
+
+12.8 NOZZLES AND IMPULSE
+
+For engines that expel working mass, not for pure lattice force:
+
+v_jet,ideal = sqrt(2*DeltaP/rho_working)
+m_dot = rho_working * A_nozzle * v_jet
+F_thrust = m_dot*v_e + (p_exit - p_ambient)*A_exit
+I_sp = v_e / g_ref
+Delta_v = v_e * ln(m_initial / m_final)
+
+A density/pressure approximation is only valid for an appropriate quasi-incompressible working-fluid scene. Use rocket-like mass-ratio calculations for propellant-limited emergency burns in which the craft loses significant expelled mass; do not apply them blindly to steady field-lattice lift, where the ship need not eject all the charged Totoafi. In all cases, any pump, heater, electroplasmic stage or propulsion regulator is powered by Totoafi.
+
+12.9 HOVER COST AND LIFT RESERVE
+
+For a purely mass-reaction hover approximation, the old actuator-disk analogue is:
+P_hover,ideal = W^(3/2) / sqrt(2*rho_air*A_effective).
+
+Use ONLY as a comparison where the craft actually displaces a large column of air or fluid. A keel-lattice hover requires the separate fictional P_lattice relationship instead. Either must be paid from the Totoafi budget. Civilian skyships should carry a displayed reserve margin, not be assumed to have an inexhaustible field.
+
+Reserve fraction = (L_aero+B_buoy+L_ps+T_vertical - W)/W.
+Positive reserve allows climb/extra load; zero is balanced hover; negative requires descent or speed/field changes. A suggested 15% maneuver margin may be used in engineering examples, but no exact licensed standard is present in the uploaded pack.
+
+12.10 ROUTE TIME AND LAYOVER
+
+For route segments i:
+TravelTime = SUM_i(distance_i / v_ground,i) + SUM_i(stopHours_i)
+TravelEnergy = SUM_i(P_engine,i * travelSeconds_i) + E_aux + E_startStop
+FuelIncludingReserve = TravelEnergy/(u_T*p_T*c_T*eta_r*eta_c) * (1 + reserve_fraction)
+
+ReserveFraction here is a travel planning margin, not the lift reserve above. Name distinct variables in code (`fuelReserveFraction`, `liftReserveFraction`) to prevent an accounting bug. Journey hours are not equal to real-world playtime; the source’s content budget and narrative time rules are separate.
+
+12.11 ACCESSIBILITY AND PUBLIC ROUTE DATA
+
+Transport objects should expose wheelchair boarding, boarding assistance, reachability of terminals, crew support and alternative access paths where the scene and technology allow. This fits the document pack’s accessibility and route schema. Accessibility is not another fuel multiplier: it is a property of terminals, doors, cabin layouts, ramps, crew procedure and passenger support. No unsupported promise that every historical Belavadós port or vehicle is accessible is made here.
+
+12.12 PORTALS, ELEVATORS AND FIXED INFRASTRUCTURE
+
+Elevator motors, factory cranes, city distribution, lift locks, powered rail wards and portal field generators also draw actual energy from Totoafi. A portal’s field stability may be modeled fictionally, but do not claim that a remote gateway runs on free Aether without a source if it is an engineered powered device. Magical spells cast by a character remain their own Aether-domain actions and are not reclassified as mechanical engines.
+
+PortalStabilityIndex = FieldPower * RuneAlignment / max(1, TransferDemand+InterferenceDemand).
+
+The above is a ratio of calibrated, comparable game scores, not a dimensionally valid SI equation. For production, normalize all terms to the same arbitrary index before using it. A failing portal should offer route repair, delay, alternate travel and a narrative risk, not permanently strand a save without warning.
+
+
+13. WORKED EXAMPLES AND SCALE VALIDATION
+----------------------------------------
+
+All quantities in this section are invented GAME CALIBRATIONS. They demonstrate consistent bookkeeping, not experimental real-world chemical output. Real unit symbols are used as scale analogues. Do not attempt practical creation of mixtures or discharge apparatus from these fictional numbers.
+
+13.1 SIMPLE THUNDERCOIL CELL
+
+Totoafi mass = 0.05 kg.
+Fictional grade energy density = 1 MJ-eq/kg.
+Assume combined quality factor p_T*c_T = 1 for arithmetic clarity.
+End-to-end efficiency = 0.40.
+Available useful energy = 0.05 * 1,000,000 * 0.40 = 20,000 J-eq.
+If one handgun pulse represents 2,000 J-eq, the pack yields 10 pulses, before heat or a depleted Dothwebia service limit reduces it. A separate energy/mode log prevents an eleventh shot. If the pack is switched to a 4,000 J-eq high-intensity mode, it yields only five equivalent pulses. Do not count both modes’ published maximum shots simultaneously.
+
+13.2 QUALITY AND LOSSES EXAMPLE
+
+m_T = 0.050 kg; u_T = 1 MJ-eq/kg; p_T = 0.90; c_T = 0.95.
+eta_r = 0.75; eta_c = 0.85; eta_o = 0.70.
+E_use = 50 kJ-eq * 0.9 * 0.95 * 0.75 * 0.85 * 0.70.
+E_use = 19.076 kJ-eq, rounded 19.08.
+A 2 kJ-eq pulse affords 9 complete pulses, not 10; 1.076 kJ-eq remains unusable for the full-strength mode but may still power a permitted lower-intensity signal. The partial reserve is not automatically refunded as a fresh full charge.
+
+13.3 HEAT DEBT AND COOLDOWN
+
+A hypothetical rifle emits a 5 kJ-eq charged pulse with overall useful stage efficiency 0.60 and no other retained forms of energy. The Totoafi converter must release about 8.333 kJ-eq for that shot. Its difference of 3.333 kJ-eq becomes heat/noise/other losses; the cooling design may route part into a reusable heat reservoir, but this example puts all into thermal debt. After three quick shots, approximately 10 kJ-eq of thermal debt has accumulated before cooling.
+
+If the machine’s fictional safe heat threshold is 12 kJ-eq and its removal rate is 1 kJ-eq per combat beat, it can continue briefly but reaches a forced cooling state if it attempts a fourth shot with no cooling: 10 + 3.333 - 1 = 12.333 kJ-eq > 12. A cooldown of one or more beats lowers debt; its duration is determined by current debt and actual removal, not by an invented real-time tap requirement.
+
+13.4 WORKED COMBAT EFFECT
+
+Pocket pistol impact 3; Finesse of defender 3; target cover 1; footing 0; pressure = 8. Attacker Awareness 4 + Bowcraft 2 + tool edge 1 + preparation 1 = effort 8. Current +2 -> margin 2; narrow contact. Raw impact 3 (no margin bonus at 2), target magic ward 1 -> 2 Vitality. Charged shot costs 1 CU. Same defender’s opposing action resolves from the start-of-beat state; there is no action order exploit. A decisive +6 margin would need meaningful better training/preparation or much lower scene pressure; it cannot occur solely from a single maximum +2 current token when effort equals pressure.
+
+13.5 ANCHORED BOMB AREA VS COVER
+
+The Clingmine anchors to a doorway (pressure 7) after Engineering + Reason succeeds. The user selects a 2m-equivalent sphere control pulse. Three characters appear geometrically inside, but one is protected by a continuous stone wall; only the two exposed occupants are legal candidates. The single declared pulse uses one current result and each exposed occupant’s own relevant resistance/ward as authored. If one resists, it is not shocked. If the other fails, shocked severity 1 lasts its specified one beat. The pod spends all four CU and becomes exhausted. The interior stonewall occupant is not hit through the wall, and the mine cannot discharge a second hidden pulse after its cell is spent.
+
+13.6 ROAD TRANSPORT FUEL EXAMPLE
+
+Hypothetical engine-driven hauler must supply average 5,000 N of driving force at 10 m/s for four hours (ignore startup and grades). Wheel output is 50,000 W = 50 kW. Over 14,400 s, the wheel work is 720 MJ-eq. With traction efficiency eta_drive = 0.70, input to traction mechanism is 1,028.57 MJ-eq. Suppose the transport grade has u_T=20 MJ-eq/kg, p_T=0.90, c_T=0.95, eta_r=0.75 and eta_c=0.85.
+
+m_T = 720 / (20*0.90*0.95*0.75*0.85*0.70) kg.
+m_T ≈ 94.35 kg.
+
+Add a 25% reserve -> 117.94 kg. This is an EXAMPLE, not a canon fuel density or route. It shows that all engine work is actually charged against Totoafi. The Dothwebia service side must also be available for the required continuous duty, but its material mass is not mislabeled as a second fuel energy budget. A lower-output journey can reduce grade, travel speed or haul mass rather than invent a new combustion fuel.
+
+13.7 SKYSHIP HOVER EXAMPLE
+
+A hypothetical 100,000-kg craft under g_A = 9.8 m/s^2 has W = 980,000 N. In its current weather:
+Aerodynamic lift L_aero = 120,000 N.
+Buoyant contribution B_buoy = 50,000 N.
+Powered Totoafi-fed keel lattice L_ps = 780,000 N.
+Vertical Totoafi-fed thrust T_vertical = 60,000 N.
+Total lift + thrust = 1,010,000 N.
+Net upward force = 30,000 N.
+Vertical acceleration = 30,000 / 100,000 = 0.30 m/s^2.
+
+For a purely fictional lattice calibration lambda_ps = 2.0 and v_field = 2.0 m/s:
+P_lattice = L_ps * v_field / lambda_ps = 780,000 W (780 kW) of delivered lattice work-equivalent. Add vertical thrust consumption, cooling, steering and onboard loads separately. Remove Totoafi fuel or close the converter, and this 780 kW contribution vanishes; the ship cannot maintain the same hover simply because it has enchanted sails. If its natural lift + remaining thrusters no longer balance 980,000 N, it must descend, engage another valid independent Totoafi bank, or make a controlled landing.
+
+13.8 SKYSHIP FOUR-HOUR CRUISE FUEL EXAMPLE
+
+Assume total delivered engine load (lattice + propulsion + hotel) is 1 MW for 4 hours, a hypothetical elite fuel density of 100 MJ-eq/kg, effective p_T=0.90, c_T=0.95 and conversion eta_r*eta_c=0.75*0.85=0.6375. The delivered energy demand is:
+E_route = 1,000,000 W * 14,400 s = 14.4 GJ-eq.
+Required Totoafi mass = 14,400 MJ / (100 MJ/kg * 0.9 * 0.95 * 0.75 * 0.85) ≈ 264.19 kg.
+A 25% contingency gives approximately 330.24 kg. It is fuel mass, not total mass of tanks, Dothwebia, coolant, crew, rigging or payload. Powering a second 1 MW system for the same four hours requires additional real Totoafi; a two-engine ship is not powered twice from a single already-spent allotment.
+
+13.9 RIVER CROSSING EXAMPLE
+
+A river ferry travels 2 km upstream. Its powered speed through the water is 3 m/s, current is 1 m/s downstream; ground speed upstream is 2 m/s. Travel time 2,000/2 = 1,000 s (16 min 40 s) before docking. If identical conditions carry it downstream, ground speed is 4 m/s and time is 500 s (8 min 20 s). Propulsive power is based on the craft’s speed through WATER and hydrodynamic load, not simply the faster or slower ground speed. The ferry’s Totoafi requirement differs by duration, weather and power choice; current itself is a route modifier, not a secret alternative engine source.
+
+13.10 GRAVITY, CARGO AND EMERGENCY RESERVES
+
+For a vehicle, adding cargo increases weight and usually rolling/climbing effort. A train could recover some braking energy, but not 100%; a skyship can use favorable wind to reduce thrust but must still budget lattice hover power. Emergency reserves should be computed AFTER normal travel fuel, with separately logged weather allowance and unrecoverable system loads. The old formula `E_route = P*t` is useful only where power is approximately constant; variable routes integrate each segment.
+
+
+14. MINING, REFINING, TRADE AND ENVIRONMENTAL CONSEQUENCES
+---------------------------------------------------------
+
+14.1 MINING
+
+Because Totoafi is mined, the central ethical and political questions concern geological ownership, labor, extraction damage, resource governance, transport logistics, distribution and testing. No deity must be wounded to fill a cell. This does not remove opportunities for cruelty: an empire that prioritizes scientific progress at any cost may force dangerous extraction, censor spill records, conceal labor deaths, or favor military stock over civil hospitals. Such stories are political choices, not proof that the mineral is a living god.
+
+14.2 REFINERY BALANCE
+
+m_T,refined = m_T,ore * oreGrade * recoveryFraction * (1 - spoilageFraction)
+Productivity = output mass / input labor-hours
+RejectionFraction = unsafeRejectedMass / totalAssayedMass
+
+For plausible fictional accounting, ore grade and recovery are between 0 and 1. A thousand kilograms of rock at 5% Totoafi and 80% recovery yields 40 kilograms refined material before reject/spoilage. This says nothing about a real extraction process and is not a recipe. The game can narrate washers, alchemical assays and sealed cell manufacturing without declaring exact chemicals, solvents or temperatures.
+
+14.3 DOTHWEBIA SOURCING
+
+The resource guide locates Dothwebia at hot springs. An industrial pipeline might therefore have different sites, specialists and environmental conflicts for Totoafi mining and Dothwebia recovery. Hot springs must remain geographically plausible; do not invent specific Dothwebia deposits in an otherwise undocumented province. Dothwebia’s silvery-liquid appearance and mercury analogy justify strong fictional handling restrictions, closed work areas, material recovery, and explicit penalties for spills. Never prescribe handling real mercury as a safe analogue.
+
+14.4 QUALITY OVER MAXIMUM PURITY
+
+A mine or refinery seeks stable usable yield, not maximal violent discharge. A high-purity lot with poor coherence or contamination can be less usable than a balanced industrial grade. The inspection ledger should publish the actual tested factors rather than advertise “holy” or “noble god-source” as machine specifications.
+
+14.5 PRICING WITHOUT INVENTED CANON
+
+Proposed production cost components:
+Cost_per_charge = (TotoafiCost + DothwebiaServiceCost + HousingWear + Labor + Losses + LicenseFees) / usefulChargeCount.
+
+Use approved game currency denomination and settlement economy before publishing copper values. The current archive lists weapon `valueCopper` fields, but those are not automatic prices for newly introduced Totoafi commodities. Factions may discount or subsidize fuel for roleplay reasons; those choices should affect actual stock rather than permanently changing a substance’s chemistry. Never declare an infinite-refill item from a one-time purchase.
+
+14.6 TRACEABILITY
+
+A lot tag may record mine/source, refinery, batch, test result, historic incident, legal grade, stock mass, current energy, last inspection and chain of custody. The same record aids a thief, investigator, shipmaster or whistleblower. A counterfeit batch could include ordinary silver liquid masquerading as Dothwebia, but that does not create genuine current or work through the force of a forged label.
+
+14.7 PUBLIC CONSEQUENCES
+
+Civic use competes with military demand, medical service and transportation. Engineers may disagree about Dothwebia disposal, ore depletion or whether experimental high-grade cells create dangerous exposure. These tensions suit Ruqorakai’s stated commitment to unbounded scientific advance; the game can show benefits, harms, rival perspectives, sabotage, government oversight and individual dissent without assuming a particular player alignment.
+
+
+15. ALCHEMY, MEDICINE AND PSIONIC EXPOSURE
+-----------------------------------------
+
+15.1 ALCHEMICAL INCORPORATION
+
+Totoafi CAN be incorporated into alchemical compounds, as the author states. That does not mean every potion needs it. The supplied `Alchemy_and_Potions.md` already uses ten fictional plant/mineral ingredients and a controlled mixtures system; its existing named recipes and effects remain unchanged. Totoafi alchemical applications should be distinct new records with a bounded property, verified fictional cost, identified risk and source provenance.
+
+A safe game abstraction for a novel Totoafi batch:
+AlchemyEffort = Reason + Mixtures + appropriate tool edge + preparation + committed risk.
+Pressure 6: practiced approved mixture.
+Pressure 8: first safe trial.
+Pressure 10: known hazardous experimental preparation.
+
+A successful comparison creates its listed single dose; decisive margin can add one extra only where ingredients suffice. Failed experimentation produces clues and announced Exposure, not real chemical instructions. Potency 2 can refine one stated effect under the existing rank-4 mixture system and may not double the number of targets or permanently stack conditions.
+
+15.2 MEDICAL MACHINES VS MATERIAL INGESTION
+
+A clinic might use Totoafi-powered lights, sterilization equipment, pressure systems, imaging devices, transport lifts or life-support machines. Totoafi supplies their energy; the desired clinical effect comes from the machine or an independently described trained healer. This is NOT the old divine-ichor concept in which drinking the blood of a god performs miracle healing. Raw ingestion, injection or skin application of uncharacterized Totoafi or mercury-like Dothwebia is not established safe medicine and should NOT be portrayed as a practical real-world treatment.
+
+Medicine is governed by the game’s Care, health, stabilization, magical healing and potion rules. A new healing device must state what it does mechanically, what energy it uses, and what happens if the power fails. It cannot spontaneously cure fatal wounds, restore limbs, change bloodlines or erase consent requirements without an independently authored spell or supported mechanic.
+
+15.3 EXPOSURE (FICTIONAL PSIONIC INDUSTRIAL HAZARD)
+
+Because Totoafi is psionic in nature, uncontrolled exposure may be associated in-world with sensory distortion, migraines, trance-like overstimulation, confusion, or changes in the ability to sense active fields. These effects are NEW FICTION proposals, not medical claims. Their severity depends on scene circumstances, concentration of released charge, duration and protective measures; one exposed civilian is not inevitably “mutated.”
+
+Proposed normalized index:
+ExposureIndex = FieldIntensity * ExposureDuration * ContactFactor * (1 - ProtectionFactor).
+
+It is dimensionless once all inputs are normalized. The result is compared to scene thresholds and may apply a short shocked, confused, weakened or exhausted condition as explicitly written. It is not a real-world radiation or toxicology dose calculation.
+
+15.4 SEPARATE POISONING AND PSIONIC FEEDBACK
+
+Dothwebia resembles mercury, so industrial cleanup, environmental damage and a fictional poisoned condition are plausible. Totoafi psionic overflow is a separate hazard with an entirely different in-world causal model. Do not collapse the two into “divine corruption.” Any condition uses existing IDs, a duration, resistance and a removal path. A reactor rupture might present both an electrical/psionic hazard and a silver-liquid spill, requiring more than one approach to solve.
+
+15.5 RACIAL AND PSIONIC INTERACTION
+
+Aza’raans possess innate low-impact telekinetic and pattern-sensing capacity due to Uxrowoiye ancestry. Their baseline trait can justify sensing that a Totoafi field is asymmetric or detecting a nearby disturbance where the approved racial feature permits it. It cannot substitute for an Engineering skill rank, create a free battery, infer a stranger’s thoughts or power an engine with unspent Focus. Any advanced telekinetic manipulation of a charged object uses the attached 43-technique psionic catalogue and its own Focus, area and resistance rules. Engineers without innate psionics can still safely operate authorized equipment using gauges and training.
+
+15.6 NO DIVINE CORRUPTION COEFFICIENT
+
+Replace the old `Hunger`, `Prayer`, `SourceGod`, `Moral_Load`, `Addiction_Load from divine blood` and `Identity_Shear due to god resonance` engineering terms. A story can include addiction to dangerous technology, authoritarian exploitation, religious taboo, or a character who mistakenly believes the fluid is godblood, but those are culture, behavior and narrative consequences, not inherent chemical properties of Totoafi.
+
+
+16. SAFETY, CONTAINMENT, FAILURE AND INSPECTION
+-----------------------------------------------
+
+16.1 FAILURE IS SPECIFIC
+
+The new compendium distinguishes the following hazards:
+(a) drained Totoafi: harmless loss of function but maybe dangerous in midflight;
+(b) depleted/fouled Dothwebia: conversion becomes inconsistent or unavailable;
+(c) housing damage: leakage / loss of contained output;
+(d) membrane or governor breach: unintended contact and liquid-lightning discharge;
+(e) excess thermal debt: automatic throttle, temporary shutdown or cracked coil;
+(f) contaminated charge lot: erratic output, shorter useful capacity;
+(g) field feedback: localized shock, equipment interference, psionic overstimulation;
+(h) physical stress: blown fittings, damaged cells, unstable lift lattices;
+(i) environmental spill: worker exposure and expensive cleanup.
+
+No category is “the god has awakened,” and failure should not be treated as a moral punishment for the player’s alignment.
+
+16.2 THERMAL AND MATERIAL SAFETY
+
+P_cool = h * A_rad * (T_machine - T_environment) is a conventional convective-cooling approximation, useful for description and relative scaling. `h` may stand for an effective machine-specific transfer coefficient. For chambers under physical internal pressure, a thin-wall approximation sigma_hoop = P_internal*r/t_wall can explain why large tanks need thicker shells. It is not a universal valid formula for complex damaged hulls or microscopic fluid-lightning field interactions. A safe design margin is allowable stress divided by operating stress; exact permit thresholds need author approval and cannot be inferred from an unrelated Earth pressure standard.
+
+16.3 FAILURE THRESHOLDS
+
+ThermalIndex = HeatGenerationRate / max(HeatRemovalRate, epsilon).
+StructuralIndex = operating_stress / allowable_stress.
+ContainmentIndex = actual_demand / certified_containment_limit.
+
+Index < 1 is nominal (unless another hazard already active). Index >=1 indicates an overstressed subsystem. The product of the indices must not be interpreted automatically as a probability. For an uncertain failure, publish a hazard pressure and use the shared current deck, or use a transparent deterministic state-machine response such as auto-shutdown. A hidden arbitrary D&D-style corruption d100 would be inconsistent with Rise’s supplied resolution system.
+
+16.4 HAZARD ESCALATION TIERS (PROPOSED)
+
+Stable: normal diagnostics, no extra cost.
+Warning: UI indicates charge loss, heat, smell or rattle; offers service and reduced operation.
+Throttled: power reduced; high-load modes disabled, but safe mode may remain.
+Faulted: interrupted declared tactic with clearly stated setback; option to diagnose.
+Breached: declared local hazard scene, possible conditions and durable item damage.
+Critical engine scene: loss of powered lift/traction or essential services, with time-appropriate player choices and alternate paths, never an unannounced unavoidable death or destroyed save.
+
+16.5 INSPECTION SCHEDULE BY USE, NOT RELIGION
+
+Home lighting: look for obvious gauge/fouling symptoms during routine maintenance.
+Hand weapons: inspect after sustained combat or reported discharge anomaly.
+Rail motors: duty-cycle inspections based on route and mechanical stress.
+Public ferries: verify spare cell and emergency boarding/landing plan before service.
+Skyships: check segregated reservoir banks, ground conductors, cooling loops, lift reserve and crew records before departure and on docking.
+Experimental military arrays: log every high-output overload event, secure spare containment and document failure modes.
+
+These are fictional management rules; exact intervals are not established in the attached canon and must not be falsely attributed to a specific guild.
+
+16.6 EMERGENCY CHOICES
+
+At a fault, players might isolate a failing chamber, switch to mundane equipment, reduce thrust, use a reserve Totoafi bank, land, request public help, evacuate, or accept a risky repair. A scene author must expose genuine consequences before forcing an irreversible engineering accident. The Iron Dominion’s scientific culture may prize experimentation, but experimental outcomes do not have to be secretly scripted in favor of destruction.
+
+
+17. CIVIL POWER GRIDS AND FACILITY-SCALE ENGINES
+------------------------------------------------
+
+17.1 SAME FUEL LAW AT EVERY SCALE
+
+A reading lamp, a canal gate, a mine winch, a workshop press, an industrial fan, a portable medical generator, a district power station and a skyship can share the same energy model. Their useful-output rates are different, but every powered engine and Totoafi-based supply plant ultimately spends finite Totoafi energy. Dothwebia is the required coupling medium wherever the twin-reservoir Thundercoil reactor architecture is employed; its role should remain identifiable across handheld and industrial devices.
+
+GridDemand = SUM(P_household, P_trade, P_factory, P_transit, P_clinic, P_public_safety).
+GridMargin = (P_qualified_supply - GridDemand)/max(GridDemand, epsilon).
+E_daily = integral(GridDemand dt).
+Totoafi_daily = E_daily/(u_T*p_T*c_T*eta_distribution*eta_r*eta_c).
+
+The allocation may be different at dawn, market hours and an emergency; a city’s reserves should be reported in energy and power, not simply “the city has a big cell.” A full reservoir with a converter that can only pass a small output has a power shortage despite sufficient remaining energy.
+
+17.2 DISTRIBUTION LOSSES
+
+For a conventional electrically analogous conductive line:
+P_line_loss = I_line^2 * R_line.
+R_line = length/(sigma * area).
+
+Long distribution links require conductor mass, grounding, maintenance and substations or local storage. Licensed industrial power may be rationed during disasters. A damaged link can be the objective of an engineering quest rather than a mandatory combat encounter.
+
+17.3 POWER PRIORITY AND FAILOVER
+
+When a district Totoafi bank cannot serve every consumer, authors can assign an explicit priority list: essential medical support, vehicle braking/landing, emergency lighting, accessible transit, basic civil supply, industrial production, nonessential display systems. This is one possible civic policy, not an official historical Dominion statute. Choosing another policy can become meaningful political content. A reserve bank counts as independent only if it has separate containment and usable Totoafi charge; two control panels connected to one cracked reservoir are not redundant power.
+
+17.4 CIVIC EXAMPLES
+
+A lamp with a slow, low-output cell can last longer than a pistol cell even if its instantaneous power is trivial. A clinic’s powered tools must remain within a specified safe operating band rather than chasing maximum purity. A district rail station may brown out if multiple trains accelerate while workshops peak; the predictable cause invites power scheduling, reserve deployment or negotiation. An iron-fisted research state may prioritize experiments over residents and suffer consequences that are ethical choices, not supernatural curses.
+
+17.5 FUTURE FUEL SYSTEMS
+
+If later canon introduces a secondary working medium, turbine type or transmission system, it must not overturn Totoafi’s primacy. Heat, steam, momentum, stored flywheel motion and Aether-shaped geometry may transfer or condition Totoafi energy; none becomes a replacement fuel source for an actual powered engine without a deliberate authorial canon change. The internal power ledger always carries an ultimate source trace to Totoafi mass or a Totoafi-charged store.
+
+
+18. REPLACING THE LEGACY DIVINE-ICHOR COMPENDIUM
+-----------------------------------------------
+
+The old `Belavados_Ichor_Math_Compendium.docx.txt` contains useful mathematical structure, but its material ontology is invalid under the new author-approved canon. Its idea of a fluid-electric technology family survives; its assumption of god-harvested, sentient, sacred, addictive liquid does not. Use the crosswalk below whenever moving lore passages into the new document pack.
+
+OLD TERM OR CLAIM                       -> REPLACEMENT / EDIT ACTION
+Divine Ichor                             -> naturally mineable Totoafi; "Ichor" only translated name
+Fresh godblood                           -> unrefined Totoafi-rich stock; NOT biological
+God-specific ichor coefficient           -> ore grade, lattice coherence or engineered field coefficient
+Divine voltage                           -> Totoafi cell potential, V_c
+Prayer resonance                         -> environmental psionic coherence / calibration only if supported
+Hunger instability                       -> containment instability, seal fault or contamination
+Hunger ash                               -> spent Totoafi charge residue / industrial slag
+Godsblood brine                          -> Totoafi-bearing working compound
+Separated positive and negative ichor   -> separate Totoafi chamber and Dothwebia chamber
+Breath-salt as the default second fluid   -> Dothwebia, unless another reagent is independently documented
+Denaturing living fluid                   -> mineral refining, purification and coherence stabilization
+Priests harvest god fluid                 -> miners, refiners, inspectors, traders and laboratories handle element
+Temple certification by sacred content   -> engineering certification and provenance documentation
+Divine feedback                           -> psionic feedback, arcing or governor failure
+Divine corruption chance                 -> bounded injury/Exposure/gear fault using source rules
+Direct ichor injection as medical cure    -> NO automatic healing; authored alchemy or powered medical tool
+Godly flame-color lineage                -> grade/lens/contamination-driven emission color
+Godblood moral load                      -> labor, environment, policing and political extraction ethics
+Ichor as an auxiliary accelerator         -> Totoafi is PRIMARY actual energy source for all engines
+Dothwebia as fuel                        -> Dothwebia is the coupling element, not independent fuel
+Grenade/shock-bomb                        -> small four-arm drilling Clingmine, under this request
+D&D dice and 5e tables                    -> existing deterministic current-deck and impact system
+
+Preserve aesthetically compatible vocabulary only with a clear revised meaning. For example, a “storm-brass electrode” may remain an alloy used to guide charge, but its output still comes from Totoafi. A devotional name on a regulator may reflect its maker’s religion, not a functioning connection to the blood of a deity. The Iron Dominion can exploit communities, resources, industry and knowledge without needing the older divine-harvest economy.
+
+18.1 CHANGE PROPOSAL FOR RELATED ARCHIVE FILES
+
+SOURCE `guides/resources/Resource_Guide.md`: preserve the Dothwebia record verbatim; ADD an author-approved Totoafi entry to the Aza’raan periodic-table category with location left unspecified until canonized. Do not displace or rename Dothwebia.
+SOURCE `references/game_data/resources.json`: create stable `resource-azaraan-periodic-table-elements-totoafi`, source status NEW_CANON_AUTHOR_DIRECTED, category Aza’raan Periodic Table / Elements. Do not fabricate ore deposits.
+SOURCE `guides/equipment/Weapon_Catalogue.md`: add nine proposed weapon profiles in their own technology subsection, not by overwriting the preexisting 48 mundane/magical/converted weapon records.
+SOURCE `references/game_data/weapons.json`: allocate nine unique `weapon-thundercoil-*` IDs, map skills correctly, and add technology attributes via a versioned schema migration.
+SOURCE `guides/combat/Combat_Rules.md`: append handling, charge spending, line/cone/sphere/ring resolution and simultaneous attack/failure semantics without rewriting existing deck, facet, pressure or exchange mechanics.
+SOURCE `guides/combat/Damage_and_Mitigation.md`: specify physical versus arc ward interaction while keeping impact 2..8 and marginal bonus maximum 2.
+SOURCE `guides/equipment/Upgrades_and_Equipment.md`: add bounded charge-cell, cooling, governor and lens upgrades without breaking normal temper/balance/reinforcement rules.
+SOURCE `guides/items/Inventory_and_Trade.md`: add separate Totoafi reserve and Dothwebia service stock, plus independent arrow/bolt ammunition.
+SOURCE `guides/items/Alchemy_and_Potions.md`: add clearly fictional Totoafi techniques only as new recipes; preserve existing potion list unless explicitly revised.
+SOURCE `guides/psionics/Psionics_Telepathy_Telekinesis.md`: document that Focus user techniques may interact with a Totoafi field but never become its source of engine energy.
+SOURCE `guides/world/Geography_Travel_and_Ecology.md`: ensure powered route records have Totoafi fuel use and existing era/status caveats.
+SOURCE `guides/technical/Data_Dictionary.md`: add technology IDs, versioning and source provenance.
+SOURCE `references/game_data/conditions.json`: reuse shocked, offbalance, sundered, restrained, protected, etc.; do not duplicate them under new IDs.
+SOURCE `guides/world/Belavados_Historical_Reference.md`: incorporate resource exploitation or Dominion industry only as author-reviewed setting claims, not as assumed preexisting political history.
+
+This is an EDIT INSTRUCTION CROSSWALK for future archive integration. This deliverable modifies the requested text file only; it does not claim to have edited or replaced the supplied ZIP’s contents.
+
+18.2 IN-WORLD NAMES VS ENGLISH TRANSLATIONS
+
+Totoafi = proper resource term, used in authorial technical material.
+Ichor = English interpretive label for Totoafi, with ambiguity that an informed glossary resolves.
+Ruqorakai = proper Aza’raan name of the Iron Dominion.
+Dothwebia = separate element name with its own chemistry analogy.
+
+Do not replace the terms Totoafi and Dothwebia by “Ichor-A” and “Ichor-B”; the former would erase their elemental distinction and falsely suggest Dothwebia is a subfraction of Totoafi. Likewise, do not assign a separate deity to each variant of the fuel grade.
+
+
+19. IMPLEMENTATION-READY INDEX AND DATA CONTRACT
+------------------------------------------------
+
+The following are PROPOSED data records. IDs are stable naming suggestions and must be checked against any later production catalogue to avoid collisions. `sourceStatus` should mark authored new content. Skill names refer to the supplied actual skill database, not invented firearms specializations.
+
+weapon-thundercoil-pocket-pistol
+  name: Cinderglass Pocket Pistol
+  category: thundercoil-pistol
+  facet: awareness; trainedSkill: bowcraft; impact: 3; speed: 3; reach: distant
+  mass: 2; durabilityMax: 8; minimumFacet: 2
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 6; primaryCostCU: 1; delivery: narrow-arc-point
+  decisive: target trace OR offbalance-1 when eligible
+
+weapon-thundercoil-service-handgun
+  name: Quayline Service Handgun
+  category: thundercoil-handgun
+  facet: awareness; trainedSkill: bowcraft; impact: 4; speed: 2; reach: distant
+  mass: 3; durabilityMax: 12; minimumFacet: 2
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 10; primaryCostCU: 1; delivery: focused-arc-point
+  decisive: offbalance-1 OR trace; optional precision mode +1CU
+
+weapon-thundercoil-needle-rifle
+  name: Stormline Needle Rifle
+  category: thundercoil-rifle
+  facet: awareness; trainedSkill: bowcraft; impact: 6; speed: 1; reach: distant
+  mass: 5; durabilityMax: 16; minimumFacet: 3; hands: 2
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 8; primaryCostCU: 2; delivery: focused-arc-line
+  decisive: sundered-1 to authored machine fitting OR eligible cover opening
+
+weapon-thundercoil-fancaster
+  name: Breakwater Fancaster
+  category: thundercoil-shotgun
+  facet: awareness; trainedSkill: bowcraft; impact: 5 point / 4 fan
+  speed: 0; reach: near/reach cone; mass: 6; durabilityMax: 16
+  hands: 2; minimumFacet: 3
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 6; primaryCostCU: 2; delivery: 60-degree cone, limit 3 occupants
+  alternate: non-damaging push / short hazard ribbon
+
+weapon-thundercoil-four-spur-clingmine
+  name: Four-Spur Clingmine
+  category: thundercoil-anchored-charge
+  facet: reason+engineering to deploy OR awareness+bowcraft to throw
+  impact: 0 anchoring, 4 area pulse; speed: 2; reach: thrown distant
+  mass: 1; durabilityMax: 8; minimumFacet: 2
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 4; primaryCostCU: 4; legs: 4; deployment: surface-drill-anchor
+  area: sphere radius 2m or ring 0.5-2m; alternate: machine interrupt
+
+weapon-thundercoil-coilblade
+  name: Vantage Coilblade
+  category: thundercoil-sword
+  facet: finesse or might; trainedSkill: edgecraft
+  physicalImpact: 5; poweredImpact: 5; speed: 1; reach: near
+  mass: 4; durabilityMax: 12; minimumFacet: 2
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 8; primaryCostCU: 1; unpoweredFunction: true
+  alternate: Arc-Guard defensive action / engineer’s sever-line
+
+weapon-thundercoil-coildagger
+  name: Whisperpin Coildagger
+  category: thundercoil-dagger
+  facet: finesse; trainedSkill: edgecraft; impact: 3
+  speed: 3; reach: near; mass: 1; durabilityMax: 8; minimumFacet: 2
+  charged: true; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 4; primaryCostCU: 1; unpoweredFunction: true
+  alternate: exposed conductor interruption
+
+weapon-thundercoil-charge-bow
+  name: Skythread Charge Bow
+  category: thundercoil-bow
+  facet: awareness; trainedSkill: bowcraft; impact: 5; speed: 1; reach: distant
+  mass: 3 plus cell module; durabilityMax: 12; minimumFacet: 2; hands: 2
+  charged: optional; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 8; poweredCostCU: 1; ammo: arrow; unpoweredFunction: true
+  alternate: trace-mark 2CU plus suitable arrow
+
+weapon-thundercoil-latch-coilbow
+  name: Harbour-Latch Coilbow
+  category: thundercoil-crossbow
+  facet: awareness; trainedSkill: bowcraft; impact: 6; speed: 0; reach: distant
+  mass: 6; durabilityMax: 16; minimumFacet: 3; hands: 2
+  charged: optional; energySource: totoafi; couplingElement: dothwebia
+  capacityCU: 10; poweredCostCU: 2; ammo: bolt; unpoweredFunction: true
+  reload: one preparatory exchange between shots
+
+19.1 ENERGY RECORD CONTRACT
+
+All device records need separate `fuelSourceId` and `couplerId`, not one ambiguous mixed `fuel` string. Do not infer their chemistry from a name alone. A runtime output calculation must stop on depleted remaining energy; a Dothwebia depletion likewise prevents safe conversion. Thermal debt accumulates even when an attacker misses, if an energized pulse was emitted. Actual spent charge updates the owning inventory instance exactly once on the committed event; event replay must not spend twice. Equipped and stowed versions of the same item share one instance, not two distinct inventories.
+
+19.2 STATUS AND PROVENANCE
+
+If entered into the archive, `sourceStatus` for these would be `NEW_GAME_DESIGN` or a new explicitly approved author-directed code. They are not found as canonical records in the attached weapons.json. The Dothwebia resource is preexisting preserved source. Totoafi’s being the required energy source is an explicit new author instruction. Reference IDs should be schema-validated with matching rarity, handling, tech module fields and legal status before release.
+
+19.3 UI REQUIREMENTS
+
+Display in item tooltip: physical/charged mode, impact, range, speed, mass, skill, durability, CU remaining, Totoafi purity, Dothwebia condition, thermal state, line/cone/ring preview, relevant armor interaction, and possible friendly-fire/bystander hazard. On mobile, allow large touch targets and no reliance on a brief real-time reflex window. Crossbow reload, missile retrieval and clingmine anchor/disarm state should be visible in the same interface. The player may inspect the next current-deck token when using the game’s optional accessibility setting.
+
+
+20. ORIGINAL EQUATION MIGRATION INDEX
+------------------------------------
+
+This index is a technical bridge from the old document’s formulas. It is included so the rewritten file does not quietly discard the useful scale mathematics, while discarding the obsolete theology and unsafe implied dosing rules.
+
+LEGACY SECTION                        REVISED TREATMENT
+Energy storage E=m_i*e_i*Pi*eta       Keep form, use m_T*u_T*p_T*c_T*eta; fix Pi ambiguity.
+P=E/t                                  Keep; one event’s energy budget and duration.
+Risk=Severity*Probability*Exposure... Replace with transparent risk scores; no deity “moral load” factor in physics.
+Ichor potency index                  Replace by ordinal Totoafi grade G_T plus separate energy density.
+Separated-reagent rate               Keep fictional R_TD gated by Totoafi/Dothwebia coupler.
+Redox flow cell                       Keep as layout analogy only; NOT actual terrestrial chemistry.
+V_cell expression                     Use fictional cell-potential index V_c; no god bonus.
+Resistance R=L/(sigma*A)              Retain conditional electrical analogue.
+Ohmic heating I^2R                    Retain conditional electrical analogue and HeatDebt.
+Jet field E=V/gap                     Retain as qualitative field-stress index.
+Nozzle v=sqrt(2DeltaP/rho)            Retain only for applicable incompressible working-fluid scenes.
+Mass flow rho*A*v                     Retain when a physical working mass moves.
+Thrust m_dot*v_e + pressure area      Retain for exhaust-producing engines.
+Specific impulse v_e/g                Retain for expelled-mass systems.
+Rocket delta-v                        Retain for propellant-limited burns, not lattice-only hover.
+Skyship hybrid lift                   Retain with Totoafi-fed powered psionic lattice.
+Thermal debt                          Retain with explicit J-eq account and cooling.
+Pressure hoop stress                  Retain as approximate suitable-vessel check.
+Fatigue sum(n_i/N_i)                   Retain physical cycle damage, remove divine hunger multiplier.
+Light color                            Retain hardware/grade/contamination rather than god lineages.
+Healing, addiction, mutation dosage    REMOVE old divine-ichor biomedical assumption; replace with separate care and exposure.
+Purity/legal grades                    Retain assays, provenance, inspection; no priest-harvest requirement.
+God-specific coefficients              REMOVE; replace ore-grade and engineered lens coefficients.
+Thundercoil handgun/rifle/shotgun      Retain idea, revise to exact Rise impact/deck system.
+Legacy grenade                         REPLACE with anchored four-drill Clingmine.
+Skyship fuel master                    Retain fuel budgeting, remove god “hunger echo.”
+Portal/rail/city grid                  Retain sector demand and power accounting; Totoafi source mandatory.
+GM/DM 5e conversion                   REMOVE as rule authority; the single-player current deck is canonical.
+
+Detailed correction: the original `E_available = m_i * e_i * Pi * eta` described Pi inconsistently as purity and “potency index” and risks double-scaling a normalized material. Here `p_T` is a 0..1 fraction and `G_T` is a UI rating; the two are not blindly multiplied into the same energy calculation. Similarly `P_hover_min` is not universally valid for a fantasy keel field, and the jet thrust equation is not always applicable to a no-mass-expelled lift system. These corrected distinctions are essential for transportation math.
+
+
+21. QUALITY ASSURANCE AND BALANCE ACCEPTANCE TESTS
+-------------------------------------------------
+
+21.1 RULES INVARIANTS
+
+[ ] Every engine output chain traces ultimately to nonzero Totoafi energy.
+[ ] Every powered Thundercoil action deducts a finite Totoafi charge from exactly one owning item instance.
+[ ] Dothwebia is never labeled the sole energy source or conflated with Totoafi ore.
+[ ] A damaged separator or exhausted coupler prevents safe commanded discharge.
+[ ] No document describes Totoafi as objectively blood from gods.
+[ ] “Ichor” remains a permitted English interpretation, not a biological definition.
+[ ] Weapon damage uses the existing impact 2–8 scale and permitted margin bonus.
+[ ] Weapon speed does not grant extra attacks.
+[ ] Every uncertain physical contest uses the canonical 12-token current deck.
+[ ] Crossbows require a preparation exchange between shots.
+[ ] Ordinary bow/crossbow shot consumes arrow/bolt even without charged mode.
+[ ] Powered sword and dagger function physically with no charge if intact.
+[ ] Clingmine deploys exactly FOUR surface-drilling arms after impact.
+[ ] Clingmine needs a valid surface and is not an automatic homing impact device.
+[ ] Its area specifies shape, bounds, cover, ally eligibility, condition resistance and duration.
+[ ] Area damage/control does not silently double-count one discharge for each occupant.
+[ ] Device upgrades obey tool edge, speed and impact caps and item enchantment slots.
+[ ] Powered engines remain functional only within their actual available fuel, heat and coupler limits.
+[ ] Rail, boat, road and skyship examples do not create fuel from motion or wind.
+[ ] Aether and Focus are not casually subtracted or added to a Totoafi cell.
+[ ] All scene pressure, failure stakes and safety alternatives are inspectable.
+[ ] Route era, provenance and service status are preserved; no invented canonical fares.
+
+21.2 NUMERICAL BOUNDARIES
+
+Test 1: m_T=0 with any Dothwebia -> usable Totoafi output 0.
+Test 2: m_D=0 in a twin-reactant cell with any Totoafi -> permitted converter output 0.
+Test 3: p_T=0 or c_T=0 -> usable output 0, no division by zero.
+Test 4: eta_r,eta_c,eta_o in [0,1] -> E_use <= m_T*u_T.
+Test 5: e_shot > energy remaining -> shot blocked or safe lower mode offered.
+Test 6: same event ID fired twice -> exact one resource spend due to idempotency.
+Test 7: a cold power cell fires within heat budget; a hot one throttles visibly.
+Test 8: area occupant behind solid wall is excluded unless an explicit bypass mode exists.
+Test 9: five combat beats = 25 in-world seconds for exact-duration effects only.
+Test 10: no consumer sees a concealed new dice system or unrelated “critical” RNG.
+Test 11: a cylinder-style rocket equation is not applied to a field-only ship thrust.
+Test 12: road fuel computation uses drivetrain efficiency exactly once.
+Test 13: changing unrelated UI layout does not reshuffle the deterministic current deck.
+Test 14: full consumable charge does not heal because it was “divine blood.”
+
+21.3 PLAYTEST TARGETS
+
+Compare prepared early characters with mundane Skyhook Bow (impact 5), Spindle Crossbow (impact 6), basic one-handed swords (impact 4–5) and proposed charged sidearms. A high-output rifle may be strong but trades away cell capacity, mass and flexibility. The charged bow must not outperform both mundane bows and crossbows for free; a charge cost buys one defined different outcome. The clingmine’s area utility must be counterbalanced by single-use cost, landing/anchoring limitations and counterplay. Examine at least 20 deterministic seeded scenes per category and record charge cost, actual Vitality per contact, retreat options, hazard previews, civilian impact and successful noncombat solutions. These are testing goals, not already executed playtest results.
+
+21.4 HUMAN-READABLE ERRORS
+
+“Not enough Totoafi charge for that mode.”
+“Dothwebia coupling chamber requires service.”
+“Four-spur anchor cannot grip the selected surface; choose another location.”
+“Heat threshold reached. Use a lower mode, cool the unit, or change tactics.”
+“Physical ammunition missing; the powered bow cannot fire an arrow that is not present.”
+“Crossbow not spanned; a preparatory exchange is required.”
+“Target is behind solid cover; the selected liquid-lightning geometry does not pass through it.”
+“Skyship lattice fuel reserve below required departure margin.”
+
+These are clearer than an unhelpful generic “spell failed” or “ichor corrupted.”
+
+
+22. GLOSSARY, CAVEATS AND SOURCES
+--------------------------------
+
+Aether: character spellcasting resource, not an automatic engine fuel.
+Aza’raan: language/identity framing the local names in this setting.
+Charge unit (CU): proposed compact game ledger unit for charged weapon modes.
+Coherence: invented measured regularity with which a Totoafi batch responds to a converter.
+Dothwebia: silver liquid-metal element, hot-spring association, mercury analogue; coupling medium in Thundercoil cells.
+Exposure: source-game scene-specific risk tracked 0..6; not a toxicity concentration.
+Field lattice: controlled engineered distribution of Totoafi-derived psionic work into motion/lift.
+Focus: a character’s personal psionic technique resource, not mined fuel.
+Ichor: English interpretive word for Totoafi; NOT literal godblood.
+Liquid lightning: visibly charged fluid/pseudofluid discharge produced by controlled Totoafi/Dothwebia interaction.
+Power cell: sealed assembly that separates Totoafi and Dothwebia until a commanded conversion event.
+Ruqorakai: original Aza’raan name, rendered in English as The Iron Dominion.
+Separator: fictional sealed isolation device preventing uncontrolled charge coupling.
+Totoafi: mineable natural psionic element, all Thundercoils’ and engines’ actual energy source.
+Thundercoil: the family of devices using controlled Totoafi-derived output to energize weapons or machinery.
+Thermal debt: generated energy losses held as heat until dissipated or serviced.
+Uxrowoiye: ancestral people of Uxrowo; Aza’raan innate psionic traits derive from this ancestry.
+
+GAME-ONLY LIMITATION
+
+Some equations borrow dimensionally correct classical forms to produce believable internal relationships; the fictional psionic conversion coefficients, liquid-lightning chemistry and energy-density values cannot be verified on Earth. The text intentionally omits real reagent recipes, real explosive charges, practical weapon construction, electronic detonator design and hazardous mercury procedures. The game math describes outcome scaling and resource accounting, not how to manufacture an actual weapon or propulsion device.
+
+PRIMARY ATTACHED SOURCES USED
+
+1. `Belavados_Ichor_Math_Compendium.docx.txt` (the uploaded legacy source to be rewritten). Supplied 1,174-line Ichor/Thundercoil/skyship framework, including cells, jets, heat, grid, and original engineering equations. Its theology and D&D compatibility are superseded here.
+2. `Rise_of_Ruqorakai_Documentation_Expanded_Psionics_Races_Families_2026-11-21(2).zip`:
+   • `docs/guides/resources/Resource_Guide.md` and `docs/references/game_data/resources.json` (Dothwebia entry).
+   • `docs/guides/combat/Combat_Rules.md`, `Damage_and_Mitigation.md`, `Techniques_and_Conditions.md`.
+   • `docs/guides/equipment/Weapon_Catalogue.md`, `Supplemental_Weapons_and_Armor.md`, `Upgrades_and_Equipment.md`.
+   • `docs/guides/items/Alchemy_and_Potions.md`, `Inventory_and_Trade.md`.
+   • `docs/guides/character/Attributes_and_Progression.md`.
+   • `docs/guides/psionics/Psionics_Telepathy_Telekinesis.md`.
+   • `docs/guides/world/Geography_Travel_and_Ecology.md`.
+   • `docs/guides/progression/Balance_Calculations.md`.
+   • `docs/guides/technical/Data_Dictionary.md`, `Game_Architecture.md`.
+   • `docs/references/game_data/weapons.json`, `skills.json`, `attributes.json`, `conditions.json`, `psionic_abilities.json`, `racial_abilities.json`.
+   The above files are not claimed to have existing Totoafi or Thundercoil records; they establish the compatible baseline for this new expansion.
+3. Author-supplied revision instructions in the present request (Totoafi canon, etymology, Dothwebia pairing, nine weapon types and four-armed drill-anchored device).
+
+VISUAL DESIGN RESEARCH, NOT AN IN-WORLD SOURCE
+
+• Steven Universe Wiki, “Injectors,” https://steven-universe.fandom.com/wiki/Injectors
+• Steven Universe Wiki, “Injectors/Gallery,” https://steven-universe.fandom.com/wiki/Injectors/Gallery
+• Steven Universe Wiki, “Spinel’s Injector,” https://steven-universe.fandom.com/wiki/Spinel%27s_Injector
+These references explain why a compact articulated/drill-foot silhouette works for the requested device. The delivered four-spur design is original in shape, materials, working medium and function; television franchise names, gemstones and actual images are not Aza’ran canon.
+
+
+APPENDIX A. EQUATION CATALOG FOR DESIGNERS
+==========================================
+
+ENERGY ACCOUNTING
+A01  Active Totoafi: m_T,act = min(m_T, m_D/r_D) for a non-recycling coupling stage.
+A02  Raw potential: E_T = m_T,act*u_T*p_T*c_T.
+A03  Delivered output: E_use = E_T*eta_r*eta_c*eta_o.
+A04  Power: P = E_use/delta_t.
+A05  Cell charge count: N = floor(E_remaining/E_shot), subject to heat and control rate.
+A06  Total array power: P_bank = eta_sync * SUM(P_cell_i).
+A07  Peak ratio: Overload = P_requested/max(P_rated, epsilon).
+A08  Raw charge grade: G_T = 10*clamp(p_T*c_T*s_T,0,1).
+A09  Fuel spent: m_T,spent = E_release/(u_T*p_T*c_T) when E_release is before converter losses.
+A10  Fuel for work: m_T,needed = E_use/(u_T*p_T*c_T*eta_r*eta_c*eta_o).
+
+CIRCUITS AND THERMAL STATE
+A11  R_path = L/(sigma*A_cond).
+A12  P_heat = I_c^2*R_path.
+A13  P_elec,out = V_c*I_c*eta_elec.
+A14  Q_heat = E_release - E_useful - E_stored_elsewhere.
+A15  H_new = max(0,H_old+Q_heat-P_cool*delta_t).
+A16  DeltaT = Q_heat/C_th.
+A17  P_cool = h*A_rad*(T_machine-T_environment), where this approximation applies.
+A18  CooldownBeats = ceil(max(0,H-H_safe)/(P_cool*5 sec)) for a steady per-beat cooling rate.
+A19  ThermIndex = HeatGenerationRate/max(HeatRemovalRate,epsilon).
+A20  FatigueFraction = SUM(n_i/N_i), for suitable tested cycle classes.
+
+FLUID AND MECHANICAL MOTION
+A21  v_jet = sqrt(2*DeltaP/rho_working), as ideal incompressible-flow approximation.
+A22  m_dot = rho_working*A_nozzle*v_jet.
+A23  F_thrust = m_dot*v_e + (p_e-p_a)*A_e.
+A24  I_sp = v_e/g_ref for mass-exhaust propulsion.
+A25  Delta_v = v_e*ln(m_initial/m_final) for appropriate mass-loss burns.
+A26  F_rolling = C_rr*m*g*cos(theta).
+A27  F_gradient = m*g*sin(theta).
+A28  D_aero = 0.5*rho_air*v^2*S*C_D.
+A29  F_total = m*a + F_rolling + F_gradient + D_aero + F_other.
+A30  P_drive = F_total*v/eta_drive.
+
+SKYSHIP LIFT AND FLIGHT
+A31  W = m_ship*g_A.
+A32  L_aero = 0.5*rho_air*v_air^2*S_sail*C_L.
+A33  B_buoy = rho_air*g_A*V_displaced*phi_buoy.
+A34  L_ps = lambda_ps*P_lattice/v_field (fictional but dimensionally force-like).
+A35  F_vertical = L_aero+B_buoy+L_ps+T_vertical-W.
+A36  a_vertical = F_vertical/m_ship.
+A37  LiftReserveFraction = F_vertical/W.
+A38  P_hover_massflow = W^(3/2)/sqrt(2*rho_air*A_effective) only for appropriate displacement model.
+A39  P_cruise = T_required*v_ship/eta_propulsion + P_lattice + P_hotel.
+A40  E_leg = SUM(P_leg,i * time_leg,i) + E_maneuver.
+
+ROUTES AND CIVIC GRID
+A41  v_ground = v_vehicle_relative_medium + v_environment along travel direction.
+A42  TravelTime = SUM(distance_i/abs(v_ground_i)) + SUM(stop_i).
+A43  E_route = SUM(P_engine,i * travelSeconds_i) + E_aux + E_startStop.
+A44  FuelNeeded = E_route/(u_T*p_T*c_T*eta_r*eta_c), if E_route is downstream of those stages.
+A45  FuelWithReserve = FuelNeeded*(1+fuelReserveFraction).
+A46  GridDemand = SUM(all included consumer loads).
+A47  GridMargin = (GridCapacity-GridDemand)/max(GridDemand,epsilon).
+A48  P_line_loss = I_line^2*R_line.
+A49  E_regen <= eta_regen*0.5*m*(v_before^2-v_after^2).
+
+GAME SYSTEM
+A50  Effort = facet+skill+toolEdge+preparation+committedRisk.
+A51  Margin = Effort+CurrentToken-Pressure.
+A52  MarginBonus = min(2,floor(max(Margin,0)/3)).
+A53  RawImpact = BaseImpact+MarginBonus+applicableSpecifiedTechniqueBonus.
+A54  ActualDamage = max(1,RawImpact-effectiveAbsorb), if damaging contact not cancelled.
+A55  ActiveGroupCount <= authored target cap of area mode; ally safety not automatic.
+A56  CellRemainingCU_new = CellRemainingCU_old - declaredCostCU, exactly once per event.
+A57  ExposureIndex = normalizedFieldIntensity*duration*contact*(1-protection).
+
+CAUTION ABOUT FORMULAS
+
+Several equations involve mutually exclusive contexts. For example, line A44 expects power delivered after stated conversion stages. If a scenario’s `E_route` has already been calculated in raw reactor-side energy, the denominator efficiencies must be omitted or the route will double-count conversion loss. Always state the boundary at which energy is measured. A01 is a simplified fictional ratio for a non-recycling coupler; reversible cells use a service-capacity bound rather than permanent consumption, and require their own explicitly approved data fields. Never hide such modeling choices in silent constants.
+
+
+APPENDIX B. DEVICE-DESIGN WORKSHEET
+===================================
+
+Complete one copy for every new Thundercoil weapon or engine. This worksheet is designed for the game data author, not the player-facing item description.
+
+Record ID: ________________________________________________________
+Device name and family: ___________________________________________
+Era and location of availability: __________________________________
+Source status (proposed / approved / documented): __________________
+Maker, vendor or recovery context (if attested): ___________________
+Actual energy source: TOTOAFI (mandatory) _________________________
+Coupling element: DOTHWEBIA (for standard twin-reactant cell) _______
+Modeled Totoafi grade: ____________________________________________
+Totoafi inventory mass / game CU: __________________________________
+Dothwebia condition / service capacity: ____________________________
+Separate chambers and service indicator: ___________________________
+Operating/idle/breached states: ___________________________________
+Output type (physical, arc, heat, lift, other): _____________________
+Base impact or mechanical work: ___________________________________
+Speed and reach / area: ___________________________________________
+Target cap and cover / ward interaction: ___________________________
+Trained skill and base facet: ______________________________________
+Charge cost per activated tactic: __________________________________
+Physical ammunition per shot, if any: _____________________________
+Heat debt and cooling threshold: __________________________________
+Durability and installed protective module: _______________________
+Decisive effect (exactly one per applicable tactic): _______________
+Failure / resistance / condition removal: _________________________
+Repair material, procedure as abstract scene, and cost: ____________
+Civilian noncombat alternative: ____________________________________
+Travel/transport load, if engine: __________________________________
+UI details (remaining CU, heat, risk preview, sound): _______________
+Existing source category used for comparison: ______________________
+Balancing test event IDs and outcome summary: ______________________
+
+The sheet is incomplete if any active powered mode lacks a Totoafi inventory, a charge cost, an output-mode limitation or an inspectable failure state. A creator may leave unknown canon provenance blank but may not invent it as confirmed history.
+
+
+APPENDIX C. TRANSPORT / SKYSHIP ROUTE WORKSHEET
+===============================================
+
+Route ID / era: ____________________________________________________
+Origin / destination (indexed versus proposed): ___________________
+Vehicle class: road / rail / boat / ferry / skyship / other _________
+Passengers, crew, accessibility and cargo: ________________________
+Vehicle mass before/after fuel consumption: ________________________
+Distance and route segments: _______________________________________
+Speed relative to road/water/air and environmental flow: ___________
+Stop / docking / boarding allowance: ______________________________
+Fuel source: TOTOAFI ______________________________________________
+Dothwebia converter and certified service capacity: ________________
+Power curve per segment: __________________________________________
+Steady engine / lattice / auxiliary loads: _________________________
+Grade factors u_T, p_T, c_T: _______________________________________
+Efficiency factors, once each: _____________________________________
+Route energy before reserve: _______________________________________
+Actual Totoafi mass / charge required: ____________________________
+Fuel reserve margin and weather allowance: _________________________
+Landing/evacuation alternative if powered system fails: ____________
+Hazards and actual player choices: _________________________________
+Fare/price (only if verified in source): ____________________________
+Witnesses, events, sourceKind, serviceStatus: ______________________
+Save-game result, event ID and fuel remaining: _____________________
+
+Do not approve a route with zero fuel where the vehicle’s engine has positive work demand. Do not approve a schedule without an appropriate era and a clearly sourced or explicitly proposed timetable. Do not hide mobility access as a random die penalty; describe actual boarding constraints and alternatives.
+
+
+APPENDIX D. NARRATIVE INTERPRETATION TABLE
+==========================================
+
+Measured state / visible phenomenon / game consequence
+
+Healthy Totoafi cell / cyan line moves smoothly under clear glass / rated output available.
+Healthy Dothwebia coupler / silver chamber ripples evenly at activation / controlled transfer possible.
+Low Totoafi / cyan line thins and intervals grow / fewer charges, weaker permitted mode.
+Low Dothwebia service / silver droplets cling oddly to housing / coupling stalls, service needed.
+Damaged isolation / two gauges flicker together / dangerous crossover, no safe firing.
+Overused barrel coil / outer rings brighten and ping / heat threshold or accuracy warning.
+Rifle at full controlled discharge / coherent cyan needle with fine white core / focused contact.
+Shotgun fan mode / broad fan of distinct luminous streamlets / geometric cone with bystander checks.
+Charged sword / edge carries a continuous ribbon but hilt stays dark / one chosen charged melee effect.
+Charged dagger / tiny blue bead rides a short edge / precise contact, low capacity.
+Charged bow / arrow traces an illuminated filament across the air / actual arrow consumed, CU consumed.
+Charged crossbow / rigid guide rails glow before bolt release / reload exchange still required.
+Clingmine landing / four arms unfurl and begin short surface drill marks / anchor state checks.
+Clingmine armed / central gauge pulses through a narrow cyan ring / visible counterplay window.
+Clingmine exhausted / drill arms locked and center light extinguished / one use completed.
+Rail hauler under strain / drive cylinders beat unevenly and cooling fins vibrate / higher fuel use.
+River ferry against current / low engine hum sustains longer crossing / travel time and fuel rise.
+Skyship at balanced hover / keel lattice hums evenly and sails settle / lift equals weight.
+Skyship at fuel deficit / lattice bands dim, descent begins / alternate Totoafi bank or landing.
+Industrial line overloaded / nearby lamps dim, power governors chatter / grid ration/repair scene.
+Psionic exposure warning / pressure behind ears and asymmetrical gauge response / field diagnosis and protection.
+Environmental Dothwebia spill / silver sheen gathers under a hot-spring work platform / isolation and care scene.
+Counterfeit charge / wrong pulse color and erratic meter despite full label / provenance investigation.
+
+END OF REVISED COMPENDIUM
+==========================================================
