@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "originalSpells": 66,
+  "addedShapeSpells": 35,
+  "newSpellTotal": 101,
+  "psionicAbilities": 43,
+  "races": 22,
+  "baseInnateRacialAbilities": 44,
+  "uniqueSubtypeExpressions": 40,
+  "uniqueCreatureIDs": 372,
+  "mergedSameTaxonDuplicates": 1,
+  "disambiguatedConflictingHomonyms": 3,
+  "separateResourceEntries": 252,
+  "checks": [
+    "Every shape spell has existing canonical creature ID",
+    "All 22 race profiles have exactly 2 indexed innate abilities",
+    "All 40 source subtypes have unique nonstacking expressions",
+    "Every Focus technique specifies a concrete area and resource cost",
+    "All JSON catalogues parse",
+    "Family plans require adult NPC consent and no unapproved genetic crosses",
+    "No numeric statblock was invented for otherwise un-statted wildlife"
+  ],
+  "validatedCondition": "creature-form",
+  "shapeSignaturesDistinct": 35,
+  "warnings": [
+    "Legacy docs/QA/source_tests/validate_package.py refers to a pre-consolidation directory structure and is kept for historical reference; use docs/QA/validate_expansion.py for this archive.",
+    "Folklore reference entries and some mythical creatures have no confirmed presence in 213 CE and must be era-gated.",
+    "Combat-ready statistics are retained only for the 30 previously specified enemies; wider bestiary entries have no invented combat blocks."
+  ]
+}

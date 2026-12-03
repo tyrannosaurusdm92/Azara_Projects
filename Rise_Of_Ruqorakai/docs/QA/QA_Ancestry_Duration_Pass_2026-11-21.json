@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-21",
+  "sourceArchivesCount": 8,
+  "sourceArchivesAllIdentical": true,
+  "revisedDocRoot": "docs",
+  "filesCount": 128,
+  "playableBasePeoples": 16,
+  "mixedHeritageOptions": 6,
+  "documentedSubtypeExpressions": 40,
+  "schoolCount": 11,
+  "eachRaceGrantsFacetPoints": 2,
+  "eachRaceGrantsRank1Skills": 2,
+  "facetPointsAtCreation": 20,
+  "projectedHours": {
+    "rushedMainApproxHours": [
+      10,
+      15
+    ],
+    "mainStoryHours": [
+      15,
+      40
+    ],
+    "mainPlusFactionsAndSideQuestsHours": [
+      50,
+      120
+    ],
+    "singlePlaythroughCompletionistHours": [
+      200,
+      275
+    ],
+    "multipleRunsMajorOutcomeHours": [
+      275,
+      null
+    ],
+    "multipleRunsUpperDescription": "400+ hours (open-ended upper range)",
+    "validationStatus": "projection only; not measured completed content"
+  },
+  "status": "static documentation consistency checks passed; runtime integration and playtime QA not executed",
+  "openCanonQuestion": "Kalusogal Tideborn Kaluseban lineage versus current Kaluseban Oceanic terminology—do not silently equate",
+  "provenancePolicy": "approved descriptions are canon; numeric racial mechanics and selected school affinities are proposals"
+}

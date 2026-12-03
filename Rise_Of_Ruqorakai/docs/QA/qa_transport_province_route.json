@@ -1,0 +1,43 @@
+{
+  "validator": "transport_source_sheet_and_21_hour_service_check",
+  "result": "PASS",
+  "characterSheetOriginalCount": 163,
+  "provinceCount": 28,
+  "coastalProvinceCountProposed": 25,
+  "landlockedProvinceCountProposed": 3,
+  "newCoastalUnderwaterCount": 25,
+  "newFreshwaterUnderwaterCount": 1,
+  "surfaceSettlementCountByType": {
+    "Capital City": 28,
+    "Town": 16,
+    "Township": 44,
+    "Village": 31,
+    "City": 44
+  },
+  "Valerune": [
+    "Mossvale",
+    "Ironwood",
+    "Cindervale Coast",
+    "Grimwater Reach",
+    "Varesh-Ka"
+  ],
+  "directServicesByMode": {
+    "caravan": 237,
+    "ferry": 42,
+    "portal": 378,
+    "skyship": 129,
+    "submarine": 36,
+    "train": 126
+  },
+  "allUnorderedSettlementPairCount": 17766,
+  "allUnorderedProvinceCapitalPairCount": 378,
+  "everyPublicSettlementReachable": true,
+  "portalExclusivelyCapitalToCapital": true,
+  "skyshipExclusivelyCityToCapitalCity": true,
+  "ferryAndCaravanRuralEndpoint": true,
+  "submarineTouchUnderwaterSettlement": true,
+  "timetablesRespect21HourDayAnd6DayWeek": true,
+  "sixCoinDenominationRule": "10-for-1 through first five; Mahovia unlimited",
+  "dataPriority": "character sheet > old canonical settlementIndex for current province assignments",
+  "distanceStatus": "approximate—not surveyed"
+}

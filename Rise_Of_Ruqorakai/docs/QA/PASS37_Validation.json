@@ -1,0 +1,33 @@
+{
+  "pass": 37,
+  "base": "Pass 36 Living Society",
+  "canon": "Pass 3 documentation; five named JSON files byte-identical",
+  "settlements": 189,
+  "indoorLocations": 36459,
+  "outdoorNpcOnlyLocations": 1477,
+  "inscriptionSitesByPreferredBuildingRank": {
+    "0": 180,
+    "1": 9
+  },
+  "maximumSettlementHtmlBytes": 783050,
+  "residents": 41780,
+  "namedSourceNpcs": 2909,
+  "sourceBonds": 21741,
+  "socialSceneProposals": 126,
+  "campaignQuests": 8,
+  "localMissions": 381,
+  "diceCollections": 20,
+  "dicePhysicalTypes": 7,
+  "endCreditsSha256": "56c658dd64accacfcc0b8ab516ef4645b5e7100caeef1fef1725021abd33ac88",
+  "automatedTests": [
+    "189 embedded archives and location coverage",
+    "all 189 new script/style links",
+    "all four inscription eras, 21 glyphs and 189 puzzle sets",
+    "Pass 36 NPC and family regression",
+    "Pass 37 repeated-dialogue, memory, meeting and quest testimony regression",
+    "evidence/consent quest ending gates",
+    "JavaScript syntax checks",
+    "no duplicate JSON/doc content"
+  ],
+  "notTested": "A complete visual browser playthrough and 3D GPU dice rendering were not available in this environment."
+}

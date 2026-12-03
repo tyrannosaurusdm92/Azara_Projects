@@ -1,0 +1,11 @@
+# Pass 16 — provincial fieldwork and Reliquary rules
+
+Source: consolidated provincial game ZIP, source Classical archive, transport/settlement revision, full Arcane Dice Reliquary, and the user's revised game instructions.
+
+- Retained 28 self-contained province HTML files, existing LZMA/Base91 payloads, 163 map datasets and all external image/audio/dice source files.
+- Added fieldwork program inside **each** province HTML: schedule inspection by six-day clock; indexed place and NPC schedules; one-use investigation, interview, contested and resistance checks; quest-lead log; export of stand-alone notes. This standalone log is deliberately independent of the full game save and cannot grant quest loot or XP.
+- Added actual campaign-state field actions to the Classical street-map inspector: building investigations, learned-school trace examinations, NPC interviews and claim contests, site hazard resistance. Existing Current deck is drawn once per side, source IDs are retained, events are single-commit, successful practice cannot be farmed, witnessed NPC memory remains local, and no arbitrary alignment movement occurs.
+- Added explicit advantage (+1 *evidenced preparation*), disadvantage (+1 pressure at Exposure >= 3), and saving/contested check procedures consistent with Effort/Current; **no generic d20 replacement** to the user's existing rules. Every drawn Current is shown with the character's equipped d6 visual through existing auto-play on transaction commit; the twenty palettes and all seven die sizes remain present.
+- Added validation for the optional `provincialFieldwork` and `provincialTrust` save records. Old saves with neither record remain valid.
+
+**Scope limits:** Running the complete game under `file://` and GPU WebGL audio cannot be proven in this restricted browser environment. The independent provincial HTML study journal does not update the character's main campaign; main-game Classical UI does. New approaches do not automatically complete source quests or grant class paths, spell ranks, or alignment. The numerical bonuses and default pressures are documented new game design, not an edit to the source canon. These rules have been added to the transport revision's companion rules documentation; the existing 948 route records were not changed.
