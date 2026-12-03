@@ -1,0 +1,4574 @@
+{
+  "maps": 249,
+  "namedLocationCount": 36652,
+  "shapes": [
+    "pavilion",
+    "notched",
+    "winged",
+    "courtyard",
+    "gabled",
+    "hipped",
+    "grounds",
+    "dugout",
+    "excavated hall",
+    "crystal vault",
+    "pressure dome",
+    "sealed compound"
+  ],
+  "overlappingZones": [],
+  "results": [
+    {
+      "id": "aelvanyr-drakesylva",
+      "biome": "Forest",
+      "tier": "Capital City",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 338,
+      "uniqueNames": true,
+      "uniqueGeometry": "6495beb49f055578f4af9c34bdcacb92a8635abff7a9ae3b71557e4f8b3ae374",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "winged",
+        "courtyard",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-elarvess",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 148,
+      "uniqueNames": true,
+      "uniqueGeometry": "14a576e61ddcda6d97251350675c3ae8995a48ed81dce5baccc2e6bf5e539017",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-everwake",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 186,
+      "uniqueNames": true,
+      "uniqueGeometry": "27eb9be75af656e93478c92df6ba219164c81058f912a5bb50ba58768ce7280c",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "hipped",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-faeloryn",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 68,
+      "uniqueNames": true,
+      "uniqueGeometry": "ed0ce6f4a91587b20465514df26f48e133497d66f39dac8dda206d97a6c42450",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-lunawyn",
+      "biome": "Hills",
+      "tier": "Village",
+      "mode": "Hilltop boroughs",
+      "precincts": 2,
+      "locations": 66,
+      "uniqueNames": true,
+      "uniqueGeometry": "52fb395905611d28e9a256f13c7bea1db6acdb0f2c05f1031f3ab4efc8572f4c",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "gabled",
+        "winged",
+        "dugout",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-mythraelyn",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 193,
+      "uniqueNames": true,
+      "uniqueGeometry": "90dde4b3fbd170f070b7593c40fc30d5ce8136e12ffbf45c7ddd0e3d33c1b181",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-rootmere",
+      "biome": "Forest",
+      "tier": "Village",
+      "mode": "Grove boroughs",
+      "precincts": 3,
+      "locations": 61,
+      "uniqueNames": true,
+      "uniqueGeometry": "ed400be918c46f98c91e6f054072f183b8d40d60d0fcb6407c03cf4cdf599283",
+      "shapes": [
+        "notched",
+        "gabled",
+        "winged",
+        "hipped",
+        "pavilion",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-sylvarielle",
+      "biome": "Forest",
+      "tier": "City",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 241,
+      "uniqueNames": true,
+      "uniqueGeometry": "f59041edf57dcd9248b310208a6e6998e70be42cc53dbac778e00b342d75dac5",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "winged",
+        "hipped",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-vaelithorne",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 238,
+      "uniqueNames": true,
+      "uniqueGeometry": "eb0d9bbaf8a9cc2177fdb27e2f69672e6622c5d37faaef66e632e801c67f035d",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "gabled",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelvanyr-wildbloom",
+      "biome": "Forest",
+      "tier": "City",
+      "mode": "Grove boroughs",
+      "precincts": 3,
+      "locations": 238,
+      "uniqueNames": true,
+      "uniqueGeometry": "56a78803f3cda3adeaee6b1f159e957928d3f4e62276d0d20b6af3ccd3fc28a2",
+      "shapes": [
+        "winged",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "notched",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelwynora-elarithen",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 329,
+      "uniqueNames": true,
+      "uniqueGeometry": "02fd082ac3d37b1a701159c5344276705d147e7434f1f420990c2cfea20f6e39",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelwynora-ulwyn",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 139,
+      "uniqueNames": true,
+      "uniqueGeometry": "3a47973f1804bc25803fa03010c685652d6ab0f0c352b8fe7f04bb733aa10179",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelwynora-wilsara",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 193,
+      "uniqueNames": true,
+      "uniqueGeometry": "c0859ea7a41c90046273d71c90df158f5ee9c155a335e0c6ffb10d8ab1d4e996",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "hipped",
+        "winged",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "aelwynora-yltharien",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 192,
+      "uniqueNames": true,
+      "uniqueGeometry": "f474975a3aa07d6f656c4b18df275e834b05738acae26ade728fd93dc5ca2a16",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "pavilion",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "astraevos-vaelunthir",
+      "biome": "Hills",
+      "tier": "Capital City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 329,
+      "uniqueNames": true,
+      "uniqueGeometry": "5475861ee3143608e6ddda18d3389e38e25fd31d76e4a382c5ca169f4db1dd08",
+      "shapes": [
+        "notched",
+        "hipped",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "astraevos-mythalora",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "7b39efebbe367f3a8311ad3e3d9b3435e3b523a44d5187eca01cb534dd829625",
+      "shapes": [
+        "hipped",
+        "gabled",
+        "notched",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "astraevos-aelshoreth",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 245,
+      "uniqueNames": true,
+      "uniqueGeometry": "edeb4e25c74722ffeb7ca3db1c5f95662794e736399f78ca79765baa46d5696e",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "astraevos-cyralune",
+      "biome": "Hills",
+      "tier": "Village",
+      "mode": "Hilltop boroughs",
+      "precincts": 3,
+      "locations": 63,
+      "uniqueNames": true,
+      "uniqueGeometry": "b6c03ff126b2e4d70d1d0307683b4870c18e744238c03907ea0bd46fb6dfee01",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "gabled",
+        "dugout",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "astraevos-orithalune",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 244,
+      "uniqueNames": true,
+      "uniqueGeometry": "84eb20552f1aaff4debc17fc40d27e066c11f75611e9fc74e7533bc3e31ec589",
+      "shapes": [
+        "notched",
+        "pavilion",
+        "hipped",
+        "winged",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "astraevos-caelmyros",
+      "biome": "Hills",
+      "tier": "Township",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 191,
+      "uniqueNames": true,
+      "uniqueGeometry": "3e8aad1268471d78705f2ea30e882305c411c32881a2f570a6d8d4901725d9fb",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "notched",
+        "hipped",
+        "winged",
+        "gabled",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "bravelyn-loxvire",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 334,
+      "uniqueNames": true,
+      "uniqueGeometry": "7b9ef426c49a6d47b7e78333d67feb80af64883103269f55293508d4fd691bc6",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "bravelyn-qasvire",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 148,
+      "uniqueNames": true,
+      "uniqueGeometry": "9218c9af48bcd289a3f86952e6095309f2fb13d50c133223f46dcab0a79f4130",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "winged",
+        "notched",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "bravelyn-qelvandra",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 251,
+      "uniqueNames": true,
+      "uniqueGeometry": "44a92a1fd351b7f57bf2f01547cb95b726a7debf353672ac1c010aa2c8c55aef",
+      "shapes": [
+        "hipped",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "bravelyn-solvaryn",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 66,
+      "uniqueNames": true,
+      "uniqueGeometry": "078515fe010c36437016dae534488950a08c5135a513812f9fc12661230461d9",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "hipped",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "bravelyn-sundervale",
+      "biome": "Valley",
+      "tier": "Township",
+      "mode": "Terraced basin",
+      "precincts": 1,
+      "locations": 200,
+      "uniqueNames": true,
+      "uniqueGeometry": "ce228e99d05b56f801d5a8ed8340845a3e1eff38d079f682c5788db9950c761d",
+      "shapes": [
+        "hipped",
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "bravelyn-xelvoryn",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 66,
+      "uniqueNames": true,
+      "uniqueGeometry": "4ea8ce3450bfd14bf97dd5c2c42f740b3ad0bceeac28ee4f623a8dac09dd8324",
+      "shapes": [
+        "winged",
+        "gabled",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "ceulrithan-gildri",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 332,
+      "uniqueNames": true,
+      "uniqueGeometry": "affb6825f6f3f95a7f01fa406dbd98015eb17efcdd2ed2ecd8e374d9c67d4472",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "winged",
+        "hipped",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "ceulrithan-cindrau",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 138,
+      "uniqueNames": true,
+      "uniqueGeometry": "176b67ac16c248468c1d5e834be353993e15ac7da2b9aabe6e49c0c3e74eb1ad",
+      "shapes": [
+        "pavilion",
+        "hipped",
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "ceulrithan-turyne",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 195,
+      "uniqueNames": true,
+      "uniqueGeometry": "af1fc8f7a170b1b6160f54cedddd30f9f6efb9c11c89ef22b3263a7cfc96f5f3",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "winged",
+        "notched",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "ceulrithan-qovei",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 59,
+      "uniqueNames": true,
+      "uniqueGeometry": "bf1d4c30e088ddf17d70b7e5d159089673d3da16243565c1cd14f618be617ca0",
+      "shapes": [
+        "winged",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "ceulrithan-rilvays",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 245,
+      "uniqueNames": true,
+      "uniqueGeometry": "98e7db384fc6fe3cb6f4fc54cf75342ae27c13d8ff9249fa4eaf21b3ad59349e",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "ceulrithan-faelith",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 69,
+      "uniqueNames": true,
+      "uniqueGeometry": "d34670c6d3009422fc5d6b677996f9cd8efd16606617b74443d4da26b0f5c30a",
+      "shapes": [
+        "winged",
+        "gabled",
+        "notched",
+        "pavilion",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "drakmorren-grimvald",
+      "biome": "Mountainside",
+      "tier": "Capital City",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 330,
+      "uniqueNames": true,
+      "uniqueGeometry": "989440e64ebf6e77c7f1b59b8ebbefe09331f272807c5abdce1e94cd00a7d16d",
+      "shapes": [
+        "notched",
+        "hipped",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "drakmorren-vorakmar",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 202,
+      "uniqueNames": true,
+      "uniqueGeometry": "7f0b5ffff96407e352a037f2039cbc73987876f53f15bf13e1fa7a18d64acdc3",
+      "shapes": [
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "drakmorren-fenwyrd",
+      "biome": "Wetland",
+      "tier": "Town",
+      "mode": "Stilt islands",
+      "precincts": 3,
+      "locations": 147,
+      "uniqueNames": true,
+      "uniqueGeometry": "017b28b506742b4b8e2ca79cb616b1d7f231a7384d87d4197f87e8f0e54d6ec2",
+      "shapes": [
+        "courtyard",
+        "hipped",
+        "gabled",
+        "notched",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "drakmorren-kharrowfen",
+      "biome": "Wetland",
+      "tier": "City",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 246,
+      "uniqueNames": true,
+      "uniqueGeometry": "1dbe64dca66ea4e475d9e6dd02c1c401a00a783f53f49bb6f9143eb6a66d4439",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "notched",
+        "pavilion",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "drakmorren-morvakar",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 65,
+      "uniqueNames": true,
+      "uniqueGeometry": "7fc3889c419009d21d75367cf29785fe916e0bd4ae4ed2dad2f937bb4ad2c352",
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "earrorim-glattonica",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 329,
+      "uniqueNames": true,
+      "uniqueGeometry": "9e740e4528ff37799990945610298670608041fcd39accbbab29ea6a37ee6299",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "earrorim-iciarene",
+      "biome": "Coastal",
+      "tier": "Town",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 135,
+      "uniqueNames": true,
+      "uniqueGeometry": "bbb6b519b4b6385d3bd5b98ece6af3e4028f07122b57384b3fc5283e950609fa",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "notched",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "earrorim-wagriolyn",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 251,
+      "uniqueNames": true,
+      "uniqueGeometry": "44a8084f87443e9701be162e52818d464db56a5dd472649f536bef04863ee0dc",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "hipped",
+        "gabled",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "earrorim-ullunor",
+      "biome": "Hills",
+      "tier": "Township",
+      "mode": "Hilltop boroughs",
+      "precincts": 3,
+      "locations": 192,
+      "uniqueNames": true,
+      "uniqueGeometry": "602e28ea8e20ebac8210f7a262df8ab32d97de9f2dee389c146fd978482f2721",
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "hipped",
+        "winged",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "earrorim-obriasos",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 70,
+      "uniqueNames": true,
+      "uniqueGeometry": "ad7c5ba665e629415a0ce90e872b0a2f4212e606edc227bab33315d152655cab",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "earrorim-wrasserah",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 245,
+      "uniqueNames": true,
+      "uniqueGeometry": "636b21e24db2b5eee9eebcb903cfa25358d8c0ae8c5d63be02b9741ba5e0f1cf",
+      "shapes": [
+        "notched",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "el-dravire-riverrealm-lorangriel",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 334,
+      "uniqueNames": true,
+      "uniqueGeometry": "9c1a9a35e2799e23c52236b2382f57281315e399090329f6ea5e16da70a400f3",
+      "shapes": [
+        "hipped",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "el-dravire-riverrealm-merrinthal",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 237,
+      "uniqueNames": true,
+      "uniqueGeometry": "1ac605aff3dd03838ca111d59a3ff8ca6d76dac548916d1af04920ab15562ed2",
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "notched",
+        "winged",
+        "courtyard",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "el-dravire-riverrealm-murethash",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 190,
+      "uniqueNames": true,
+      "uniqueGeometry": "86de21d1e02e168ef8a63bb079dd18e39f8b5867d2f1c08bd690061e88ab7fc4",
+      "shapes": [
+        "courtyard",
+        "winged",
+        "hipped",
+        "notched",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "el-dravire-riverrealm-yivanyr",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 67,
+      "uniqueNames": true,
+      "uniqueGeometry": "128dba9c321abd31f896cb32780f9bfff84cc6be953f1f22235a691d758a07fb",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "winged",
+        "gabled",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "el-dravire-riverrealm-veloraskkis",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 192,
+      "uniqueNames": true,
+      "uniqueGeometry": "274c2fd735e32825eb9f283a8e7dfd41b45c69dac6d5258a8e89397cfeff4045",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-sylvanreach",
+      "biome": "Forest",
+      "tier": "Capital City",
+      "mode": "Forest crossroads",
+      "precincts": 1,
+      "locations": 342,
+      "uniqueNames": true,
+      "uniqueGeometry": "da3203e6c3a6aa33d79830489177ca1b9484d0cfceda217c0703d1dd052ffe5a",
+      "shapes": [
+        "hipped",
+        "pavilion",
+        "winged",
+        "gabled",
+        "notched",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-oakenshire",
+      "biome": "Forest",
+      "tier": "Township",
+      "mode": "Forest crossroads",
+      "precincts": 1,
+      "locations": 191,
+      "uniqueNames": true,
+      "uniqueGeometry": "5a7f47e63cde5576a9adfb6104beb096f9053c593c9f8d2928d20e3e1e39d435",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "hipped",
+        "winged",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-riverbloom",
+      "biome": "Riverside",
+      "tier": "City",
+      "mode": "Twin-bank crossing",
+      "precincts": 2,
+      "locations": 236,
+      "uniqueNames": true,
+      "uniqueGeometry": "17c2293d6600bbd9857db92ef87788f63cf91d2d193c971ea187d398a5d3f669",
+      "shapes": [
+        "hipped",
+        "courtyard",
+        "winged",
+        "notched",
+        "pavilion",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-aelgrove",
+      "biome": "Forest",
+      "tier": "Village",
+      "mode": "Forest crossroads",
+      "precincts": 1,
+      "locations": 71,
+      "uniqueNames": true,
+      "uniqueGeometry": "cf388d9b49d61b8c09a24273bcf9e418fd97cbdae76cc81f3f06e08a0a189c71",
+      "shapes": [
+        "notched",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-cloverfen",
+      "biome": "Wetland",
+      "tier": "City",
+      "mode": "Stilt islands",
+      "precincts": 3,
+      "locations": 238,
+      "uniqueNames": true,
+      "uniqueGeometry": "822900c79f35ee19a247aa285e23ed99ff8f9c2c5dc837d5f79edc96b7465dcb",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "hipped",
+        "notched",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-mossvale",
+      "biome": "Valley",
+      "tier": "Village",
+      "mode": "Twin market hamlets",
+      "precincts": 2,
+      "locations": 68,
+      "uniqueNames": true,
+      "uniqueGeometry": "6472f38e6f6dc9268df3b2c044ec72226eff8e86672392268c980c4be2a0efb0",
+      "shapes": [
+        "notched",
+        "winged",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-faelmere",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 198,
+      "uniqueNames": true,
+      "uniqueGeometry": "373b766dbb7fd3499f1c7967a8a81fecffc3e4c0e9f836819e0f5b4df87ca46a",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "winged",
+        "notched",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "eldermere-lunebriar",
+      "biome": "Hills",
+      "tier": "Township",
+      "mode": "Hilltop boroughs",
+      "precincts": 3,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "fc188f3804fa992fac555621e6429c3227834469681848c1168b05761f8acb9e",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "dugout",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "falthrakar-nellvaris",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 332,
+      "uniqueNames": true,
+      "uniqueGeometry": "c50cbfa39998d9e7adadc287ad8609cabe687307356d0dc2aab879f9f1450d5c",
+      "shapes": [
+        "gabled",
+        "winged",
+        "courtyard",
+        "notched",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "falthrakar-brokharn",
+      "biome": "Mountainside",
+      "tier": "Town",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 151,
+      "uniqueNames": true,
+      "uniqueGeometry": "a93cd0c548e1e47abbf27d7d961eb2686cc5a898ac4fadf09bb6a2d49c4c1e43",
+      "shapes": [
+        "notched",
+        "winged",
+        "hipped",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "falthrakar-gorathkar",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 190,
+      "uniqueNames": true,
+      "uniqueGeometry": "f0709c4c576f98c6984bc54dae66a3aa1e236c706bbf5d56fb6338037e202858",
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "falthrakar-lithvar",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 69,
+      "uniqueNames": true,
+      "uniqueGeometry": "458f1834d8a3266f5b960b50a2130a8eb252f456a5d680ca9d4a492a49a5af27",
+      "shapes": [
+        "hipped",
+        "winged",
+        "notched",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "gruddirynn-sleakitika",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 331,
+      "uniqueNames": true,
+      "uniqueGeometry": "0e03879b9a48df38f4edc0278d6ba77843de392f643ff162663dc4c6375d15e3",
+      "shapes": [
+        "winged",
+        "notched",
+        "gabled",
+        "hipped",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "gruddirynn-umiotope",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "397f2e7bd21fcdddedb1106a3add27af83c60da48f4e6ae2a464f05a36ddfb2d",
+      "shapes": [
+        "notched",
+        "hipped",
+        "winged",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "gruddirynn-wrobetopia",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 196,
+      "uniqueNames": true,
+      "uniqueGeometry": "f06b2e03787a4a1cf8cfe193435031a2846f748bd5b80f3632dec0de008f2357",
+      "shapes": [
+        "hipped",
+        "pavilion",
+        "notched",
+        "courtyard",
+        "winged",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "gruddirynn-bleosianys",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 243,
+      "uniqueNames": true,
+      "uniqueGeometry": "dc9ffb207b8862fdbdf60cf807e7a87d7919bd998aed0d19da908ea5e9715979",
+      "shapes": [
+        "notched",
+        "hipped",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "iazethas-mostrerah",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 340,
+      "uniqueNames": true,
+      "uniqueGeometry": "3b7f1208122e6fdf0d81f605362e20e3dba9a394f54d8c4574eb0291bc69df7b",
+      "shapes": [
+        "hipped",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "iazethas-bleasacia",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 195,
+      "uniqueNames": true,
+      "uniqueGeometry": "39591ce1967ae256352c284014af4b25577ff56dfb92e459d63533ffa04a42c1",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "iazethas-streccea",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 148,
+      "uniqueNames": true,
+      "uniqueGeometry": "426b616b0b8672aeda48d44a976e5fa6e2f7c2feaf2851d8c72c55d8d0b219d7",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "hipped",
+        "pavilion",
+        "winged",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "iazethas-leammipa",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Market constellation",
+      "precincts": 2,
+      "locations": 68,
+      "uniqueNames": true,
+      "uniqueGeometry": "f9a98fe1afd031638176342f0982dd155fb310510cb9b10a1d2274a74366a4e1",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "jormaelis-mossirueth",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 332,
+      "uniqueNames": true,
+      "uniqueGeometry": "7919175732291f663726f780a7c2ba57d3e3c62d830dc04205c102a151a04897",
+      "shapes": [
+        "winged",
+        "courtyard",
+        "notched",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "jormaelis-utchmyrith",
+      "biome": "Jungle",
+      "tier": "Village",
+      "mode": "Jungle clearings",
+      "precincts": 2,
+      "locations": 62,
+      "uniqueNames": true,
+      "uniqueGeometry": "8a9cc047ddce699a0dc9831d3799b6e270930513500a46601bb471471c6f3758",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "hipped",
+        "winged",
+        "courtyard",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "jormaelis-yirethaulor",
+      "biome": "Jungle",
+      "tier": "City",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 249,
+      "uniqueNames": true,
+      "uniqueGeometry": "31607eb21126c581caa74d2a023d96e054db3c122c808be2874c1e9beb9f4389",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "hipped",
+        "notched",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "jormaelis-limioreimn",
+      "biome": "Jungle",
+      "tier": "City",
+      "mode": "Jungle clearings",
+      "precincts": 3,
+      "locations": 252,
+      "uniqueNames": true,
+      "uniqueGeometry": "6e06a22c394f44c2110e1be0a2289f35d83d5c3061b0b941061535ef2ccaa32d",
+      "shapes": [
+        "courtyard",
+        "hipped",
+        "gabled",
+        "winged",
+        "notched",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "jormaelis-rnzeuluun",
+      "biome": "Jungle",
+      "tier": "City",
+      "mode": "Jungle clearings",
+      "precincts": 3,
+      "locations": 243,
+      "uniqueNames": true,
+      "uniqueGeometry": "cab7111c6e5bcb8c46e0d1dde7a87bb7fa82eeee5e16d62c55e628d781233e67",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "jormaelis-ishvoryk",
+      "biome": "Jungle",
+      "tier": "Township",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 199,
+      "uniqueNames": true,
+      "uniqueGeometry": "330e1a04b08d236fd1c2353dd213898e6850bbc39666162312bf40af9ae6477d",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kaelvorrin-dunvyr",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 329,
+      "uniqueNames": true,
+      "uniqueGeometry": "bb8fd1f3a418f3043a97a5acd44fe5dbb397a7eca6c5f296871893c0ee01d9a4",
+      "shapes": [
+        "winged",
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kaelvorrin-mistval",
+      "biome": "Valley",
+      "tier": "Town",
+      "mode": "Twin market hamlets",
+      "precincts": 3,
+      "locations": 142,
+      "uniqueNames": true,
+      "uniqueGeometry": "c222275363e545231c3ee83cd589fe63143d40c6a6b34ab0fdd485680cf59c95",
+      "shapes": [
+        "notched",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kaelvorrin-silverwake",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 200,
+      "uniqueNames": true,
+      "uniqueGeometry": "854ca5a564e2f94b7cc8ca463dd1ff6be10c4486f2eb33968e5e7778936d92c6",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-kharzund",
+      "biome": "Mountainside",
+      "tier": "Capital City",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 337,
+      "uniqueNames": true,
+      "uniqueGeometry": "c9cc1493f8fcfe9e66b53d61605e2b8db8eff49d2c0c40159dbda73ce05442ba",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "gabled",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-ironwood",
+      "biome": "Mountainside",
+      "tier": "Town",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 144,
+      "uniqueNames": true,
+      "uniqueGeometry": "52198962977ccdb08a3385882f33ad12f336e4902707df2aee6c7e34d3d8f4cd",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "hipped",
+        "winged",
+        "notched",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-dorghalun",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 252,
+      "uniqueNames": true,
+      "uniqueGeometry": "dfae2f30743c6352caa80ac8744d887e1826fddfbf65e9707f3ae9913e1598fe",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-greybriar",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 250,
+      "uniqueNames": true,
+      "uniqueGeometry": "7a174d0e493a2344a6f94bb795e586290ce9eeb366e8b0651537186c0f9cb431",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "winged",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-zarveng",
+      "biome": "Mountainside",
+      "tier": "Village",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 67,
+      "uniqueNames": true,
+      "uniqueGeometry": "e3e1c324995bf9f42ddc38eaf07823f6b989a9b4e441b8cd2b4ec8222eaf75d4",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "hipped",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-thornbreak",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 246,
+      "uniqueNames": true,
+      "uniqueGeometry": "97324b9a3cb8de777144696f3712ee16362af249cf0136814bb48ec01c320547",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "winged",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-draskminn",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 252,
+      "uniqueNames": true,
+      "uniqueGeometry": "77a2a1fa60d109434591ca1ef42f799013c976ecf7e9e4125245ebc5bc1ebc5e",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "hipped",
+        "winged",
+        "pavilion",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-rivenwild",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 247,
+      "uniqueNames": true,
+      "uniqueGeometry": "79aa05d882e501f66b852fc99033fb2cd17a79a7912b66493ef84278434bee73",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-lorath",
+      "biome": "Mountainside",
+      "tier": "Village",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 68,
+      "uniqueNames": true,
+      "uniqueGeometry": "5806ecd3c4f9232f8d99c9ce5faac2fe67e18552d90f99573d34ace83bf0ebaa",
+      "shapes": [
+        "pavilion",
+        "hipped",
+        "winged",
+        "gabled",
+        "notched",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-skarnfell",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 251,
+      "uniqueNames": true,
+      "uniqueGeometry": "f67033df1a15254106605d73f9600daa3f471e698ee27881f15a37f35566e631",
+      "shapes": [
+        "hipped",
+        "courtyard",
+        "gabled",
+        "winged",
+        "notched",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-bloodmire",
+      "biome": "Wetland",
+      "tier": "City",
+      "mode": "Stilt islands",
+      "precincts": 3,
+      "locations": 244,
+      "uniqueNames": true,
+      "uniqueGeometry": "5b6776d8fc183250ea7669e837349453210879bab634e853394767dc354baada",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "winged",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-wildsunder",
+      "biome": "Mountainside",
+      "tier": "Township",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "6cd938cf7ef15083a8d0c4f2e89e7ebeb046bd9ca0662379ab9589ac442a85d1",
+      "shapes": [
+        "hipped",
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-pokbith",
+      "biome": "Mountainside",
+      "tier": "Village",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 69,
+      "uniqueNames": true,
+      "uniqueGeometry": "73ed0fd8307c72ccb406738d767d372182eec9dc6e75465097a33a98f6ee0b31",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "hipped",
+        "gabled",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-thoyndor",
+      "biome": "Mountainside",
+      "tier": "Village",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 71,
+      "uniqueNames": true,
+      "uniqueGeometry": "f474759ae1a6ccd814ea486e4694bca5a15bd361d88e4e41cda7939e0930a349",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "winged",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "kharvathen-hethsther",
+      "biome": "Mountainside",
+      "tier": "Township",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 188,
+      "uniqueNames": true,
+      "uniqueGeometry": "7262c7440cf202151900df1002399c67a8af4fa69615ad9e994ba41e104d39d8",
+      "shapes": [
+        "gabled",
+        "notched",
+        "hipped",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "khorvaak-vorathun",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 335,
+      "uniqueNames": true,
+      "uniqueGeometry": "1bf0f3462ab6203d57c18f5a04a6e3114370083c1fe85a5649720ea4fd97a57e",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "khorvaak-khazovar",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 149,
+      "uniqueNames": true,
+      "uniqueGeometry": "93a4f5e55788c6e8776fef9331aca32fdbe8684a7028393385f589bf83dde322",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "winged",
+        "notched",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "luntharave-auralisthra",
+      "biome": "Hills",
+      "tier": "Capital City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 330,
+      "uniqueNames": true,
+      "uniqueGeometry": "e6da27ab902cd92e3c0cc62e17068668f05a692bbc23d4428441e229c28be25f",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "hipped",
+        "winged",
+        "courtyard",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "luntharave-seralun",
+      "biome": "Hills",
+      "tier": "Township",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "58ff19c5b47a73519d60a9353517ba4af4b587dda8150238af2311598d51c897",
+      "shapes": [
+        "hipped",
+        "notched",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "winged",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "luntharave-vireluna",
+      "biome": "Hills",
+      "tier": "Town",
+      "mode": "Hilltop boroughs",
+      "precincts": 3,
+      "locations": 147,
+      "uniqueNames": true,
+      "uniqueGeometry": "f8fb49de0a670f903182df068b6a387618b5a4c061a23c6d0850f282e0a254da",
+      "shapes": [
+        "notched",
+        "pavilion",
+        "gabled",
+        "winged",
+        "courtyard",
+        "hipped",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "luntharave-sylmaris",
+      "biome": "Hills",
+      "tier": "Township",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 187,
+      "uniqueNames": true,
+      "uniqueGeometry": "f317fd7b14799a3b3096b4a2304bd59704f47a6e7f33d4701b9ab06d92a33b4c",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "notched",
+        "winged",
+        "hipped",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "luntharave-neruvea",
+      "biome": "Hills",
+      "tier": "Village",
+      "mode": "Hilltop boroughs",
+      "precincts": 3,
+      "locations": 66,
+      "uniqueNames": true,
+      "uniqueGeometry": "10c21c5725acaa14fecfde73c62d4341b302929bea664cce0b2fc03b2b965b2d",
+      "shapes": [
+        "hipped",
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "marrowynd-stormharrow",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 336,
+      "uniqueNames": true,
+      "uniqueGeometry": "395e2eae5cb5f98e213c4dd1db6f5817abbe6758a8b6607e5a6d0cbf49e63277",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "marrowynd-blacktide-reach",
+      "biome": "Ocean Surface",
+      "tier": "City",
+      "mode": "Raft boroughs",
+      "precincts": 3,
+      "locations": 245,
+      "uniqueNames": true,
+      "uniqueGeometry": "7e25846ace85a42c2634bd23b7e30923aeda9936f5d108056ab2d756704e5eab",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "winged",
+        "hipped"
+      ]
+    },
+    {
+      "id": "marrowynd-thalmerrow",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 249,
+      "uniqueNames": true,
+      "uniqueGeometry": "0ed25bab43b34d08a8885aa6473b13c7abc962428b8b577492f869e825e5a487",
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "marrowynd-seawynd-hollow",
+      "biome": "Ocean Surface",
+      "tier": "Township",
+      "mode": "Raft boroughs",
+      "precincts": 3,
+      "locations": 199,
+      "uniqueNames": true,
+      "uniqueGeometry": "23de94eb18cfc01f24de203f6cad2eb57a1a040786ef28f868ea79050f8a000c",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "hipped",
+        "notched",
+        "pavilion",
+        "winged"
+      ]
+    },
+    {
+      "id": "marrowynd-myrkwake",
+      "biome": "Ocean Surface",
+      "tier": "Village",
+      "mode": "Pontoon flotilla",
+      "precincts": 3,
+      "locations": 65,
+      "uniqueNames": true,
+      "uniqueGeometry": "5c1b869e64b081845a8019b9a510f9626b5963680e54cc62fe16eb58f9574900",
+      "shapes": [
+        "notched",
+        "hipped",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "winged"
+      ]
+    },
+    {
+      "id": "marrowynd-vaelshore",
+      "biome": "Ocean Surface",
+      "tier": "Township",
+      "mode": "Pontoon flotilla",
+      "precincts": 3,
+      "locations": 187,
+      "uniqueNames": true,
+      "uniqueGeometry": "67dc15d56681f11aac3d6de7d84166a518dc91cb95427b1288377674a2b85d05",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "hipped",
+        "gabled",
+        "winged"
+      ]
+    },
+    {
+      "id": "marrowynd-cindervale-coast",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 329,
+      "uniqueNames": true,
+      "uniqueGeometry": "15bd291f577a63be483f691a548e19b30f4d826dc335c73a334ee567170f90ae",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "marrowynd-kharrowport",
+      "biome": "Ocean Surface",
+      "tier": "Township",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "91af4d26b1563f5398c1fcd91e4d0870953d56f26ab7f0b3eba9ce6dce6918cd",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "winged"
+      ]
+    },
+    {
+      "id": "nalvessir-greenmire",
+      "biome": "Wetland",
+      "tier": "Capital City",
+      "mode": "Stilt islands",
+      "precincts": 3,
+      "locations": 339,
+      "uniqueNames": true,
+      "uniqueGeometry": "9b8ca649b4a8a5932917ba12fff952529e7153ec1bedce22e7f45b89dc877de2",
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-porthelis",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Headland boroughs",
+      "precincts": 2,
+      "locations": 190,
+      "uniqueNames": true,
+      "uniqueGeometry": "f58c89476633cd22c4fb028cd0992c1e81a180d5ad7a4199415948e687b07cde",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "winged",
+        "hipped",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-briarwater",
+      "biome": "Wetland",
+      "tier": "City",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 236,
+      "uniqueNames": true,
+      "uniqueGeometry": "f0f69ff2c7c9e1066cf8b518868caf8b017e540634c3d1e9f9ae3aef55304c92",
+      "shapes": [
+        "winged",
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-bentharys",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 240,
+      "uniqueNames": true,
+      "uniqueGeometry": "358a0fdbcf2be82c934362144eb2f631c9c150b15bfc9af0ab4743227c6ea6ca",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "notched",
+        "hipped",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-palevanna",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 242,
+      "uniqueNames": true,
+      "uniqueGeometry": "d2da810aaeb8e38fc672f1dad6bc5cf2541c1242035805ed542e874d7f126ade",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-balmire",
+      "biome": "Wetland",
+      "tier": "Village",
+      "mode": "Marsh clusters",
+      "precincts": 2,
+      "locations": 64,
+      "uniqueNames": true,
+      "uniqueGeometry": "fa56c41b684cecef7ec5c687bd979ca56b0113242b7f71bf99626a995e092e61",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "winged",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-frostfen",
+      "biome": "Wetland",
+      "tier": "Village",
+      "mode": "Stilt islands",
+      "precincts": 2,
+      "locations": 62,
+      "uniqueNames": true,
+      "uniqueGeometry": "8173cfaf49aba12de7d1f7dff30ae05dfc964360ee7412d1270400a25ff796a9",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "nalvessir-pellavess",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 198,
+      "uniqueNames": true,
+      "uniqueGeometry": "792082c1c0bce36256bb353efca686ae28810cc0fd58928dd755e33b6234c75e",
+      "shapes": [
+        "pavilion",
+        "winged",
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "pelvoryn-belynthar",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 332,
+      "uniqueNames": true,
+      "uniqueGeometry": "6cf9fda8466ad08f78be9fdd9ac91061a5570712b3ef24d36c00395156a9859b",
+      "shapes": [
+        "courtyard",
+        "hipped",
+        "notched",
+        "winged",
+        "pavilion",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "pelvoryn-gavaryn",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 190,
+      "uniqueNames": true,
+      "uniqueGeometry": "24675ff613cde9626bf636287a112fcaba063377865e317f70886b4fd2db37b3",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "pelvoryn-lysvire",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 146,
+      "uniqueNames": true,
+      "uniqueGeometry": "c8d3d0ea68a632f7931938b95b7053042ca8c87bdb1b90c5d3817bf324a7e826",
+      "shapes": [
+        "notched",
+        "hipped",
+        "winged",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "pelvoryn-fensylth",
+      "biome": "Wetland",
+      "tier": "Village",
+      "mode": "Stilt islands",
+      "precincts": 3,
+      "locations": 61,
+      "uniqueNames": true,
+      "uniqueGeometry": "896100242c58c9704dc17892df3353bfcc1566ad457acacf16b533389c898362",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "hipped",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-vaelthyros",
+      "biome": "Forest",
+      "tier": "Capital City",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 335,
+      "uniqueNames": true,
+      "uniqueGeometry": "4c479daa12092452b52148295e8b9763403420f29ef21122a58bdaead4a048e8",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-elaravosk",
+      "biome": "Forest",
+      "tier": "City",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 247,
+      "uniqueNames": true,
+      "uniqueGeometry": "a22e37520258b057897245a4481b50a113cc3de994098627832079d99490e9d6",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-myrvaelun",
+      "biome": "Forest",
+      "tier": "City",
+      "mode": "Grove boroughs",
+      "precincts": 3,
+      "locations": 237,
+      "uniqueNames": true,
+      "uniqueGeometry": "28e2ec7befdbd984aa7e6981444379888ce1ebc5c0323ad660c831f17cf44ab9",
+      "shapes": [
+        "notched",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-sylthados",
+      "biome": "Forest",
+      "tier": "City",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 237,
+      "uniqueNames": true,
+      "uniqueGeometry": "5219eb2e689e83e2af674f0977f6a0ef853ad5bf21d89e5215340871e10fd466",
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "hipped",
+        "courtyard",
+        "notched",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-thalavaryn",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 194,
+      "uniqueNames": true,
+      "uniqueGeometry": "8b6c230cd78200f48a501f58e80817294a34ca15c65184f9e95af838f9ec954c",
+      "shapes": [
+        "notched",
+        "hipped",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-vaerundell",
+      "biome": "Forest",
+      "tier": "Village",
+      "mode": "Grove boroughs",
+      "precincts": 3,
+      "locations": 61,
+      "uniqueNames": true,
+      "uniqueGeometry": "c37f3120bfdb801560f18cf3d0727504e99500004a729c3f59ebaef34daca08d",
+      "shapes": [
+        "gabled",
+        "winged",
+        "notched",
+        "pavilion",
+        "courtyard",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-lethyrvos",
+      "biome": "Forest",
+      "tier": "Township",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 190,
+      "uniqueNames": true,
+      "uniqueGeometry": "09d4c470a8ea363c534b32fadcb24b43d3173f0c7130c5be53bacbf6fe12f003",
+      "shapes": [
+        "winged",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "sylvaveryn-aelmyrwald",
+      "biome": "Forest",
+      "tier": "Township",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "254529bad0d4b704bd5632eaa59b742f22f3a3ba893949625a3fd192da7268c1",
+      "shapes": [
+        "winged",
+        "gabled",
+        "notched",
+        "pavilion",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "thalryss-skulltide-expanse",
+      "biome": "Ocean Surface",
+      "tier": "Capital City",
+      "mode": "Raft boroughs",
+      "precincts": 3,
+      "locations": 341,
+      "uniqueNames": true,
+      "uniqueGeometry": "4ec509344decce8d4a1bc7be84c8ae3886928d54ad7b5c1bdec9806aabace134",
+      "shapes": [
+        "hipped",
+        "notched",
+        "gabled",
+        "winged",
+        "courtyard",
+        "pavilion"
+      ]
+    },
+    {
+      "id": "thalryss-leviamor",
+      "biome": "Ocean Surface",
+      "tier": "Town",
+      "mode": "Pontoon flotilla",
+      "precincts": 3,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "81a2be47d298a14124f2cb56a9eef31ad3a4e1572d0fdd13e040c46fd5f60a7b",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "notched",
+        "gabled",
+        "hipped",
+        "winged"
+      ]
+    },
+    {
+      "id": "thalryss-ocevaruun",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 246,
+      "uniqueNames": true,
+      "uniqueGeometry": "15ba77e8b8ad1012f3ff4c665943dfb6bcbe84d0ceb297386f8552b5a4b2634e",
+      "shapes": [
+        "winged",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "notched",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "thalryss-blackwake-isles",
+      "biome": "Ocean Surface",
+      "tier": "City",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 237,
+      "uniqueNames": true,
+      "uniqueGeometry": "c4fe64c2ecb82063619f1b58a45090fc896108c19a3a27e36b6f07c5cb0c76c1",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "winged"
+      ]
+    },
+    {
+      "id": "thalryss-thalkazuun",
+      "biome": "Ocean Surface",
+      "tier": "Township",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 199,
+      "uniqueNames": true,
+      "uniqueGeometry": "1f12569b09828da796981e2a4d3f03b3409ac4124ba49a603430723e1dd87aee",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "winged"
+      ]
+    },
+    {
+      "id": "thalryss-dreadcurrent",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Headland boroughs",
+      "precincts": 2,
+      "locations": 236,
+      "uniqueNames": true,
+      "uniqueGeometry": "8c2e9acb6cff678917d82ca7a3f40c23e3b2c3968c8927d97fdcce68e7709f56",
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "notched",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "thalryss-vorthalass",
+      "biome": "Ocean Surface",
+      "tier": "City",
+      "mode": "Pontoon flotilla",
+      "precincts": 3,
+      "locations": 246,
+      "uniqueNames": true,
+      "uniqueGeometry": "ce03024fe6da7787bee3e246c3bc3e652c1b341d0ae8059dcce6a002cc5e9fff",
+      "shapes": [
+        "notched",
+        "gabled",
+        "hipped",
+        "winged",
+        "courtyard",
+        "pavilion"
+      ]
+    },
+    {
+      "id": "thalryss-abyrros",
+      "biome": "Ocean Surface",
+      "tier": "Village",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 63,
+      "uniqueNames": true,
+      "uniqueGeometry": "9b8e9aa4fdd9c909a3b036898ff7831096db86f191a250235857a23da76f6c58",
+      "shapes": [
+        "courtyard",
+        "winged",
+        "pavilion",
+        "notched",
+        "gabled",
+        "hipped"
+      ]
+    },
+    {
+      "id": "thalryss-grimwater-reach",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 252,
+      "uniqueNames": true,
+      "uniqueGeometry": "79b8077c80841eaeec0c57589728265feba9c5bad680499f818182cf3e54e52f",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "winged",
+        "hipped",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vaelmyrith-eldryssar",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 327,
+      "uniqueNames": true,
+      "uniqueGeometry": "fba34a79d52bf3c4babec4aedc749b67f84565bf912f2d90770bfbbc79f71e90",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "hipped",
+        "gabled",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vaelmyrith-lunethryl",
+      "biome": "Hills",
+      "tier": "City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 248,
+      "uniqueNames": true,
+      "uniqueGeometry": "f1ff2ce555d37627078d32f7f4073b4f352c5cc2642c5d389f11487f8d9bb550",
+      "shapes": [
+        "notched",
+        "hipped",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "gabled",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vaelmyrith-velkynwood",
+      "biome": "Forest",
+      "tier": "Township",
+      "mode": "Forest crossroads",
+      "precincts": 1,
+      "locations": 195,
+      "uniqueNames": true,
+      "uniqueGeometry": "699d56f9af3bd9ac3c10a435818ee4acc1a4b6a9326e560fcf4ee9c157a61328",
+      "shapes": [
+        "courtyard",
+        "winged",
+        "gabled",
+        "notched",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vaelmyrith-whispergrove",
+      "biome": "Forest",
+      "tier": "Township",
+      "mode": "Woodland clearings",
+      "precincts": 3,
+      "locations": 191,
+      "uniqueNames": true,
+      "uniqueGeometry": "0a16a264fed17b0a4fb6d8c7b81ae81a3faa1f7b4761e02be07f5e557a4d9c94",
+      "shapes": [
+        "hipped",
+        "winged",
+        "pavilion",
+        "gabled",
+        "notched",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "virelport-bronzewake",
+      "biome": "Coastal",
+      "tier": "Capital City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 331,
+      "uniqueNames": true,
+      "uniqueGeometry": "087b0306211908d0cf610c9982ac96032fa60355b1fdbe408dbe05aee18c896f",
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "hipped",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "virelport-veilstrand",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 237,
+      "uniqueNames": true,
+      "uniqueGeometry": "363c8658da4e6accf35291f27bef9a7eda24d0c4df3b84aadf1cfd6cfed186a3",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "hipped",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "virelport-straithaven",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "ad145719566cb8571ffd8bded5993921310a468bc907459e6be906f1a873533a",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "virelport-stormgullet",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 188,
+      "uniqueNames": true,
+      "uniqueGeometry": "31346d1097116dfa244ce7e3e3f958b2c22c698f2b7fcac8e142f1d3f5491e72",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vuelmora-hyselva",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 334,
+      "uniqueNames": true,
+      "uniqueGeometry": "f17c3ce3cb87775730870b408db90520a186771404233771604b00a3bb450eda",
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vuelmora-oelnoreu",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Headland boroughs",
+      "precincts": 2,
+      "locations": 196,
+      "uniqueNames": true,
+      "uniqueGeometry": "5f67f971d1b3a28b69a079c144bf6bbbe86ce3b7e29884ef0726c2a8a0eda803",
+      "shapes": [
+        "hipped",
+        "notched",
+        "courtyard",
+        "winged",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vuelmora-mornelya",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 146,
+      "uniqueNames": true,
+      "uniqueGeometry": "06e430cbbe63fc43c01555d5531bc55c7082b4e9177c1fd7f7ee60555840f193",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "gabled",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vuelmora-ithmora",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 59,
+      "uniqueNames": true,
+      "uniqueGeometry": "3133cafe5abd0bcdaa436cd7b4b9e8ec9aae956d3b04242fd52c1e0244d7c210",
+      "shapes": [
+        "gabled",
+        "winged",
+        "pavilion",
+        "hipped",
+        "notched",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "vuelmora-glysera",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 60,
+      "uniqueNames": true,
+      "uniqueGeometry": "2d40e56e27afe12ec437e1c86719ec6396d36f6e24e571fe968b430ed1151093",
+      "shapes": [
+        "hipped",
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-sszaruun",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 342,
+      "uniqueNames": true,
+      "uniqueGeometry": "6da90f3028fd959da45e2f91ffce3fbc19708f0cae7ddee565c512670476530e",
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-thalzuroth",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Headland boroughs",
+      "precincts": 2,
+      "locations": 250,
+      "uniqueNames": true,
+      "uniqueGeometry": "4d1e56192cf6879499e4e7191fb25271abcb3679a73d215b9d61f4b72a2e0a6c",
+      "shapes": [
+        "winged",
+        "notched",
+        "pavilion",
+        "hipped",
+        "courtyard",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-xalvoroq",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 190,
+      "uniqueNames": true,
+      "uniqueGeometry": "e1a20a404f5333b84ba3b65cf707905297e3fe7554a4c15b14fc570b526c1d12",
+      "shapes": [
+        "pavilion",
+        "hipped",
+        "gabled",
+        "winged",
+        "notched",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-ithkazuun",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 236,
+      "uniqueNames": true,
+      "uniqueGeometry": "7740378f2b461164a02f89e7985d6e2bc47416fa4d117fb5a0c6bc0f592f9221",
+      "shapes": [
+        "pavilion",
+        "winged",
+        "gabled",
+        "courtyard",
+        "notched",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-varesh-ka",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 202,
+      "uniqueNames": true,
+      "uniqueGeometry": "a84cabd16b44db07476531016306b028a8eccda916b558d33babbc049304aab1",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "winged",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-zhurakthel",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Ribbon township",
+      "precincts": 1,
+      "locations": 191,
+      "uniqueNames": true,
+      "uniqueGeometry": "b5d64a51a5f31730dbf8222a0ba9d8eee87c6bb0433272f1c0f22ddcee1be62b",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "hipped",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-vaelzahara",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 199,
+      "uniqueNames": true,
+      "uniqueGeometry": "1b86363adba4c8e3f7e910c933615fef3678d77c22bd2f779ab19dfd623bfade",
+      "shapes": [
+        "gabled",
+        "winged",
+        "notched",
+        "pavilion",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-amazuul",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 70,
+      "uniqueNames": true,
+      "uniqueGeometry": "272c06fecf6b125b9bdce5285bd475b5f05bd35e3122d8582be3ea57c5bee101",
+      "shapes": [
+        "hipped",
+        "notched",
+        "winged",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zaltharuun-kethmora",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 252,
+      "uniqueNames": true,
+      "uniqueGeometry": "490c49617aab046afa0fd7098d97b657ddb558cb968a2c889422b21e26898841",
+      "shapes": [
+        "notched",
+        "winged",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zharvokh-karag-thul",
+      "biome": "Cavern",
+      "tier": "Capital City",
+      "mode": "Crystal chambers",
+      "precincts": 3,
+      "locations": 333,
+      "uniqueNames": true,
+      "uniqueGeometry": "35f663666006f50a49313a1780b8f8c1f028287c6309ce4a62759a9a083857c3",
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zharvokh-vulkradun",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 238,
+      "uniqueNames": true,
+      "uniqueGeometry": "b1c35a50652e9ce72747aac2fbeb5d8fd8aa1db032048b954a3ef645faed75fb",
+      "shapes": [
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "hipped",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zharvokh-tharvokar",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 236,
+      "uniqueNames": true,
+      "uniqueGeometry": "c8239401a1737e7bb3db9ab7d57d277f2708b3687675e7130d0aae702050395c",
+      "shapes": [
+        "gabled",
+        "notched",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zharvokh-moltharok",
+      "biome": "Mountainside",
+      "tier": "Township",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 197,
+      "uniqueNames": true,
+      "uniqueGeometry": "2e7f1a0d08342cf21c8ce5d196d4bbc66e50d2d50cf49d5aaeaa791a1efd63f8",
+      "shapes": [
+        "hipped",
+        "notched",
+        "gabled",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "zharvokh-drakzhul",
+      "biome": "Mountainside",
+      "tier": "Village",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 64,
+      "uniqueNames": true,
+      "uniqueGeometry": "326c7df80b93919e90c07b6c6c4035b91c4c54296b949b75923f62aa214e511a",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "underwater-aelvanyr",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 148,
+      "uniqueNames": true,
+      "uniqueGeometry": "f90f9def168c71a83579140e5f8d0a3083d66202bbd8ed6b4dd72551f7cdf115",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-aelwynora",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 143,
+      "uniqueNames": true,
+      "uniqueGeometry": "2012d530eb8f2f705eb590dcd0fc3560153149fd27feb0ee4c09aa9047bbbad0",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-astraevos",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "24173150e22c2d3468d58086e01c9e162f45ef866b9d9928dcdd320a89a73451",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-bravelyn",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 136,
+      "uniqueNames": true,
+      "uniqueGeometry": "0f73eca83a12c3f4a763c9f7b96aa1285ab879df236d79269414aed2ec7a5c28",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-ceulrithan",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "3ca45acc4cdf34c18723501b8810ec080bb50e49f0cfcedfde8315ca14504eba",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-drakmorren",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 143,
+      "uniqueNames": true,
+      "uniqueGeometry": "c28fa70a1bc98cee535069d2cbe2b003d0e15932fd680e37d537acd8941391bd",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-earrorim",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 137,
+      "uniqueNames": true,
+      "uniqueGeometry": "d7f6f81d279f99205a6978495d413257b4d61914acd0eaa951d8b2ba31f813f8",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-el-dravire-riverrealm",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 142,
+      "uniqueNames": true,
+      "uniqueGeometry": "7b9603ae04b66243c11432ecfe84c01c9bc1d6071aa60fb0abf40ff94bf22c59",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-eldermere",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "e9207e341f5eb96b0e35896bb89f0ab887e2a448d0a0932ff09025c1973c460b",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-gruddirynn",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 149,
+      "uniqueNames": true,
+      "uniqueGeometry": "465fca6d070c149aab4aa3839479ef7dc64c5757e55c1ca16f27484ac205c33d",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-iazethas",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 139,
+      "uniqueNames": true,
+      "uniqueGeometry": "560e796c1e14f43fe8ff5da5e0ea48dc05074d1028f6268ee85175beeae7aba7",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-jor-maelis",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 139,
+      "uniqueNames": true,
+      "uniqueGeometry": "2c88bf8c16be7abf29a011503b28eea1d97bb341810f085a86d0115189d53a96",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-kharvathen",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 147,
+      "uniqueNames": true,
+      "uniqueGeometry": "a5cb32aeb077d02e514ccc83fe8eabc43ad190063ca84ca51243c4a25785d197",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-khorvaak",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 137,
+      "uniqueNames": true,
+      "uniqueGeometry": "d70aa4bbc3c3c9a39671bab88e5e3ab27d90b21af693317e533a49ac7f115c81",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-lun-tharav",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 139,
+      "uniqueNames": true,
+      "uniqueGeometry": "0f52c421ee898905e044c2e507b5b6cdee52ca3f698a40c8ef761f2bea59ff55",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-marrowynd",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 143,
+      "uniqueNames": true,
+      "uniqueGeometry": "1a74256502ed3fb54f37ee44e116024f97438155dbf7c53e20e26da2c62a2a65",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-nalvessir",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 144,
+      "uniqueNames": true,
+      "uniqueGeometry": "6133905b8712ce9e725ad8462093b7337eba82f265583556d91c100dcd27c2ed",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-pelvoryn",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 151,
+      "uniqueNames": true,
+      "uniqueGeometry": "ee75eb126cd113979aeabb80398c9e18b760a2f1f896793f55c4b26922ba4366",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-sylvav-ryn",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 151,
+      "uniqueNames": true,
+      "uniqueGeometry": "ec008ab02f0ecca169f6e6f7215e8138c2d6d3b0529f5486789971f848fecf2c",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-thalryss",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 139,
+      "uniqueNames": true,
+      "uniqueGeometry": "e47d1e1514485bd483c3ce7d662a6b0f16e44857736b1301da0c5a48c8ff075c",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-vaelmyrith",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 144,
+      "uniqueNames": true,
+      "uniqueGeometry": "f932d58a98464557c0b50868f1c626bbc953a18424b9c3ddb8f3357b1b31ce06",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-valerune",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 136,
+      "uniqueNames": true,
+      "uniqueGeometry": "014d8cb8c4f26ed3501423f312803f0bf5d59f9ac2a6c2447bc7445bb1bd8a44",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-virelport",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 144,
+      "uniqueNames": true,
+      "uniqueGeometry": "81a70561f2c50bc547f6d636d0914f189289fb2da881ab323ad9172bcbba85e8",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-vuelmora",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 147,
+      "uniqueNames": true,
+      "uniqueGeometry": "fe117a0c51a7f75544730072efe533353b496ef0fccaf5baa540dfc2aa6ee592",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "underwater-zal-tharuun",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 145,
+      "uniqueNames": true,
+      "uniqueGeometry": "eda65e71f4d32d99d6e6a5796b487bb7ac5c7eefe574e67c6f648a19f130152c",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "underwater-zharvokh",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 141,
+      "uniqueNames": true,
+      "uniqueGeometry": "90011018d9b09816754aef09a93454539fdba8e7c06b009ed2dee066e429d63b",
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ]
+    },
+    {
+      "id": "test-Valley-Village",
+      "biome": "Valley",
+      "tier": "Village",
+      "mode": "Terraced basin",
+      "precincts": 1,
+      "locations": 61,
+      "uniqueNames": true,
+      "uniqueGeometry": "98b56afc11d33b12f6ad2c88f995996bc541dbc0e11c40bc3adf5fecc24f0717",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "winged",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Valley-Town",
+      "biome": "Valley",
+      "tier": "Town",
+      "mode": "Terraced basin",
+      "precincts": 1,
+      "locations": 136,
+      "uniqueNames": true,
+      "uniqueGeometry": "1e3c295760d128f1cf8feba4f87c511efa55852ef8bbfb803ece814940d494b4",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "notched",
+        "pavilion",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Valley-Township",
+      "biome": "Valley",
+      "tier": "Township",
+      "mode": "Twin market hamlets",
+      "precincts": 3,
+      "locations": 196,
+      "uniqueNames": true,
+      "uniqueGeometry": "47d0bb8c393b4695a246dbf03626af1fb15312f55805143ec5ccd874735cab51",
+      "shapes": [
+        "courtyard",
+        "winged",
+        "pavilion",
+        "notched",
+        "hipped",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Valley-City",
+      "biome": "Valley",
+      "tier": "City",
+      "mode": "Twin market hamlets",
+      "precincts": 3,
+      "locations": 251,
+      "uniqueNames": true,
+      "uniqueGeometry": "a869f835c9b9ff52a4faf82c0ed720295b94ca668e36c2156e33ccf6a362a409",
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "winged",
+        "notched",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Valley-Capital City",
+      "biome": "Valley",
+      "tier": "Capital City",
+      "mode": "Terraced basin",
+      "precincts": 1,
+      "locations": 330,
+      "uniqueNames": true,
+      "uniqueGeometry": "0de0f59fe59844cd58b5c826b3ee8d0399060d5e7ad1bb365c4df657553f2880",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Grassland-Village",
+      "biome": "Grassland",
+      "tier": "Village",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 67,
+      "uniqueNames": true,
+      "uniqueGeometry": "b7f6df24246153b2fd0282d19d8c37e960baed0d03e30954e8e6f3d97b31bc0a",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "winged",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Grassland-Town",
+      "biome": "Grassland",
+      "tier": "Town",
+      "mode": "Radial borough",
+      "precincts": 1,
+      "locations": 141,
+      "uniqueNames": true,
+      "uniqueGeometry": "1a56fdee2a50c27a13dd6e90591cc0ae99e7bc8201880302f5bf807e6c0d2a55",
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Grassland-Township",
+      "biome": "Grassland",
+      "tier": "Township",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 197,
+      "uniqueNames": true,
+      "uniqueGeometry": "5ab7c278124eb5109c2da001591ea54ee5eea10c8372862e40b4b531b343f9b4",
+      "shapes": [
+        "notched",
+        "gabled",
+        "hipped",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Grassland-City",
+      "biome": "Grassland",
+      "tier": "City",
+      "mode": "Market constellation",
+      "precincts": 3,
+      "locations": 251,
+      "uniqueNames": true,
+      "uniqueGeometry": "c4b16880ccb249f0368e87d7806d4c6914f431fd299fe7e43548158ced1e8f3f",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "notched",
+        "winged",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Grassland-Capital City",
+      "biome": "Grassland",
+      "tier": "Capital City",
+      "mode": "Crossroads",
+      "precincts": 1,
+      "locations": 327,
+      "uniqueNames": true,
+      "uniqueGeometry": "c0eaa4ce1d90ba7239e156451f37d05dcfbd3b334806269add0291d7f9ae8363",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Deep Ocean-Village",
+      "biome": "Deep Ocean",
+      "tier": "Village",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 62,
+      "uniqueNames": true,
+      "uniqueGeometry": "ec395b99a367170f162d09d1d3e557d6106f2cf05bb0c64d78bcd544b65c3c06",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "test-Deep Ocean-Town",
+      "biome": "Deep Ocean",
+      "tier": "Town",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 146,
+      "uniqueNames": true,
+      "uniqueGeometry": "d256d92e78af01701fdd2cea269a28c4e8c23211b12ca3120326b4925093253d",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "test-Deep Ocean-Township",
+      "biome": "Deep Ocean",
+      "tier": "Township",
+      "mode": "Abyssal archipelago",
+      "precincts": 3,
+      "locations": 199,
+      "uniqueNames": true,
+      "uniqueGeometry": "52f996d2c524393af7a4730dc18da767a833c39b588e584c2496a06c952b7f1c",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "test-Deep Ocean-City",
+      "biome": "Deep Ocean",
+      "tier": "City",
+      "mode": "Reef crescent",
+      "precincts": 1,
+      "locations": 239,
+      "uniqueNames": true,
+      "uniqueGeometry": "3418a69ce2a1d3050846140052b8bbd82a10ec8b4cd986ccdef39803686b3d85",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "test-Deep Ocean-Capital City",
+      "biome": "Deep Ocean",
+      "tier": "Capital City",
+      "mode": "Linked pressure habitats",
+      "precincts": 3,
+      "locations": 334,
+      "uniqueNames": true,
+      "uniqueGeometry": "0f5025057c0fe5e0bf4cd8460f2ab5a8de35eb9e171adccd751a4692111bf759",
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ]
+    },
+    {
+      "id": "test-Ocean Surface-Village",
+      "biome": "Ocean Surface",
+      "tier": "Village",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 65,
+      "uniqueNames": true,
+      "uniqueGeometry": "57bfbbea62770cde9fa8d87676655658ace1aaecf3ad8d37397e7d4754e69974",
+      "shapes": [
+        "courtyard",
+        "winged",
+        "hipped",
+        "gabled",
+        "pavilion",
+        "notched"
+      ]
+    },
+    {
+      "id": "test-Ocean Surface-Town",
+      "biome": "Ocean Surface",
+      "tier": "Town",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "d8c0200377772a0001d7a749e1455993423971ef52f9d65bd6f404ccbb8dd15e",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "winged",
+        "gabled",
+        "hipped",
+        "pavilion"
+      ]
+    },
+    {
+      "id": "test-Ocean Surface-Township",
+      "biome": "Ocean Surface",
+      "tier": "Township",
+      "mode": "Raft boroughs",
+      "precincts": 3,
+      "locations": 194,
+      "uniqueNames": true,
+      "uniqueGeometry": "78909dd43b9614ebe98bf82a4e3bd4d34bfd198617c8a1e44eba2a273a60d663",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "pavilion",
+        "hipped"
+      ]
+    },
+    {
+      "id": "test-Ocean Surface-City",
+      "biome": "Ocean Surface",
+      "tier": "City",
+      "mode": "Floating chain",
+      "precincts": 3,
+      "locations": 249,
+      "uniqueNames": true,
+      "uniqueGeometry": "b619d45d0cc80f400b4ab42b4213c46e5eeba2f2181b915de61c298d6407804a",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "winged"
+      ]
+    },
+    {
+      "id": "test-Ocean Surface-Capital City",
+      "biome": "Ocean Surface",
+      "tier": "Capital City",
+      "mode": "Raft boroughs",
+      "precincts": 3,
+      "locations": 331,
+      "uniqueNames": true,
+      "uniqueGeometry": "6871e5bc2975c918599e8bfea9605f689ff41350979f0247825a760e8eba3df9",
+      "shapes": [
+        "pavilion",
+        "notched",
+        "gabled",
+        "hipped",
+        "winged",
+        "courtyard"
+      ]
+    },
+    {
+      "id": "test-Coastal-Village",
+      "biome": "Coastal",
+      "tier": "Village",
+      "mode": "Harbor crescent",
+      "precincts": 1,
+      "locations": 62,
+      "uniqueNames": true,
+      "uniqueGeometry": "1ceec06508f59cad809added1b2e34c5d0f1945800086e48cf39d9e342b3d1b2",
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Coastal-Town",
+      "biome": "Coastal",
+      "tier": "Town",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 141,
+      "uniqueNames": true,
+      "uniqueGeometry": "1b0670388ae102bff67d2a6b6618143e948a63b3698c2adb6202b1db466fc2fd",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Coastal-Township",
+      "biome": "Coastal",
+      "tier": "Township",
+      "mode": "Headland boroughs",
+      "precincts": 2,
+      "locations": 197,
+      "uniqueNames": true,
+      "uniqueGeometry": "cdf672cd7bc1d3c115a2b80697a3c394719f14855ae35d73c1f767a791033e64",
+      "shapes": [
+        "hipped",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "gabled",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Coastal-City",
+      "biome": "Coastal",
+      "tier": "City",
+      "mode": "Headland boroughs",
+      "precincts": 2,
+      "locations": 250,
+      "uniqueNames": true,
+      "uniqueGeometry": "48834f86cbfaa493e17ac3cef6387da007024ef853e0b907e2cd6d6062eab059",
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Coastal-Capital City",
+      "biome": "Coastal",
+      "tier": "Capital City",
+      "mode": "Shore ribbon",
+      "precincts": 1,
+      "locations": 334,
+      "uniqueNames": true,
+      "uniqueGeometry": "3e8acde721c2aaef62e314cebf9ada2b0518ac6d25f80ba562f955ba1f696b33",
+      "shapes": [
+        "winged",
+        "pavilion",
+        "hipped",
+        "notched",
+        "courtyard",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Mountainside-Village",
+      "biome": "Mountainside",
+      "tier": "Village",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 60,
+      "uniqueNames": true,
+      "uniqueGeometry": "7a72205e4057c9ef207f565f0a80da9fa40c53268a0e11b39814348011810af1",
+      "shapes": [
+        "pavilion",
+        "winged",
+        "notched",
+        "courtyard",
+        "hipped",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Mountainside-Town",
+      "biome": "Mountainside",
+      "tier": "Town",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 139,
+      "uniqueNames": true,
+      "uniqueGeometry": "95b8263e339b261c20b85572e11913b585ae336bca6f6515d44cc5834dc17778",
+      "shapes": [
+        "winged",
+        "hipped",
+        "courtyard",
+        "notched",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Mountainside-Township",
+      "biome": "Mountainside",
+      "tier": "Township",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 194,
+      "uniqueNames": true,
+      "uniqueGeometry": "686d2dab8adbed3ec008dd7f3c21ad5e3703d363bd521b36ba1dabbcf27255fe",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Mountainside-City",
+      "biome": "Mountainside",
+      "tier": "City",
+      "mode": "Mountain switchbacks",
+      "precincts": 1,
+      "locations": 249,
+      "uniqueNames": true,
+      "uniqueGeometry": "d9dd53fd6a2dbdee010228f72c1e4f1404891f837a326460dca7c2aad7bb6be4",
+      "shapes": [
+        "winged",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "notched",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Mountainside-Capital City",
+      "biome": "Mountainside",
+      "tier": "Capital City",
+      "mode": "Ridge boroughs",
+      "precincts": 3,
+      "locations": 331,
+      "uniqueNames": true,
+      "uniqueGeometry": "641c728ad70ad07781ba5425e80cf85e1181cf128eecee937194efeb5820ca8e",
+      "shapes": [
+        "winged",
+        "notched",
+        "hipped",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Cavern-Village",
+      "biome": "Cavern",
+      "tier": "Village",
+      "mode": "Linked chambers",
+      "precincts": 3,
+      "locations": 64,
+      "uniqueNames": true,
+      "uniqueGeometry": "574494ac95dbebc401b65b91ecf1b58ffe0490c146835ebad4aed471475ed21e",
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Cavern-Town",
+      "biome": "Cavern",
+      "tier": "Town",
+      "mode": "Crystal chambers",
+      "precincts": 3,
+      "locations": 143,
+      "uniqueNames": true,
+      "uniqueGeometry": "617ef382e1aab524e886146c892a15b35af2aa278d48be7d57df760ed37a571f",
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Cavern-Township",
+      "biome": "Cavern",
+      "tier": "Township",
+      "mode": "Crystal chambers",
+      "precincts": 3,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "dbb67ad39dec863249db86109233a25c32c141d5fe892d567082825f3ab0edf0",
+      "shapes": [
+        "crystal vault",
+        "excavated hall",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Cavern-City",
+      "biome": "Cavern",
+      "tier": "City",
+      "mode": "Crystal chambers",
+      "precincts": 3,
+      "locations": 249,
+      "uniqueNames": true,
+      "uniqueGeometry": "6fbd8ec26c8fc533617a907a1d1e76b1b6720182946120789bee4a0a36b0e017",
+      "shapes": [
+        "crystal vault",
+        "excavated hall",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Cavern-Capital City",
+      "biome": "Cavern",
+      "tier": "Capital City",
+      "mode": "Crystal chambers",
+      "precincts": 3,
+      "locations": 329,
+      "uniqueNames": true,
+      "uniqueGeometry": "0f95030010532d932c46d4f0a9bde8d1ffc1a9ab7f538d93c41b32d25e9e0b66",
+      "shapes": [
+        "crystal vault",
+        "excavated hall",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Hills-Village",
+      "biome": "Hills",
+      "tier": "Village",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 63,
+      "uniqueNames": true,
+      "uniqueGeometry": "13f76d9bb8c1f8effe9f47e474656435696df7a0caebfc2982df0c24114f6bbe",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "hipped",
+        "pavilion",
+        "dugout",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Hills-Town",
+      "biome": "Hills",
+      "tier": "Town",
+      "mode": "Dugout clusters",
+      "precincts": 3,
+      "locations": 142,
+      "uniqueNames": true,
+      "uniqueGeometry": "1f9966e4a8f39e698ee08f73ad59b5146e6c56f2b942dbb370e800f4b1ba2be6",
+      "shapes": [
+        "gabled",
+        "hipped",
+        "courtyard",
+        "notched",
+        "winged",
+        "pavilion",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Hills-Township",
+      "biome": "Hills",
+      "tier": "Township",
+      "mode": "Hilltop boroughs",
+      "precincts": 3,
+      "locations": 192,
+      "uniqueNames": true,
+      "uniqueGeometry": "ebcffdb02fdb9ed44641094bdf1c89079e06db5e3e3fb7c2456843318b8ae57d",
+      "shapes": [
+        "courtyard",
+        "hipped",
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Hills-City",
+      "biome": "Hills",
+      "tier": "City",
+      "mode": "Contour terraces",
+      "precincts": 1,
+      "locations": 241,
+      "uniqueNames": true,
+      "uniqueGeometry": "ab5e69213ffdf5d7224a30b3fabf586e796be1feaf91bf280f8227906ab4916d",
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "hipped",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Hills-Capital City",
+      "biome": "Hills",
+      "tier": "Capital City",
+      "mode": "Dugout clusters",
+      "precincts": 3,
+      "locations": 331,
+      "uniqueNames": true,
+      "uniqueGeometry": "f15f451f8357a2daf0298ec7bc48d45d6189b6850966f892fcee3a5124f9e63b",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "hipped",
+        "dugout",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Riverside-Village",
+      "biome": "Riverside",
+      "tier": "Village",
+      "mode": "River ribbon",
+      "precincts": 2,
+      "locations": 61,
+      "uniqueNames": true,
+      "uniqueGeometry": "4d7e1983422ac061ac86969a85881f7021a2b68688905a60c08922e0645dee6c",
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Riverside-Town",
+      "biome": "Riverside",
+      "tier": "Town",
+      "mode": "River market clusters",
+      "precincts": 2,
+      "locations": 148,
+      "uniqueNames": true,
+      "uniqueGeometry": "24b3031f0ae503c51f133536341ccc54d24da7ecab0b56ded3e76590f7f79a35",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "notched",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Riverside-Township",
+      "biome": "Riverside",
+      "tier": "Township",
+      "mode": "River ribbon",
+      "precincts": 2,
+      "locations": 202,
+      "uniqueNames": true,
+      "uniqueGeometry": "28cd00f172312d2bb8866169d490e151fc44ba0cce22fe611dce99a297083442",
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Riverside-City",
+      "biome": "Riverside",
+      "tier": "City",
+      "mode": "River ribbon",
+      "precincts": 2,
+      "locations": 243,
+      "uniqueNames": true,
+      "uniqueGeometry": "01f6d8f6415df5dca0f72878a73da3227a7c7cb68e2e741dcd86e8c98a9e4991",
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Riverside-Capital City",
+      "biome": "Riverside",
+      "tier": "Capital City",
+      "mode": "River ribbon",
+      "precincts": 2,
+      "locations": 339,
+      "uniqueNames": true,
+      "uniqueGeometry": "e1c316d62c4c4255c24f9d250aa8aeced24b1bfd13abfae8713e68bfa8b937f2",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "hipped",
+        "gabled",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Wetland-Village",
+      "biome": "Wetland",
+      "tier": "Village",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 61,
+      "uniqueNames": true,
+      "uniqueGeometry": "8026d109b0a18c3b3cd1d4e473a2f4ddf5c69040bcf4df7a5f6ad64d16b882a1",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "winged",
+        "notched",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Wetland-Town",
+      "biome": "Wetland",
+      "tier": "Town",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 146,
+      "uniqueNames": true,
+      "uniqueGeometry": "56878c8a99d9a0e98ac95107cfa63970a451878159e512e70a5af174b04a6158",
+      "shapes": [
+        "pavilion",
+        "winged",
+        "gabled",
+        "courtyard",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Wetland-Township",
+      "biome": "Wetland",
+      "tier": "Township",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 189,
+      "uniqueNames": true,
+      "uniqueGeometry": "e91009e18eb4689763dc31b16dc4ed3e4e1220f070cffc9410d98792b6f88300",
+      "shapes": [
+        "gabled",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Wetland-City",
+      "biome": "Wetland",
+      "tier": "City",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 244,
+      "uniqueNames": true,
+      "uniqueGeometry": "f153c426ead8e4c9e0b2836d584a87e6ba6aec7ff62df6f0afb35f18133607fb",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Wetland-Capital City",
+      "biome": "Wetland",
+      "tier": "Capital City",
+      "mode": "Stilt islands",
+      "precincts": 3,
+      "locations": 327,
+      "uniqueNames": true,
+      "uniqueGeometry": "3756ba5b0352ec42ef9b290cd8e3ae082cd4bfcd05600fa498f1ba13bf83f076",
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "winged",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Forest-Village",
+      "biome": "Forest",
+      "tier": "Village",
+      "mode": "Grove boroughs",
+      "precincts": 2,
+      "locations": 65,
+      "uniqueNames": true,
+      "uniqueGeometry": "b4d4c15e4232b3b54909b825ad4adc2e0d52466b4bf5d134d67eca5a79fc252c",
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Forest-Town",
+      "biome": "Forest",
+      "tier": "Town",
+      "mode": "Forest crossroads",
+      "precincts": 1,
+      "locations": 150,
+      "uniqueNames": true,
+      "uniqueGeometry": "551e53c50fc549b99139a04db0c25d897e18c339979e6d247882679ade4b6d46",
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "hipped",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Forest-Township",
+      "biome": "Forest",
+      "tier": "Township",
+      "mode": "Forest crossroads",
+      "precincts": 1,
+      "locations": 198,
+      "uniqueNames": true,
+      "uniqueGeometry": "fc3878a47e2a1b1cd3f5015cdfadfc7fb45d310a79f35280d9fe0a5d5f43ee4a",
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "winged",
+        "hipped",
+        "notched",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Forest-City",
+      "biome": "Forest",
+      "tier": "City",
+      "mode": "Grove boroughs",
+      "precincts": 3,
+      "locations": 246,
+      "uniqueNames": true,
+      "uniqueGeometry": "d850fc8e33ce11215a701fc2fae5b1e9282b9aedf1fcd97a4655a7df0f0e922c",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "winged",
+        "gabled",
+        "pavilion",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Forest-Capital City",
+      "biome": "Forest",
+      "tier": "Capital City",
+      "mode": "Grove boroughs",
+      "precincts": 3,
+      "locations": 332,
+      "uniqueNames": true,
+      "uniqueGeometry": "388e7a307e1f1257cb3bf9e05e59383b65a7908865196501b212357364ab485c",
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "winged",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Jungle-Village",
+      "biome": "Jungle",
+      "tier": "Village",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 63,
+      "uniqueNames": true,
+      "uniqueGeometry": "d5fa4caf3dea87f1e24c7eb191013f7784cfac47d18d4c51df07c987363b8b15",
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "winged",
+        "gabled",
+        "notched",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Jungle-Town",
+      "biome": "Jungle",
+      "tier": "Town",
+      "mode": "Canopy villages",
+      "precincts": 3,
+      "locations": 144,
+      "uniqueNames": true,
+      "uniqueGeometry": "1dc4ba097c1ce13a2cfc3819090b7a90e1a77acac8df857d45cecf3a2173c133",
+      "shapes": [
+        "gabled",
+        "notched",
+        "hipped",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Jungle-Township",
+      "biome": "Jungle",
+      "tier": "Township",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 198,
+      "uniqueNames": true,
+      "uniqueGeometry": "d40bcacb0f42a67d9f144d2d5518ad69e436dac209d1429d1542f5cad42376e6",
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "hipped",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Jungle-City",
+      "biome": "Jungle",
+      "tier": "City",
+      "mode": "Jungle clearings",
+      "precincts": 3,
+      "locations": 249,
+      "uniqueNames": true,
+      "uniqueGeometry": "0426aff01885ddf44aa2bb87b837df004f6101d44efc30742f3a9a7aecafcd9a",
+      "shapes": [
+        "pavilion",
+        "winged",
+        "courtyard",
+        "notched",
+        "gabled",
+        "hipped",
+        "grounds"
+      ]
+    },
+    {
+      "id": "test-Jungle-Capital City",
+      "biome": "Jungle",
+      "tier": "Capital City",
+      "mode": "Raised causeway",
+      "precincts": 1,
+      "locations": 327,
+      "uniqueNames": true,
+      "uniqueGeometry": "df2dcf59dd0ec8d34e6680216565dfa2af398c92eacf240d5d6926c5700b5615",
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "winged",
+        "gabled",
+        "notched",
+        "hipped",
+        "grounds"
+      ]
+    }
+  ]
+}

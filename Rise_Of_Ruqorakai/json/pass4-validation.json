@@ -1,0 +1,7874 @@
+{
+  "tested": 249,
+  "passed": 249,
+  "geometryHashes": 249,
+  "namedMaps": 189,
+  "namedLocations": 36652,
+  "totalPaintedPaths": 112418,
+  "wasmPixelHashesVerified": 41,
+  "materialsUsedAcrossTests": [
+    "land_cavern_floor_bedrock",
+    "land_cavern_floor_loose_stone",
+    "land_cavern_floor_mossy_rock",
+    "land_forest_floor_dappled",
+    "land_forest_floor_ferns",
+    "land_forest_floor_moss",
+    "land_forest_floor_roots",
+    "land_grassland_dense",
+    "land_grassland_meadow",
+    "land_grassland_mixed_tufts",
+    "land_grassland_wildflowers",
+    "land_hills_rolling_green",
+    "land_hills_rounded_ridges",
+    "land_hills_stony_grass",
+    "land_jungle_floor_broadleaf",
+    "land_jungle_floor_dense",
+    "land_jungle_floor_flowers",
+    "land_jungle_floor_vines",
+    "land_mountain_foothills",
+    "land_valley_dry_grass",
+    "land_valley_grass_and_dirt",
+    "land_valley_rocky_meadow",
+    "land_valley_rocky_ridges",
+    "road_dry_dirt_straight",
+    "road_gravel_road_diagonal",
+    "road_muddy_road_curved",
+    "road_overgrown_grass_trail_curved",
+    "road_red_clay_road_diagonal",
+    "road_rocky_hillside_road_bend",
+    "road_sandy_road_diagonal",
+    "road_swamp_road_winding",
+    "road_wagon_road_curved",
+    "road_woodland_road_s_curve",
+    "water_coastal_water",
+    "water_coral_reef",
+    "water_deep_ocean",
+    "water_lake",
+    "water_ocean_surface",
+    "water_river",
+    "water_swamp_marsh"
+  ],
+  "errors": [],
+  "tests": [
+    {
+      "id": "aelvanyr-drakesylva",
+      "biome": "Forest",
+      "type": "Capital City",
+      "locations": 338,
+      "npcs": 355,
+      "generated": 320,
+      "mode": "Four-way crossroads",
+      "precincts": 62,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_ferns",
+        "land_forest_floor_moss",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 762,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "notched",
+        "winged",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "13b3bb4b8cca0deb9eac63ba2e686575f7d72e50a46d24323f2893fa6d2c0827"
+    },
+    {
+      "id": "aelvanyr-elarvess",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 148,
+      "npcs": 157,
+      "generated": 135,
+      "mode": "Forking lanes",
+      "precincts": 19,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 328,
+      "shapes": [
+        "pavilion",
+        "winged",
+        "notched",
+        "buttressed",
+        "gabled",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "27c3a1113ee895b6428432d6da746c81c3e0cce68eb09332b38ed38e529b800c"
+    },
+    {
+      "id": "aelvanyr-everwake",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 186,
+      "npcs": 189,
+      "generated": 172,
+      "mode": "Shore-hugging port",
+      "precincts": 34,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_dry_grass",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 427,
+      "shapes": [
+        "winged",
+        "gabled",
+        "courtyard",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "12ddc881f9d7ca9a61a3415062f66d86ec84237d0fffa2b32298f796ccc9f30d"
+    },
+    {
+      "id": "aelvanyr-faeloryn",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 68,
+      "npcs": 73,
+      "generated": 56,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 200,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "629a4a05af7ae4a61bc69b912ff006712d3e29f1b9531c333010e8254a317aab"
+    },
+    {
+      "id": "aelvanyr-lunawyn",
+      "biome": "Hills",
+      "type": "Village",
+      "locations": 66,
+      "npcs": 72,
+      "generated": 56,
+      "mode": "Stepped contour terraces",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_hills_rolling_green",
+        "water_lake",
+        "road_rocky_hillside_road_bend",
+        "road_wagon_road_curved"
+      ],
+      "roads": 159,
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "chamfered",
+        "dugout",
+        "buttressed",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "6809c43ba14d8c5c3130d949561d61f40fcce99c49c5757a553c78f36426c192"
+    },
+    {
+      "id": "aelvanyr-mythraelyn",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 193,
+      "npcs": 200,
+      "generated": 174,
+      "mode": "Village green & crofts",
+      "precincts": 16,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_meadow",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 395,
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "chamfered",
+        "gabled",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "6313c141c8eccf2d2767a1895b90c4ed64d49b263df3da0c0a26348f055b493c"
+    },
+    {
+      "id": "aelvanyr-rootmere",
+      "biome": "Forest",
+      "type": "Village",
+      "locations": 61,
+      "npcs": 67,
+      "generated": 49,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_ferns",
+        "water_lake",
+        "road_muddy_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 193,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "6f1f05c3e56cf4ac4b204c4e9c897e74dffac8b860a59f9feb5552b479ad04fc"
+    },
+    {
+      "id": "aelvanyr-sylvarielle",
+      "biome": "Forest",
+      "type": "City",
+      "locations": 241,
+      "npcs": 245,
+      "generated": 223,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_ferns",
+        "land_forest_floor_roots",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 583,
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "9497517968b234411d85f94f3be811ff4cdb8b4724e83d81be3303442c5b1f01"
+    },
+    {
+      "id": "aelvanyr-vaelithorne",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 238,
+      "npcs": 242,
+      "generated": 219,
+      "mode": "Four-way crossroads",
+      "precincts": 50,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 556,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "notched",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "6fdf7dc7b3903a741684eb8399bb8c66331545f35f00ff2b95dd4104b7841cb5"
+    },
+    {
+      "id": "aelvanyr-wildbloom",
+      "biome": "Forest",
+      "type": "City",
+      "locations": 238,
+      "npcs": 242,
+      "generated": 220,
+      "mode": "Forking lanes",
+      "precincts": 52,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_dappled",
+        "water_lake",
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "roads": 565,
+      "shapes": [
+        "gabled",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "268351326a78d9dbf8740ad5850e15d3fc4c2970281735a8461b04c6a45d066b"
+    },
+    {
+      "id": "aelwynora-elarithen",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 345,
+      "generated": 309,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 744,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "8fbfc00f81466a92ddca5575506ca75e4778b795cc344b7477fd2a4fc98186be"
+    },
+    {
+      "id": "aelwynora-ulwyn",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 139,
+      "npcs": 143,
+      "generated": 124,
+      "mode": "Linear roadside settlement",
+      "precincts": 18,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_meadow",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 305,
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "5dfa3c13fa6d60c8ab6af0b65efc12aa70644ce7f02c7b53f7efc78d08cedcf5"
+    },
+    {
+      "id": "aelwynora-wilsara",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 193,
+      "npcs": 195,
+      "generated": 178,
+      "mode": "Village green & crofts",
+      "precincts": 18,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 405,
+      "shapes": [
+        "gabled",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "notched",
+        "pavilion",
+        "courtyard",
+        "grounds"
+      ],
+      "geometryHash": "7446a3325dff0be0629b1b14c0d5296f26169a11b8f59c864caa6199e13a15f1"
+    },
+    {
+      "id": "aelwynora-yltharien",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 192,
+      "npcs": 198,
+      "generated": 172,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 465,
+      "shapes": [
+        "notched",
+        "winged",
+        "gabled",
+        "chamfered",
+        "courtyard",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "c6335c61a42f890297a2d9bfcafc7c68cd8c033ea72698a41a42dae08ed34ffc"
+    },
+    {
+      "id": "astraevos-vaelunthir",
+      "biome": "Hills",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 342,
+      "generated": 310,
+      "mode": "Stepped contour terraces",
+      "precincts": 76,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_hills_rounded_ridges",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 787,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "chamfered",
+        "courtyard",
+        "gabled",
+        "winged",
+        "buttressed",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "6faaa12b48e2e7e4d4ed2812cbe848a00f4c68c11635a192b7c06b194ca427b3"
+    },
+    {
+      "id": "astraevos-mythalora",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 198,
+      "generated": 171,
+      "mode": "Headland port",
+      "precincts": 22,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_valley_rocky_ridges",
+        "water_coastal_water",
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 410,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "pavilion",
+        "notched",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "fd50711b2842cc657bbbc605f5f8a83138a802c182f2e88ca090c4ceb8c77d75"
+    },
+    {
+      "id": "astraevos-aelshoreth",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 245,
+      "npcs": 251,
+      "generated": 227,
+      "mode": "Inlet harbor",
+      "precincts": 52,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_rocky_ridges",
+        "land_valley_dry_grass",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 582,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "22d744fe250d6277986220ea3a50735a3a6226a482ec20bb936b0b4df1a18861"
+    },
+    {
+      "id": "astraevos-cyralune",
+      "biome": "Hills",
+      "type": "Village",
+      "locations": 63,
+      "npcs": 67,
+      "generated": 51,
+      "mode": "Linear roadside settlement",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_hills_stony_grass",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 151,
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "notched",
+        "chamfered",
+        "dugout",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "d682ee178cbc8877a76a3b14bda8af843d97945dddf05b0e941fbedecfc4a01d"
+    },
+    {
+      "id": "astraevos-orithalune",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 244,
+      "npcs": 250,
+      "generated": 227,
+      "mode": "Shore-hugging port",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_valley_grass_and_dirt",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 557,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "ddab1cdf1d56e3ff78c86eb856b4c12c5cf6ac809432c28156eef87dfa5cee17"
+    },
+    {
+      "id": "astraevos-caelmyros",
+      "biome": "Hills",
+      "type": "Township",
+      "locations": 191,
+      "npcs": 196,
+      "generated": 173,
+      "mode": "Forking lanes",
+      "precincts": 36,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_hills_stony_grass",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 451,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "chamfered",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "345dea95d0daf5d17b2868476ca420520cd8e532e01f9c08f4ea11700b9305ec"
+    },
+    {
+      "id": "bravelyn-loxvire",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 334,
+      "npcs": 351,
+      "generated": 315,
+      "mode": "Village green & crofts",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 657,
+      "shapes": [
+        "winged",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "faf22a617eb8c807886a711796b0b837f5f5aa4195276ed6e628589776ab276f"
+    },
+    {
+      "id": "bravelyn-qasvire",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 148,
+      "npcs": 152,
+      "generated": 133,
+      "mode": "Village green & crofts",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 300,
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "notched",
+        "winged",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "33165f0ae0e05be493ccadd6a47b24266b66d806394763d4d437891ccd1fef0f"
+    },
+    {
+      "id": "bravelyn-qelvandra",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 251,
+      "npcs": 255,
+      "generated": 232,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "road_wagon_road_curved"
+      ],
+      "roads": 597,
+      "shapes": [
+        "chamfered",
+        "buttressed",
+        "notched",
+        "gabled",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "grounds"
+      ],
+      "geometryHash": "782bc7e7ae398eb502071d71639b4b160a17c2b3a56a302fbb7c6391fe45f424"
+    },
+    {
+      "id": "bravelyn-solvaryn",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 66,
+      "npcs": 71,
+      "generated": 54,
+      "mode": "Linear roadside settlement",
+      "precincts": 10,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 154,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "notched",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "75992fe085979695f5fd4c4361d9a4691ac98a230eb337f25cab45ccc29c3de6"
+    },
+    {
+      "id": "bravelyn-sundervale",
+      "biome": "Valley",
+      "type": "Township",
+      "locations": 200,
+      "npcs": 206,
+      "generated": 181,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 58,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_valley_rocky_ridges",
+        "land_valley_rocky_meadow",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 486,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "88935bec096f2690197d486fe90846537107adabc7ab07c0fae84d153f345c00"
+    },
+    {
+      "id": "bravelyn-xelvoryn",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 66,
+      "npcs": 71,
+      "generated": 54,
+      "mode": "Four-way crossroads",
+      "precincts": 10,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 165,
+      "shapes": [
+        "winged",
+        "gabled",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "aa827c9cf2dd62d56ac72fb18ed5cb919bc4dc2ba4a2114fdf52b9d3293dd213"
+    },
+    {
+      "id": "ceulrithan-gildri",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 332,
+      "npcs": 347,
+      "generated": 312,
+      "mode": "Forking lanes",
+      "precincts": 61,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 752,
+      "shapes": [
+        "gabled",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "c780c90351d6595d95633d7d7a65a856c43afec99abb1a92f55f3e1c91d00ee0"
+    },
+    {
+      "id": "ceulrithan-cindrau",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 138,
+      "npcs": 145,
+      "generated": 125,
+      "mode": "Organic old town",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_dense",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 334,
+      "shapes": [
+        "winged",
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "423d158fa0e01675c73c15db78567ae4e6731a4dc6370948cf3439b12ee2f8bf"
+    },
+    {
+      "id": "ceulrithan-turyne",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 195,
+      "npcs": 196,
+      "generated": 180,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 469,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "chamfered",
+        "buttressed",
+        "pavilion",
+        "notched",
+        "gabled",
+        "grounds"
+      ],
+      "geometryHash": "f9d9a446ccd3f2f8e536bcde77f6cc661612f4dc1570a76ec8bb08dd3723d883"
+    },
+    {
+      "id": "ceulrithan-qovei",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 59,
+      "npcs": 64,
+      "generated": 47,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_wagon_road_curved"
+      ],
+      "roads": 189,
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "gabled",
+        "grounds"
+      ],
+      "geometryHash": "3e001e88ad15ee2d467413a861fc9a8ef67406e249cc660f156a99d8191471fe"
+    },
+    {
+      "id": "ceulrithan-rilvays",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 245,
+      "npcs": 240,
+      "generated": 233,
+      "mode": "Village green & crofts",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 506,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "gabled",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "e293789469c154307c1931d81af6ae5b7a0740d795353da61774bb1f2b953055"
+    },
+    {
+      "id": "ceulrithan-faelith",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 69,
+      "npcs": 74,
+      "generated": 57,
+      "mode": "Organic old town",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 175,
+      "shapes": [
+        "gabled",
+        "winged",
+        "chamfered",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "0b2147044c0aad49b7ae345f58179ac540133322c49dd6ca282fdeb6d37336f2"
+    },
+    {
+      "id": "drakmorren-grimvald",
+      "biome": "Mountainside",
+      "type": "Capital City",
+      "locations": 330,
+      "npcs": 346,
+      "generated": 310,
+      "mode": "Stepped contour terraces",
+      "precincts": 76,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_hills_rounded_ridges",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 776,
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "a423370c705b398672518cb5cd1fc493bfa0ac9c5e55b05a59e5fd2a6f9deb29"
+    },
+    {
+      "id": "drakmorren-vorakmar",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 202,
+      "npcs": 204,
+      "generated": 189,
+      "mode": "Planned street grid",
+      "precincts": 65,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 502,
+      "shapes": [
+        "gabled",
+        "buttressed",
+        "winged",
+        "pavilion",
+        "chamfered",
+        "notched",
+        "courtyard",
+        "grounds"
+      ],
+      "geometryHash": "73c933e766a9962af10f471eaf0bd97f79c5a6e4786e6867fdcece3a3c55c511"
+    },
+    {
+      "id": "drakmorren-fenwyrd",
+      "biome": "Wetland",
+      "type": "Town",
+      "locations": 147,
+      "npcs": 152,
+      "generated": 132,
+      "mode": "Forking lanes",
+      "precincts": 20,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_swamp_road_winding"
+      ],
+      "roads": 332,
+      "shapes": [
+        "pavilion",
+        "buttressed",
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "86e6d72dbd422f41f6b0f5bb41c449b0687f4eb4e883114eb2000aa36928ef2b"
+    },
+    {
+      "id": "drakmorren-kharrowfen",
+      "biome": "Wetland",
+      "type": "City",
+      "locations": 246,
+      "npcs": 250,
+      "generated": 227,
+      "mode": "Raised causeway settlement",
+      "precincts": 34,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_muddy_road_curved"
+      ],
+      "roads": 536,
+      "shapes": [
+        "buttressed",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "notched",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "8720b4280114aa1e94b935db10ca0e090d21acefa5489c5905124c9ed0e78366"
+    },
+    {
+      "id": "drakmorren-morvakar",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 65,
+      "npcs": 70,
+      "generated": 53,
+      "mode": "Four-way crossroads",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 163,
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "buttressed",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "6ae36c62d4a6eeaa3a81149697b314b115ffc8486edd3c62078bf435bb0e75e7"
+    },
+    {
+      "id": "earrorim-glattonica",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 346,
+      "generated": 310,
+      "mode": "Village green & crofts",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 641,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "notched",
+        "winged",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "5c02735c93ff205fdab2c3e2474f56ec52cf5dfe3af614706b55ded3c56a1f92"
+    },
+    {
+      "id": "earrorim-iciarene",
+      "biome": "Coastal",
+      "type": "Town",
+      "locations": 135,
+      "npcs": 142,
+      "generated": 122,
+      "mode": "Headland port",
+      "precincts": 13,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_valley_grass_and_dirt",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 292,
+      "shapes": [
+        "buttressed",
+        "courtyard",
+        "chamfered",
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "84560c318a7533362975cb3aaf924466f61ff649727c7396e95baa3cf5339b40"
+    },
+    {
+      "id": "earrorim-wagriolyn",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 251,
+      "npcs": 253,
+      "generated": 231,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_wagon_road_curved"
+      ],
+      "roads": 603,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "winged",
+        "notched",
+        "buttressed",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "25fe4ef766529989570a47d5814cdb8a15f27b85a4f487fd9e71f3f558f601e3"
+    },
+    {
+      "id": "earrorim-ullunor",
+      "biome": "Hills",
+      "type": "Township",
+      "locations": 192,
+      "npcs": 186,
+      "generated": 181,
+      "mode": "Linear roadside settlement",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 427,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "gabled",
+        "winged",
+        "chamfered",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "08c5aa756b64d40b11475406aa52db9b8883f163b661821135e677dd7a9cde81"
+    },
+    {
+      "id": "earrorim-obriasos",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 70,
+      "npcs": 75,
+      "generated": 58,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_wagon_road_curved"
+      ],
+      "roads": 165,
+      "shapes": [
+        "gabled",
+        "buttressed",
+        "winged",
+        "notched",
+        "chamfered",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "fd43dfc5a2053b041549fe75112cf3efb746ef097c695537caeb442ae7748a05"
+    },
+    {
+      "id": "earrorim-wrasserah",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 245,
+      "npcs": 248,
+      "generated": 225,
+      "mode": "Forking lanes",
+      "precincts": 46,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_meadow",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 565,
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "winged",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "e1903222074ab1878f10a4a71f034ba968af3ffa91dad245565a72ecb78b9afe"
+    },
+    {
+      "id": "el-dravire-riverrealm-lorangriel",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 334,
+      "npcs": 350,
+      "generated": 314,
+      "mode": "Four-way crossroads",
+      "precincts": 59,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 750,
+      "shapes": [
+        "gabled",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "1f07af10b4d7a9f1288693d227bd803cd4ae18f78fb1a76ee8a1032eefedf11b"
+    },
+    {
+      "id": "el-dravire-riverrealm-merrinthal",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 237,
+      "npcs": 245,
+      "generated": 222,
+      "mode": "Estuary trade boroughs",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_rocky_ridges",
+        "land_grassland_meadow",
+        "water_coastal_water",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 541,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "chamfered",
+        "gabled",
+        "winged",
+        "buttressed",
+        "courtyard",
+        "grounds"
+      ],
+      "geometryHash": "06bc7d321153bee4bcac5ee52e63d9b4875e8dbcbed3b0642577e8a2ce25c3d7"
+    },
+    {
+      "id": "el-dravire-riverrealm-murethash",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 190,
+      "npcs": 196,
+      "generated": 170,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 455,
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "gabled",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "5e5ced5bf5ffb2b18222d130b8a07efa909b232a231789eeae33d03ad0e4f70d"
+    },
+    {
+      "id": "el-dravire-riverrealm-yivanyr",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 67,
+      "npcs": 73,
+      "generated": 55,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 15,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_meadow",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 227,
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "chamfered",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "a2614c187f71c63ac4597bd953baf756867eaa4d7afad692bf6a2f48e5e6cad1"
+    },
+    {
+      "id": "el-dravire-riverrealm-veloraskkis",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 192,
+      "npcs": 198,
+      "generated": 172,
+      "mode": "Four-way crossroads",
+      "precincts": 39,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 453,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "buttressed",
+        "winged",
+        "courtyard",
+        "gabled",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "cf51f3b171cc8294ee11d2f7f0664fde4ce6baf20c77fce41dd79a56798d66c9"
+    },
+    {
+      "id": "eldermere-sylvanreach",
+      "biome": "Forest",
+      "type": "Capital City",
+      "locations": 342,
+      "npcs": 360,
+      "generated": 326,
+      "mode": "Organic old town",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_roots",
+        "water_lake",
+        "road_woodland_road_s_curve"
+      ],
+      "roads": 752,
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "32259f4532a23245c324ef30bc57127c17d969afc519ae0f30fffcf0e5d3b1b0"
+    },
+    {
+      "id": "eldermere-oakenshire",
+      "biome": "Forest",
+      "type": "Township",
+      "locations": 191,
+      "npcs": 198,
+      "generated": 173,
+      "mode": "Four-way crossroads",
+      "precincts": 40,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_dappled",
+        "water_lake",
+        "road_woodland_road_s_curve"
+      ],
+      "roads": 460,
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "f9e01530d48dc7e5a5bae7e2567ae734f90f468d77558521007955110cde0be3"
+    },
+    {
+      "id": "eldermere-riverbloom",
+      "biome": "Riverside",
+      "type": "City",
+      "locations": 236,
+      "npcs": 242,
+      "generated": 217,
+      "mode": "Twin banks & crossings",
+      "precincts": 54,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "water_river",
+        "road_wagon_road_curved"
+      ],
+      "roads": 567,
+      "shapes": [
+        "winged",
+        "notched",
+        "gabled",
+        "chamfered",
+        "courtyard",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "968c860e4f24aa138160579c5c88189315e91f53c1fc0874537f1949f5570143"
+    },
+    {
+      "id": "eldermere-aelgrove",
+      "biome": "Forest",
+      "type": "Village",
+      "locations": 71,
+      "npcs": 75,
+      "generated": 59,
+      "mode": "Village green & crofts",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_roots",
+        "water_lake",
+        "road_muddy_road_curved"
+      ],
+      "roads": 160,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "gabled",
+        "winged",
+        "chamfered",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "bb408e00bb9ccd1214753ddb1653013b4ba4e528d155654eed872633e7a13f7d"
+    },
+    {
+      "id": "eldermere-cloverfen",
+      "biome": "Wetland",
+      "type": "City",
+      "locations": 238,
+      "npcs": 243,
+      "generated": 219,
+      "mode": "Raised causeway settlement",
+      "precincts": 33,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_swamp_road_winding",
+        "road_muddy_road_curved"
+      ],
+      "roads": 526,
+      "shapes": [
+        "notched",
+        "winged",
+        "courtyard",
+        "gabled",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "012cf347259fc0cd146e1164551724b25073d46e7dce93620895cbe215aaff2a"
+    },
+    {
+      "id": "eldermere-mossvale",
+      "biome": "Valley",
+      "type": "Village",
+      "locations": 68,
+      "npcs": 72,
+      "generated": 56,
+      "mode": "Village green & crofts",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_valley_rocky_ridges",
+        "land_valley_dry_grass",
+        "water_lake",
+        "road_wagon_road_curved"
+      ],
+      "roads": 154,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "915686f5d0f1c22874e495222985b06925672538c31d8213ebe0ee9ae426d453"
+    },
+    {
+      "id": "eldermere-faelmere",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 198,
+      "npcs": 194,
+      "generated": 186,
+      "mode": "Forking lanes",
+      "precincts": 38,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 476,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "69b11e856d1823cc1c80743431cec100f66cb98d7cd6da0fa22c725d2e3559f1"
+    },
+    {
+      "id": "eldermere-lunebriar",
+      "biome": "Hills",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 197,
+      "generated": 175,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_hills_stony_grass",
+        "water_lake",
+        "road_wagon_road_curved"
+      ],
+      "roads": 471,
+      "shapes": [
+        "winged",
+        "courtyard",
+        "notched",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "dugout",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "bb22b2156faff633f0ed722fb86f78470ed016f0602783383778dd4b6aadb791"
+    },
+    {
+      "id": "falthrakar-nellvaris",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 332,
+      "npcs": 348,
+      "generated": 312,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 764,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "gabled",
+        "notched",
+        "buttressed",
+        "chamfered",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "4eff587fc1e0c0c09b67eb4a6daf6dca0d32fcd6e6161744dd81b61578634c71"
+    },
+    {
+      "id": "falthrakar-brokharn",
+      "biome": "Mountainside",
+      "type": "Town",
+      "locations": 151,
+      "npcs": 166,
+      "generated": 136,
+      "mode": "Stepped contour terraces",
+      "precincts": 32,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_cavern_floor_bedrock",
+        "land_mountain_foothills",
+        "road_red_clay_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 382,
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "winged",
+        "buttressed",
+        "notched",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "ceb6b7c988707a2841c245b7450cfc06779b0137d8e624c48fa1eba772aaf337"
+    },
+    {
+      "id": "falthrakar-gorathkar",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 190,
+      "npcs": 196,
+      "generated": 170,
+      "mode": "Four-way crossroads",
+      "precincts": 35,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 445,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "99abffc731d5ac19bcb79322529a47971fb90e3c90f6cee47bca3196e63c8edc"
+    },
+    {
+      "id": "falthrakar-lithvar",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 69,
+      "npcs": 74,
+      "generated": 57,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_dense",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 197,
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "gabled",
+        "chamfered",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "14b4d3d4c5118c4b789cf52dcb5e57e9d85448e6664227f019e34c5a013bb522"
+    },
+    {
+      "id": "gruddirynn-sleakitika",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 331,
+      "npcs": 347,
+      "generated": 312,
+      "mode": "Radial avenues & rings",
+      "precincts": 27,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 685,
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "winged",
+        "notched",
+        "chamfered",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "cbf3f1f55df688782bd15bb2db8b76e8a2632696ba25789a14b4971c15599cc3"
+    },
+    {
+      "id": "gruddirynn-umiotope",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 150,
+      "npcs": 165,
+      "generated": 137,
+      "mode": "Organic old town",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 366,
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "01d851a00f8dfc938c9851fc46001872fe91a9db0c7419e03d9022abdb15e4fc"
+    },
+    {
+      "id": "gruddirynn-wrobetopia",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 196,
+      "npcs": 202,
+      "generated": 176,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_meadow",
+        "road_wagon_road_curved"
+      ],
+      "roads": 478,
+      "shapes": [
+        "winged",
+        "buttressed",
+        "notched",
+        "gabled",
+        "chamfered",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "0d3df1162b45ad761989ea11e2d068c29b50ab9e8cbb07b8eafddc900ba3a26d"
+    },
+    {
+      "id": "gruddirynn-bleosianys",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 243,
+      "npcs": 246,
+      "generated": 223,
+      "mode": "Forking lanes",
+      "precincts": 49,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_dense",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 568,
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "chamfered",
+        "gabled",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "3c98f5766f0d3762f8e1d5a8e6d58b38abcbea904e95fe86e14e7f25ed7d23d5"
+    },
+    {
+      "id": "iazethas-mostrerah",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 340,
+      "npcs": 356,
+      "generated": 320,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "road_wagon_road_curved"
+      ],
+      "roads": 779,
+      "shapes": [
+        "buttressed",
+        "notched",
+        "courtyard",
+        "winged",
+        "chamfered",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "0bea073aaba5ac54c89ee75c98bd12902e84e397cdead9c37dfd0e7372fe81ae"
+    },
+    {
+      "id": "iazethas-bleasacia",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 195,
+      "npcs": 204,
+      "generated": 179,
+      "mode": "Shore-hugging port",
+      "precincts": 32,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_grass_and_dirt",
+        "land_grassland_meadow",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 443,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "notched",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "891aa70e12f6395049922f37d3d2977ee0288a2a3c60ecc58c355fa94a1f2dd2"
+    },
+    {
+      "id": "iazethas-streccea",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 148,
+      "npcs": 153,
+      "generated": 133,
+      "mode": "Four-way crossroads",
+      "precincts": 22,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 341,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "buttressed",
+        "winged",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "3404db298461f0d79544a66ad9154f8456707c24056dc39c0d95dcc9a45ecba5"
+    },
+    {
+      "id": "iazethas-leammipa",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 68,
+      "npcs": 74,
+      "generated": 56,
+      "mode": "Linear roadside settlement",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 160,
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "0e5ec1c8e807fe2bce3565ee29b8c8fca654a4d2f11c08dbc501ffa3e409a853"
+    },
+    {
+      "id": "jormaelis-mossirueth",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 332,
+      "npcs": 347,
+      "generated": 312,
+      "mode": "Forking lanes",
+      "precincts": 63,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_mixed_tufts",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 755,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "notched",
+        "winged",
+        "gabled",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "af5998e09372700ec9a396570eafdfdbfe4dfa903fd7f69e211e1fca85d74ccc"
+    },
+    {
+      "id": "jormaelis-utchmyrith",
+      "biome": "Jungle",
+      "type": "Village",
+      "locations": 62,
+      "npcs": 78,
+      "generated": 45,
+      "mode": "Village green & crofts",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_vines",
+        "land_jungle_floor_dense",
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 145,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "pavilion",
+        "gabled",
+        "grounds"
+      ],
+      "geometryHash": "bda16314b7bcf12d47a61312dd918075a79de436397e8059b4744674366fb884"
+    },
+    {
+      "id": "jormaelis-yirethaulor",
+      "biome": "Jungle",
+      "type": "City",
+      "locations": 249,
+      "npcs": 251,
+      "generated": 229,
+      "mode": "Forking lanes",
+      "precincts": 50,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_broadleaf",
+        "land_jungle_floor_dense",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 579,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "chamfered",
+        "winged",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "41e6b92ffdf32b8a0cf7096726373d38bde6335cdfd59d86e9ab5887a2ec0868"
+    },
+    {
+      "id": "jormaelis-limioreimn",
+      "biome": "Jungle",
+      "type": "City",
+      "locations": 252,
+      "npcs": 254,
+      "generated": 232,
+      "mode": "Forking lanes",
+      "precincts": 51,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_dense",
+        "land_jungle_floor_flowers",
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 589,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "buttressed",
+        "gabled",
+        "pavilion",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "9d8ab9f2399dc9f85ffd6e0f5b2df4919ef0fbde1b0a47374746dc257448f49c"
+    },
+    {
+      "id": "jormaelis-rnzeuluun",
+      "biome": "Jungle",
+      "type": "City",
+      "locations": 243,
+      "npcs": 246,
+      "generated": 223,
+      "mode": "Forking lanes",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_broadleaf",
+        "land_jungle_floor_flowers",
+        "road_red_clay_road_diagonal",
+        "road_muddy_road_curved"
+      ],
+      "roads": 551,
+      "shapes": [
+        "winged",
+        "pavilion",
+        "buttressed",
+        "gabled",
+        "notched",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "f86ef5f0e3a32937eac5951d7cb881765a7f889ad604fb4af78805e5550e5220"
+    },
+    {
+      "id": "jormaelis-ishvoryk",
+      "biome": "Jungle",
+      "type": "Township",
+      "locations": 199,
+      "npcs": 204,
+      "generated": 179,
+      "mode": "Forking lanes",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_vines",
+        "land_jungle_floor_flowers",
+        "road_red_clay_road_diagonal",
+        "road_muddy_road_curved"
+      ],
+      "roads": 457,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "38e852cea6e05d2cc5fb3f5de5ec172c6dc53b68664f10e416e9c6fda3fc777c"
+    },
+    {
+      "id": "kaelvorrin-dunvyr",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 345,
+      "generated": 309,
+      "mode": "Radial avenues & rings",
+      "precincts": 47,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_meadow",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 746,
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "gabled",
+        "chamfered",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "34e9288220c75c3cf8e76a1a582948f65cb1ecc255d5e234677524215bb946d1"
+    },
+    {
+      "id": "kaelvorrin-mistval",
+      "biome": "Valley",
+      "type": "Town",
+      "locations": 142,
+      "npcs": 147,
+      "generated": 127,
+      "mode": "Organic old town",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_valley_rocky_ridges",
+        "land_valley_rocky_meadow",
+        "water_lake",
+        "road_muddy_road_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 343,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "bb89b8373fcb895400063eadb9b5756b93978fa8dc0392ca8830b87d51d5e44f"
+    },
+    {
+      "id": "kaelvorrin-silverwake",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 200,
+      "npcs": 208,
+      "generated": 182,
+      "mode": "Inlet harbor",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 476,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "winged",
+        "notched",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "eb0d8edf211fdfb69084bd11286f704595e6bc1f244f74512a17957c7cf9b96a"
+    },
+    {
+      "id": "kharvathen-kharzund",
+      "biome": "Mountainside",
+      "type": "Capital City",
+      "locations": 337,
+      "npcs": 354,
+      "generated": 318,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 768,
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "gabled",
+        "buttressed",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "e2aaae67a38ca4827d79a66b199d8242409be13a89995ff256ad480ab71d77f0"
+    },
+    {
+      "id": "kharvathen-ironwood",
+      "biome": "Mountainside",
+      "type": "Town",
+      "locations": 144,
+      "npcs": 150,
+      "generated": 129,
+      "mode": "Linear roadside settlement",
+      "precincts": 17,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 316,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "notched",
+        "winged",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "370399ad05433a169f56e2764989b07286354ab9fb0a7bcd834003c1645f1f9f"
+    },
+    {
+      "id": "kharvathen-dorghalun",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 252,
+      "npcs": 254,
+      "generated": 232,
+      "mode": "Forking lanes",
+      "precincts": 47,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_cavern_floor_bedrock",
+        "road_gravel_road_diagonal",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 591,
+      "shapes": [
+        "notched",
+        "chamfered",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "c12b933c3b09e9be45e2a00f3ded67cd75647ca43746b3ae2a40236d2db672f8"
+    },
+    {
+      "id": "kharvathen-greybriar",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 250,
+      "npcs": 253,
+      "generated": 230,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 72,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_mountain_foothills",
+        "road_red_clay_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 597,
+      "shapes": [
+        "notched",
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "winged",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "0c95819741860291dff1e4b38dc471486bc881c702e35f65cc5c1ef2bb1f486a"
+    },
+    {
+      "id": "kharvathen-zarveng",
+      "biome": "Mountainside",
+      "type": "Village",
+      "locations": 67,
+      "npcs": 73,
+      "generated": 56,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_cavern_floor_bedrock",
+        "road_red_clay_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 157,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "f7b792778f6024a5a19744cf5e7018b875aee6393b9876b060a07e3258afc6ce"
+    },
+    {
+      "id": "kharvathen-thornbreak",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 246,
+      "npcs": 249,
+      "generated": 226,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "road_gravel_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 600,
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "576aa99b5337697b6d38569dcb10be6cc16129a02ec4a60f0862dab982aeebef"
+    },
+    {
+      "id": "kharvathen-draskminn",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 252,
+      "npcs": 255,
+      "generated": 232,
+      "mode": "Stepped contour terraces",
+      "precincts": 71,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rounded_ridges",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 624,
+      "shapes": [
+        "notched",
+        "winged",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "c88aa36fb897fbf13336f36799e55b04580dfc74ae040179700971022a179196"
+    },
+    {
+      "id": "kharvathen-rivenwild",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 247,
+      "npcs": 250,
+      "generated": 227,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 71,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_mountain_foothills",
+        "road_rocky_hillside_road_bend",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 593,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "d23b36f5efbcb8d95e98cd2a50a1663b6a3ca0a2ad712afd2bc758f85f62b06e"
+    },
+    {
+      "id": "kharvathen-lorath",
+      "biome": "Mountainside",
+      "type": "Village",
+      "locations": 68,
+      "npcs": 72,
+      "generated": 56,
+      "mode": "Organic old town",
+      "precincts": 11,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 169,
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "notched",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "434c16866af381a863c6f1a889685abf5030215acc6c0857f8dd2c419b40e529"
+    },
+    {
+      "id": "kharvathen-skarnfell",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 251,
+      "npcs": 254,
+      "generated": 231,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 72,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_mountain_foothills",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 599,
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "winged",
+        "gabled",
+        "notched",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "cfd2879ce89366ac585012fb3801697f42e3af2a7c39a87de2aeefbedd7d874a"
+    },
+    {
+      "id": "kharvathen-bloodmire",
+      "biome": "Wetland",
+      "type": "City",
+      "locations": 244,
+      "npcs": 249,
+      "generated": 225,
+      "mode": "Forking lanes",
+      "precincts": 46,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "roads": 565,
+      "shapes": [
+        "notched",
+        "buttressed",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "f43f1ca79599af494f22b8597c63f3b259604f1574c296a78e9b6a7c91c8e69a"
+    },
+    {
+      "id": "kharvathen-wildsunder",
+      "biome": "Mountainside",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 198,
+      "generated": 172,
+      "mode": "Stepped contour terraces",
+      "precincts": 48,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 479,
+      "shapes": [
+        "notched",
+        "gabled",
+        "winged",
+        "buttressed",
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "e1f3dffe6d2cbaeb13828ff91a9cb521a35eeda3464a988f560ef3b5949748ce"
+    },
+    {
+      "id": "kharvathen-pokbith",
+      "biome": "Mountainside",
+      "type": "Village",
+      "locations": 69,
+      "npcs": 74,
+      "generated": 57,
+      "mode": "Stepped contour terraces",
+      "precincts": 10,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_mountain_foothills",
+        "road_gravel_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 172,
+      "shapes": [
+        "buttressed",
+        "pavilion",
+        "courtyard",
+        "gabled",
+        "notched",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "08aae54d4837517dddb58c759b65de4df88c1c71112a082eb61bac38b0ed33e1"
+    },
+    {
+      "id": "kharvathen-thoyndor",
+      "biome": "Mountainside",
+      "type": "Village",
+      "locations": 71,
+      "npcs": 75,
+      "generated": 59,
+      "mode": "Linear roadside settlement",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_cavern_floor_bedrock",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 165,
+      "shapes": [
+        "notched",
+        "gabled",
+        "winged",
+        "buttressed",
+        "courtyard",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "97a3c01176c2dea59afc58e74df8f9987eb9e2765e1762834cedff6dc2fbdfaa"
+    },
+    {
+      "id": "kharvathen-hethsther",
+      "biome": "Mountainside",
+      "type": "Township",
+      "locations": 188,
+      "npcs": 195,
+      "generated": 168,
+      "mode": "Forking lanes",
+      "precincts": 34,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_cavern_floor_bedrock",
+        "road_gravel_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 438,
+      "shapes": [
+        "winged",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "eedd0a36b500f5d711d8ab486cefc940fa0f14dd7efe3e792205dbdb67fe5735"
+    },
+    {
+      "id": "khorvaak-vorathun",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 335,
+      "npcs": 351,
+      "generated": 315,
+      "mode": "Organic old town",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 743,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "1dd7aacdb81da3b10f1726bb19dd51f76a746015ce2453551591a72f7997ffb8"
+    },
+    {
+      "id": "khorvaak-khazovar",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 149,
+      "npcs": 154,
+      "generated": 134,
+      "mode": "Organic old town",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_meadow",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 357,
+      "shapes": [
+        "gabled",
+        "winged",
+        "pavilion",
+        "notched",
+        "chamfered",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "26276eb01f484f64f491f8b6602186f96f20a283d523b89755127beb1fab9180"
+    },
+    {
+      "id": "luntharave-auralisthra",
+      "biome": "Hills",
+      "type": "Capital City",
+      "locations": 330,
+      "npcs": 344,
+      "generated": 312,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "road_wagon_road_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 751,
+      "shapes": [
+        "gabled",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "dugout",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "9b22291a58ea6ab18120973752b29c8164f100c869cff492c5e2c40070d7e237"
+    },
+    {
+      "id": "luntharave-seralun",
+      "biome": "Hills",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 189,
+      "generated": 177,
+      "mode": "Stepped contour terraces",
+      "precincts": 50,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "water_lake",
+        "road_rocky_hillside_road_bend",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 480,
+      "shapes": [
+        "pavilion",
+        "chamfered",
+        "gabled",
+        "notched",
+        "courtyard",
+        "winged",
+        "dugout",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "14debee5aa874e25011744d69e869badc6fc07537701dfeea2198f0a86868d1b"
+    },
+    {
+      "id": "luntharave-vireluna",
+      "biome": "Hills",
+      "type": "Town",
+      "locations": 147,
+      "npcs": 150,
+      "generated": 133,
+      "mode": "Linear roadside settlement",
+      "precincts": 15,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "road_overgrown_grass_trail_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 317,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "winged",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "834b712d680f10b1d7fc6b9003c4ddba1cb17f78f441e0d9f8bb48aa3683578d"
+    },
+    {
+      "id": "luntharave-sylmaris",
+      "biome": "Hills",
+      "type": "Township",
+      "locations": 187,
+      "npcs": 183,
+      "generated": 175,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 54,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 447,
+      "shapes": [
+        "pavilion",
+        "winged",
+        "gabled",
+        "chamfered",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "68d902423fdd0a3602297eb69e244cfcafc17f3ac3e4bb6ee3b5508fe5120630"
+    },
+    {
+      "id": "luntharave-neruvea",
+      "biome": "Hills",
+      "type": "Village",
+      "locations": 66,
+      "npcs": 69,
+      "generated": 54,
+      "mode": "Linear roadside settlement",
+      "precincts": 11,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_hills_stony_grass",
+        "road_wagon_road_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 162,
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "winged",
+        "notched",
+        "courtyard",
+        "dugout",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "8a7d2f039ca1f47adee465fa0c8f35b6c26641fa19d2d21965a762e21728434c"
+    },
+    {
+      "id": "marrowynd-stormharrow",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 336,
+      "npcs": 352,
+      "generated": 316,
+      "mode": "Village green & crofts",
+      "precincts": 27,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 671,
+      "shapes": [
+        "buttressed",
+        "courtyard",
+        "winged",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "notched",
+        "grounds"
+      ],
+      "geometryHash": "9ce88d16d524a72ae7939a12d0b6d97aa400c765620c42a74ca5ba84d2ff38da"
+    },
+    {
+      "id": "marrowynd-blacktide-reach",
+      "biome": "Ocean Surface",
+      "type": "City",
+      "locations": 245,
+      "npcs": 252,
+      "generated": 227,
+      "mode": "Floating platform flotilla",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 570,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "notched",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "gabled"
+      ],
+      "geometryHash": "2ac62957737cc51d66b56fcb21e13dcf279ead209e21bb76dc85d9d435c32eb8"
+    },
+    {
+      "id": "marrowynd-thalmerrow",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 249,
+      "npcs": 254,
+      "generated": 231,
+      "mode": "Inlet harbor",
+      "precincts": 51,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_coastal_water",
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 603,
+      "shapes": [
+        "pavilion",
+        "winged",
+        "gabled",
+        "chamfered",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "77ac4f3ac37b7352117f2b4d61a3ca7e41806182f4de648a0529139da8de6947"
+    },
+    {
+      "id": "marrowynd-seawynd-hollow",
+      "biome": "Ocean Surface",
+      "type": "Township",
+      "locations": 199,
+      "npcs": 207,
+      "generated": 180,
+      "mode": "Floating platform flotilla",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 490,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "winged"
+      ],
+      "geometryHash": "398e4c44b66029cf3705f559e447c768037c9c4064dd08766635ba042063fc20"
+    },
+    {
+      "id": "marrowynd-myrkwake",
+      "biome": "Ocean Surface",
+      "type": "Village",
+      "locations": 65,
+      "npcs": 72,
+      "generated": 53,
+      "mode": "Raised causeway settlement",
+      "precincts": 11,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 155,
+      "shapes": [
+        "gabled",
+        "notched",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "buttressed",
+        "chamfered"
+      ],
+      "geometryHash": "f48df26ce33b3679a133a67b6f69d3b995210b99216a0380272303b7503d61fe"
+    },
+    {
+      "id": "marrowynd-vaelshore",
+      "biome": "Ocean Surface",
+      "type": "Township",
+      "locations": 187,
+      "npcs": 200,
+      "generated": 173,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 452,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "chamfered"
+      ],
+      "geometryHash": "a4f561bc2435a653ee1e1403682cacb3f46db647f295f4a1024fc3ebbe35f907"
+    },
+    {
+      "id": "marrowynd-cindervale-coast",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 332,
+      "generated": 310,
+      "mode": "Radial avenues & rings",
+      "precincts": 30,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 686,
+      "shapes": [
+        "buttressed",
+        "notched",
+        "winged",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "880d88ba803af4a148bed5898c91220230989f9cf597bd48c5014c8cb6916e0a"
+    },
+    {
+      "id": "marrowynd-kharrowport",
+      "biome": "Ocean Surface",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 197,
+      "generated": 170,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 476,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "notched"
+      ],
+      "geometryHash": "ba583d2728d0fe4ed8cee927438ecc7fbf81a3acaa18c3a31a33dbd20e64c713"
+    },
+    {
+      "id": "nalvessir-greenmire",
+      "biome": "Wetland",
+      "type": "Capital City",
+      "locations": 339,
+      "npcs": 357,
+      "generated": 320,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "water_swamp_marsh",
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "roads": 777,
+      "shapes": [
+        "gabled",
+        "winged",
+        "buttressed",
+        "notched",
+        "pavilion",
+        "chamfered",
+        "courtyard",
+        "grounds"
+      ],
+      "geometryHash": "719a8c0f52992b9a587cb13cf76f4093be8427c7118521dfee416f3c25b7e61e"
+    },
+    {
+      "id": "nalvessir-porthelis",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 190,
+      "npcs": 201,
+      "generated": 175,
+      "mode": "Estuary trade boroughs",
+      "precincts": 33,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_dry_grass",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 436,
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "89443eb746592363548497e16755bf0abe585f520980138ef6e5dea27b337fd9"
+    },
+    {
+      "id": "nalvessir-briarwater",
+      "biome": "Wetland",
+      "type": "City",
+      "locations": 236,
+      "npcs": 241,
+      "generated": 217,
+      "mode": "Raised causeway settlement",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_swamp_road_winding"
+      ],
+      "roads": 516,
+      "shapes": [
+        "notched",
+        "winged",
+        "gabled",
+        "chamfered",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "b4c3e4c8998f5903919fc2f7f794e9e9ae6cd65f86884ae0aef5aa3b65b18b3d"
+    },
+    {
+      "id": "nalvessir-bentharys",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 240,
+      "npcs": 244,
+      "generated": 221,
+      "mode": "Linear roadside settlement",
+      "precincts": 32,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_wildflowers",
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 523,
+      "shapes": [
+        "courtyard",
+        "gabled",
+        "winged",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "d7d27e17d8ea1ab33680c877260116d92d5297db7bef0c024f4ec1b395877dfc"
+    },
+    {
+      "id": "nalvessir-palevanna",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 242,
+      "npcs": 245,
+      "generated": 222,
+      "mode": "Linear roadside settlement",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_wildflowers",
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 522,
+      "shapes": [
+        "notched",
+        "chamfered",
+        "pavilion",
+        "gabled",
+        "winged",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "26edf98fd4c2abf2ef7467cff16db1d254676dbcd12a73fa983f116c2427964d"
+    },
+    {
+      "id": "nalvessir-balmire",
+      "biome": "Wetland",
+      "type": "Village",
+      "locations": 64,
+      "npcs": 70,
+      "generated": 52,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "water_swamp_marsh",
+        "road_swamp_road_winding"
+      ],
+      "roads": 156,
+      "shapes": [
+        "notched",
+        "winged",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "8f8b5b71e998e609818c4884cb631adeecd9ba5eb91c291d4f9565fbb5f4bf38"
+    },
+    {
+      "id": "nalvessir-frostfen",
+      "biome": "Wetland",
+      "type": "Village",
+      "locations": 62,
+      "npcs": 68,
+      "generated": 51,
+      "mode": "Raised causeway settlement",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_muddy_road_curved"
+      ],
+      "roads": 147,
+      "shapes": [
+        "winged",
+        "courtyard",
+        "notched",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "8d5d88407273623785f2294fb03b9ea4c608f7357878a72f19bfe9c2769e7a39"
+    },
+    {
+      "id": "nalvessir-pellavess",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 198,
+      "npcs": 204,
+      "generated": 178,
+      "mode": "Village green & crofts",
+      "precincts": 16,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_wildflowers",
+        "water_lake",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 407,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "be1e5541f5c39dfe042f8b1b3c915d752991f6a92a11d167e32ec176f8506978"
+    },
+    {
+      "id": "pelvoryn-belynthar",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 332,
+      "npcs": 348,
+      "generated": 312,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 765,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "notched",
+        "courtyard",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "e92e511ea0d6546d2704b6cf786ee3d7ff1374699bea8deef424994f9654dc72"
+    },
+    {
+      "id": "pelvoryn-gavaryn",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 190,
+      "npcs": 191,
+      "generated": 175,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 57,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_dense",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 464,
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "3f165f5218c30e7f00fb7a1421e5c4f2b21233207b6887830b6974be91b6cc27"
+    },
+    {
+      "id": "pelvoryn-lysvire",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 146,
+      "npcs": 151,
+      "generated": 131,
+      "mode": "Linear roadside settlement",
+      "precincts": 18,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 321,
+      "shapes": [
+        "winged",
+        "notched",
+        "gabled",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "121a70714072784295b96031427edef9fb10d166468cd8a3af9a3967a0c9426d"
+    },
+    {
+      "id": "pelvoryn-fensylth",
+      "biome": "Wetland",
+      "type": "Village",
+      "locations": 61,
+      "npcs": 67,
+      "generated": 49,
+      "mode": "Linear roadside settlement",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_swamp_road_winding"
+      ],
+      "roads": 147,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "056c48dcca40bdc631b40f4b04d96fa193d210b2f4fc6e56302577be22b517c1"
+    },
+    {
+      "id": "sylvaveryn-vaelthyros",
+      "biome": "Forest",
+      "type": "Capital City",
+      "locations": 335,
+      "npcs": 351,
+      "generated": 316,
+      "mode": "Organic old town",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_dappled",
+        "land_forest_floor_ferns",
+        "water_lake",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 741,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "winged",
+        "pavilion",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "25bc14b594621a87ab092d6b0ca3e43b9a0563fdb465cf38daacc1d43697426f"
+    },
+    {
+      "id": "sylvaveryn-elaravosk",
+      "biome": "Forest",
+      "type": "City",
+      "locations": 247,
+      "npcs": 251,
+      "generated": 229,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 73,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_roots",
+        "land_forest_floor_ferns",
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 591,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "gabled",
+        "buttressed",
+        "pavilion",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "eb82dc558f8977644b3d944667823b90dd19f75a33a6d2ed492477a4b19050ac"
+    },
+    {
+      "id": "sylvaveryn-myrvaelun",
+      "biome": "Forest",
+      "type": "City",
+      "locations": 237,
+      "npcs": 242,
+      "generated": 219,
+      "mode": "Radial avenues & rings",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_roots",
+        "land_forest_floor_moss",
+        "water_lake",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 520,
+      "shapes": [
+        "chamfered",
+        "buttressed",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "winged",
+        "gabled",
+        "grounds"
+      ],
+      "geometryHash": "d2c8be200b563f94ef2e91284ef5340ece7382719d5ea5cf84db2c9d60e6f215"
+    },
+    {
+      "id": "sylvaveryn-sylthados",
+      "biome": "Forest",
+      "type": "City",
+      "locations": 237,
+      "npcs": 242,
+      "generated": 219,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_roots",
+        "land_forest_floor_ferns",
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "roads": 575,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "929fcfe9262d63a641ec51815d3a66025b3b0c5be5eb2ec2f154cc9226707753"
+    },
+    {
+      "id": "sylvaveryn-thalavaryn",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 194,
+      "npcs": 206,
+      "generated": 180,
+      "mode": "Shore-hugging port",
+      "precincts": 35,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_grass_and_dirt",
+        "land_valley_rocky_meadow",
+        "water_coastal_water",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 448,
+      "shapes": [
+        "gabled",
+        "notched",
+        "winged",
+        "courtyard",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "b03e42aaca977ac59ddaac371e14188a80af941409070186718b31658b649c3d"
+    },
+    {
+      "id": "sylvaveryn-vaerundell",
+      "biome": "Forest",
+      "type": "Village",
+      "locations": 61,
+      "npcs": 76,
+      "generated": 43,
+      "mode": "Four-way crossroads",
+      "precincts": 14,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_roots",
+        "land_forest_floor_dappled",
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 163,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "d3b5cdc5a81766a07423e535174b362ec062c1e7b6afdac472d3a2bee57af1d0"
+    },
+    {
+      "id": "sylvaveryn-lethyrvos",
+      "biome": "Forest",
+      "type": "Township",
+      "locations": 190,
+      "npcs": 196,
+      "generated": 171,
+      "mode": "Four-way crossroads",
+      "precincts": 36,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_dappled",
+        "land_forest_floor_moss",
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 443,
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "chamfered",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "00131cace5eb177084492823f74904fe0ceddeb32d634ca1799f323c08df65bb"
+    },
+    {
+      "id": "sylvaveryn-aelmyrwald",
+      "biome": "Forest",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 196,
+      "generated": 171,
+      "mode": "Village green & crofts",
+      "precincts": 15,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_dappled",
+        "water_lake",
+        "road_muddy_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 383,
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "6eb8979831dc4d9e0e6042976a41ab8f2acdb32f48bd9bcd3ee3e18c57ea29f1"
+    },
+    {
+      "id": "thalryss-skulltide-expanse",
+      "biome": "Ocean Surface",
+      "type": "Capital City",
+      "locations": 341,
+      "npcs": 363,
+      "generated": 327,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 786,
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "winged",
+        "courtyard",
+        "chamfered"
+      ],
+      "geometryHash": "d7021b864b7d7412d8aaf82f042a2b22830747a205358c9981381ede5a412d42"
+    },
+    {
+      "id": "thalryss-leviamor",
+      "biome": "Ocean Surface",
+      "type": "Town",
+      "locations": 150,
+      "npcs": 155,
+      "generated": 135,
+      "mode": "Raised causeway settlement",
+      "precincts": 13,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 309,
+      "shapes": [
+        "pavilion",
+        "winged",
+        "notched",
+        "buttressed",
+        "courtyard",
+        "gabled",
+        "chamfered"
+      ],
+      "geometryHash": "6d4ea8866233ae57b7a1fe870cd7b9bb1ac593945acf3f16a941e78b75df181a"
+    },
+    {
+      "id": "thalryss-ocevaruun",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 246,
+      "npcs": 250,
+      "generated": 227,
+      "mode": "Headland port",
+      "precincts": 30,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_grass_and_dirt",
+        "land_valley_rocky_meadow",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 532,
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "7433e877c24266f750177a9d72e06dcb5d027626234cde0b89b4e03b597dcc9e"
+    },
+    {
+      "id": "thalryss-blackwake-isles",
+      "biome": "Ocean Surface",
+      "type": "City",
+      "locations": 237,
+      "npcs": 244,
+      "generated": 219,
+      "mode": "Lagoon / reef ring",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 526,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "notched",
+        "gabled",
+        "winged",
+        "buttressed"
+      ],
+      "geometryHash": "871fd27dcf26d713f50cfcb92754525460964ae18b83cf8ddf6d7340681a9454"
+    },
+    {
+      "id": "thalryss-thalkazuun",
+      "biome": "Ocean Surface",
+      "type": "Township",
+      "locations": 199,
+      "npcs": 207,
+      "generated": 180,
+      "mode": "Raised causeway settlement",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 427,
+      "shapes": [
+        "gabled",
+        "notched",
+        "buttressed",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "chamfered"
+      ],
+      "geometryHash": "f0d0132a69186332f1175fd5adb238f5fa41696eb56da62892dc14998281b887"
+    },
+    {
+      "id": "thalryss-dreadcurrent",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 236,
+      "npcs": 243,
+      "generated": 220,
+      "mode": "Inlet harbor",
+      "precincts": 53,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_grass_and_dirt",
+        "land_valley_dry_grass",
+        "water_coastal_water",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 577,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "courtyard",
+        "winged",
+        "notched",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "dca720a791c0ea80f3dab7c86f6c1c0cf36ade82cac9be4a1aefba5255c784b4"
+    },
+    {
+      "id": "thalryss-vorthalass",
+      "biome": "Ocean Surface",
+      "type": "City",
+      "locations": 246,
+      "npcs": 251,
+      "generated": 227,
+      "mode": "Branching reef passages",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 559,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "chamfered",
+        "gabled",
+        "pavilion",
+        "winged",
+        "buttressed"
+      ],
+      "geometryHash": "f425e08ae377eb03486fa51d31edd9ef5d3b41855f0d04d5e249fdb0af5517b4"
+    },
+    {
+      "id": "thalryss-abyrros",
+      "biome": "Ocean Surface",
+      "type": "Village",
+      "locations": 63,
+      "npcs": 69,
+      "generated": 51,
+      "mode": "Raised causeway settlement",
+      "precincts": 10,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 152,
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "buttressed"
+      ],
+      "geometryHash": "a41ba51904e27a8a070be359d3114146e0dc088f357a8777489ef28ef7953a31"
+    },
+    {
+      "id": "thalryss-grimwater-reach",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 252,
+      "npcs": 261,
+      "generated": 239,
+      "mode": "Shore-hugging port",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_valley_rocky_meadow",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 575,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "winged",
+        "buttressed",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "78c1a79cd75acbf48478ebcd22a28da5dcd5b8f4cec6b9496f4b4a96a74db37d"
+    },
+    {
+      "id": "vaelmyrith-eldryssar",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 327,
+      "npcs": 346,
+      "generated": 310,
+      "mode": "Organic old town",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_mixed_tufts",
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 729,
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "gabled",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "cf1aee187ff0a9c7fc7b9a00197007951e20e23669059d74048d0477aa1c0d88"
+    },
+    {
+      "id": "vaelmyrith-lunethryl",
+      "biome": "Hills",
+      "type": "City",
+      "locations": 248,
+      "npcs": 249,
+      "generated": 231,
+      "mode": "Stepped contour terraces",
+      "precincts": 69,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rounded_ridges",
+        "water_lake",
+        "road_wagon_road_curved",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 613,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "gabled",
+        "winged",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "bdf9fe9abbd3f3de31446fd3f2ab2f9df08cfa4605dca65cfe18183d2438148f"
+    },
+    {
+      "id": "vaelmyrith-velkynwood",
+      "biome": "Forest",
+      "type": "Township",
+      "locations": 195,
+      "npcs": 202,
+      "generated": 177,
+      "mode": "Linear roadside settlement",
+      "precincts": 22,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_dappled",
+        "land_forest_floor_ferns",
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "roads": 418,
+      "shapes": [
+        "gabled",
+        "winged",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "2a08ce7ff400e6e81c7680f79540c28220256987b9d4b32b79e338a230eafbcc"
+    },
+    {
+      "id": "vaelmyrith-whispergrove",
+      "biome": "Forest",
+      "type": "Township",
+      "locations": 191,
+      "npcs": 198,
+      "generated": 173,
+      "mode": "Forking lanes",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_woodland_road_s_curve"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "land_forest_floor_ferns",
+        "water_lake",
+        "road_muddy_road_curved",
+        "road_woodland_road_s_curve"
+      ],
+      "roads": 437,
+      "shapes": [
+        "notched",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "chamfered",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "d73aeeceacbfebf4a94b8224b6b00a4aa898902a74a3b66fbdf7a349fd104819"
+    },
+    {
+      "id": "virelport-bronzewake",
+      "biome": "Coastal",
+      "type": "Capital City",
+      "locations": 331,
+      "npcs": 353,
+      "generated": 317,
+      "mode": "Inlet harbor",
+      "precincts": 57,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_dry_grass",
+        "land_valley_grass_and_dirt",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 753,
+      "shapes": [
+        "winged",
+        "gabled",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "054a1aa4013f797eaa2ac1a0bf596b586778efb9243c5ac14b1002fd0b5f0976"
+    },
+    {
+      "id": "virelport-veilstrand",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 237,
+      "npcs": 243,
+      "generated": 219,
+      "mode": "Headland port",
+      "precincts": 30,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "water_coastal_water",
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 507,
+      "shapes": [
+        "winged",
+        "courtyard",
+        "notched",
+        "pavilion",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "e18a347fa2a98109e0fb24026e0bed29b10fb2f9ddf52b0d72a45b095107ff35"
+    },
+    {
+      "id": "virelport-straithaven",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 189,
+      "npcs": 197,
+      "generated": 170,
+      "mode": "Shore-hugging port",
+      "precincts": 33,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 444,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "gabled",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "094553820433de4038bef49f9f23605e5c25ff5b19f395c16e7553dd978a175a"
+    },
+    {
+      "id": "virelport-stormgullet",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 188,
+      "npcs": 196,
+      "generated": 170,
+      "mode": "Headland port",
+      "precincts": 20,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_mixed_tufts",
+        "water_coastal_water",
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 396,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "chamfered",
+        "winged",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "e1706dcd0566f2b133675e45f3d4cac2f3df886b55a6c10dee153b0ccdf18b92"
+    },
+    {
+      "id": "vuelmora-hyselva",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 334,
+      "npcs": 351,
+      "generated": 316,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_mixed_tufts",
+        "road_dry_dirt_straight",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 758,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "notched",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "2d1dbcb644cbfebae8fa5e91236eb302542dafaa62b80f74a03893a05e55a7f4"
+    },
+    {
+      "id": "vuelmora-oelnoreu",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 196,
+      "npcs": 201,
+      "generated": 184,
+      "mode": "Inlet harbor",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_valley_rocky_ridges",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 475,
+      "shapes": [
+        "winged",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "notched",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "5541e9bf5a7755368adac5696fcb81b8a3eafa48a191dbfd2d8ea56f2f73974a"
+    },
+    {
+      "id": "vuelmora-mornelya",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 146,
+      "npcs": 151,
+      "generated": 132,
+      "mode": "Four-way crossroads",
+      "precincts": 22,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_meadow",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 336,
+      "shapes": [
+        "notched",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "a79f88a05047dcf98e37ebc54764ef32816ba333186ed7c9a555bf7250bbb08b"
+    },
+    {
+      "id": "vuelmora-ithmora",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 59,
+      "npcs": 64,
+      "generated": 47,
+      "mode": "Village green & crofts",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 138,
+      "shapes": [
+        "gabled",
+        "notched",
+        "chamfered",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "60e069710c0d6842065230d53219ab40343ec795972431fec7a41f96538fd503"
+    },
+    {
+      "id": "vuelmora-glysera",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 60,
+      "npcs": 65,
+      "generated": 48,
+      "mode": "Village green & crofts",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_dense",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 143,
+      "shapes": [
+        "notched",
+        "winged",
+        "courtyard",
+        "gabled",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "6e2c1300b3438b01b1951966625a9f3055c6323554153590dbb752fc6a64a4f3"
+    },
+    {
+      "id": "zaltharuun-sszaruun",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 342,
+      "npcs": 359,
+      "generated": 323,
+      "mode": "Four-way crossroads",
+      "precincts": 62,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_wildflowers",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 776,
+      "shapes": [
+        "gabled",
+        "notched",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "54c78104323e5b2aa775f0d0c66cb18331f3b1da4d0acf08fa9a1406e2a89cd4"
+    },
+    {
+      "id": "zaltharuun-thalzuroth",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 250,
+      "npcs": 259,
+      "generated": 237,
+      "mode": "Inlet harbor",
+      "precincts": 53,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "water_coastal_water",
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 598,
+      "shapes": [
+        "courtyard",
+        "buttressed",
+        "winged",
+        "notched",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "6d6cfe1594900c535ae0f5ba549e696edc7ab1ec19252e1a9a5ab9caf7b8cec9"
+    },
+    {
+      "id": "zaltharuun-xalvoroq",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 190,
+      "npcs": 197,
+      "generated": 171,
+      "mode": "Radial avenues & rings",
+      "precincts": 27,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_mixed_tufts",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 433,
+      "shapes": [
+        "winged",
+        "pavilion",
+        "notched",
+        "courtyard",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "fbea7d7f55d710ea1106d40c8209b55db337bf82cfc3726f73e12a7ed499f74d"
+    },
+    {
+      "id": "zaltharuun-ithkazuun",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 236,
+      "npcs": 240,
+      "generated": 216,
+      "mode": "Forking lanes",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 540,
+      "shapes": [
+        "buttressed",
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "ba07b4cb4cc3808b8fa5c033b00c0bd94a82d7988ec76fa654a85c2e3c5e8cf9"
+    },
+    {
+      "id": "zaltharuun-varesh-ka",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 202,
+      "npcs": 207,
+      "generated": 182,
+      "mode": "Planned street grid",
+      "precincts": 64,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_meadow",
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 502,
+      "shapes": [
+        "pavilion",
+        "notched",
+        "gabled",
+        "winged",
+        "courtyard",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "2610f0a2de86b6340c6e7991f9124b3aaad39abc7820b73eafdd302aee696c07"
+    },
+    {
+      "id": "zaltharuun-zhurakthel",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 191,
+      "npcs": 197,
+      "generated": 171,
+      "mode": "Village green & crofts",
+      "precincts": 17,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "water_lake",
+        "road_wagon_road_curved"
+      ],
+      "roads": 399,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "d460c7d41365267f7ea463add8ff25cafab91b71691c9725ddc0fd1af225437a"
+    },
+    {
+      "id": "zaltharuun-vaelzahara",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 199,
+      "npcs": 205,
+      "generated": 179,
+      "mode": "Radial avenues & rings",
+      "precincts": 35,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_meadow",
+        "water_lake",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 480,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "notched",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "ca338896358afe74cddece90ad86af086486d0aaeab05de27ec8c0ac3e50bdca"
+    },
+    {
+      "id": "zaltharuun-amazuul",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 70,
+      "npcs": 75,
+      "generated": 58,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_meadow",
+        "land_grassland_dense",
+        "road_dry_dirt_straight",
+        "road_wagon_road_curved"
+      ],
+      "roads": 165,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "winged",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "70dea8cc9c676603c0729ce16aa2839b810692eee7cf8cb56661fa26fe7c6382"
+    },
+    {
+      "id": "zaltharuun-kethmora",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 252,
+      "npcs": 255,
+      "generated": 232,
+      "mode": "Village green & crofts",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_mixed_tufts",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 522,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "notched",
+        "grounds"
+      ],
+      "geometryHash": "c35320628182366709e9ed2825e4ed0add68865c28a264419b9e040f66b604c1"
+    },
+    {
+      "id": "zharvokh-karag-thul",
+      "biome": "Cavern",
+      "type": "Capital City",
+      "locations": 333,
+      "npcs": 348,
+      "generated": 313,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 42,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_cavern_floor_loose_stone",
+        "land_cavern_floor_mossy_rock",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 760,
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ],
+      "geometryHash": "61111a2e75fcf3b4b82af8710139c6e8a6dc5c743e52bfc9b8f68a61966ff2e3"
+    },
+    {
+      "id": "zharvokh-vulkradun",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 238,
+      "npcs": 242,
+      "generated": 218,
+      "mode": "Linear roadside settlement",
+      "precincts": 34,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_hills_rolling_green",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 527,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "e9106f85211ad455ce7c89ee3d7731661e6c58981f561e337983e972addaeaa8"
+    },
+    {
+      "id": "zharvokh-tharvokar",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 236,
+      "npcs": 240,
+      "generated": 216,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 30,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_cavern_floor_bedrock",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 558,
+      "shapes": [
+        "winged",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "8dd85301db35b8df1a173f1af8accb1888bfa96dfd02de1a61e71b3ef2172b0d"
+    },
+    {
+      "id": "zharvokh-moltharok",
+      "biome": "Mountainside",
+      "type": "Township",
+      "locations": 197,
+      "npcs": 207,
+      "generated": 182,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 54,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rounded_ridges",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 480,
+      "shapes": [
+        "buttressed",
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "837e13ea68c5cf2cf8122dea01a6af0177d52ae0b5a7e6c745a84372bd8124ca"
+    },
+    {
+      "id": "zharvokh-drakzhul",
+      "biome": "Mountainside",
+      "type": "Village",
+      "locations": 64,
+      "npcs": 69,
+      "generated": 52,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_cavern_floor_bedrock",
+        "road_gravel_road_diagonal",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 149,
+      "shapes": [
+        "buttressed",
+        "chamfered",
+        "courtyard",
+        "notched",
+        "winged",
+        "gabled",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "c7c1db7713e06eae5f3c96f752d3496df255c08794287d5116ec674688e0e162"
+    },
+    {
+      "id": "underwater-aelvanyr",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 148,
+      "npcs": 139,
+      "generated": 140,
+      "mode": "Spiral reef terraces",
+      "precincts": 21,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 354,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "adc5214c0e2658330b9baff7baf300fa2c6460b417cd14b7b015183515519c35"
+    },
+    {
+      "id": "underwater-aelwynora",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 143,
+      "npcs": 134,
+      "generated": 135,
+      "mode": "Lagoon / reef ring",
+      "precincts": 16,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 322,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "4406dba4a1578a0b658cbdd18ae1ecfdc50e6b12973757b7f76a678829353587"
+    },
+    {
+      "id": "underwater-astraevos",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 150,
+      "npcs": 140,
+      "generated": 142,
+      "mode": "Lagoon / reef ring",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 354,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "2888a39403ff6286395768cfe10c8836b09d6281a5d014d9accdf84dc95986b1"
+    },
+    {
+      "id": "underwater-bravelyn",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 136,
+      "npcs": 127,
+      "generated": 128,
+      "mode": "Spiral reef terraces",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 340,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "c729ef57e2e3464fcc84dacab91ee783fafd6f5956eef5e0a302939a539f86fe"
+    },
+    {
+      "id": "underwater-ceulrithan",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 150,
+      "npcs": 140,
+      "generated": 142,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 382,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "ceca3123823bf5eb2d672d37260817dc83332c21aec84aa220ce24f89c978eaf"
+    },
+    {
+      "id": "underwater-drakmorren",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 143,
+      "npcs": 134,
+      "generated": 135,
+      "mode": "Lagoon / reef ring",
+      "precincts": 18,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 314,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "51d9c5cb6196f3caa7d7ea27d785e9da70b0bf3db7c58b3b5967f177ebf18064"
+    },
+    {
+      "id": "underwater-earrorim",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 137,
+      "npcs": 128,
+      "generated": 129,
+      "mode": "Chained chambers",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 371,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "c575fa748d9d4c5e7cbb99e0655d6ea43bd6d2ac015371649f1c3832276afcac"
+    },
+    {
+      "id": "underwater-el-dravire-riverrealm",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 142,
+      "npcs": 133,
+      "generated": 134,
+      "mode": "Lagoon / reef ring",
+      "precincts": 22,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 338,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "e118fd488592e6f86a18bec325f07d9a53b42c04f58a17ce0af09e0231cea652"
+    },
+    {
+      "id": "underwater-eldermere",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 150,
+      "npcs": 140,
+      "generated": 142,
+      "mode": "Lagoon / reef ring",
+      "precincts": 17,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 339,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "b3b8660ff123c177577e086d4fca041db664210ac4dfc066f988b41b9ca984f2"
+    },
+    {
+      "id": "underwater-gruddirynn",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 149,
+      "npcs": 140,
+      "generated": 141,
+      "mode": "Branching reef passages",
+      "precincts": 21,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 339,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "71d30fec4b60fe1497bc2c92b1daf87e15a2c979d3abdab743b068982e658412"
+    },
+    {
+      "id": "underwater-iazethas",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 139,
+      "npcs": 130,
+      "generated": 131,
+      "mode": "Chained chambers",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 360,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "cc9ddac4166f2a18d9a9b5fc1c845735931203979f81204b67a052476ce2753b"
+    },
+    {
+      "id": "underwater-jor-maelis",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 139,
+      "npcs": 130,
+      "generated": 131,
+      "mode": "Lagoon / reef ring",
+      "precincts": 16,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 303,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "21587b9f44c9d0236447e1b89019920c3494226e0f5f7e11bf9fc9862f15b7fa"
+    },
+    {
+      "id": "underwater-kharvathen",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 147,
+      "npcs": 138,
+      "generated": 139,
+      "mode": "Spiral reef terraces",
+      "precincts": 18,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 334,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "2b44e434b7fea14e0845053eb8b203460d85309d26d2c34d70c374bb57b09005"
+    },
+    {
+      "id": "underwater-khorvaak",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 137,
+      "npcs": 128,
+      "generated": 129,
+      "mode": "Branching reef passages",
+      "precincts": 21,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 318,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "48c68f42298b6ec80fa8bd6243b6daf3f4af04be8b37224279f9eb85667ad4b4"
+    },
+    {
+      "id": "underwater-lun-tharav",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 139,
+      "npcs": 130,
+      "generated": 131,
+      "mode": "Branching reef passages",
+      "precincts": 20,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 317,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "c31f3662684f6bdf180af14440fa1335465fa66f49e02ad4394f945600a351ca"
+    },
+    {
+      "id": "underwater-marrowynd",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 143,
+      "npcs": 134,
+      "generated": 135,
+      "mode": "Lagoon / reef ring",
+      "precincts": 17,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 323,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "3b38083152fbfc53d604d2c3f62fb57348bb52faf49c3a3c1f52e0d3c0aafd6d"
+    },
+    {
+      "id": "underwater-nalvessir",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 144,
+      "npcs": 135,
+      "generated": 136,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 384,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "deb51da3e3c57b187d9ae70439709d4e758907b2371b1cb5702ae1c7f4030c49"
+    },
+    {
+      "id": "underwater-pelvoryn",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 151,
+      "npcs": 141,
+      "generated": 143,
+      "mode": "Chained chambers",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 396,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "48c6f216d82bbd8dbfdbf66e4cd30d4b9bf314306920c94f775dd2932bfcb4cd"
+    },
+    {
+      "id": "underwater-sylvav-ryn",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 151,
+      "npcs": 141,
+      "generated": 143,
+      "mode": "Lagoon / reef ring",
+      "precincts": 21,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 340,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "16c9f081bf4f269b730f9efb109da18bfa76f9b1e47c81f3dd85873f7fbde338"
+    },
+    {
+      "id": "underwater-thalryss",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 139,
+      "npcs": 130,
+      "generated": 131,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 368,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "bac29b186a0235f49397be1e6d64bfbe8f3bd988c098d34cd4898aad75f2548a"
+    },
+    {
+      "id": "underwater-vaelmyrith",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 144,
+      "npcs": 135,
+      "generated": 136,
+      "mode": "Chained chambers",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 378,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "750fe0665a4f080623f6657c480bca7114eb8a1a99b85c7fd4987c8dca3ca61b"
+    },
+    {
+      "id": "underwater-valerune",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 136,
+      "npcs": 127,
+      "generated": 128,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 363,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "baf0a59c4ca09aff82b089085d1700e932befe00ffd5c489dd56537569c0fe70"
+    },
+    {
+      "id": "underwater-virelport",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 144,
+      "npcs": 135,
+      "generated": 136,
+      "mode": "Lagoon / reef ring",
+      "precincts": 17,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 319,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "4673bfcda71944abd395b89372d043b2e8ce8549fba46b980ea1da87184892fa"
+    },
+    {
+      "id": "underwater-vuelmora",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 147,
+      "npcs": 138,
+      "generated": 139,
+      "mode": "Chained chambers",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 395,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "060dc8d40d634e96d4b0da3af2a71a1da97972d106c25b6555e8587c0e9dbbcc"
+    },
+    {
+      "id": "underwater-zal-tharuun",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 145,
+      "npcs": 136,
+      "generated": 137,
+      "mode": "Lagoon / reef ring",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 335,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "9f0f13fa613396f5231931f8356f132f7c176cb4ad9a720a8bc000f1cdb2809c"
+    },
+    {
+      "id": "underwater-zharvokh",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 141,
+      "npcs": 132,
+      "generated": 133,
+      "mode": "Branching reef passages",
+      "precincts": 20,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 325,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "e2d53d48223bb3333e2ca48713904caab4dd2fec5ca3324540d6b1cf1e89ba62"
+    },
+    {
+      "id": "test-0-0",
+      "biome": "Valley",
+      "type": "Village",
+      "locations": 62,
+      "npcs": 58,
+      "generated": 62,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_rocky_ridges",
+        "road_muddy_road_curved"
+      ],
+      "roads": 149,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "buttressed",
+        "gabled",
+        "courtyard",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "d5e41111b6ce1d9e66c835cf7e3704535d2149f7fbe9ad2078db98fc71f3be6d"
+    },
+    {
+      "id": "test-0-1",
+      "biome": "Valley",
+      "type": "Town",
+      "locations": 151,
+      "npcs": 141,
+      "generated": 151,
+      "mode": "Linear roadside settlement",
+      "precincts": 14,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_rocky_ridges",
+        "road_muddy_road_curved",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 319,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "winged",
+        "notched",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "80d72c6713a4c218178b1e5c325ab2c1cd4e06409290bc9547a5bb4ea41b6b12"
+    },
+    {
+      "id": "test-0-2",
+      "biome": "Valley",
+      "type": "Township",
+      "locations": 201,
+      "npcs": 188,
+      "generated": 201,
+      "mode": "Organic old town",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_grass_and_dirt",
+        "water_lake",
+        "road_muddy_road_curved"
+      ],
+      "roads": 454,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "chamfered",
+        "winged",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "a6d243afddef431c57c621218a6547ff93f9ecd878a14c934959eda6001fb83c"
+    },
+    {
+      "id": "test-0-3",
+      "biome": "Valley",
+      "type": "City",
+      "locations": 249,
+      "npcs": 233,
+      "generated": 249,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 71,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_valley_rocky_ridges",
+        "land_valley_grass_and_dirt",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 596,
+      "shapes": [
+        "gabled",
+        "notched",
+        "chamfered",
+        "winged",
+        "courtyard",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "5cee38b614778fad99ca0da4df05163b902ac1708c508842a3908e5f54fd6361"
+    },
+    {
+      "id": "test-0-4",
+      "biome": "Valley",
+      "type": "Capital City",
+      "locations": 331,
+      "npcs": 315,
+      "generated": 331,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_valley_dry_grass",
+        "land_valley_rocky_ridges",
+        "water_lake",
+        "road_muddy_road_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 754,
+      "shapes": [
+        "pavilion",
+        "chamfered",
+        "notched",
+        "gabled",
+        "winged",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "97574b5b291e53e6f576fe144805a71bca00dcd99fdb8c330877947e2ce7dd1a"
+    },
+    {
+      "id": "test-1-0",
+      "biome": "Grassland",
+      "type": "Village",
+      "locations": 69,
+      "npcs": 64,
+      "generated": 69,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_lake",
+        "road_wagon_road_curved"
+      ],
+      "roads": 206,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "fce6b346155e04953e3120be4b236576a649a9cc2174c1bb0b60ef4e7e560f60"
+    },
+    {
+      "id": "test-1-1",
+      "biome": "Grassland",
+      "type": "Town",
+      "locations": 137,
+      "npcs": 128,
+      "generated": 137,
+      "mode": "Four-way crossroads",
+      "precincts": 21,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_lake",
+        "road_wagon_road_curved"
+      ],
+      "roads": 313,
+      "shapes": [
+        "winged",
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "notched",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "53b17e17833ef8df5e37cc1936fed12e3c0f7199cb920bc6435c4837492a7397"
+    },
+    {
+      "id": "test-1-2",
+      "biome": "Grassland",
+      "type": "Township",
+      "locations": 191,
+      "npcs": 178,
+      "generated": 191,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_wildflowers",
+        "land_grassland_dense",
+        "water_lake",
+        "road_wagon_road_curved"
+      ],
+      "roads": 474,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "buttressed",
+        "winged",
+        "pavilion",
+        "gabled",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "6b6f8f95debd240cef0a1d512bceb7b2c99f48fcc2e0e07f36d5bdef6abb4e08"
+    },
+    {
+      "id": "test-1-3",
+      "biome": "Grassland",
+      "type": "City",
+      "locations": 248,
+      "npcs": 232,
+      "generated": 248,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_meadow",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 595,
+      "shapes": [
+        "winged",
+        "notched",
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "a850954dcc3e6d1d3c9e09e1c34d0dad599dc4a9744d63e5e0adde67295862c9"
+    },
+    {
+      "id": "test-1-4",
+      "biome": "Grassland",
+      "type": "Capital City",
+      "locations": 336,
+      "npcs": 319,
+      "generated": 336,
+      "mode": "Four-way crossroads",
+      "precincts": 62,
+      "good": true,
+      "materials": [
+        "road_dry_dirt_straight"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "road_dry_dirt_straight"
+      ],
+      "roads": 761,
+      "shapes": [
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "notched",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "d9eb74466293af584452630d1e804d02031d858ced4980815457e7e8ce8848d3"
+    },
+    {
+      "id": "test-2-0",
+      "biome": "Deep Ocean",
+      "type": "Village",
+      "locations": 64,
+      "npcs": 60,
+      "generated": 64,
+      "mode": "Branching reef passages",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 154,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "6bf49846fec682842ec19f40e05b76cef1a0de209cfd13d801535eed8315da04"
+    },
+    {
+      "id": "test-2-1",
+      "biome": "Deep Ocean",
+      "type": "Town",
+      "locations": 142,
+      "npcs": 133,
+      "generated": 142,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 363,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "d306cbf59b4bb529334aa758d6bf0564edd0ed342c53353f1f079613c8c238c2"
+    },
+    {
+      "id": "test-2-2",
+      "biome": "Deep Ocean",
+      "type": "Township",
+      "locations": 192,
+      "npcs": 180,
+      "generated": 192,
+      "mode": "Branching reef passages",
+      "precincts": 36,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 450,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "2ac1eb62d66f6bd5703bdbec482526184d474afcc6816fa67be92bc5dcd30585"
+    },
+    {
+      "id": "test-2-3",
+      "biome": "Deep Ocean",
+      "type": "City",
+      "locations": 249,
+      "npcs": 234,
+      "generated": 249,
+      "mode": "Branching reef passages",
+      "precincts": 51,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 580,
+      "shapes": [
+        "sealed compound",
+        "pressure dome"
+      ],
+      "geometryHash": "479196b6f31e3f21ffc04f6484e90e2ef8b5b18896c779d69d059ca17f1d4526"
+    },
+    {
+      "id": "test-2-4",
+      "biome": "Deep Ocean",
+      "type": "Capital City",
+      "locations": 336,
+      "npcs": 320,
+      "generated": 336,
+      "mode": "Lagoon / reef ring",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_deep_ocean",
+        "water_coral_reef"
+      ],
+      "roads": 758,
+      "shapes": [
+        "pressure dome",
+        "sealed compound"
+      ],
+      "geometryHash": "49eb3911c924062fa29198a9d049a0793b9b6a6f6f83f3733da5f644d06fcdc6"
+    },
+    {
+      "id": "test-3-0",
+      "biome": "Ocean Surface",
+      "type": "Village",
+      "locations": 59,
+      "npcs": 55,
+      "generated": 59,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 10,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 173,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "notched",
+        "winged",
+        "chamfered",
+        "courtyard",
+        "buttressed"
+      ],
+      "geometryHash": "02eea333ecbec380b1c13acb023a192a2f09b5d27d80e514882bc903217aa74a"
+    },
+    {
+      "id": "test-3-1",
+      "biome": "Ocean Surface",
+      "type": "Town",
+      "locations": 147,
+      "npcs": 138,
+      "generated": 147,
+      "mode": "Branching reef passages",
+      "precincts": 20,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 330,
+      "shapes": [
+        "gabled",
+        "winged",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "courtyard",
+        "pavilion"
+      ],
+      "geometryHash": "94b27623e89c75841ebb79a52e3e3471c4bf607d16e77dc0780c27c8bcfafdc7"
+    },
+    {
+      "id": "test-3-2",
+      "biome": "Ocean Surface",
+      "type": "Township",
+      "locations": 188,
+      "npcs": 177,
+      "generated": 188,
+      "mode": "Floating platform flotilla",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 452,
+      "shapes": [
+        "winged",
+        "gabled",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "courtyard"
+      ],
+      "geometryHash": "04dae074dac27db5948b3d9a02d7a24909a99ff934c5f898169107a199ffbf70"
+    },
+    {
+      "id": "test-3-3",
+      "biome": "Ocean Surface",
+      "type": "City",
+      "locations": 239,
+      "npcs": 225,
+      "generated": 239,
+      "mode": "Lagoon / reef ring",
+      "precincts": 38,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 599,
+      "shapes": [
+        "gabled",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "courtyard",
+        "notched"
+      ],
+      "geometryHash": "7b27218ddd7fa1d2d60d3edcf2bb023d09c19b06c384c6b943e1613da6870c4e"
+    },
+    {
+      "id": "test-3-4",
+      "biome": "Ocean Surface",
+      "type": "Capital City",
+      "locations": 339,
+      "npcs": 323,
+      "generated": 339,
+      "mode": "Lagoon / reef ring",
+      "precincts": 32,
+      "good": true,
+      "materials": [
+        "water_coral_reef"
+      ],
+      "textures": [
+        "water_ocean_surface",
+        "water_coral_reef"
+      ],
+      "roads": 713,
+      "shapes": [
+        "courtyard",
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "buttressed",
+        "chamfered"
+      ],
+      "geometryHash": "cf534a1f72735cbd50c0a3863d53f167e62e207fd6e972265c1e5c1a335a55c5"
+    },
+    {
+      "id": "test-4-0",
+      "biome": "Coastal",
+      "type": "Village",
+      "locations": 67,
+      "npcs": 62,
+      "generated": 67,
+      "mode": "Shore-hugging port",
+      "precincts": 19,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_grassland_wildflowers",
+        "water_coastal_water",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 174,
+      "shapes": [
+        "pavilion",
+        "winged",
+        "notched",
+        "gabled",
+        "buttressed",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "f1fcf201ab5ee1fba99d9dec22d3088bf727e17fff529769686e39d9afbadb56"
+    },
+    {
+      "id": "test-4-1",
+      "biome": "Coastal",
+      "type": "Town",
+      "locations": 138,
+      "npcs": 129,
+      "generated": 138,
+      "mode": "Headland port",
+      "precincts": 17,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_valley_dry_grass",
+        "water_coastal_water",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 301,
+      "shapes": [
+        "gabled",
+        "chamfered",
+        "notched",
+        "winged",
+        "courtyard",
+        "buttressed",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "e5c08f2e8f230416047e76c4c0c7bf1542131f8f4f1049ef582465fb0272bd86"
+    },
+    {
+      "id": "test-4-2",
+      "biome": "Coastal",
+      "type": "Township",
+      "locations": 202,
+      "npcs": 189,
+      "generated": 202,
+      "mode": "Estuary trade boroughs",
+      "precincts": 33,
+      "good": true,
+      "materials": [
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_valley_dry_grass",
+        "water_coastal_water",
+        "road_sandy_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 455,
+      "shapes": [
+        "gabled",
+        "buttressed",
+        "notched",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "807dd3cb437749c9573780348f9108ee9a07c3da374e69f6d456838ddeb014d2"
+    },
+    {
+      "id": "test-4-3",
+      "biome": "Coastal",
+      "type": "City",
+      "locations": 251,
+      "npcs": 235,
+      "generated": 251,
+      "mode": "Shore-hugging port",
+      "precincts": 44,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_grassland_wildflowers",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 588,
+      "shapes": [
+        "winged",
+        "pavilion",
+        "courtyard",
+        "chamfered",
+        "notched",
+        "gabled",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "6cf9d1f2938811dcd73c0b6d8380920c8e252d49113fa30e14660090932e25f6"
+    },
+    {
+      "id": "test-4-4",
+      "biome": "Coastal",
+      "type": "Capital City",
+      "locations": 339,
+      "npcs": 322,
+      "generated": 339,
+      "mode": "Inlet harbor",
+      "precincts": 57,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_grass_and_dirt",
+        "land_grassland_mixed_tufts",
+        "water_coastal_water",
+        "road_gravel_road_diagonal",
+        "road_sandy_road_diagonal"
+      ],
+      "roads": 770,
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "winged",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "d62bf365bb7905ac95c0811df845d77de078cff7c933792befe3663af13fa67c"
+    },
+    {
+      "id": "test-5-0",
+      "biome": "Mountainside",
+      "type": "Village",
+      "locations": 59,
+      "npcs": 55,
+      "generated": 59,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_hills_rounded_ridges",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 147,
+      "shapes": [
+        "gabled",
+        "buttressed",
+        "notched",
+        "courtyard",
+        "winged",
+        "pavilion",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "a1bab5bba9787ba3117cb495f0ad8a46999f63e8411e2703e3878f03aacedfb4"
+    },
+    {
+      "id": "test-5-1",
+      "biome": "Mountainside",
+      "type": "Town",
+      "locations": 142,
+      "npcs": 133,
+      "generated": 142,
+      "mode": "Forking lanes",
+      "precincts": 20,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 323,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "chamfered",
+        "buttressed",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "6b8e8956a173907b219fae03e7ab06f3415f3224a06c07c6c15cdb981215766a"
+    },
+    {
+      "id": "test-5-2",
+      "biome": "Mountainside",
+      "type": "Township",
+      "locations": 200,
+      "npcs": 187,
+      "generated": 200,
+      "mode": "Stepped contour terraces",
+      "precincts": 56,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_hills_rounded_ridges",
+        "land_cavern_floor_bedrock",
+        "road_red_clay_road_diagonal",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 500,
+      "shapes": [
+        "gabled",
+        "pavilion",
+        "courtyard",
+        "winged",
+        "notched",
+        "chamfered",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "2f1bd2b097d129254718eebf14a27bd3868476bf02dc139f3e03c0ee4749a6fb"
+    },
+    {
+      "id": "test-5-3",
+      "biome": "Mountainside",
+      "type": "City",
+      "locations": 250,
+      "npcs": 234,
+      "generated": 250,
+      "mode": "Citadel with outer suburbs",
+      "precincts": 73,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_hills_stony_grass",
+        "road_red_clay_road_diagonal",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 596,
+      "shapes": [
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "notched",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "99766d7a5aa62728636362965413241050aab59808c56ba6da36dd40d5d71fb5"
+    },
+    {
+      "id": "test-5-4",
+      "biome": "Mountainside",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 313,
+      "generated": 329,
+      "mode": "Forking lanes",
+      "precincts": 50,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_mountain_foothills",
+        "land_hills_rolling_green",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 726,
+      "shapes": [
+        "winged",
+        "pavilion",
+        "gabled",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "ad8e42995e35240faef85d905858858029fea4ed20c2d7ad3afb229ab051114d"
+    },
+    {
+      "id": "test-6-0",
+      "biome": "Cavern",
+      "type": "Village",
+      "locations": 70,
+      "npcs": 65,
+      "generated": 70,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_cavern_floor_bedrock",
+        "land_cavern_floor_loose_stone",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 203,
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ],
+      "geometryHash": "7473a9455d2e2dfc1ae821a5ee90639715d228e510a481bfa0bc8c6c1fcbb9f8"
+    },
+    {
+      "id": "test-6-1",
+      "biome": "Cavern",
+      "type": "Town",
+      "locations": 140,
+      "npcs": 130,
+      "generated": 140,
+      "mode": "Chained chambers",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_cavern_floor_mossy_rock",
+        "land_cavern_floor_loose_stone",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 385,
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ],
+      "geometryHash": "f9306def23451aaaec2ee1bd776673e87c0397cfc2c1a36d8d3b5d13c2d52174"
+    },
+    {
+      "id": "test-6-2",
+      "biome": "Cavern",
+      "type": "Township",
+      "locations": 202,
+      "npcs": 188,
+      "generated": 202,
+      "mode": "Chained chambers",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_cavern_floor_mossy_rock",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 471,
+      "shapes": [
+        "crystal vault",
+        "excavated hall",
+        "grounds"
+      ],
+      "geometryHash": "7e7070bac67ec4cd77b352de3c05daba85f21c48272977dd18509a59bfb5fde2"
+    },
+    {
+      "id": "test-6-3",
+      "biome": "Cavern",
+      "type": "City",
+      "locations": 251,
+      "npcs": 235,
+      "generated": 251,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_cavern_floor_mossy_rock",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 602,
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ],
+      "geometryHash": "d84876c83187e1eb1d6bced615fe98bba22717bbd5b8573975e6416c86fb926c"
+    },
+    {
+      "id": "test-6-4",
+      "biome": "Cavern",
+      "type": "Capital City",
+      "locations": 341,
+      "npcs": 324,
+      "generated": 341,
+      "mode": "Chained chambers",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_cavern_floor_mossy_rock",
+        "land_cavern_floor_bedrock",
+        "road_rocky_hillside_road_bend",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 778,
+      "shapes": [
+        "excavated hall",
+        "crystal vault",
+        "grounds"
+      ],
+      "geometryHash": "ea6e73d2cef09506eee89df0183e255c851bbfb6ce496d20724c9fa33b2c110c"
+    },
+    {
+      "id": "test-7-0",
+      "biome": "Hills",
+      "type": "Village",
+      "locations": 66,
+      "npcs": 60,
+      "generated": 66,
+      "mode": "Forking lanes",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rolling_green",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 157,
+      "shapes": [
+        "buttressed",
+        "winged",
+        "notched",
+        "courtyard",
+        "pavilion",
+        "gabled",
+        "dugout",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "888182848bfbdfca1cdcdc01a94c3a7992f9ddd5e4efcd82f62551fe552b7536"
+    },
+    {
+      "id": "test-7-1",
+      "biome": "Hills",
+      "type": "Town",
+      "locations": 140,
+      "npcs": 128,
+      "generated": 140,
+      "mode": "Linear roadside settlement",
+      "precincts": 15,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_hills_stony_grass",
+        "water_lake",
+        "road_overgrown_grass_trail_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 302,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "winged",
+        "gabled",
+        "buttressed",
+        "courtyard",
+        "dugout",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "929018dc3a33873c0790603fc6e5d9d834f8bf055004639889ea6b317558c813"
+    },
+    {
+      "id": "test-7-2",
+      "biome": "Hills",
+      "type": "Township",
+      "locations": 193,
+      "npcs": 177,
+      "generated": 193,
+      "mode": "Linear roadside settlement",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "textures": [
+        "land_hills_rolling_green",
+        "land_hills_stony_grass",
+        "road_wagon_road_curved",
+        "road_rocky_hillside_road_bend"
+      ],
+      "roads": 422,
+      "shapes": [
+        "pavilion",
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "buttressed",
+        "dugout",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "fbaa050ac3490004807b538bfe19e9b236c48567a9bc46f87cf945696241c96b"
+    },
+    {
+      "id": "test-7-3",
+      "biome": "Hills",
+      "type": "City",
+      "locations": 246,
+      "npcs": 226,
+      "generated": 246,
+      "mode": "Linear roadside settlement",
+      "precincts": 33,
+      "good": true,
+      "materials": [
+        "road_rocky_hillside_road_bend",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rounded_ridges",
+        "water_lake",
+        "road_rocky_hillside_road_bend",
+        "road_wagon_road_curved"
+      ],
+      "roads": 545,
+      "shapes": [
+        "winged",
+        "chamfered",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "notched",
+        "buttressed",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "6525c42c18b01c4021cfaa6b14859dcffc2550d69c0439dc421ca74e3f2207ad"
+    },
+    {
+      "id": "test-7-4",
+      "biome": "Hills",
+      "type": "Capital City",
+      "locations": 340,
+      "npcs": 319,
+      "generated": 340,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_hills_stony_grass",
+        "land_hills_rounded_ridges",
+        "water_lake",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 799,
+      "shapes": [
+        "chamfered",
+        "notched",
+        "gabled",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "dugout",
+        "grounds"
+      ],
+      "geometryHash": "c2e2b98df4b4216b80a813e2bbfb435fd1b5575dc31dd367be3b8fb3ccac21cc"
+    },
+    {
+      "id": "test-8-0",
+      "biome": "Riverside",
+      "type": "Village",
+      "locations": 66,
+      "npcs": 62,
+      "generated": 66,
+      "mode": "Riverfront strips",
+      "precincts": 18,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_grassland_dense",
+        "land_valley_grass_and_dirt",
+        "water_river",
+        "road_muddy_road_curved"
+      ],
+      "roads": 184,
+      "shapes": [
+        "notched",
+        "buttressed",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "gabled",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "e1db5a80f39e755fc51bc61e22f383c118c029cd8b414314ce1e6e6e8f545264"
+    },
+    {
+      "id": "test-8-1",
+      "biome": "Riverside",
+      "type": "Town",
+      "locations": 144,
+      "npcs": 135,
+      "generated": 144,
+      "mode": "Riverfront strips",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_gravel_road_diagonal"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_grass_and_dirt",
+        "water_river",
+        "road_muddy_road_curved",
+        "road_gravel_road_diagonal"
+      ],
+      "roads": 341,
+      "shapes": [
+        "courtyard",
+        "winged",
+        "gabled",
+        "notched",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "d38b8946a831b43b4270678fab7a47a081454660b3b848f68a24ce56d3735fa6"
+    },
+    {
+      "id": "test-8-2",
+      "biome": "Riverside",
+      "type": "Township",
+      "locations": 199,
+      "npcs": 186,
+      "generated": 199,
+      "mode": "Twin banks & crossings",
+      "precincts": 48,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_valley_rocky_meadow",
+        "land_valley_rocky_ridges",
+        "water_river",
+        "road_muddy_road_curved",
+        "road_wagon_road_curved"
+      ],
+      "roads": 487,
+      "shapes": [
+        "chamfered",
+        "gabled",
+        "pavilion",
+        "winged",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "7e544d38ab273898266ac5fe9b75aebbf3d01c8483816c08e8856eaf82c85e5b"
+    },
+    {
+      "id": "test-8-3",
+      "biome": "Riverside",
+      "type": "City",
+      "locations": 244,
+      "npcs": 229,
+      "generated": 244,
+      "mode": "Riverfront strips",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_gravel_road_diagonal",
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_grassland_mixed_tufts",
+        "land_grassland_meadow",
+        "water_river",
+        "road_gravel_road_diagonal",
+        "road_wagon_road_curved"
+      ],
+      "roads": 558,
+      "shapes": [
+        "notched",
+        "pavilion",
+        "buttressed",
+        "chamfered",
+        "gabled",
+        "courtyard",
+        "winged",
+        "grounds"
+      ],
+      "geometryHash": "ec24e436c39ecc797469cb44ebf74a72f0c26b1385b465fcdc23dc4211870b04"
+    },
+    {
+      "id": "test-8-4",
+      "biome": "Riverside",
+      "type": "Capital City",
+      "locations": 338,
+      "npcs": 322,
+      "generated": 338,
+      "mode": "Twin banks & crossings",
+      "precincts": 62,
+      "good": true,
+      "materials": [
+        "road_wagon_road_curved"
+      ],
+      "textures": [
+        "land_valley_dry_grass",
+        "land_grassland_mixed_tufts",
+        "water_river",
+        "road_wagon_road_curved"
+      ],
+      "roads": 776,
+      "shapes": [
+        "gabled",
+        "winged",
+        "pavilion",
+        "notched",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "e4229bcb656635ba61ed234171d669d5f8da47c51c42070a344b47dd305386f5"
+    },
+    {
+      "id": "test-9-0",
+      "biome": "Wetland",
+      "type": "Village",
+      "locations": 63,
+      "npcs": 59,
+      "generated": 63,
+      "mode": "Raised causeway settlement",
+      "precincts": 9,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "roads": 148,
+      "shapes": [
+        "gabled",
+        "notched",
+        "buttressed",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "3342468b59c896884a13d51455e5d36e5ddc6413ccab3cae4d967367606617d5"
+    },
+    {
+      "id": "test-9-1",
+      "biome": "Wetland",
+      "type": "Town",
+      "locations": 138,
+      "npcs": 129,
+      "generated": 138,
+      "mode": "Linear roadside settlement",
+      "precincts": 13,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "water_swamp_marsh",
+        "land_forest_floor_moss",
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "roads": 294,
+      "shapes": [
+        "gabled",
+        "winged",
+        "courtyard",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "f3aa85fd10bb056353b7535eea6e5988b459b6b1dbf6f595f1302162b0a5b102"
+    },
+    {
+      "id": "test-9-2",
+      "biome": "Wetland",
+      "type": "Township",
+      "locations": 193,
+      "npcs": 180,
+      "generated": 193,
+      "mode": "Linear roadside settlement",
+      "precincts": 23,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "water_swamp_marsh",
+        "road_muddy_road_curved",
+        "road_swamp_road_winding"
+      ],
+      "roads": 413,
+      "shapes": [
+        "notched",
+        "gabled",
+        "winged",
+        "pavilion",
+        "courtyard",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "c02ce5d4dbd35e044eb0ce8fe5d04dd6b168624067eb763776d36b36eb0698b4"
+    },
+    {
+      "id": "test-9-3",
+      "biome": "Wetland",
+      "type": "City",
+      "locations": 250,
+      "npcs": 234,
+      "generated": 250,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 31,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "water_swamp_marsh",
+        "road_swamp_road_winding",
+        "road_muddy_road_curved"
+      ],
+      "roads": 584,
+      "shapes": [
+        "winged",
+        "chamfered",
+        "gabled",
+        "pavilion",
+        "buttressed",
+        "notched",
+        "courtyard",
+        "grounds"
+      ],
+      "geometryHash": "52570c047dc06381c8006d6234ffc4b88ce03d0a844c49c5cb07d6c255cf060a"
+    },
+    {
+      "id": "test-9-4",
+      "biome": "Wetland",
+      "type": "Capital City",
+      "locations": 340,
+      "npcs": 324,
+      "generated": 340,
+      "mode": "Forking lanes",
+      "precincts": 57,
+      "good": true,
+      "materials": [
+        "road_swamp_road_winding",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_moss",
+        "water_swamp_marsh",
+        "road_swamp_road_winding",
+        "road_muddy_road_curved"
+      ],
+      "roads": 757,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "notched",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "10daeed30492e55d739d0ad5e5b37d7f7f11adcd03d315b05caa6c2899fff275"
+    },
+    {
+      "id": "test-10-0",
+      "biome": "Forest",
+      "type": "Village",
+      "locations": 68,
+      "npcs": 62,
+      "generated": 68,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved",
+        "road_woodland_road_s_curve"
+      ],
+      "textures": [
+        "land_forest_floor_ferns",
+        "land_forest_floor_dappled",
+        "water_lake",
+        "road_muddy_road_curved",
+        "road_woodland_road_s_curve"
+      ],
+      "roads": 205,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "pavilion",
+        "winged",
+        "gabled",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "9885b5ee5a163dc319a9eba44b928b848f5498755e7258558bfb160389657eb9"
+    },
+    {
+      "id": "test-10-1",
+      "biome": "Forest",
+      "type": "Town",
+      "locations": 145,
+      "npcs": 134,
+      "generated": 145,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 24,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_woodland_road_s_curve"
+      ],
+      "textures": [
+        "land_forest_floor_roots",
+        "land_forest_floor_dappled",
+        "road_overgrown_grass_trail_curved",
+        "road_woodland_road_s_curve"
+      ],
+      "roads": 367,
+      "shapes": [
+        "pavilion",
+        "courtyard",
+        "notched",
+        "gabled",
+        "buttressed",
+        "winged",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "26f8c72ec65b348a1aed9a49ffc21998a7aff1d5fafeefc6352c6700a4aee071"
+    },
+    {
+      "id": "test-10-2",
+      "biome": "Forest",
+      "type": "Township",
+      "locations": 192,
+      "npcs": 178,
+      "generated": 192,
+      "mode": "Four-way crossroads",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_ferns",
+        "land_forest_floor_dappled",
+        "road_muddy_road_curved"
+      ],
+      "roads": 454,
+      "shapes": [
+        "chamfered",
+        "notched",
+        "courtyard",
+        "gabled",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "52d638602e6e1924f7895d5bf5b9e0a7641832ae1c90a48616a78af43244d918"
+    },
+    {
+      "id": "test-10-3",
+      "biome": "Forest",
+      "type": "City",
+      "locations": 241,
+      "npcs": 224,
+      "generated": 241,
+      "mode": "Planned street grid",
+      "precincts": 74,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "textures": [
+        "land_forest_floor_ferns",
+        "land_forest_floor_dappled",
+        "water_lake",
+        "road_woodland_road_s_curve",
+        "road_overgrown_grass_trail_curved"
+      ],
+      "roads": 582,
+      "shapes": [
+        "notched",
+        "chamfered",
+        "winged",
+        "pavilion",
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "50f83b1695f3c47bd91857299301d4f83b8fa101be476bce46792abef6465fa8"
+    },
+    {
+      "id": "test-10-4",
+      "biome": "Forest",
+      "type": "Capital City",
+      "locations": 329,
+      "npcs": 312,
+      "generated": 329,
+      "mode": "Organic old town",
+      "precincts": 41,
+      "good": true,
+      "materials": [
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_forest_floor_roots",
+        "land_forest_floor_ferns",
+        "water_lake",
+        "road_woodland_road_s_curve",
+        "road_muddy_road_curved"
+      ],
+      "roads": 736,
+      "shapes": [
+        "gabled",
+        "courtyard",
+        "buttressed",
+        "winged",
+        "notched",
+        "chamfered",
+        "pavilion",
+        "grounds"
+      ],
+      "geometryHash": "3349e4da43188b87c3f3e45699631beb0196ca80e2b66caae9c64fcb5027fb20"
+    },
+    {
+      "id": "test-11-0",
+      "biome": "Jungle",
+      "type": "Village",
+      "locations": 63,
+      "npcs": 58,
+      "generated": 63,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_dense",
+        "land_jungle_floor_broadleaf",
+        "road_muddy_road_curved"
+      ],
+      "roads": 191,
+      "shapes": [
+        "notched",
+        "courtyard",
+        "gabled",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "008be10f103037a309644aaa6eeb0578543cb005988bfab8deb9b3b83440c14f"
+    },
+    {
+      "id": "test-11-1",
+      "biome": "Jungle",
+      "type": "Town",
+      "locations": 147,
+      "npcs": 137,
+      "generated": 147,
+      "mode": "Village green & crofts",
+      "precincts": 12,
+      "good": true,
+      "materials": [
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_flowers",
+        "land_jungle_floor_dense",
+        "road_muddy_road_curved"
+      ],
+      "roads": 300,
+      "shapes": [
+        "courtyard",
+        "chamfered",
+        "notched",
+        "gabled",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "54e105f22b04213eeaf1d9cd3ea4168e0d365a92f658595bab05beabec5fbb8a"
+    },
+    {
+      "id": "test-11-2",
+      "biome": "Jungle",
+      "type": "Township",
+      "locations": 202,
+      "npcs": 188,
+      "generated": 202,
+      "mode": "Organic old town",
+      "precincts": 25,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal"
+      ],
+      "textures": [
+        "land_jungle_floor_vines",
+        "land_jungle_floor_broadleaf",
+        "road_red_clay_road_diagonal"
+      ],
+      "roads": 457,
+      "shapes": [
+        "notched",
+        "winged",
+        "pavilion",
+        "buttressed",
+        "gabled",
+        "courtyard",
+        "chamfered",
+        "grounds"
+      ],
+      "geometryHash": "69f1ef073e7a47ea6a45d29eb5450e7474b0dde6b5908337326b8ab803f41755"
+    },
+    {
+      "id": "test-11-3",
+      "biome": "Jungle",
+      "type": "City",
+      "locations": 241,
+      "npcs": 225,
+      "generated": 241,
+      "mode": "Forking lanes",
+      "precincts": 52,
+      "good": true,
+      "materials": [
+        "road_red_clay_road_diagonal",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_broadleaf",
+        "land_jungle_floor_vines",
+        "road_red_clay_road_diagonal",
+        "road_muddy_road_curved"
+      ],
+      "roads": 564,
+      "shapes": [
+        "gabled",
+        "notched",
+        "courtyard",
+        "chamfered",
+        "pavilion",
+        "winged",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "8372d3d31593b78ff505de514d1760b12554c64b492c9be16c44565db14b8e1d"
+    },
+    {
+      "id": "test-11-4",
+      "biome": "Jungle",
+      "type": "Capital City",
+      "locations": 342,
+      "npcs": 325,
+      "generated": 342,
+      "mode": "Dispersed linked hamlets",
+      "precincts": 43,
+      "good": true,
+      "materials": [
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "textures": [
+        "land_jungle_floor_vines",
+        "land_jungle_floor_broadleaf",
+        "road_overgrown_grass_trail_curved",
+        "road_muddy_road_curved"
+      ],
+      "roads": 803,
+      "shapes": [
+        "notched",
+        "gabled",
+        "chamfered",
+        "pavilion",
+        "winged",
+        "courtyard",
+        "buttressed",
+        "grounds"
+      ],
+      "geometryHash": "b4122b403070125607ec290e37bf7b096892d103f7e0acd6f3b56afdd27e3e57"
+    }
+  ],
+  "browser": "Chromium headless in-memory page; direct navigation blocked by administrator policy",
+  "namedRoofPolygonChecks": {
+    "count": 36652,
+    "invalid": [],
+    "overlapsAbove0_15SquareUnits": [],
+    "outsideMapArea": []
+  },
+  "morphologyCounts": {
+    "Four-way crossroads": 16,
+    "Forking lanes": 30,
+    "Shore-hugging port": 8,
+    "Dispersed linked hamlets": 36,
+    "Stepped contour terraces": 10,
+    "Village green & crofts": 17,
+    "Planned street grid": 9,
+    "Linear roadside settlement": 21,
+    "Headland port": 6,
+    "Inlet harbor": 8,
+    "Citadel with outer suburbs": 14,
+    "Organic old town": 13,
+    "Raised causeway settlement": 9,
+    "Estuary trade boroughs": 3,
+    "Twin banks & crossings": 3,
+    "Radial avenues & rings": 6,
+    "Floating platform flotilla": 3,
+    "Lagoon / reef ring": 14,
+    "Branching reef passages": 9,
+    "Spiral reef terraces": 3,
+    "Chained chambers": 8,
+    "Riverfront strips": 3
+  },
+  "namedMorphologies": 21,
+  "availableMorphologies": 23,
+  "atlasInfluence": "Regional description biases eligible layouts; normalized provincial placement changes orientation and west/east coastal frontage. Local geography is schematic.",
+  "roadCaps": "round; retained WASM painter; all ocean paths use coral texture",
+  "uiTests": [
+    "one directory selection activates one building",
+    "directory count equals clickable roof count",
+    "live map preview opens",
+    "WASM texture bytes match source pixel hashes"
+  ]
+}

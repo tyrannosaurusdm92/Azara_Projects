@@ -1,0 +1,957 @@
+AZA’RA — EIGHT-AXIS COVENANT
+DESKTOP + MOBILE GAME DESIGN, DATA, RULES AND IMPLEMENTATION SPECIFICATION
+Version: 1.0  |  20 November 2026  |  UTF-8 plaintext
+
+AUTHOR-DEFINED SETTING TERMINOLOGY: Belavadós (the preferred spelling in this document).
+SOURCE PRIORITY: user-supplied 81-type roster > October 9, 2026 Aza’ra Eight-Axis Covenant > older Belavadós alignment guide.
+
+STATUS LEGEND
+[C] Canon confirmed by the user's supplied alignment names or October 2026 sources.
+[H] Historical rule documented in the older Belavadós alignment guide.
+[I] Implementation proposal needed to make a desktop/mobile game deterministic. Adjustable by the game designer; not asserted to be previously canon.
+[T] Testing / validation requirement.
+
+IMPLEMENTATION SCOPE
+This is a developer-ready DESIGN SPECIFICATION, not a claim that executable game code, server infrastructure, or actual platform clients are provided. It gives data structures, deterministic calculations, examples, integration contracts, pseudocode, content authoring templates, accessibility requirements, security boundaries, migration rules, and QA tests. The companion .json file exports the canonical 81-name directory and definitions for straightforward game-engine ingestion.
+
+IMPORTANT AUTHOR REQUESTS
+1. Only the CURRENT FIVE-BAND PHASE SYSTEM is active. Do not implement the historical twelve-position display.
+2. All 81 user-provided proper alignment names are preserved exactly, including TRUE NEUTRAL.
+3. All eight independently scored axes are mandatory.
+4. The corrected proper noun is Belavadós. Old source URLs may retain legacy spellings because URLs are external identifiers; in-game display must not.
+5. Public reputation, private conduct, worship, personal conviction and conditions are separate data domains.
+6. Character race/species, ancestry, class, disability, gender, orientation, trauma, health, or magical contamination must not set an alignment score by themselves.
+
+===============================================================================
+01. CORE CONCEPT AND GAMEPLAY CONTRACT
+===============================================================================
+[C] The Eight-Axis Covenant replaces one-dimensional good/evil or law/chaos character boxes with a living record of behavioral evidence. Every character holds eight integer scores, each from 0 through 3000 inclusive, beginning at 1500 unless a history-based authored starting profile is chosen. Scores represent recurring decisions and their meaningful consequences, not a prophecy or command.
+
+[C] The first four axes determine one of 81 canonical NAMED PROFILE TYPES. Mercy, Transformation, Autonomy and Restraint remain visible, independent, and mechanically relevant expression axes but do not generate new proper titles. Two characters may share a name and have different expression axes. No 82nd, 625th, or 6561st official name should be invented by the game.
+
+[C] A change on one axis does not force any other axis to balance it; scores are neither zero-sum nor summed into a global morality score. Characters may be lawful and selfish, chaotic and honorable, combative and altruistic, or duty-bound and transformative.
+
+[I] The alignment subsystem evaluates actions as authored narrative events. Combat results, purchases, chat messages, or login durations alone DO NOT constitute moral evidence. The quest engine provides event context and a scoring policy; the alignment engine validates, records, and applies the outcome.
+
+[I] Required features at launch: eight scores; five-band classification; 81-name lookup; event logs and explanations; conviction and strain records; separate reputation ledgers; local persistence; save migration; desktop/mobile presentation; fraud-resistant online update protocol; test fixtures. Optional: Resolve and XP integration, localization, advanced faction reactions, cross-character overlays.
+
+===============================================================================
+02. THE EIGHT AXES: CANONICAL DEFINITIONS AND INTERPRETATION
+===============================================================================
+Each value is an integer in [0,3000]. Higher numbers point toward the HIGH endpoint; lower numbers toward the LOW endpoint. A high number is not automatically morally superior.
+
+01  ALTRUISM       LOW Selfish         / HIGH Altruistic
+    Question: Whose welfare receives priority when interests conflict?
+    Lower-pattern evidence: instrumental exploitation, greed over another's safety, self-advantage at an avoidable cost to others.
+    Higher-pattern evidence: costly rescue, sharing scarce resources fairly, genuine protection, defending vulnerable people.
+    DO NOT treat basic self-care, refusing abuse, or setting consent boundaries as selfishness.
+
+02  LAWFULNESS     LOW Chaotic         / HIGH Lawful
+    Question: What is the character’s relationship to law, procedure and hierarchy?
+    Lower-pattern evidence: deliberate rule-breaking, rejection of institutions, improvisation over prescribed structure.
+    Higher-pattern evidence: honoring valid procedures, supporting functioning rules and institutions, regular adherence to legal frameworks.
+    DO NOT use 'Lawfulness = goodness'. A legal atrocity can still be harmful; an illegal rescue can still be compassionate.
+
+03  COOPERATION    LOW Combative       / HIGH Cooperative
+    Question: Does the character resolve conflicts by opposition or by shared effort?
+    Lower-pattern evidence: repeated dominance, sabotage, antagonism, preferring confrontational solutions even when collaboration is viable.
+    Higher-pattern evidence: coordinated planning, negotiated peace, fulfilling team commitments, sharing decision authority.
+    DO NOT treat solitude, social anxiety, disability, or declining an unsafe alliance as combative.
+
+04  HONOR          LOW Dishonorable    / HIGH Honorable
+    Question: How consistently are truth, promises, trust and accountability respected?
+    Lower-pattern evidence: motivated betrayal, intentional deception for exploitation, oath-breaking without justified disclosure or repair.
+    Higher-pattern evidence: truthful commitments, keeping difficult promises, making amends, respecting surrender and stated rules of engagement.
+    DO NOT punish protective discretion, confidentiality, refusing an illegitimate coercive oath, or survival under duress without context.
+
+05  MERCY          LOW Ruthless        / HIGH Merciful
+    Question: How are defeated, helpless, dangerous or guilty beings treated when the character has power over them?
+    Lower-pattern evidence: excessive punishment, avoidable cruelty, humiliation of prisoners, refusal of reasonable surrender.
+    Higher-pattern evidence: proportional restraint, humane custody, forgiveness where possible, safe alternatives to unnecessary harm.
+    Mercy does not demand accepting ongoing danger, neglecting victims, or surrendering one's own consent.
+
+06  TRANSFORMATION LOW Preservative    / HIGH Transformative
+    Question: How does the character regard continuity versus alteration and becoming?
+    Lower-pattern evidence: protecting heritage, preferring continuity, conserving established practices, resisting unnecessary upheaval.
+    Higher-pattern evidence: pursuing reform, experimentation, reinvention, adaptation, transformation.
+    Both endpoints can protect or harm; evaluate attitudes toward change, not ethnicity, family culture, or identity.
+
+07  AUTONOMY       LOW Duty-Bound      / HIGH Self-Directed
+    Question: Are decisions grounded in external obligations or self-authored conviction and consent?
+    Lower-pattern evidence: pursuing inherited responsibilities, submitting personal preference to chosen or binding service duties.
+    Higher-pattern evidence: independently setting one's priorities, consent-led action, self-determination, revising external expectations.
+    Do not downgrade players for honoring freely chosen obligations or using support networks. Autonomy is not a proxy for selfishness.
+
+08  RESTRAINT      LOW Unrestrained    / HIGH Disciplined
+    Question: To what extent does the character regulate power, appetite, fear, anger and ambition?
+    Lower-pattern evidence: knowingly disregarding self-imposed control, repeated avoidable impulsive misuse of power.
+    Higher-pattern evidence: deliberately managing reactions, planning carefully, controlling extraordinary powers and destructive impulses.
+    Do not assign scores based on disability, neurotype, addiction, involuntary symptoms or emotional expression alone.
+
+[I] When the same action touches several axes, record separate justified deltas. If a positive and negative interpretation competes on the same axis, assess the action's actual narrative evidence; do not automatically cancel unrelated consequences.
+
+===============================================================================
+03. ACTIVE FIVE-BAND PHASE SYSTEM — EXCLUSIVE IMPLEMENTATION
+===============================================================================
+[C] The same phases apply independently to EACH of the eight axes:
+
+BAND ID          NUMERIC RANGE        MEANING
+DEFINING_LOW     0..749               Established lower-end commitment, repeatedly demonstrated under pressure.
+CONTESTED_LOW    750..1499            Lower-end tendency with real counterexamples, development or conflict.
+PIVOT            1500                 Exact neutral center; no demonstrated directional commitment.
+CONTESTED_HIGH   1501..2249           Higher-end tendency still situational, tested or developing.
+DEFINING_HIGH    2250..3000           Established higher-end commitment repeatedly demonstrated under pressure.
+
+BOUNDARIES MUST BE EXACT: 0 / 749 / 750 / 1499 / 1500 / 1501 / 2249 / 2250 / 3000.
+
+[C] A Defining band reflects existing evidence, not future compulsion. Even Defining High Honor can later become low Honor after sustained betrayal. A Pivot is not a lack of personality; it means the history does not demonstrate a directional leaning on that axis.
+
+[I] Every score update recomputes the five-band enum from the post-update value. No manual phase setting is permitted without a formally logged administrative correction.
+
+[I] Hysteresis is NOT applied to these five phase boundaries. A score of 1499 is Contested Low; 1500 is Pivot; 1501 is Contested High. UI animations must never conceal the real current band. A game may delay a large toast until gameplay leaves combat, but may not delay the underlying result.
+
+[I] No historical twelve-position phase table, step-label shuffle, or 250-point phase counter is used. Values can still move by 25, 50, 100, 250, or more when a justified event calls for it. A 250-point movement is only a numerical change; it is NOT a separate position mechanic.
+
+PSEUDOCODE
+function getBand(score):
+    assert isInteger(score) and 0 <= score <= 3000
+    if score <= 749: return DEFINING_LOW
+    if score <= 1499: return CONTESTED_LOW
+    if score == 1500: return PIVOT
+    if score <= 2249: return CONTESTED_HIGH
+    return DEFINING_HIGH
+
+===============================================================================
+04. NAMED ALIGNMENT TYPE RESOLUTION: ALL 81 CANONICAL TITLES
+===============================================================================
+[C] A proper alignment title comes from these FOUR axes in fixed order:
+    1 ALTRUISM  -> Selfish | Neutral | Altruistic
+    2 LAWFULNESS -> Lawful | Neutral | Chaotic
+    3 COOPERATION -> Cooperative | Neutral | Combative
+    4 HONOR      -> Pragmatic | Neutral | Honorable  [historic 81-title gradient display]
+
+[C] There are exactly 3^4 = 81 supplied proper titles. The additional four axes do not invent new proper titles. There are 5^8 = 390625 possible combinations of EIGHT FIVE-BAND labels; those are states, not 390625 named alignments.
+
+[I] FIVE-BAND TO THREE-WAY CANONICAL LOOKUP — deterministic mechanical bridge:
+   Defining Low + Contested Low  => LOW slot (index 0)
+   Pivot                          => NEUTRAL slot (index 1)
+   Contested High + Defining High=> HIGH slot (index 2)
+
+   Altruism:   LOW Selfish      / PIVOT Neutral / HIGH Altruistic
+   Lawfulness: LOW Chaotic      / PIVOT Neutral / HIGH Lawful
+   Cooperation:LOW Combative    / PIVOT Neutral / HIGH Cooperative
+   Honor:      LOW historical display 'Pragmatic' / PIVOT Neutral / HIGH Honorable
+
+IMPORTANT LOW-HONOR VOCABULARY CONFLICT
+[C] Current eight-axis mechanical Honor endpoint is 'Dishonorable'. The user's 81-title catalog instead calls its LOW Honor gradient 'Pragmatic'. These are not perfect synonyms. Keep the CANONICAL 81-TITLE DISPLAY COMPONENT exactly 'Pragmatic', while the axis HUD shows the current real low endpoint 'Dishonorable'. Do not rewrite existing titles or assert that pragmatism itself is immoral. If the author later revises this taxonomy, version the lookup data and migrate saves explicitly.
+
+[I] EXACT PIVOT REQUIREMENT
+    In this implementation 'Neutral' is a three-way lookup slot ONLY when the relevant axis score is exactly 1500. Consequently, many mixed-neutral named types occur less frequently than titles with all directional axes. This follows the exact-pivot five-band source; it is not a hidden neutral tolerance window. If that rarity later proves undesirable, the designer can approve a separate named-title transition algorithm. Do not silently add a new numerical center band.
+
+[I] PROFILE KEY ORDER
+    A: Selfish=0, Neutral=1, Altruistic=2
+    L: Lawful=0, Neutral=1, Chaotic=2
+    C: Cooperative=0, Neutral=1, Combative=2
+    H: Pragmatic=0, Neutral=1, Honorable=2
+    key = A_digit + L_digit + C_digit + H_digit (four-character string)
+    id = stable 'AZA-ALN-NNN' from catalog; DO NOT compute id from current display-sort order.
+
+[I] Implementation uses axis scores to compute A,L,C,H categories. Do not determine a title by an NPC class or their reputation. The game's internal map may contain e.g. key '1111' => TRUE NEUTRAL. Every update recomputes the name from the keys and references the sealed 81-entry catalog. If a key is absent, treat it as a data integrity error, not an occasion to invent a title.
+
+PSEUDOCODE
+function polarity(score):
+    if score < 1500: return LOW
+    if score == 1500: return NEUTRAL
+    return HIGH
+function catalogIndexForAxis(axis,score):
+    p = polarity(score)
+    if axis == lawfulness or axis == cooperation: return {HIGH:0, NEUTRAL:1, LOW:2}[p]
+    return {LOW:0, NEUTRAL:1, HIGH:2}[p]
+function profileKey(scores):
+    return concat(catalogIndexForAxis(altruism,scores.altruism),
+                  catalogIndexForAxis(lawfulness,scores.lawfulness),
+                  catalogIndexForAxis(cooperation,scores.cooperation),
+                  catalogIndexForAxis(honor,scores.honor))
+function resolveNamedAlignment(scores):
+    return canonicalCatalog[profileKey(scores)] // exactly one of 81 records
+
+NOTE ON NEUTRALITY: the default freshly created character has eight scores of 1500. Their canonical name is TRUE NEUTRAL and ALL eight five-band phases read PIVOT. A character can later return to this precise state through meaningful changes or explicit author-approved creation choices.
+
+===============================================================================
+05. COMPLETE CANONICAL 81-ALIGNMENT DIRECTORY
+===============================================================================
+Catalog status: [C] all 81 proper names and all four displayed gradient components come from the author's supplied roster; [I] the concise implementation descriptions below paraphrase those supplied character concepts for use in tooltips, voiceover and player dictionaries. Each entry is one canonical name, NOT a class, title unlock, faction, or immutable personality.
+
+Format: Stable ID | Name | Lookup key | A / L / C / H (historic gradient vocabulary)
+        Short player-facing description, mechanically neutral and non-prescriptive.
+
+AZA-ALN-001 | Lawful Renegade | KEY 0000
+    Selfish / Lawful / Cooperative / Pragmatic
+    A self-interested alliance-maker who leverages relationships to achieve independent goals. Cooperation is practical rather than proof of selflessness. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-002 | Lawful Drifter | KEY 0001
+    Selfish / Lawful / Cooperative / Neutral
+    An adaptive wanderer who cooperates when circumstances or mutual benefit call for it. They maintain personal priorities without entirely rejecting social bonds. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-003 | Lawful Champion | KEY 0002
+    Selfish / Lawful / Cooperative / Honorable
+    A self-interested but principled advocate who collaborates without abandoning their code of honor. Personal ambition can coexist with genuine reliability. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-004 | Lawful Strategist | KEY 0010
+    Selfish / Lawful / Neutral / Pragmatic
+    A calculating planner who evaluates the likely consequences of decisions and uses structure or disorder to protect an advantage. Cooperation is situational rather than a defining habit. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-005 | Lawful Knave | KEY 0011
+    Selfish / Lawful / Neutral / Neutral
+    A personally motivated opportunist who values flexibility over settled moral or social commitments. Their conduct is neither automatically violent nor inherently loyal. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-006 | Lawful Avenger | KEY 0012
+    Selfish / Lawful / Neutral / Honorable
+    A self-motivated pursuer of restitution or accountability who follows a personal code. Their sense of honor can survive alongside grudges and personal interests. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-007 | Lawful Mercenary | KEY 0020
+    Selfish / Lawful / Combative / Pragmatic
+    A combative realist who accepts confrontation as a tool for negotiated advantage or survival. They may respect terms of employment without being especially altruistic. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-008 | Lawful Marauder | KEY 0021
+    Selfish / Lawful / Combative / Neutral
+    A self-directed combatant who pursues gains through confrontation while remaining morally adaptable. They may fight strategically rather than out of mindless cruelty. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-009 | Lawful Gladiator | KEY 0022
+    Selfish / Lawful / Combative / Honorable
+    A conflict-oriented competitor motivated by personal aims but answerable to an internal code. They may seek glory or reward while honoring agreed limits. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-010 | Neutral Renegade | KEY 0100
+    Selfish / Neutral / Cooperative / Pragmatic
+    A self-interested alliance-maker who leverages relationships to achieve independent goals. Cooperation is practical rather than proof of selflessness. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-011 | Neutral Drifter | KEY 0101
+    Selfish / Neutral / Cooperative / Neutral
+    An adaptive wanderer who cooperates when circumstances or mutual benefit call for it. They maintain personal priorities without entirely rejecting social bonds. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-012 | Neutral Champion | KEY 0102
+    Selfish / Neutral / Cooperative / Honorable
+    A self-interested but principled advocate who collaborates without abandoning their code of honor. Personal ambition can coexist with genuine reliability. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-013 | Neutral Strategist | KEY 0110
+    Selfish / Neutral / Neutral / Pragmatic
+    A calculating planner who evaluates the likely consequences of decisions and uses structure or disorder to protect an advantage. Cooperation is situational rather than a defining habit. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-014 | Neutral Knave | KEY 0111
+    Selfish / Neutral / Neutral / Neutral
+    A personally motivated opportunist who values flexibility over settled moral or social commitments. Their conduct is neither automatically violent nor inherently loyal. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-015 | Neutral Avenger | KEY 0112
+    Selfish / Neutral / Neutral / Honorable
+    A self-motivated pursuer of restitution or accountability who follows a personal code. Their sense of honor can survive alongside grudges and personal interests. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-016 | Neutral Mercenary | KEY 0120
+    Selfish / Neutral / Combative / Pragmatic
+    A combative realist who accepts confrontation as a tool for negotiated advantage or survival. They may respect terms of employment without being especially altruistic. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-017 | Neutral Marauder | KEY 0121
+    Selfish / Neutral / Combative / Neutral
+    A self-directed combatant who pursues gains through confrontation while remaining morally adaptable. They may fight strategically rather than out of mindless cruelty. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-018 | Neutral Gladiator | KEY 0122
+    Selfish / Neutral / Combative / Honorable
+    A conflict-oriented competitor motivated by personal aims but answerable to an internal code. They may seek glory or reward while honoring agreed limits. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-019 | Chaotic Renegade | KEY 0200
+    Selfish / Chaotic / Cooperative / Pragmatic
+    A self-interested alliance-maker who leverages relationships to achieve independent goals. Cooperation is practical rather than proof of selflessness. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-020 | Chaotic Drifter | KEY 0201
+    Selfish / Chaotic / Cooperative / Neutral
+    An adaptive wanderer who cooperates when circumstances or mutual benefit call for it. They maintain personal priorities without entirely rejecting social bonds. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-021 | Chaotic Champion | KEY 0202
+    Selfish / Chaotic / Cooperative / Honorable
+    A self-interested but principled advocate who collaborates without abandoning their code of honor. Personal ambition can coexist with genuine reliability. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-022 | Chaotic Strategist | KEY 0210
+    Selfish / Chaotic / Neutral / Pragmatic
+    A calculating planner who evaluates the likely consequences of decisions and uses structure or disorder to protect an advantage. Cooperation is situational rather than a defining habit. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-023 | Chaotic Knave | KEY 0211
+    Selfish / Chaotic / Neutral / Neutral
+    A personally motivated opportunist who values flexibility over settled moral or social commitments. Their conduct is neither automatically violent nor inherently loyal. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-024 | Chaotic Avenger | KEY 0212
+    Selfish / Chaotic / Neutral / Honorable
+    A self-motivated pursuer of restitution or accountability who follows a personal code. Their sense of honor can survive alongside grudges and personal interests. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-025 | Chaotic Mercenary | KEY 0220
+    Selfish / Chaotic / Combative / Pragmatic
+    A combative realist who accepts confrontation as a tool for negotiated advantage or survival. They may respect terms of employment without being especially altruistic. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-026 | Chaotic Marauder | KEY 0221
+    Selfish / Chaotic / Combative / Neutral
+    A self-directed combatant who pursues gains through confrontation while remaining morally adaptable. They may fight strategically rather than out of mindless cruelty. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-027 | Chaotic Gladiator | KEY 0222
+    Selfish / Chaotic / Combative / Honorable
+    A conflict-oriented competitor motivated by personal aims but answerable to an internal code. They may seek glory or reward while honoring agreed limits. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, they typically favor their own welfare or chosen priorities. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-028 | Lawful Operator | KEY 1000
+    Neutral / Lawful / Cooperative / Pragmatic
+    A practical coordinator who works with people without staking every decision on altruism or selfishness. Resourcefulness and collaboration characterize their approach. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-029 | Lawful Collaborator | KEY 1001
+    Neutral / Lawful / Cooperative / Neutral
+    An adaptable partner who prizes useful collaboration and negotiated outcomes. Their motivations are mixed rather than consistently self-sacrificing or self-serving. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-030 | Lawful Harmonizer | KEY 1002
+    Neutral / Lawful / Cooperative / Honorable
+    A cooperative, honor-minded character who seeks functional trust and shared solutions. Their moral balance can make them a dependable intermediary. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-031 | Lawful Adapter | KEY 1010
+    Neutral / Lawful / Neutral / Pragmatic
+    A flexible pragmatist who changes tactics when evidence or circumstances warrant it. Neither conflict nor cooperation defines them at every moment. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-032 | Lawful Balancer | KEY 1011
+    Neutral / Lawful / Neutral / Neutral
+    An even-handed character who prefers proportionate responses to extreme commitments. Their neutrality is an active pattern of judgment rather than an absence of identity. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-033 | Lawful Ethicist | KEY 1012
+    Neutral / Lawful / Neutral / Honorable
+    A principled neutral-minded decision maker who measures conduct against a stable personal ethic. Independence of judgment matters more than rigid categories. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-034 | Lawful Ravager | KEY 1020
+    Neutral / Lawful / Combative / Pragmatic
+    An assertive pragmatist who engages conflict directly while assessing costs and opportunities. Their confrontational style need not imply indiscriminate harm. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-035 | Lawful Scoundrel | KEY 1021
+    Neutral / Lawful / Combative / Neutral
+    An adaptable antagonist or rival whose confrontational methods are not anchored to an unchanging honor code. Their actual morality must be judged through choices. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-036 | Lawful Warrior | KEY 1022
+    Neutral / Lawful / Combative / Honorable
+    A conflict-ready combatant who keeps an ethical code under pressure. They can pursue competition or defense without abandoning integrity. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-037 | Neutral Operator | KEY 1100
+    Neutral / Neutral / Cooperative / Pragmatic
+    A practical coordinator who works with people without staking every decision on altruism or selfishness. Resourcefulness and collaboration characterize their approach. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-038 | Neutral Collaborator | KEY 1101
+    Neutral / Neutral / Cooperative / Neutral
+    An adaptable partner who prizes useful collaboration and negotiated outcomes. Their motivations are mixed rather than consistently self-sacrificing or self-serving. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-039 | Neutral Harmonizer | KEY 1102
+    Neutral / Neutral / Cooperative / Honorable
+    A cooperative, honor-minded character who seeks functional trust and shared solutions. Their moral balance can make them a dependable intermediary. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-040 | Neutral Adapter | KEY 1110
+    Neutral / Neutral / Neutral / Pragmatic
+    A flexible pragmatist who changes tactics when evidence or circumstances warrant it. Neither conflict nor cooperation defines them at every moment. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-041 | TRUE NEUTRAL | KEY 1111
+    Neutral / Neutral / Neutral / Neutral
+    An even-handed character who prefers proportionate responses to extreme commitments. Their neutrality is an active pattern of judgment rather than an absence of identity. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-042 | Neutral Ethicist | KEY 1112
+    Neutral / Neutral / Neutral / Honorable
+    A principled neutral-minded decision maker who measures conduct against a stable personal ethic. Independence of judgment matters more than rigid categories. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-043 | Neutral Ravager | KEY 1120
+    Neutral / Neutral / Combative / Pragmatic
+    An assertive pragmatist who engages conflict directly while assessing costs and opportunities. Their confrontational style need not imply indiscriminate harm. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-044 | Neutral Scoundrel | KEY 1121
+    Neutral / Neutral / Combative / Neutral
+    An adaptable antagonist or rival whose confrontational methods are not anchored to an unchanging honor code. Their actual morality must be judged through choices. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-045 | Neutral Warrior | KEY 1122
+    Neutral / Neutral / Combative / Honorable
+    A conflict-ready combatant who keeps an ethical code under pressure. They can pursue competition or defense without abandoning integrity. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-046 | Chaotic Operator | KEY 1200
+    Neutral / Chaotic / Cooperative / Pragmatic
+    A practical coordinator who works with people without staking every decision on altruism or selfishness. Resourcefulness and collaboration characterize their approach. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-047 | Chaotic Collaborator | KEY 1201
+    Neutral / Chaotic / Cooperative / Neutral
+    An adaptable partner who prizes useful collaboration and negotiated outcomes. Their motivations are mixed rather than consistently self-sacrificing or self-serving. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-048 | Chaotic Harmonizer | KEY 1202
+    Neutral / Chaotic / Cooperative / Honorable
+    A cooperative, honor-minded character who seeks functional trust and shared solutions. Their moral balance can make them a dependable intermediary. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-049 | Chaotic Adapter | KEY 1210
+    Neutral / Chaotic / Neutral / Pragmatic
+    A flexible pragmatist who changes tactics when evidence or circumstances warrant it. Neither conflict nor cooperation defines them at every moment. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-050 | Chaotic Balancer | KEY 1211
+    Neutral / Chaotic / Neutral / Neutral
+    An even-handed character who prefers proportionate responses to extreme commitments. Their neutrality is an active pattern of judgment rather than an absence of identity. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-051 | Chaotic Ethicist | KEY 1212
+    Neutral / Chaotic / Neutral / Honorable
+    A principled neutral-minded decision maker who measures conduct against a stable personal ethic. Independence of judgment matters more than rigid categories. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-052 | Chaotic Ravager | KEY 1220
+    Neutral / Chaotic / Combative / Pragmatic
+    An assertive pragmatist who engages conflict directly while assessing costs and opportunities. Their confrontational style need not imply indiscriminate harm. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-053 | Chaotic Scoundrel | KEY 1221
+    Neutral / Chaotic / Combative / Neutral
+    An adaptable antagonist or rival whose confrontational methods are not anchored to an unchanging honor code. Their actual morality must be judged through choices. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-054 | Chaotic Warrior | KEY 1222
+    Neutral / Chaotic / Combative / Honorable
+    A conflict-ready combatant who keeps an ethical code under pressure. They can pursue competition or defense without abandoning integrity. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. Their decisions show no sustained preference for either personal advantage or sacrificing for others. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-055 | Lawful Coordinator | KEY 2000
+    Altruistic / Lawful / Cooperative / Pragmatic
+    An altruistic organizer who pursues others’ welfare through collective work and practical plans. Their service is meaningful even when the solution is imperfect. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-056 | Lawful Mediator | KEY 2001
+    Altruistic / Lawful / Cooperative / Neutral
+    An altruistic peacemaker who seeks fair outcomes through collaboration and open dialogue. They combine concern for others with situational neutrality in personal honor display. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-057 | Lawful Guardian | KEY 2002
+    Altruistic / Lawful / Cooperative / Honorable
+    A reliable protector who works with allies for the welfare of others while maintaining ethical commitments. Their trustworthiness matters as much as their protective role. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-058 | Lawful Defender | KEY 2010
+    Altruistic / Lawful / Neutral / Pragmatic
+    An altruistic pragmatist who puts safeguarding others ahead of easy personal gain. They use methods appropriate to the circumstances instead of presuming one approach always works. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-059 | Lawful Arbiter | KEY 2011
+    Altruistic / Lawful / Neutral / Neutral
+    An impartial-minded advocate for others who resolves difficult disputes while trying to reduce harm. Compassion and fair process are central even without a strongly cooperative style. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-060 | Lawful Sentinel | KEY 2012
+    Altruistic / Lawful / Neutral / Honorable
+    A steadfast, principled protector who guards others and maintains promises. Their integrity does not depend on working in a group. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-061 | Lawful Enforcer | KEY 2020
+    Altruistic / Lawful / Combative / Pragmatic
+    An altruistic but confrontational character who acts decisively when protection calls for force. Practicality shapes the method; welfare of others shapes the aim. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-062 | Lawful Vigilante | KEY 2021
+    Altruistic / Lawful / Combative / Neutral
+    A forceful protector who confronts threats while evaluating each situation on its merits. Their commitment to safeguarding others can exist without rigid institutional loyalty. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-063 | Lawful Crusader | KEY 2022
+    Altruistic / Lawful / Combative / Honorable
+    A combative, honor-bound advocate who fights for the welfare of others. Even amid confrontation, they answer to a strong ethical code. They usually navigate this role through established procedures, institutions, hierarchies, or explicit rules. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-064 | Neutral Coordinator | KEY 2100
+    Altruistic / Neutral / Cooperative / Pragmatic
+    An altruistic organizer who pursues others’ welfare through collective work and practical plans. Their service is meaningful even when the solution is imperfect. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-065 | Neutral Mediator | KEY 2101
+    Altruistic / Neutral / Cooperative / Neutral
+    An altruistic peacemaker who seeks fair outcomes through collaboration and open dialogue. They combine concern for others with situational neutrality in personal honor display. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-066 | Neutral Guardian | KEY 2102
+    Altruistic / Neutral / Cooperative / Honorable
+    A reliable protector who works with allies for the welfare of others while maintaining ethical commitments. Their trustworthiness matters as much as their protective role. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-067 | Neutral Defender | KEY 2110
+    Altruistic / Neutral / Neutral / Pragmatic
+    An altruistic pragmatist who puts safeguarding others ahead of easy personal gain. They use methods appropriate to the circumstances instead of presuming one approach always works. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-068 | Neutral Arbiter | KEY 2111
+    Altruistic / Neutral / Neutral / Neutral
+    An impartial-minded advocate for others who resolves difficult disputes while trying to reduce harm. Compassion and fair process are central even without a strongly cooperative style. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-069 | Neutral Sentinel | KEY 2112
+    Altruistic / Neutral / Neutral / Honorable
+    A steadfast, principled protector who guards others and maintains promises. Their integrity does not depend on working in a group. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-070 | Neutral Enforcer | KEY 2120
+    Altruistic / Neutral / Combative / Pragmatic
+    An altruistic but confrontational character who acts decisively when protection calls for force. Practicality shapes the method; welfare of others shapes the aim. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-071 | Neutral Vigilante | KEY 2121
+    Altruistic / Neutral / Combative / Neutral
+    A forceful protector who confronts threats while evaluating each situation on its merits. Their commitment to safeguarding others can exist without rigid institutional loyalty. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-072 | Neutral Crusader | KEY 2122
+    Altruistic / Neutral / Combative / Honorable
+    A combative, honor-bound advocate who fights for the welfare of others. Even amid confrontation, they answer to a strong ethical code. They evaluate law and authority case by case, neither consistently submitting nor automatically rebelling. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-073 | Chaotic Coordinator | KEY 2200
+    Altruistic / Chaotic / Cooperative / Pragmatic
+    An altruistic organizer who pursues others’ welfare through collective work and practical plans. Their service is meaningful even when the solution is imperfect. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-074 | Chaotic Mediator | KEY 2201
+    Altruistic / Chaotic / Cooperative / Neutral
+    An altruistic peacemaker who seeks fair outcomes through collaboration and open dialogue. They combine concern for others with situational neutrality in personal honor display. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-075 | Chaotic Guardian | KEY 2202
+    Altruistic / Chaotic / Cooperative / Honorable
+    A reliable protector who works with allies for the welfare of others while maintaining ethical commitments. Their trustworthiness matters as much as their protective role. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They prefer shared plans, negotiated solutions, and collaboration. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-076 | Chaotic Defender | KEY 2210
+    Altruistic / Chaotic / Neutral / Pragmatic
+    An altruistic pragmatist who puts safeguarding others ahead of easy personal gain. They use methods appropriate to the circumstances instead of presuming one approach always works. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-077 | Chaotic Arbiter | KEY 2211
+    Altruistic / Chaotic / Neutral / Neutral
+    An impartial-minded advocate for others who resolves difficult disputes while trying to reduce harm. Compassion and fair process are central even without a strongly cooperative style. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-078 | Chaotic Sentinel | KEY 2212
+    Altruistic / Chaotic / Neutral / Honorable
+    A steadfast, principled protector who guards others and maintains promises. Their integrity does not depend on working in a group. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They choose cooperation or confrontation as circumstances warrant. Keeping promises, truthfulness, and accountability are established priorities.
+
+AZA-ALN-079 | Chaotic Enforcer | KEY 2220
+    Altruistic / Chaotic / Combative / Pragmatic
+    An altruistic but confrontational character who acts decisively when protection calls for force. Practicality shapes the method; welfare of others shapes the aim. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. The original title roster labels this Honor-gradient slot “Pragmatic”; it is not a claim that every practical act is dishonorable.
+
+AZA-ALN-080 | Chaotic Vigilante | KEY 2221
+    Altruistic / Chaotic / Combative / Neutral
+    A forceful protector who confronts threats while evaluating each situation on its merits. Their commitment to safeguarding others can exist without rigid institutional loyalty. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. Their adherence to an internal honor code is mixed, variable, or not consistently demonstrated.
+
+AZA-ALN-081 | Chaotic Crusader | KEY 2222
+    Altruistic / Chaotic / Combative / Honorable
+    A combative, honor-bound advocate who fights for the welfare of others. Even amid confrontation, they answer to a strong ethical code. They question imposed authority and are willing to improvise or defy institutions to pursue their ends. When interests collide, their prevailing tendency is to prioritize the welfare of others. They frequently resolve conflict through challenge, contest, or direct opposition. Keeping promises, truthfulness, and accountability are established priorities.
+
+===============================================================================
+06. DATA CONTRACT AND STATE OWNERSHIP
+===============================================================================
+[I] Canonical game state is a versioned per-character object. All eight scores are REQUIRED integers, even if the HUD currently shows only four axes. On a trusted online game, a server is the authoritative writer. An offline single-player game owns a local authoritative save and supports explicit export/import and recovery snapshots.
+
+Minimum fields:
+    schemaVersion: '1.0.0'
+    characterId: stable UUID; never the display name
+    worldTimeline: continuity/era reference (validated against world-canon metadata)
+    createdAtUTC, updatedAtUTC
+    alignment: { scores: { altruism, lawfulness, cooperation, honor, mercy,
+                          transformation, autonomy, restraint },
+                 profileKey, profileId, phaseByAxis, revision }
+    ledger: append-only alignment events with unique event IDs and causality references
+    convictions: array of structured character commitments
+    ties, duties, temptations: arrays of structured player-authored narrative notes
+    strainCases: non-negative unresolved conviction conflicts with resolution narratives
+    resolve: optional game-specific resource, only if integrated into the RPG rules
+    reputation: separate keyed map by faction / NPC / settlement
+    faith: separate keyed deity-edict/anathema relationship records
+    audit: moderated adjustments, reversals, origin client metadata (with privacy controls)
+
+All derived values (phaseByAxis, profileKey, profileId) MUST be recomputed from scores when reading saves. Persisting them as a cache is allowed only if checksums/revision match. Reputation, strain and XP do not automatically equal axis score.
+
+Canonical JSON-like example of a NEW character:
+{
+  "schemaVersion":"1.0.0",
+  "characterId":"example-character-uuid",
+  "alignment":{
+    "scores":{"altruism":1500,"lawfulness":1500,"cooperation":1500,"honor":1500,
+              "mercy":1500,"transformation":1500,"autonomy":1500,"restraint":1500},
+    "profileKey":"1111","profileId":"AZA-ALN-041",
+    "phaseByAxis":{"altruism":"PIVOT","lawfulness":"PIVOT","cooperation":"PIVOT",
+                   "honor":"PIVOT","mercy":"PIVOT","transformation":"PIVOT",
+                   "autonomy":"PIVOT","restraint":"PIVOT"},
+    "revision":0
+  },
+  "ledger":[],"convictions":[],"ties":[],"duties":[],"temptations":[],
+  "strainCases":[],"reputation":{},"faith":{}
+}
+
+NOTE: UUID above is illustrative placeholder; platform must generate unique real IDs. The source directory's profile key and type ID are separate from the player's own identity.
+
+[I] On schema migration, preserve original event history (including corrected or reversed events), map legacy field names carefully, and refuse a conversion if score provenance is unknown. Unknown alignment fields must be preserved safely for forward compatibility but must not silently influence scoring.
+
+===============================================================================
+07. EVENT-DRIVEN SCORING AND ANTI-EXPLOIT RULES
+===============================================================================
+[C] Alignment measures consequential choices, not accidental class actions, identity attributes, accidental miss-clicks, failing a dice roll, harmless chatter or repeated trivial behaviors. Event designers should assign scores only when a choice reveals a moral or behavioral stance in a meaningful context.
+
+[I] Recommended event model:
+    eventId: UUID; source: QUEST | DIALOGUE | WORLD | FACTION | COMBAT | GM | ADMIN
+    characterId; sceneId; questId (optional); narrativeActionCode
+    reason: localized explanation plus stable explanationCode
+    intentCode; contextFlags; voluntaryChoice; agencyConfidence
+    stakes: TRIVIAL | MINOR | MEANINGFUL | MAJOR | CAMPAIGN_DEFINING
+    outcome: ACTUAL | ATTEMPTED | FAILED_WITH_REAL_CONSEQUENCE | REVERSED
+    impactedParties: identifiers only; avoid personally identifying player data
+    publicVisibility: PRIVATE | WITNESSED | PUBLIC; witnesses: NPC/faction IDs
+    axisDeltas: map {axisId: signed integer}; decisionWeight; ruleVersion
+    causalFingerprint: contentKey+objectiveId+characterId+outcomeWindow
+    committedAtUTC; revisionBefore; revisionAfter; signature/traceId on server
+
+SCORING POLICY (IMPLEMENTATION BASELINE, NOT NEW CANON)
+    TRIVIAL = 0 by default
+    MINOR = 25 or 50 per justified axis
+    MEANINGFUL = 50 or 100 per justified axis
+    MAJOR = 100 or 250 per justified axis
+    CAMPAIGN_DEFINING = 250 or 500 per justified axis; exceptional approved event up to 1000
+
+Use signed deltas only. The exact numbers may be tuned by data-driven content creators; these values are clearly IMPLEMENTATION proposals based on the historical scoring scale. Do not convert XP amounts directly into alignment values by default.
+
+SCORING STEPS
+1. Resolve actual game outcome and player agency.
+2. If agency was absent, outcome was cosmetic, or event was a mechanical failure without a moral choice: no alignment award.
+3. Read narrative context: target vulnerability, informed consent, power imbalance, risk and alternatives.
+4. Assign only supported axes. Record positive and negative movement independently, even for the same event.
+5. Require a short rationale and an event template ID.
+6. Apply anti-farming rules, idempotence and score clamping.
+7. Commit event atomically and recalculate eight five-band phases plus the 81-title lookup.
+8. Notify any world systems that subscribe to this event; world systems decide their own reactions from evidence and reputation.
+9. Allow player to inspect the reason and, when permitted, dispute a logged choice.
+
+[I] Duplicate prevention: one moral award per axis per meaningful scene by default unless a scene explicitly declares distinct causal beats. Repeated donations/defections/rescues to the same generated target do not create a fresh ethical turning point. Use narrative idempotency keys to block retry farming. Never reward malicious PvP harassment, griefing, or exploits as valid 'combative' alignment play.
+
+[I] Simultaneous effects within the same authoritative event are aggregated then clamped once; this avoids order-sensitive outcomes when one event has several deltas to the same axis. Every event is signed and replayable; no silent updates from the UI slider in a real play session.
+
+[I] Alignment API pseudocode:
+function applyAlignmentEvent(state, event):
+    assert event is validated by trusted gameplay/rules layer
+    assert unique(event.eventId) and uniqueCausalityUnlessAuthorized(event)
+    assert event.axisDeltas keys belong to the eight axes
+    newScores = copy(state.scores)
+    for each axis:
+        delta = sum(event.axisDeltas[axis] or 0)
+        newScores[axis] = clamp(newScores[axis] + delta, 0, 3000)
+    newPhases = map(getBand,newScores)
+    newTitle = resolveNamedAlignment(newScores)
+    appendLedger(event with oldScores,newScores,oldPhases,newPhases,oldTitle,newTitle)
+    commitAtomic(state revised to newScores/newPhases/newTitle)
+    emit AlignmentChanged(revision, actualDeltas, crossedBands, titleChanged)
+
+TUNING RULE: hard clamping may make a nominal +100 yield +50 actual points at a score of 2950. Record BOTH requested and actual delta to support diagnostics.
+
+===============================================================================
+08. AUTHORABLE EVENT LIBRARY — EXAMPLES, NOT AUTO-PUNISHMENTS
+===============================================================================
+[C] Historical source examples exist for healing allies, breaking oaths and betrayal. Extended examples below cover all eight axes and are [I] guidelines requiring context review. Do not blindly assign points for a spell name, attack animation, faction membership or irreversible dialogue choice without examining its intention and stakes.
+
+Example event                     Suggested movement                 Conditions for award
+Rescue a stranger at real risk     Altruism +100                      Meaningful agency; no staged rescue
+Share critical medicine fairly     Altruism +100; Cooperation +50     Scarcity is real; no exploitation
+Exploit a helpless civilian        Altruism -250; Mercy -100          Avoidable, deliberate harm
+Betray party for a bribe           Cooperation -500; Honor -300      Trusted ally and credible betrayal
+Organize difficult joint rescue    Cooperation +100; Altruism +50    Genuine multi-party coordination
+Sabotage a genuine truce           Cooperation -250; Honor -100      No legitimate protective reason
+Keep a difficult formal promise    Honor +100; Lawfulness +50        Promise legitimate and knowingly made
+Return property under valid law    Lawfulness +100; Honor +50        No stronger conflicting duty
+Defy unjust law to save captives   Lawfulness -100; Altruism +250    Law-breaking actual; lives protected
+Respect surrender under danger     Mercy +250; Honor +100            Safe viable alternatives exist
+Punish prisoners for amusement     Mercy -500; Honor -250            Deliberate abuse of captive power
+Preserve threatened sacred record  Transformation -100               Genuine conservation of continuity
+Champion major needed reforms      Transformation +250              Informed choice with consequences
+Choose independent path under cost Autonomy +100                       Self-authored decision with agency
+Honor inherited duty under cost    Autonomy -100; Honor +50           Duty binds actual decision; honor separate
+Resist destructive impulse         Restraint +100                    Voluntary self-regulation under stakes
+Wield power impulsively, harms ally Restraint -100; Altruism -50      Deliberate avoidable reckless act
+Seek accountability after betrayal Honor +100                        Verifiable corrective conduct; not instant erasure
+
+SCENARIO 1: LAWFUL TYRANT
+A ruler enforces harsh but legal forced labor. Lawfulness may rise, Altruism and Mercy may fall; the ruler's public reputation can be fabricated separately. Legal status is not proof of a morally positive axis.
+
+SCENARIO 2: HONORABLE OUTLAW
+A character breaks an unjust decree while keeping a promise to refugees. Lawfulness decreases; Honor and perhaps Altruism increase. Lawfulness and Honor remain independent.
+
+SCENARIO 3: RUTHLESS PROTECTOR
+A protector sacrifices their own resources to rescue civilians (Altruism high), then orders needless cruelty toward captives (Mercy down). Do not convert either episode into a single good/evil total.
+
+SCENARIO 4: PRIVATE ACT
+The character secretly supplies medicine to an enemy village: Altruism may change; faction reputation must not automatically change unless that faction learns credible evidence.
+
+SCENARIO 5: MISTAKEN PLAYER ACTION
+A player taps the wrong attack button; the character's story does not establish a chosen attack if the game permits a reasonable undo before commitment. Do not punish input errors as personality changes.
+
+SCENARIO 6: AUTONOMY + COMPASSION
+A character refuses a coercive command while still assisting the people at risk. Autonomy may rise, Altruism may rise; Lawfulness may change if the character deliberately defies an institution. No penalty for exercising consent rights in real life.
+
+SCENARIO 7: PRESERVATION VS DUTY
+A rebel conserves a threatened historic language while rejecting a destructive government: Transformation may trend Preservative, Lawfulness trends Chaotic. Neither cancels the other.
+
+===============================================================================
+09. CHARACTER CREATION, STARTING CHOICES AND PROGRESSION
+===============================================================================
+[C] Default initialization: scores = eight copies of 1500, all phases PIVOT, named alignment TRUE NEUTRAL. The player selects a personal value, a tie, and a difficult tension as part of background creation. Starting positions are narrative options, not hereditary numerical bonuses.
+
+[H] Original guide allows (a) scenario-based test, (b) player-selected alignment, or (c) background/faction/oath-based starting shifts, with ordinary modifiers often 100–300 points; these older numbers are reference material and not required by updated eight-axis canon.
+
+[I] Suggested digital character creator supports:
+- 'Begin at the Pivot' (default and accessible).
+- 'Choose my history' (guided narrative choices with previewed axis effects).
+- 'Choose a named profile' (select one of the 81 names, then preview scores; require author-approved preset score templates rather than improvising numeric scores).
+- 'Import a prior character' (verify save schema, provenance and all eight scores).
+- 'Review the eight sliders' (read-only unless in a permitted creation/edit mode; clearly explain data source).
+
+[I] Avoid a mandatory moral questionnaire or right/wrong answers. Players may bypass alignment preselection and discover tendencies through play. Starting alignment must not lock skill trees or character identity, class, heritage, or future actions.
+
+[I] If choosing a named profile, choose values representatively in the matching five-band polarities. Example conservative profile seeding: LOW=1250 (Contested Low); NEUTRAL=1500 (Pivot); HIGH=1750 (Contested High). This is an optional preset; never assert it is a universal canonical start. The other four axes remain 1500 by default unless separately authored.
+
+[H] The historical guide supports 'Fit XP' (on-profile choice) and 'Shift XP' (a genuine narrative change), with example XP amounts: small 25/100, meaningful 50/250, major 100/500, campaign-defining 100+/800–1000. These are EXPERIENCE awards and should not be silently identified with axis delta amounts.
+
+[I] XP integration: generate an XP event separately; alignment scoring is not XP. Award rules can be toggled for different campaign modes but may not erase the alignment history. A character is free to change direction without an implicit XP tax or an automatic XP exploit.
+
+===============================================================================
+10. CONVICTIONS, TIES, DUTIES, TEMPTATIONS, RESOLVE AND STRAIN
+===============================================================================
+[C] A character owns convictions and relations separate from scores. Their conviction tiers are Minor, Major, Defining. Defending a principle at significant cost may grant Resolve or relationship influence. Violating a Defining Conviction creates Strain that should resolve through repair, conscious change or acceptance of consequences, NOT simple numerical payment.
+
+[I] Structured conviction record:
+    convictionId, description, importance (MINOR|MAJOR|DEFINING), createdAt,
+    status (ACTIVE|QUESTIONED|REVISED|RELEASED), linkedCharacters[], history[]
+
+[I] Strain case:
+    strainId, sourceConvictionId, originatingEventId,
+    storyContext, severity (NARRATIVE|SERIOUS|CRITICAL),
+    availablePaths[] (REPAIR|REVISE_CONVICTION|ACCEPT_CONSEQUENCE),
+    state (UNRESOLVED|IN_PROGRESS|RESOLVED), resolutionText, timestamp
+
+[I] Strain is an unresolved narrative/ethical conflict and should NOT double as a generic psychological diagnosis, disability mechanic, punishment resource, or irreversible character failure. If a game introduces bonuses for upholding convictions, keep the mechanical amount in a separately versioned design table and do not invent unsupported canon values.
+
+[I] For digital games, show only concise summaries on the primary HUD. A 'Personal Covenant' panel holds full conviction details, active strain cases, narrative decisions and optional private notes. Sensitive personal player text must not be visible to other players by default.
+
+===============================================================================
+11. REPUTATION, KNOWLEDGE, FAITH AND WORLD REACTIONS
+===============================================================================
+[C] Alignment describes what the character demonstrably does; reputation is what a faction, community or individual believes they do. They must remain separate. Factions can admire altruistic rebels or condemn them; an honorable person can be wrongly believed dishonest. Deity relationships depend on edicts/anathemas rather than a single alignment requirement.
+
+[I] Per-observer reputation record:
+    observerId; observerType NPC|FACTION|SETTLEMENT
+    standingScore (separate tuned scale, NOT 0..3000 unless designer explicitly chooses)
+    knownEventIds[]; beliefConfidence; rumorIds[]; updateSource
+    trustAccess, legalStanding, hostility, services, lastEncounter
+
+[I] Events marked PRIVATE do not broadcast to observers. WITNESSED events are available only to valid witnesses. PUBLIC events can propagate through authored rumor/record systems subject to time and transmission. An omniscient game server may know an act, but a character in the game world cannot know it without a story-grounded information route.
+
+[I] World-reaction predicates:
+- Combined thresholds may gate an authored offer (e.g., high Mercy AND high Honor for a healer's order).
+- A local village can grant lodging based on its OWN reputation record, even if the character's Altruism is high.
+- A religious faction may value a character's demonstrated edicts, even when autonomy is high.
+- In an online game, quest branches, dialogue, prices, and invitation conditions should be assessed on the server for consistency.
+- The game should display clear reasons for conditions, avoid unavoidable permanent lockouts for mandatory main-story progression, and offer alternative solutions.
+
+[I] Authoring example:
+    if mercy >= 2250 AND honor >= 2250 AND observerReputation['hospice'] >= requiredTrust:
+         unlock 'Request service of the hospice'
+    else:
+         offer alternate route or explain missing trust
+
+[I] Avoid making named alignments into automatic moral verdicts. Their names are recognizable descriptors, not proof the character deserves a title, prosecution, punishment, divinity, or universal NPC treatment.
+
+===============================================================================
+12. DESKTOP AND MOBILE USER EXPERIENCE
+===============================================================================
+[C] The game must show eight independent 0..3000 values and the corresponding five-band descriptions, and retain a contextual event history. The 81-type title is a quick recognition key, not a substitute for the eight sliders.
+
+[I] DESKTOP layout (mouse/keyboard/controller):
+- Character Profile > Covenant tab; title and profile definition at top.
+- Eight vertically stacked horizontal progress tracks, low/high endpoints and numeric scores.
+- Five-band markers along each track with the PIVOT at 1500 distinctly labeled.
+- Hover/focus each axis to reveal examples of what it measures and what it DOES NOT measure.
+- Optional side panel shows the last 10 score changes, source events, phase crossings, and the next action that players may choose (without prescribing alignment).
+- Offer a compact profile overlay on character sheets and a full details modal.
+- Color is supplemental to text; labels, patterns, numerical scores and arrow direction remain usable without color.
+
+[I] MOBILE layout (touch/screen reader/small display):
+- Safe areas for notches, rounded corners and OS gesture bars.
+- Single-column stacked cards with clear low/high labels; swipe or tab between overview, eight axes, history, convictions and reputation.
+- Minimum recommended touch target 44x44 CSS points, larger where platform guidance requires.
+- Do not rely on tiny range sliders for ordinary player edits: gameplay controls scores; a slider is chiefly a visualization.
+- Responsive typography; scalable 200% without clipping; no horizontal scroll required for the 8-axis list.
+- Movement notifications are short, optional, and nonblocking; user can inspect later.
+- Never require an animated timing/QTE response to secure ethical points or avoid penalties.
+
+[I] INPUTS / CONTROLLER:
+- Keyboard: tab/focus all controls; Enter/Space activation, Esc exits, visible focus indicator.
+- Controller: proper directional focus order; analog stick does not accidentally modify scores.
+- Screen reader: axis label, score, range, current five-band name, and event cause in meaningful reading order.
+- Reduced-motion: no required bar sweeping, flashing or spinning.
+- Color-vision accessibility: diverse palette optional, but exact phase text always visible.
+- Localization: display strings Unicode, full accent support for Belavadós and Aza’ra, no truncation of named alignments.
+
+[I] UI copy examples:
+    'Mercy: 2,260 / 3,000 — Defining High (Merciful)'
+    'Altruism increased by 100: rescued the caravan at personal cost.'
+    'Named alignment changed: Neutral Defender -> Lawful Defender.'
+    'Reputation unaffected: nobody witnessed the action.'
+
+[I] Do not show false precision that implies accurate psychological assessment of a real human. The model evaluates an authored fictional character's actual story events.
+
+===============================================================================
+13. SAVE, SYNC, SECURITY, OFFLINE PLAY AND MODERATION
+===============================================================================
+[I] SINGLE-PLAYER OFFLINE:
+- Persist a versioned serialized save locally using the platform's native durable store (e.g., SQLite or indexed storage).
+- Atomic write to a temp slot, verify checksum, then promote; keep at least one recovery snapshot.
+- Time/date metadata does not itself alter alignment.
+- Import/export JSON only with strict schema validation and sanitization; reject impossible scores and duplicate event IDs.
+- For unsupported unknown future schemas, do not overwrite or partially downgrade data. Offer read-only handling and safe backup.
+
+[I] CROSS-DEVICE SYNC:
+- Character record has revision and commit sequence.
+- Client can submit intended gameplay choice ID, but cannot declare its own arbitrary '+500 Altruism'. The server validates the legitimate outcome.
+- Server atomically resolves an event against current revision and returns authoritative scores and applied deltas.
+- On offline-to-online reconciliation, replay only accepted narrative events with unique IDs; never sum local score snapshots naively.
+- Conflict resolution keeps a complete audit trail and never duplicates rewards.
+- Provide an explicit 'sync pending' or 'local only' marker rather than falsely claiming saved remote data.
+
+[I] ANTI-CHEAT / TRUST:
+- Authoritative multiplayer game server signs decisions; clients are display/input surfaces.
+- Validate event template, story stage, actor, location, outcome, cooldown, causality fingerprint, axis delta ceilings and authored conditions.
+- Throttle repeated attempts; never use a user's public display name as an event key.
+- Do not run arbitrary code from player-supplied conviction texts or save metadata.
+- PvP scoring must not reward griefing, harassment, coercion, attacks on protected safe-zone users or harassment by inventing 'combativeness' awards.
+
+[I] AUDIT AND APPEAL:
+- All adjustments include GM/admin ID, explanation, timestamp, previous revision and new revision.
+- Corrections and refunds are compensating events; never silently delete history.
+- Reversal must restore the prior score or calculate the correct inverse of the ACTUAL applied delta, not the unclamped requested value.
+- On leaderboard or reward disputes, keep private notes hidden from public viewers.
+- Store only the narrative information necessary for gameplay, with retention controls.
+
+===============================================================================
+14. PSEUDOCODE FOR GAME ENGINE INTEGRATION
+===============================================================================
+DATA: axes = ['altruism','lawfulness','cooperation','honor',
+              'mercy','transformation','autonomy','restraint']
+
+function createCharacter():
+    scores = {axis:1500 for axis in axes}
+    derived = computeDerived(scores)
+    return {scores, derived, ledger:[], convictions:[], reputation:{}, revision:0}
+
+function computeDerived(scores):
+    for each axis: assert 0 <= scores[axis] <= 3000 and integer(scores[axis])
+    bands = {axis:getBand(scores[axis]) for axis in axes}
+    key = profileKey(scores)
+    profile = canonicalCatalog[key]
+    assert profile != null
+    return {phaseByAxis:bands, profileKey:key, profileId:profile.id, profileName:profile.name}
+
+function processSceneOutcome(state, gameplayEvent):
+    template = getSignedEventTemplate(gameplayEvent.code)
+    assert template.allowableFor(gameplayEvent.context)
+    if not gameplayEvent.hasMeaningfulChoice: return state
+    if alreadyApplied(gameplayEvent.causalFingerprint): return state
+    deltas = scoreFromAuthoredTemplate(template,gameplayEvent.context)
+    if deltas is empty: return state
+    updated = applyAlignmentEvent(state, gameEventWithDeltas)
+    updateReputationFromWitnessedEventsSeparately(updated,gameplayEvent)
+    updateConvictionCasesSeparately(updated,gameplayEvent)
+    queueUXNotifications(updated.phaseChanges,updated.profileChange)
+    return updated
+
+function renderCovenant(character):
+    data = computeDerived(character.scores)
+    showProfileName(data.profileName)
+    for each axis:
+        showEndpointLabels(axis)
+        showScore(character.scores[axis])
+        showFiveBandText(data.phaseByAxis[axis])
+        allowReadOnlyHistoryDrillDown(axis)
+
+function readSavedCharacter(blob):
+    validateSchemaVersionAndScores(blob)
+    state = migrateIfNeeded(blob)
+    recomputed = computeDerived(state.alignment.scores)
+    if staleCachedProfileOrBands(state): replaceCacheWith(recomputed); logMigrationNote()
+    return state
+
+[I] DATA OWNER SEPARATION:
+Alignment engine: evidence and score changes.
+Narrative/quest engine: meaningful choice and outcome.
+Reputation engine: beliefs of observers.
+Faith/conviction engine: deity rules, vows, Strain and Resolve.
+Progression engine: character skills and XP if chosen.
+Presentation layer: UI and accessibility; never source of truth for score grants.
+
+===============================================================================
+15. QA, ACCEPTANCE TESTS AND BALANCE VERIFICATION
+===============================================================================
+[T] PHASE EDGE CASES:
+score 0 -> DEFINING_LOW; 749 -> DEFINING_LOW; 750 -> CONTESTED_LOW;
+1499 -> CONTESTED_LOW; 1500 -> PIVOT; 1501 -> CONTESTED_HIGH;
+2249 -> CONTESTED_HIGH; 2250 -> DEFINING_HIGH; 3000 -> DEFINING_HIGH.
+
+[T] CATALOG:
+- Exactly 81 unique proper names, 81 unique keys and 81 unique persistent profile IDs.
+- Every one of 3x3x3x3 key combinations resolves to one name.
+- '1111' => TRUE NEUTRAL.
+- '0000' => Lawful Renegade; '2222' => Chaotic Crusader.
+- Every catalog title uses the author's supplied exact spelling/capitalization.
+- Honor code low endpoint displays Dishonorable, while original canonical title gradient labels show Pragmatic; never swap them silently.
+- Changing any of expression axes (Mercy, Transformation, Autonomy, Restraint) never changes the profile name if the original four are unchanged.
+
+[T] SCORE & EVENT:
+- All eight scores initialize at 1500; zero absent/optional axes are not substituted.
+- +100 from 1499 -> 1599 is Contested High, not Pivot.
+- -1 from 1500 -> 1499 Contested Low; +1 -> 1501 Contested High.
+- +250 from 2950 -> 3000 actual +50; negative out-of-range clamps at 0.
+- A batch with two different-axis deltas commits together, or not at all.
+- Duplicate event IDs and narrative causality fingerprints cannot grant points twice.
+- Client attempts to submit arbitrary deltas are rejected by a multiplayer server.
+- Low/negative axes do not automatically cause universal NPC hostility.
+- Hidden/witnessed events do not share reputation information globally.
+- Repeated trivial heals, fake rescues, or spam clicks do not farm points.
+- A character can move away from Defining phase through legitimate gameplay.
+
+[T] SAVE / REPLAY:
+- On replay or save/load, derived phases and profile equal pure computation from scores.
+- Sync conflict does not duplicate event history or multiply awards.
+- Reversal after clamp restores precisely applied delta.
+- Unknown or outdated schema is backed up before migration.
+- Local-only devices do not claim cloud sync while disconnected.
+
+[T] ACCESSIBILITY & DISPLAY:
+- All eight names, endpoints, scores and bands are announced by screen readers.
+- At 200% font size no score, name or button is clipped.
+- Touch target, reduced motion, color-blind, controller and keyboard paths pass manual tests.
+- Accent spelling 'Belavadós' survives UTF-8 save, JSON export, filesystem, and UI fonts.
+- No twelve-position controls or labels appear anywhere.
+- All 81 titles fit desktop and narrow mobile displays (wrapping allowed).
+
+[T] EXAMPLE CHARACTER TEST:
+Scores: altruism=2500, lawfulness=500, cooperation=2200, honor=2750,
+        mercy=2600, transformation=2250, autonomy=2700, restraint=1850.
+Bands: DEFINING_HIGH / DEFINING_LOW / CONTESTED_HIGH / DEFINING_HIGH /
+       DEFINING_HIGH / DEFINING_HIGH / DEFINING_HIGH / CONTESTED_HIGH.
+Key: 2202; proper named profile: Chaotic Guardian.
+This example illustrates an altruistic, chaotic, cooperative, honorable profile with separate expression phases. If the game calls this character an 'Honorable Renegade' as a proper canonical name, that would be INCORRECT; it is a narrative nickname only.
+
+===============================================================================
+16. CONTENT PIPELINE AND DATA MANAGEMENT
+===============================================================================
+[I] Store catalog records in a read-only shipped data file, separate from character saves. Keep persistent IDs and keys stable when descriptions or translations change. Localization maps profile IDs to display strings; never localize internal keys. Content editing changes are versioned, tested, and reviewed.
+
+[I] A canonical name cannot be casually renamed by procedural generation, AI dialogue, NPC creation or live events. Procedural systems may create descriptions, rumors and unique personalities, but must resolve an actual proper alignment title using the immutable 81-key table.
+
+[I] Every scripted scene must declare:
+  - a reversible or explicit commitment point for irreversible choices,
+  - actor, context, intent and outcome,
+  - potential relevant axes and precise rationale,
+  - expected relative stakes,
+  - witness visibility and faction reputation effects,
+  - privacy and accessibility alternatives,
+  - anti-repeat causality constraints,
+  - unit test fixtures for normal and edge outcomes.
+
+[I] Balance by playtesting: log aggregate frequency of phase transitions, name changes, per-axis directional drift, stuck-at-boundary frequency and reputation-versus-score divergences. Do not inspect private player notes for analytics. Heavily skewed neutrality occurrence is EXPECTED with exact 1500 Pivot; report it transparently before changing mappings.
+
+[I] A game may use a separate 81-name picker that creates starter score presets, but must ensure that the chosen name corresponds to the actual seeded scores. It must never save a name contradicted by the first four axis values.
+
+===============================================================================
+17. CANON AND SOURCE PROVENANCE
+===============================================================================
+Primary author-supplied roster (20 Nov 2026): eighty-one proper alignment names, gradient components and descriptive character concepts. This supplied text is the authoritative names list for this file.
+
+Connected source, October 9 2026: Eight-Axis Covenant and Living Campaigns
+https://docs.google.com/document/d/1PWELui-OYJMur3Cu0Vs0wytegvI39WfP/edit
+Supplies all eight axes, exact five-band boundaries, 0..3000 scores, 1500 pivot, convictions/Strain, reputation separation and 81-profile concept.
+
+Connected source: One Rule Engine — TTRPG and MMORPG
+https://docs.google.com/document/d/1eJmZYC3XEiXXsrI-fQ78oHYRo460skdd/edit
+Confirms eight axis questions and the need for a shared cross-platform rules concept.
+
+Historical source: Belavadós Alignment Full Guide (archived URL retains older spelling)
+https://drive.google.com/file/d/1Zgbzn0y83XUXA97YepaPI7J0oJW1Xpwg/view
+Used only as historical context for examples, optional Fit/Shift XP and event weights. Its old twelve-position phase model is NOT included in this active specification.
+
+TERMINOLOGY CORRECTION: The author explicitly changed Belavadös to Belavadós on November 20, 2026. This spelling supersedes earlier source copy in display strings, exported metadata, documentation and player-facing content.
+
+Open author-approval items (not blockers for a working prototype):
+(1) Whether the old proper-title gradient 'Pragmatic' remains the final word for low Honor while the modern axis is 'Dishonorable'.
+(2) Whether neutral title slots should require exact 1500 as used here, or a future author-approved broader *name-selection* tolerance (the five-band phase system itself must remain unchanged).
+(3) Exact author-approved gains for Resolve and non-XP rewards.
+(4) Per-quest numeric movement scale balancing once game pacing is known.
+
+END OF EIGHT-AXIS COVENANT GAME SPECIFICATION
