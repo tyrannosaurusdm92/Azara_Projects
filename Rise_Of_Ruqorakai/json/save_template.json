@@ -1,0 +1,43 @@
+{
+  "type": "rise-of-ruqorakai-solo-save",
+  "version": "2.0",
+  "note": "The runtime creates a valid character and seeded state; this is a shape reference only.",
+  "stateFields": [
+    "schemaVersion",
+    "saveId",
+    "revision",
+    "character",
+    "facets",
+    "resources",
+    "skills",
+    "paths",
+    "schools",
+    "spells",
+    "axes",
+    "alignmentLedger",
+    "inventory",
+    "copper",
+    "year",
+    "day",
+    "location",
+    "quests",
+    "encounters",
+    "flags",
+    "clues",
+    "reputation",
+    "npcMemory",
+    "deck",
+    "battle",
+    "events",
+    "unified",
+    "craftAttempts",
+    "usedMixtures",
+    "sceneMemory",
+    "gameOver"
+  ],
+  "optionalStateFields": [
+    "dominion",
+    "creationAlignmentMethod (character field; absent on older saves)",
+    "inscriptionArchives (Pass 32; keyed by indexed settlement ID; decoded clues, mechanical attempt, single release/reward)"
+  ]
+}

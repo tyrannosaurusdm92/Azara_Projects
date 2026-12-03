@@ -1,0 +1,7 @@
+{
+  "copper": 1,
+  "silver": 10,
+  "gold": 100,
+  "platinum": 1000,
+  "source": "TTRPG/json/currency.json: denomination conversion only, not invented regional fares"
+}

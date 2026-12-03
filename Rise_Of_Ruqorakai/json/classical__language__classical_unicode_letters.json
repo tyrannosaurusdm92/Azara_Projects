@@ -1,0 +1,32 @@
+{
+  "era": "classical",
+  "unicodeEncoding": "Khmer Unicode scalar assignments (not native Khmer semantics)",
+  "letters": {
+    "A": "អ",
+    "B": "ប",
+    "D": "ដ",
+    "E": "ឆ",
+    "G": "គ",
+    "H": "ហ",
+    "I": "ញ",
+    "J": "ជ",
+    "K": "ក",
+    "L": "ល",
+    "M": "ម",
+    "N": "ន",
+    "O": "ង",
+    "P": "ព",
+    "R": "រ",
+    "S": "ស",
+    "T": "ត",
+    "U": "ឩ",
+    "W": "វ",
+    "Y": "យ",
+    "Z": "ឝ"
+  },
+  "coeng": "្",
+  "readOnlyForPlayers": true,
+  "fontNote": "Use author-supplied Classical TTF if licensed/available; Unicode scalars alone do not reproduce Aza’raan glyph drawings.",
+  "source": "AWS/json/keyboard/font-unicode-map.json",
+  "doNotInferUnassignedGlyphs": true
+}

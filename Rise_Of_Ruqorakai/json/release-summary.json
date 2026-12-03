@@ -1,0 +1,16 @@
+{
+  "htmlFiles": 29,
+  "provinces": 28,
+  "settlements": 189,
+  "locations": 36652,
+  "npcs": 37587,
+  "originalJsonFilesPreserved": 17,
+  "missionLeads": 360,
+  "newProvinceIntrigues": 28,
+  "excludedLegacyMissions": 21,
+  "maximumHtmlBytes": 3091198,
+  "minimumProvinceHtmlBytes": 1546276,
+  "maxProvince": "Jor\u2019maelis",
+  "archiveDecoderTest": "All 189 compressed maps decoded using production JS decoder; each matched exact external location IDs and NPC references.",
+  "directNavigation": "Blocked by environment; in-memory browser test used mocked JSON fetch and inline loading of the original Chronicle scripts."
+}

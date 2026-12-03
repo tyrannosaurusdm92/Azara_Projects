@@ -1,0 +1,24 @@
+{
+  "rushedMainApproxHours": [
+    10,
+    15
+  ],
+  "mainStoryHours": [
+    15,
+    40
+  ],
+  "mainPlusFactionsAndSideQuestsHours": [
+    50,
+    120
+  ],
+  "singlePlaythroughCompletionistHours": [
+    200,
+    275
+  ],
+  "multipleRunsMajorOutcomeHours": [
+    275,
+    null
+  ],
+  "multipleRunsUpperDescription": "400+ hours (open-ended upper range)",
+  "validationStatus": "projection only; not measured completed content"
+}

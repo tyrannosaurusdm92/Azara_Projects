@@ -1,0 +1,37 @@
+{
+  "name": "Aza’ra",
+  "hoursPerDay": 21,
+  "minutesPerHour": 60,
+  "daysPerWeek": 6,
+  "weeksPerMonth": 5,
+  "daysPerMonth": 30,
+  "monthsPerYear": 8,
+  "daysPerYear": 240,
+  "moonPeriods": [
+    {
+      "name": "Ae",
+      "moon": "Duvaen",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "name": "W’i",
+      "moon": "W'iosamn",
+      "start": 7,
+      "end": 14
+    },
+    {
+      "name": "La",
+      "moon": "Arvalla",
+      "start": 14,
+      "end": 21
+    }
+  ],
+  "startingEra": "Classical",
+  "startYearCE": 115,
+  "startMonth": 1,
+  "startDay": 1,
+  "startWeekDay": 1,
+  "startHour": 8,
+  "note": "One real-second-to-game-minute rate is an implementation preference, not established calendar lore."
+}
