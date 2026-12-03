@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "1.1.0",
+  "rankRange": [
+    0,
+    5
+  ],
+  "advancement": "At current rank r<5, earn 2+r marks from distinct challenge IDs; demonstrate the improved technique in a new scene, then rank +1. A scene grants at most one mark per skill, and an activity never awards a mark twice.",
+  "records": [
+    {
+      "id": "edgecraft",
+      "name": "Edgecraft",
+      "description": "Weapon edges and parries",
+      "defaultFacet": "finesse",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use edgecraft in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "forcecraft",
+      "name": "Forcecraft",
+      "description": "Blunt and hafted weapons",
+      "defaultFacet": "might",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use forcecraft in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "bowcraft",
+      "name": "Bowcraft",
+      "description": "Bows and thrown lines",
+      "defaultFacet": "awareness",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use bowcraft in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "warding",
+      "name": "Warding",
+      "description": "Shields and physical cover",
+      "defaultFacet": "resolve",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use warding in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "footwork",
+      "name": "Footwork",
+      "description": "Distance and evasion",
+      "defaultFacet": "finesse",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use footwork in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "fieldcraft",
+      "name": "Fieldcraft",
+      "description": "Tracking and shelter",
+      "defaultFacet": "awareness",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use fieldcraft in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "inquiry",
+      "name": "Inquiry",
+      "description": "Investigation and testimony",
+      "defaultFacet": "reason",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use inquiry in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "description": "Machines and repairs",
+      "defaultFacet": "reason",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use engineering in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "crafting",
+      "name": "Crafting",
+      "description": "Material fabrication and fitting",
+      "defaultFacet": "finesse",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use crafting in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "mixtures",
+      "name": "Mixtures",
+      "description": "Alchemy and assay",
+      "defaultFacet": "reason",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use mixtures in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "stealth",
+      "name": "Stealth",
+      "description": "Concealment and entry",
+      "defaultFacet": "finesse",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use stealth in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "negotiation",
+      "name": "Negotiation",
+      "description": "Bargains and diplomacy",
+      "defaultFacet": "presence",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use negotiation in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "care",
+      "name": "Care",
+      "description": "Stabilization and long recovery",
+      "defaultFacet": "awareness",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use care in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "description": "Transport, weather and routes",
+      "defaultFacet": "awareness",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use navigation in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "bonding",
+      "name": "Bonding",
+      "description": "Animal care and consent",
+      "defaultFacet": "presence",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use bonding in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "description": "Songs, witness and memory",
+      "defaultFacet": "presence",
+      "startingRank": 0,
+      "maxRank": 5,
+      "exampleMeaningfulPractice": "Use performance in a consequential scene with a distinct obstacle, a clear stake, and observed feedback."
+    }
+  ],
+  "creationStartingGrants": {
+    "twoUniversalSkillsAtRank1FromAncestry": true,
+    "twoDiscretionarySkillsAtRank1": true,
+    "oneOtherDiscretionarySkillAtRank2": true,
+    "reference": "racial_starting_profiles.json",
+    "noSkillAboveRank2AtCreation": true
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "1.1.0",
+  "worldRule": "Polyamory is normalized in the setting; consensual forms of partnership are not morally penalized. Consent remains independently required for every relationship and any change of agreed boundaries.",
+  "safety": {
+    "allRomanticPartnersMustBeAdults": true,
+    "ageRule": "Only characters who are adults in their own species/culture and able to consent may have romance or reproductive choices; not child NPCs.",
+    "consent": "Voluntary, informed, ongoing, revocable, specific. No magical/psionic coercion, skill-roll override, resource payment or reputation unlock can replace consent.",
+    "children": "Children are autonomous noncombat characters, not loot, combat companions, services, bargaining chips or targetable romance options. Pregnancy, adoption and guardianship only by opt-in and without graphic content.",
+    "parenthood": "Consent to a relationship is not consent to conception or co-parenting. Reproductive plan and parental roles are separately confirmed for each person.",
+    "genetics": "Only documented reproductive compatibility/approved heritage rules permit biological ancestry; otherwise support adoption, chosen kinship or nonbiological guardianship without inventing canon crossings.",
+    "campaign": "Family arcs can pass through 213 CE and later eras but historical end of continent remains unchanged; no family relationship guarantees survival."
+  },
+  "statusOptions": [
+    "none",
+    "friends",
+    "courting",
+    "partners",
+    "cohabiting",
+    "coparents",
+    "former_partners"
+  ],
+  "relationshipModel": {
+    "npcId": "string",
+    "pcId": "string",
+    "bondType": "string",
+    "consentState": [
+      "not_asked",
+      "offered",
+      "accepted",
+      "paused",
+      "withdrawn"
+    ],
+    "consentTimestampInWorld": "integer day",
+    "boundaries": [
+      "monogamy",
+      "open_to_poly",
+      "negotiated_poly",
+      "not_specified"
+    ],
+    "trustRange": [
+      -3,
+      3
+    ],
+    "exclusive": false,
+    "otherPartnerDisclosure": "all existing partners whose stated agreements are affected receive a truthful choice",
+    "noConsentOnSkillCheck": true
+  },
+  "childModel": {
+    "childId": "stable id",
+    "legalParents": [
+      "person id"
+    ],
+    "geneticParents": [
+      "person id"
+    ],
+    "guardians": [
+      "person id"
+    ],
+    "householdId": "stable id",
+    "birthOrAdoptionDay": "in-world day",
+    "speciesOrHeritage": "approved source identity",
+    "ageStage": [
+      "infant",
+      "child",
+      "adolescent",
+      "adult"
+    ],
+    "careSchedule": "in-world rule, choice-aware",
+    "wellbeing": "bounded narrative indicator 0-3, never a timer trap",
+    "personalAgency": true,
+    "combatEligible": false
+  },
+  "exampleEvents": [
+    {
+      "id": "family-offer-poly",
+      "choices": [
+        "Talk about boundaries",
+        "Ask each existing partner privately",
+        "Remain friends",
+        "Decline"
+      ],
+      "requires": [
+        "adult",
+        "no active coercion",
+        "disclosure of affected relationship agreements"
+      ],
+      "effect": "Opening conversation never assumes yes."
+    },
+    {
+      "id": "family-discuss-child",
+      "choices": [
+        "Discuss co-parenting",
+        "Plan for biological child only with canonical compatibility",
+        "Discuss adoption or guardianship",
+        "Not now"
+      ],
+      "requires": [
+        "all intended parents/guardians consent",
+        "adult consent",
+        "safe child support plan"
+      ],
+      "effect": "Adds one family-plan record, not an instant child or mandatory pregnancy."
+    },
+    {
+      "id": "family-care-day",
+      "choices": [
+        "Arrange trusted care",
+        "Travel together when safe",
+        "Stay with family",
+        "Postpone journey"
+      ],
+      "requires": [
+        "child already exists",
+        "safe transport and caretaker"
+      ],
+      "effect": "Adds lived narrative continuity, not an XP farm."
+    }
+  ],
+  "systemsExpansion": {
+    "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+    "memoryRef": "npc_memory_and_society.json",
+    "householdsRef": "housing_and_households.json",
+    "separateConsentVectors": [
+      "romance",
+      "cohabitation",
+      "multi_partner_agreement",
+      "conception",
+      "adoption",
+      "guardianship",
+      "shared_finances",
+      "travel",
+      "public_disclosure"
+    ],
+    "parenthoodAvailability": "Adult PC can have children with consenting adult NPCs through canon-approved biological compatibility or family planning/adoption/guardianship; never an automatic romance reward",
+    "relationshipAutonomy": "Each member has their own preference and revocable informed agreement, including all relevant existing partners",
+    "familySceneTiming": "Episodes triggered by story circumstances and player choice; no punitive real-time neglect meter",
+    "childContinuity": "Identity, ancestry, caregivers, location and age stage persist through branching endings and breakups",
+    "campaignHistory": "Fixed 276 CE destruction of Belavadós is not prevented by family achievements",
+    "knowledgePrivacy": "No telepathic involuntary relationship surveillance"
+  }
+}

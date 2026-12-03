@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+  "discovery": [
+    "Observed property",
+    "Practitioner teaching",
+    "Ethical experiment",
+    "Safe sampling",
+    "Quest-specific written testimony is optional"
+  ],
+  "trialRule": "Mixtures rank 0–5; one meaningful demonstration per distinct activity; failed batch logs a learned property without awarding duplicate experience",
+  "craftingFormula": {
+    "effort": "Reason + Mixtures rank + toolEdge(0..2) + preparation(0..2) + committedRisk(0..2)",
+    "margin": "effort + current(-2..2) - disclosed station pressure",
+    "batchYield": "one dose on success; decisive margin 6+ one extra documented insight, never free duplicated materials",
+    "time": "one scene for standard dose; high-risk rituals authored separately"
+  },
+  "quality": {
+    "condition": "known, questionable, spoiled",
+    "potencyRange": [
+      1,
+      3
+    ],
+    "batchIdentity": "ingredient source, maker, station, time and effect are persisted",
+    "noStacking": "Each named effect at most one active, different bonuses still obey effort term caps"
+  },
+  "interactions": {
+    "archery": "coating consumed once on declared projectile shot, not each target in cone",
+    "weapons": "oil effect must state physical delivery and armor type",
+    "psionics": "a substance does not become a Focus power without explicit effect and consumption",
+    "vehicles": "machinery treatment can change efficiency only within an author-defined service cap; never generate Totoafi",
+    "medical": "non-graphic, no real-life medical instructions"
+  },
+  "repairSystem": {
+    "ranks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "baselineRepair": 2,
+    "maxDurabilityRepair": "cannot exceed original maximum",
+    "materialCost": "ingredient/item instance consumed once",
+    "failure": "warning and smaller outcome; no hidden permanent brick"
+  },
+  "productionGuards": [
+    "no infinite potion loops",
+    "no random free alchemy skill books",
+    "no potions that grant forced romantic consent",
+    "no extraction of real mercury from fictional material"
+  ]
+}

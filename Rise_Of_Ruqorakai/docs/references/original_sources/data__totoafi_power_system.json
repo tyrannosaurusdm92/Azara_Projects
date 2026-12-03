@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFile": "references/research/thundercoil_ref.txt",
+  "physicsDisclaimer": "Fictional psionic-energy accounting; not a working electrical, propellant or chemical construction guide",
+  "canonicalLaw": {
+    "fuelSourceId": "resource-totoafi",
+    "inWorldFuelName": "Totoafi",
+    "englishInterpretation": "Ichor",
+    "origin": "mineable naturally occurring psionic element of Aza’ra, NOT deity blood",
+    "couplerSourceId": "resource-azaraan-periodic-table-elements-dothwebia",
+    "couplerName": "Dothwebia",
+    "couplerDescription": "silvery liquid-metal element associated with hot springs; mercury analog only",
+    "storage": "Totoafi and Dothwebia in separate chambers; governed coupling creates liquid lightning",
+    "allPoweredEnginesUseTotoafi": true,
+    "allThundercoilsUseTotoafi": true,
+    "focusAetherBreathAreNotFuel": true
+  },
+  "equations": {
+    "usableTotoafiMass_kg": "min(mT_kg, mD_kg/rD_kgD_per_kgT) for converter where rD is an availability/service constraint, not chemical recipe",
+    "rawPotential_Jeq": "activeTotoafiMass_kg * uT_Jeq_per_kg * purity * coherence",
+    "deliveredEnergy_Jeq": "rawPotential_Jeq * etaRelease * etaGovernor * etaOutput",
+    "pulseEnergy_Jeq": "Pshot_Weq * dischargeSeconds",
+    "shotsPossible": "floor(remainingDeliveredEnergy_Jeq / pulseEnergy_Jeq) subject to rated power, heat, Dothwebia capacity",
+    "thermalDebtNext_Jeq": "max(0, heatDebt_Jeq + releasedEnergy_Jeq - deliveredUsefulEnergy_Jeq - coolingRate_Weq*beatSeconds)",
+    "reload": "An equipped sealed-cell replacement costs one coherent preparation tactic"
+  },
+  "hardInvariants": [
+    "Totoafi mass 0 => delivered energy 0",
+    "A device never spends more than charge available",
+    "Dothwebia exhaustion disables coupling; refilling Dothwebia does not replenish Totoafi",
+    "A miss spends pulse energy and adds heat",
+    "A normal blade or ordinary uncharged arrow can function without Totoafi if design allows",
+    "Power threshold and total energy checked independently",
+    "No magical Aether-to-fuel conversion without separately author-approved lore",
+    "One event id spends charge only once on save/replay"
+  ],
+  "simulationDefaultsProposed": {
+    "cuToDeliveredJouleEquivalent": 2000,
+    "combatBeatSeconds": 5,
+    "maxHeatDebtCU": 6,
+    "coolingCUPerRestBeat": 1,
+    "overheatPolicy": "forced cooldown and visible safety warning, never hidden instantaneous death",
+    "couplingConstraint": "mD >= service requirement to produce any commanded pulse"
+  },
+  "qualityWorkedExample": {
+    "mT_kg": 0.05,
+    "uT_JeqPerKg": 1000000,
+    "purity": 0.9,
+    "coherence": 0.95,
+    "etaRelease": 0.75,
+    "etaGovernor": 0.85,
+    "etaOutput": 0.7,
+    "deliveredEnergy_Jeq": 19077.1875,
+    "sourceStatus": "ILLUSTRATIVE_PROPOSED_NOT_CANON_DENSITY",
+    "sourceRoundingCaveat": "Source text prints approximately 19.076 kJ, but exact multiplication of its stated factors yields 19.0771875 kJ; 9 complete 2 kJ shots either way."
+  }
+}

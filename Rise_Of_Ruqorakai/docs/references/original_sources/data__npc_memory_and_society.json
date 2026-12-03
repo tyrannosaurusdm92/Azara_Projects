@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+  "comparisonSource": "references/research/fable2_ref.txt",
+  "identityPrinciple": "Every NPC has stable id, documented source knowledge, independent needs, values, relationship choices, actual remembered episodes and agency; the world does not use one universal romance meter",
+  "opinionDimensions": {
+    "reliability": [
+      -3,
+      3
+    ],
+    "mutualCare": [
+      -3,
+      3
+    ],
+    "respectForAutonomy": [
+      -3,
+      3
+    ],
+    "sharedPurpose": [
+      -3,
+      3
+    ],
+    "personalFamiliarity": [
+      0,
+      5
+    ],
+    "publicReputation": [
+      -3,
+      3
+    ]
+  },
+  "rules": {
+    "allValuesNPCSpecific": true,
+    "romanceNeverSkillCheck": true,
+    "voluntaryTrustOnly": true,
+    "noAutomaticUniversalWitness": true,
+    "rumorAsFallibleClaim": true,
+    "psychicContactRequiresConsent": true,
+    "personalityChangesSlowly": "Only repeated authored events, sustained relationship development or major story incidents can alter long-term values",
+    "opinionValueCap": "clamp per stat; no affinity farming from repeating identical dialogue",
+    "memoryCap": "No rigid limit for major episodes; compress ambient low-salience incidents into summaries with provenance, never erase branching facts",
+    "questOutcomeMustPersist": true,
+    "npcTravelIsBounded": "Follow only when authored work, schedule, risk and voluntary agreement permit",
+    "childrenNonCombat": true,
+    "inWorldCalendar": "21-hour day used for household scenes as supplied, while exact work shifts require local authored schedules"
+  },
+  "eventLedgerSchema": {
+    "eventId": "stable opaque UUID, event reducers idempotent",
+    "worldDay": "nonnegative integer within canonical era",
+    "worldHour": "0–20",
+    "regionId": "approved location id or abstract unknown; never silently invent named settlement",
+    "actors": [
+      "npcId",
+      "pcId"
+    ],
+    "directWitnessIds": [
+      "id only if present and physically/psionically justified with consent"
+    ],
+    "evidenceIds": [
+      "physical record or independent testimony"
+    ],
+    "eventType": "enum below",
+    "severity": "0..3 bounded narrative consequence",
+    "kind": "confirmed, reported, inferred, disputed, false_claim",
+    "privacy": "public, known_to_witnesses, private",
+    "consentRevision": "specific current agreement revision if relevant",
+    "meaning": "NPC-specific interpretation including uncertainty",
+    "repeatFingerprint": "actors+choice+sceneClass+worldDay to suppress duplicate opinion farming",
+    "linkedQuestId": "optional",
+    "linkedRelationshipId": "optional"
+  },
+  "memoryModel": {
+    "episodic": [
+      {
+        "id": "stable event id",
+        "observation": "who actually witnessed and what was visible",
+        "sourceConfidence": "direct, testimony, rumor, inference",
+        "truthStatus": "unknown, verified, disproven, contested",
+        "salience": "0–3; core events persist",
+        "emotion": "fear, relief, grief, curiosity, gratitude, anger, uncertainty or mixed",
+        "retelling": "changes interpretation but not event facts"
+      }
+    ],
+    "retention": "Significant memory and family commitments permanent unless narrative memory impairment is explicitly authored; ambient mood fades with days",
+    "hearsayTransmission": "requires actual meeting, letter, agreed message or witnessed public record; reputation does not teleport",
+    "contradictions": "Allow simultaneous disputed claims with evidence; do not force NPC omniscience",
+    "npcAgency": "A character may maintain negative trust but offer public aid; consent and family decisions remain autonomous"
+  },
+  "decisionReducer": {
+    "applyOnceByEventId": true,
+    "orderedEffects": [
+      "validate actor/time/witness and consent",
+      "apply world resource and quest state",
+      "record event as fact/claim",
+      "grant memory to actual witnesses",
+      "schedule rumor propagation only through explicit channels",
+      "apply bounded NPC-specific opinion deltas",
+      "invalidate or update dependent leads without deleting history"
+    ],
+    "repeatGuard": "No repeated grind from identical gifts, flattery, fear gestures, commerce, psychic broadcasts or side jobs",
+    "safetyGuard": "Refusal of romance/poly arrangement cannot become accepted through persuasion meter, wealth, magic or psionics"
+  },
+  "personalitySeed": {
+    "values": [
+      "duty",
+      "craft",
+      "curiosity",
+      "family",
+      "privacy",
+      "truth",
+      "survival",
+      "community"
+    ],
+    "preferences": [
+      "safe working environments",
+      "quiet gatherings",
+      "public recognition",
+      "solitary study",
+      "fair trades",
+      "storytelling",
+      "outdoor outings"
+    ],
+    "boundaries": [
+      "no unexpected touch",
+      "no public announcements",
+      "do not share private information",
+      "do not disrupt work",
+      "romance not offered",
+      "poly openness individually negotiated"
+    ],
+    "longGoal": "personal non-player objective with independent deadline",
+    "lifeStage": "adult, elder, child (romance only for consenting adults)"
+  },
+  "eventTypes": [
+    "truth_disclosed",
+    "trust_kept",
+    "promise_broken",
+    "rescued_with_consent",
+    "care_provided",
+    "wage_paid",
+    "wage_withheld",
+    "trade_fair",
+    "trade_exploitative",
+    "witness_testimony",
+    "rumor_spread",
+    "public_record_corrected",
+    "boundary_respected",
+    "boundary_violated",
+    "relationship_proposal",
+    "relationship_declined",
+    "partner_agreement_revised",
+    "household_contribution",
+    "family_plan_proposed",
+    "guardian_assigned",
+    "child_care_arranged",
+    "housing_changed",
+    "reunited",
+    "evacuation_choice",
+    "faction_defection",
+    "evidence_seized",
+    "technological_harm",
+    "ecosystem_restored",
+    "access_route_repaired"
+  ],
+  "reactivityExamples": [
+    {
+      "id": "social-truth_disclosed",
+      "type": "truth_disclosed",
+      "situation": "A surveyor delivers bad news about a damaged dam despite faction pressure.",
+      "optionalNPCSpecificEffect": {
+        "reliability": 1,
+        "sharedPurpose": 1
+      },
+      "persistentOutcome": "Independent workers may provide a witness without supporting the surveyor’s employer.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-promise_broken",
+      "type": "promise_broken",
+      "situation": "A player fails a promised work shift without arranging a substitute.",
+      "optionalNPCSpecificEffect": {
+        "reliability": -1
+      },
+      "persistentOutcome": "The NPC offers a repair conversation; repeated apologies without action do not farm trust.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-boundary_respected",
+      "type": "boundary_respected",
+      "situation": "A partner declines a multi-partner proposal and the player respectfully accepts.",
+      "optionalNPCSpecificEffect": {
+        "respectForAutonomy": 1
+      },
+      "persistentOutcome": "The relationship proposal stays declined and friendship may continue; no romance becomes unlocked.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-evidence_seized",
+      "type": "evidence_seized",
+      "situation": "Dominion agents confiscate public repair records.",
+      "optionalNPCSpecificEffect": {
+        "sharedPurpose": -1
+      },
+      "persistentOutcome": "Only witnesses or people who later receive evidence learn it.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-access_route_repaired",
+      "type": "access_route_repaired",
+      "situation": "Workers install an accessible ferry ramp.",
+      "optionalNPCSpecificEffect": {
+        "mutualCare": 1,
+        "reliability": 1
+      },
+      "persistentOutcome": "Public use and reputation change only after a certified repair.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-child_care_arranged",
+      "type": "child_care_arranged",
+      "situation": "Player organizes safe childcare before a risky expedition.",
+      "optionalNPCSpecificEffect": {
+        "mutualCare": 1
+      },
+      "persistentOutcome": "Child is never placed in the encounter; scheduling and trusted caregivers persist.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-trade_fair",
+      "type": "trade_fair",
+      "situation": "A trader pays the publicly agreed price and describes item provenance honestly.",
+      "optionalNPCSpecificEffect": {
+        "reliability": 1
+      },
+      "persistentOutcome": "Another trader does not know unless informed.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    },
+    {
+      "id": "social-rumor_spread",
+      "type": "rumor_spread",
+      "situation": "A villager repeats a claim about a missing engineer.",
+      "optionalNPCSpecificEffect": {
+        "publicReputation": -1
+      },
+      "persistentOutcome": "Heard claim is unverified and may be disproven by physical records.",
+      "notGuaranteed": "Every NPC assigns their own interpretation and witnesses are explicit"
+    }
+  ],
+  "secondPass": {
+    "sceneCatalogueRef": "docs/references/data/social_scenes.json",
+    "proposedSceneCount": 126,
+    "worldStateRef": "docs/references/data/world_state.json",
+    "sourceNpcCount": 2909,
+    "directWitnessChainOnly": true,
+    "networkRumorNotTruth": true,
+    "retainedDisputedMemoryPolicy": "Keep each version and correction event ID; never rewrite witness autobiographical record as if the false statement were never made.",
+    "privateThoughtBoundary": "No private thoughts or memories entered into a public ledger without clear voluntary disclosure.",
+    "consentCannotBeBoughtOrRolled": true,
+    "childrenNoRomanceOrCombat": true,
+    "stableEventIdRequired": true
+  }
+}

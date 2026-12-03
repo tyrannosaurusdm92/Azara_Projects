@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.2.0",
+  "facets": [
+    {
+      "id": "might",
+      "name": "Might",
+      "description": "Sustained force, lifting, leverage and forceful melee.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "finesse",
+      "name": "Finesse",
+      "description": "Fine control, timing, precise weapons and handling.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "vigor",
+      "name": "Vigor",
+      "description": "Physical endurance and resistance to environmental strain.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "awareness",
+      "name": "Awareness",
+      "description": "Noticing signs, trajectories, lies and ambushes.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "reason",
+      "name": "Reason",
+      "description": "Interpretation, engineering, comparison and deduction.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "resolve",
+      "name": "Resolve",
+      "description": "Composure, endurance of coercion and persistent focus.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "presence",
+      "name": "Presence",
+      "description": "Listening, persuasion, authority and relationship repair.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    },
+    {
+      "id": "attunement",
+      "name": "Attunement",
+      "description": "Sensing and shaping ambient magical currents.",
+      "min": 1,
+      "creationMax": 4,
+      "campaignMax": 6
+    }
+  ],
+  "creation": {
+    "baseEach": 1,
+    "allocationPoints": 10,
+    "startingTotal": 20,
+    "allocationCap": 4,
+    "noAncestryModifier": false,
+    "racialBaselineFacetPoints": 2,
+    "ancestryReference": "racial_starting_profiles.json; all characters still total 20 facets, 1..4 at creation"
+  },
+  "derived": {
+    "vitality": "18 + 3*vigor + 2*resolve",
+    "breath": "5 + 2*vigor + finesse",
+    "aether": "4 + 2*attunement + resolve",
+    "comfortableLoad": "8 + 3*might + 2*vigor in mass units",
+    "woundLimit": "2 + floor(vigor/2)",
+    "focus": "4 + 2*resolve + awareness"
+  },
+  "progression": "One chosen facet +1 after three distinct journey milestones and a rest/reflection scene; maximum 6.",
+  "classProgressionReference": "class_rules.json / class_paths.json; existing eight facet progression preserved"
+}

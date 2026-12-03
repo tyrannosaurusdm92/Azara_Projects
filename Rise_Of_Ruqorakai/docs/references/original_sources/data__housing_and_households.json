@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+  "ownershipModel": {
+    "propertyId": "stable world property id from approved geography; do not synthesize actual place names",
+    "title": "owner(s) plus provenance and transferable rights",
+    "usage": "home, workshop, farm lease, rented room, dock berth, guild bunks or chosen-family residence",
+    "status": "intact, damaged, disputed, condemned, abandoned",
+    "hazard": "water, heat, structure, contamination, faction threat",
+    "accessibility": "door clearances, step-free entry, lifts/ramps, route availability, alternate access",
+    "repairHistory": "eventIds; materials and wages debited exactly once"
+  },
+  "householdModel": {
+    "householdId": "stable id",
+    "residents": "unique character IDs with roles, distinct from romance",
+    "parentGuardianIds": "ids assigned through approved separate plan",
+    "partners": "only consenting adults; each relation independent",
+    "locationId": "approved property id",
+    "sharedBudget": "currency.minorUnits as decimal integer string",
+    "memberBalances": "separate wallets unless explicitly agreed to transfer",
+    "contributions": "rent, childcare, food, repairs, shared access needs",
+    "workSchedule": "NPC independent commitments; time slots in Aza’ra 21-hour local day",
+    "visits": "optional scenes selected with no real-time countdown",
+    "resolution": "household can split without erasing children, guardians or debt history"
+  },
+  "economy": {
+    "rent": "No fixed canonical market prices invented; author-proposed rents must be tagged and reviewed by province",
+    "wages": "Jobs pay via currency decimal minor units; no wealth from looped instant dialogues",
+    "purchase": "ownership and legal status persisted; merchants react to local shortage with actual visible causes",
+    "work": "Craft, service, repair, tutoring and permitted jobs occupy world time; completing work requires actual action",
+    "fare": "Transport fare must use exact currency units, time and accessibility disclosures"
+  },
+  "relationshipIntegration": "A home raises possibilities for dialogue/care/work; owning property never forces romance or parenthood",
+  "socialEvents": [
+    "host a community repair evening",
+    "negotiate a shared household budget",
+    "plan child-safe evacuation",
+    "lease a workshop from a guild",
+    "repair a ramp",
+    "contest a bad debt in court",
+    "invite a nonromantic friend",
+    "seek a fair buyer during resource shortage",
+    "divide jointly owned property after a breakup"
+  ],
+  "saveGuards": [
+    "stable property and household ids",
+    "no double rent or double ownership on reload",
+    "consent never inferred from shared address",
+    "guardianship persists across breakup",
+    "kids cannot be assigned combat or labor jobs"
+  ],
+  "exampleBudget": {
+    "label": "HYPOTHETICAL ILLUSTRATION ONLY",
+    "incomeMinorUnits": "147",
+    "foodMinorUnits": "25",
+    "repairMinorUnits": "12",
+    "housingMinorUnits": "40",
+    "remainingMinorUnits": "70"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.1.0",
+  "roles": {
+    "Steelborn": "Frontline protection, melee, guarded positioning, ally interception. Does not automatically cast spells.",
+    "Wildshot": "Bows, ammunition, precision, line of sight, signals and ranged protection. Does not automatically cast spells.",
+    "Spellsword": "One coherent mixed weapon-and-magic tactic; uses learned school techniques and pays both resources.",
+    "Psionist": "Focus-fueled inference, perception, bounded mental influence and concentration; no automatic private-thought access.",
+    "Etherist": "Aether-fueled learned magic, support, environmental wards and rituals, according to school ranks."
+  },
+  "classCount": 14,
+  "pathsPerClass": 5,
+  "rankRange": [
+    0,
+    20
+  ],
+  "perkCosts": {
+    "5": 1,
+    "10": 1,
+    "15": 2,
+    "20": 2
+  },
+  "start": {
+    "characterLevel": 1,
+    "unspentPerks": 3,
+    "starterClassCount": 1,
+    "starterRoleRank": 1
+  },
+  "resources": {
+    "Stamina": "Breath (foundation), not separate pool",
+    "Ether": "Aether (foundation)",
+    "Focus": "Focus (added for psionics; max 4+2*Resolve+Awareness)"
+  },
+  "worldTime": {
+    "fictionalSecondsPerCombatBeat": 5,
+    "secondsElapsedOnlyOnCommittedBeat": true,
+    "noRealTimeInputRequired": true
+  },
+  "pathTraining": {
+    "marksPerRank": 2,
+    "demonstrationAt": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "maxPracticeTracksPerAction": 3,
+    "noGrinding": true
+  },
+  "characterProgression": {
+    "xpOnPathOrSchoolRankUp": "4 * newRank",
+    "xpOnMundaneSkillRankUp": "3 * newRank",
+    "xpThresholdNextLevel": "20 * (currentLevel + 3)",
+    "perLevelGeneralPerks": 1,
+    "specialistPerksEveryFifthLevel": 1,
+    "facets": "Original eight-facet + milestone-earning rules preserved; no automatic 2 attribute points per level"
+  },
+  "passiveAuraLimit": 3,
+  "activeRoleTechniqueLimit": "no hard cross-class cap, constrained by one tactic per beat",
+  "globalSchoolOwnership": false,
+  "schoolMatchupMode": "directional plus/minus 1 hostile defense pressure; no +25% damage conversion",
+  "sourceStatus": "ADAPTED_FROM_EXPLICIT_SCHOOL_CLASSES_INTO_RISE_EIGHT_FACET_ENGINE"
+}

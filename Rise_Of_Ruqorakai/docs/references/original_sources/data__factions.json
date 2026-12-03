@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "faction-iron-survey-office",
+      "name": "Iron Survey Office",
+      "type": "Dominion office",
+      "statedGoal": "Accurate maps and logistical control",
+      "playerBenefit": "Access to depots",
+      "constraint": "High suspicion after forged papers",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-independent-ferrymen",
+      "name": "Independent Ferrymen",
+      "type": "local coalition",
+      "statedGoal": "Open crossing and fair fares",
+      "playerBenefit": "Passage and witness accounts",
+      "constraint": "If trust broken, safe routes close",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-floodbank-assembly",
+      "name": "Floodbank Assembly",
+      "type": "local civic body",
+      "statedGoal": "Protect repairs from monopoly",
+      "playerBenefit": "Community labor and shelter",
+      "constraint": "Demands public accountability",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-testimony-circle",
+      "name": "Testimony Circle",
+      "type": "interprovincial witnesses",
+      "statedGoal": "Preserve names and contested histories",
+      "playerBenefit": "Corroboration and confidential testimony",
+      "constraint": "Never disclose witness identities automatically",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-rail-ward-workers",
+      "name": "Rail Ward Workers",
+      "type": "mixed allegiance guild",
+      "statedGoal": "Safe maintenance regardless of patron",
+      "playerBenefit": "Engineering and restricted access",
+      "constraint": "Dislikes sabotage that endangers workers",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-sanctuary-house",
+      "name": "Sanctuary House",
+      "type": "civic refuge",
+      "statedGoal": "Shelter without forced conversion",
+      "playerBenefit": "Recovery and mediation",
+      "constraint": "Resources limited by real donations",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-merchant-compact",
+      "name": "Merchant Compact",
+      "type": "private trade association",
+      "statedGoal": "Predictable movement and profit",
+      "playerBenefit": "Materials and transport",
+      "constraint": "Counterparties can refuse monopoly",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    },
+    {
+      "id": "faction-quiet-shore-mariners",
+      "name": "Quiet Shore Mariners",
+      "type": "maritime collective",
+      "statedGoal": "Rescue and mutual aid at sea",
+      "playerBenefit": "Charts and passage",
+      "constraint": "Trust depends on keeping crew safe",
+      "standingRange": [
+        -3,
+        3
+      ],
+      "sourceStatus": "PROPOSED_CIVIC_FACTION; not attested historical organization"
+    }
+  ]
+}

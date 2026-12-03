@@ -1,0 +1,333 @@
+{
+  "schemaVersion": "1.0.0",
+  "canonicalEnergySource": "Totoafi",
+  "couplerNote": "Direct two-element converters use a separate Dothwebia chamber; Dothwebia is never an alternative fuel. Other engine architectures still draw all work from Totoafi.",
+  "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+  "models": [
+    {
+      "id": "transport-road-hauler",
+      "name": "Totoafi Road Hauler",
+      "category": "road",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "rolling resistance + gradient + aero drag",
+      "energyStages": "traction efficiency; brake heat",
+      "variablesThatMatter": "stops/starts, mud, cargo mass",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "ramp and adjustable seat/strap capacity",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-local-tram",
+      "name": "Totoafi Tram",
+      "category": "rail",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "rolling resistance + grades + aero drag",
+      "energyStages": "regen ≤ physically recovered kinetic work",
+      "variablesThatMatter": "rail closures, coupling wear",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "platform boarding, accessible carriage",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-heavy-locomotive",
+      "name": "Totoafi Piston Railway Engine",
+      "category": "rail",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "start/stop energy + grade + rail rolling force",
+      "energyStages": "pistons/steam are intermediate work, never fuel",
+      "variablesThatMatter": "station stop load and heating",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "wheelchair-safe lift and platform boarding",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-river-ferry",
+      "name": "Totoafi River Ferry",
+      "category": "water",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "water-relative drag + signed river current",
+      "energyStages": "propeller efficiency; no free downstream engine burn",
+      "variablesThatMatter": "crosscurrent, cargo load, docking",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "boarding ramp and crew assistance",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-coastal-ship",
+      "name": "Totoafi Coastal Ship",
+      "category": "water",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "hydrodynamic resistance + wind/current",
+      "energyStages": "passive sails can reduce engine demand, not replace engine fuel",
+      "variablesThatMatter": "storms, hull fouling",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "cabin, ladder alternatives and crew support",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-skyship",
+      "name": "Totoafi Keel-Lattice Skyship",
+      "category": "sky",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "weight balanced by aerodynamic + buoyant + psionic-lattice lift + powered vertical thrust",
+      "energyStages": "lattice power + propulsive work + hotel load",
+      "variablesThatMatter": "wind speed, mass, lift margin, emergency reserve",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "boarding lift, cabin route, evac equipment",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-industrial-lift",
+      "name": "Totoafi Powered Lift",
+      "category": "fixed",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "lift mass against gravity + friction + losses",
+      "energyStages": "motor efficiency and counterweight energy credit",
+      "variablesThatMatter": "service duty cycle and loading",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "wide doors, wheelchair turn and controls",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "transport-portal-field",
+      "name": "Totoafi Portal Field Generator",
+      "category": "fixed",
+      "energySourceId": "resource-totoafi",
+      "usesPoweredEngine": true,
+      "normalConverter": "separately governed Totoafi + Dothwebia couple where direct Thundercoil design is installed",
+      "forceBudget": "normalized transfer demand + interference demand",
+      "energyStages": "powered field generator, no free Aether power",
+      "variablesThatMatter": "alignment, reserve, destination proof",
+      "playerFacingChoices": [
+        "reduce carried load",
+        "change route or delay for safety",
+        "repair degraded governor",
+        "pay fair fare when published",
+        "inspect hazard and accessibility before boarding"
+      ],
+      "accessibility": "safe surface/exit clearance and alternate route",
+      "persistentState": [
+        "fuelMass",
+        "chargeDelivered",
+        "DothwebiaService",
+        "heatDebt",
+        "durability",
+        "loadMass",
+        "inWorldTime",
+        "stopId",
+        "witnesses"
+      ],
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    }
+  ],
+  "engineeringEquations": {
+    "roadForce_N": "m_kg*a_mps2 + Crr*m_kg*g_mps2*cos(gradeRad) + m_kg*g_mps2*sin(gradeRad) + 0.5*rhoAir_kgm3*vAir_mps^2*area_m2*Cd + otherN",
+    "roadWheelPower_W": "requiredDriveForce_N * speedGround_mps",
+    "roadInputPower_W": "wheelPower_W / etaTraction; do not double count etaTraction",
+    "riverGroundSpeed_mps": "speedThroughWater_mps + signedCurrent_mps",
+    "riverTime_s": "distance_m / abs(groundSpeed_mps), error when nearly zero",
+    "riverDeliveredPower_W": "waterResistance_N * speedThroughWater_mps / etaPropeller",
+    "skyWeight_N": "mass_kg * localGravity_mps2",
+    "skyLiftAero_N": "0.5 * rhoAir_kgm3 * vAir_mps^2 * sailArea_m2 * Cl",
+    "skyBuoyancy_N": "rhoAir_kgm3 * gravity_mps2 * displacedVolume_m3 * buoyFactor",
+    "skyLatticeLift_N": "fantasyCouplingLambda * powerLattice_W / effectiveFieldVelocity_mps",
+    "skyNetVerticalForce_N": "liftAero_N + buoyancy_N + latticeLift_N + verticalThrust_N - weight_N",
+    "skyVerticalAcceleration_mps2": "skyNetVerticalForce_N/mass_kg",
+    "skyLiftReserveFraction": "(allLift_N-weight_N)/weight_N",
+    "skyCruiseDeliveredPower_W": "(drag_N+mass_kg*horizontalAcceleration_mps2+otherN)*groundSpeed_mps/etaPropulsion + latticePower_W + hotelPower_W",
+    "routeEnergy_Jeq": "sum(deliveredEnginePower_W*legDuration_s)+auxiliary_Jeq+startStop_Jeq; energy budget must not double count components",
+    "fuelMass_kg": "routeEnergy_Jeq/(energyDensity_JeqPerKg*purity*coherence*etaRelease*etaGovernor) * (1+fuelReserveFraction)",
+    "routeTime_h": "sum(distance_m/signedGroundSpeed_mps)/3600+sum(loadingAndStops_hours)",
+    "brakeRecoveredEnergy_Jeq": "min(demand, etaRegen*max(0,0.5*m_kg*(speedBefore^2-speedAfter^2)))"
+  },
+  "simulationPolicy": {
+    "noCanonRoutes": "All test scenario distances/fares are illustrative placeholders unless validated geography records exist",
+    "nonnegative": "All masses, charge and energy must remain nonnegative",
+    "capacity": "Disallow load exceeding posted payload; offer alternate plan",
+    "batteryHealth": "Dothwebia-service and converter rating throttle safe power; not a second fuel supply",
+    "reserve": "default proposed 25% fuel margin in test examples, never indistinguishable from sky lift margin",
+    "failedTrip": "offer slow trip, repair, cargo adjustment, disembark or alternate service; do not strand save silently",
+    "calendar": "Aza’ran in-world journey time is separate from real player hours",
+    "boarding": "accessibility model must be exposed by every service, never secretly assumed"
+  },
+  "workedExamples": [
+    {
+      "id": "worked-road-hauler",
+      "status": "HYPOTHETICAL_SOURCE_EXAMPLE",
+      "force_N": 5000,
+      "speed_mps": 10,
+      "hours": 4,
+      "wheelEnergy_MJeq": 720,
+      "etaTraction": 0.7,
+      "energyDensity_MJeq_kg": 20,
+      "purity": 0.9,
+      "coherence": 0.95,
+      "etaRelease": 0.75,
+      "etaGovernor": 0.85,
+      "totoafiMass_kgApprox": 94.35,
+      "with25PercentReserve_kgApprox": 117.94
+    },
+    {
+      "id": "worked-skyship-hover",
+      "status": "HYPOTHETICAL_SOURCE_EXAMPLE",
+      "mass_kg": 100000,
+      "gravity_mps2": 9.8,
+      "aerodynamicLift_N": 120000,
+      "buoyantLift_N": 50000,
+      "latticeLift_N": 780000,
+      "verticalThrust_N": 60000,
+      "netUpForce_N": 30000,
+      "upAcceleration_mps2": 0.3,
+      "fantasyLambda": 2.0,
+      "effectiveFieldVelocity_mps": 2.0,
+      "latticePower_W": 780000
+    },
+    {
+      "id": "worked-skyship-cruise",
+      "status": "HYPOTHETICAL_SOURCE_EXAMPLE",
+      "power_W": 1000000,
+      "duration_s": 14400,
+      "delivered_MJeq": 14400,
+      "energyDensity_MJeq_kg": 100,
+      "purity": 0.9,
+      "coherence": 0.95,
+      "etaRelease": 0.75,
+      "etaGovernor": 0.85,
+      "totoafiMass_kgApprox": 264.19,
+      "with25PercentReserve_kgApprox": 330.24
+    }
+  ]
+}

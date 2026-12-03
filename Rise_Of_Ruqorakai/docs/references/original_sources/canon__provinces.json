@@ -1,0 +1,393 @@
+{
+  "count": 28,
+  "snapshotLocal": "2026-11-21T01:15:00-05:00",
+  "provinces": [
+    {
+      "id": "province-aelvanyr",
+      "name": "Aelvanyr",
+      "capital": "Drakesylva",
+      "settlementCount": 6,
+      "settlements": [
+        "aelvanyr-drakesylva",
+        "aelvanyr-elarvess",
+        "aelvanyr-everwake",
+        "aelvanyr-rootmere",
+        "aelvanyr-vaelithorne",
+        "aelvanyr-wildbloom"
+      ]
+    },
+    {
+      "id": "province-kaelvorrin",
+      "name": "Kaelvorrin",
+      "capital": "Dunvyr",
+      "settlementCount": 5,
+      "settlements": [
+        "aelvanyr-faeloryn",
+        "kaelvorrin-dunvyr",
+        "kaelvorrin-mistval",
+        "kaelvorrin-silverwake",
+        "kharvathen-dorghalun"
+      ]
+    },
+    {
+      "id": "province-vaelmyrith",
+      "name": "Vaelmyrith",
+      "capital": "Eldryssar",
+      "settlementCount": 5,
+      "settlements": [
+        "aelvanyr-lunawyn",
+        "vaelmyrith-eldryssar",
+        "vaelmyrith-lunethryl",
+        "vaelmyrith-velkynwood",
+        "vaelmyrith-whispergrove"
+      ]
+    },
+    {
+      "id": "province-falthrakar",
+      "name": "Falthrakar",
+      "capital": "Nellvaris",
+      "settlementCount": 6,
+      "settlements": [
+        "aelvanyr-mythraelyn",
+        "falthrakar-nellvaris",
+        "falthrakar-brokharn",
+        "falthrakar-gorathkar",
+        "falthrakar-lithvar",
+        "marrowynd-thalmerrow"
+      ]
+    },
+    {
+      "id": "province-gruddirynn",
+      "name": "Gruddirynn",
+      "capital": "Sleakitika",
+      "settlementCount": 6,
+      "settlements": [
+        "aelvanyr-sylvarielle",
+        "gruddirynn-sleakitika",
+        "gruddirynn-umiotope",
+        "gruddirynn-wrobetopia",
+        "gruddirynn-bleosianys",
+        "nalvessir-balmire"
+      ]
+    },
+    {
+      "id": "province-aelwynora",
+      "name": "Aelwynora",
+      "capital": "Elarithen",
+      "settlementCount": 6,
+      "settlements": [
+        "aelwynora-elarithen",
+        "aelwynora-ulwyn",
+        "aelwynora-wilsara",
+        "aelwynora-yltharien",
+        "kharvathen-lorath",
+        "thalryss-dreadcurrent"
+      ]
+    },
+    {
+      "id": "province-astraevos",
+      "name": "Astraevos",
+      "capital": "Vaelunthir",
+      "settlementCount": 6,
+      "settlements": [
+        "astraevos-vaelunthir",
+        "astraevos-mythalora",
+        "astraevos-aelshoreth",
+        "astraevos-cyralune",
+        "astraevos-orithalune",
+        "astraevos-caelmyros"
+      ]
+    },
+    {
+      "id": "province-bravelyn",
+      "name": "Bravelyn",
+      "capital": "Loxvire",
+      "settlementCount": 6,
+      "settlements": [
+        "bravelyn-loxvire",
+        "bravelyn-qasvire",
+        "bravelyn-qelvandra",
+        "bravelyn-solvaryn",
+        "bravelyn-sundervale",
+        "bravelyn-xelvoryn"
+      ]
+    },
+    {
+      "id": "province-ceulrithan",
+      "name": "Ceulrithan",
+      "capital": "Gildri",
+      "settlementCount": 6,
+      "settlements": [
+        "ceulrithan-gildri",
+        "ceulrithan-cindrau",
+        "ceulrithan-turyne",
+        "ceulrithan-qovei",
+        "ceulrithan-rilvays",
+        "ceulrithan-faelith"
+      ]
+    },
+    {
+      "id": "province-drakmorren",
+      "name": "Drakmorren",
+      "capital": "Grimvald",
+      "settlementCount": 6,
+      "settlements": [
+        "drakmorren-grimvald",
+        "drakmorren-vorakmar",
+        "drakmorren-fenwyrd",
+        "drakmorren-kharrowfen",
+        "drakmorren-morvakar",
+        "kharvathen-bloodmire"
+      ]
+    },
+    {
+      "id": "province-earrorim",
+      "name": "Earrorim",
+      "capital": "Glattonica",
+      "settlementCount": 6,
+      "settlements": [
+        "earrorim-glattonica",
+        "earrorim-iciarene",
+        "earrorim-wagriolyn",
+        "earrorim-ullunor",
+        "earrorim-obriasos",
+        "earrorim-wrasserah"
+      ]
+    },
+    {
+      "id": "province-eldravire-riverrealm",
+      "name": "El'dravire Riverrealm",
+      "capital": "Lorangriel",
+      "settlementCount": 6,
+      "settlements": [
+        "el-dravire-riverrealm-lorangriel",
+        "el-dravire-riverrealm-merrinthal",
+        "el-dravire-riverrealm-murethash",
+        "el-dravire-riverrealm-yivanyr",
+        "el-dravire-riverrealm-veloraskkis",
+        "thalryss-ocevaruun"
+      ]
+    },
+    {
+      "id": "province-eldermere",
+      "name": "Eldermere",
+      "capital": "Sylvanreach",
+      "settlementCount": 6,
+      "settlements": [
+        "eldermere-sylvanreach",
+        "eldermere-oakenshire",
+        "eldermere-riverbloom",
+        "eldermere-aelgrove",
+        "eldermere-cloverfen",
+        "eldermere-faelmere"
+      ]
+    },
+    {
+      "id": "province-valerune",
+      "name": "Valerune",
+      "capital": "Cindervale Coast",
+      "settlementCount": 5,
+      "settlements": [
+        "eldermere-mossvale",
+        "kharvathen-ironwood",
+        "marrowynd-cindervale-coast",
+        "thalryss-grimwater-reach",
+        "zaltharuun-varesh-ka"
+      ]
+    },
+    {
+      "id": "province-pelvoryn",
+      "name": "Pelvoryn",
+      "capital": "Belynthar",
+      "settlementCount": 6,
+      "settlements": [
+        "eldermere-lunebriar",
+        "pelvoryn-belynthar",
+        "pelvoryn-gavaryn",
+        "pelvoryn-lysvire",
+        "pelvoryn-fensylth",
+        "zaltharuun-kethmora"
+      ]
+    },
+    {
+      "id": "province-iazethas",
+      "name": "Iazethas",
+      "capital": "Mostrerah",
+      "settlementCount": 6,
+      "settlements": [
+        "iazethas-mostrerah",
+        "iazethas-bleasacia",
+        "iazethas-streccea",
+        "iazethas-leammipa",
+        "sylvaveryn-aelmyrwald",
+        "zaltharuun-ithkazuun"
+      ]
+    },
+    {
+      "id": "province-jormaelis",
+      "name": "Jor’maelis",
+      "capital": "Mossirueth",
+      "settlementCount": 6,
+      "settlements": [
+        "jormaelis-mossirueth",
+        "jormaelis-utchmyrith",
+        "jormaelis-yirethaulor",
+        "jormaelis-limioreimn",
+        "jormaelis-rnzeuluun",
+        "jormaelis-ishvoryk"
+      ]
+    },
+    {
+      "id": "province-kharvathen",
+      "name": "Kharvathen",
+      "capital": "Kharzund",
+      "settlementCount": 6,
+      "settlements": [
+        "kharvathen-kharzund",
+        "kharvathen-zarveng",
+        "kharvathen-thornbreak",
+        "kharvathen-rivenwild",
+        "kharvathen-skarnfell",
+        "kharvathen-hethsther"
+      ]
+    },
+    {
+      "id": "province-khorvaak",
+      "name": "Khorvaak",
+      "capital": "Vorathûn",
+      "settlementCount": 5,
+      "settlements": [
+        "kharvathen-greybriar",
+        "kharvathen-wildsunder",
+        "kharvathen-thoyndor",
+        "khorvaak-vorathun",
+        "khorvaak-khazovar"
+      ]
+    },
+    {
+      "id": "province-zharvokh",
+      "name": "Zharvokh",
+      "capital": "Karag-Thûl",
+      "settlementCount": 6,
+      "settlements": [
+        "kharvathen-draskminn",
+        "zharvokh-karag-thul",
+        "zharvokh-vulkradun",
+        "zharvokh-tharvokar",
+        "zharvokh-moltharok",
+        "zharvokh-drakzhul"
+      ]
+    },
+    {
+      "id": "province-virelport",
+      "name": "Virelport",
+      "capital": "Bronzewake",
+      "settlementCount": 5,
+      "settlements": [
+        "kharvathen-pokbith",
+        "virelport-bronzewake",
+        "virelport-veilstrand",
+        "virelport-straithaven",
+        "virelport-stormgullet"
+      ]
+    },
+    {
+      "id": "province-luntharave",
+      "name": "Lun’tharavé",
+      "capital": "Auralisthra",
+      "settlementCount": 6,
+      "settlements": [
+        "luntharave-auralisthra",
+        "luntharave-seralun",
+        "luntharave-vireluna",
+        "luntharave-sylmaris",
+        "luntharave-neruvea",
+        "sylvaveryn-sylthados"
+      ]
+    },
+    {
+      "id": "province-marrowynd",
+      "name": "Marrowynd",
+      "capital": "Stormharrow",
+      "settlementCount": 6,
+      "settlements": [
+        "marrowynd-stormharrow",
+        "marrowynd-blacktide-reach",
+        "marrowynd-seawynd-hollow",
+        "marrowynd-myrkwake",
+        "marrowynd-vaelshore",
+        "marrowynd-kharrowport"
+      ]
+    },
+    {
+      "id": "province-nalvessir",
+      "name": "Nalvessir",
+      "capital": "Greenmire",
+      "settlementCount": 6,
+      "settlements": [
+        "nalvessir-greenmire",
+        "nalvessir-porthelis",
+        "nalvessir-bentharys",
+        "nalvessir-palevanna",
+        "nalvessir-frostfen",
+        "nalvessir-pellavess"
+      ]
+    },
+    {
+      "id": "province-vuelmora",
+      "name": "Vuelmora",
+      "capital": "Hyselva",
+      "settlementCount": 6,
+      "settlements": [
+        "nalvessir-briarwater",
+        "vuelmora-hyselva",
+        "vuelmora-oelnoreu",
+        "vuelmora-mornelya",
+        "vuelmora-ithmora",
+        "vuelmora-glysera"
+      ]
+    },
+    {
+      "id": "province-sylvaveryn",
+      "name": "Sylvavéryn",
+      "capital": "Vaelthyros",
+      "settlementCount": 6,
+      "settlements": [
+        "sylvaveryn-vaelthyros",
+        "sylvaveryn-elaravosk",
+        "sylvaveryn-myrvaelun",
+        "sylvaveryn-thalavaryn",
+        "sylvaveryn-vaerundell",
+        "sylvaveryn-lethyrvos"
+      ]
+    },
+    {
+      "id": "province-thalryss",
+      "name": "Thalryss",
+      "capital": "Skulltide Expanse",
+      "settlementCount": 6,
+      "settlements": [
+        "thalryss-skulltide-expanse",
+        "thalryss-leviamor",
+        "thalryss-blackwake-isles",
+        "thalryss-thalkazuun",
+        "thalryss-vorthalass",
+        "thalryss-abyrros"
+      ]
+    },
+    {
+      "id": "province-zaltharuun",
+      "name": "Zal’tharuun",
+      "capital": "Sszaruun",
+      "settlementCount": 6,
+      "settlements": [
+        "zaltharuun-sszaruun",
+        "zaltharuun-thalzuroth",
+        "zaltharuun-xalvoroq",
+        "zaltharuun-zhurakthel",
+        "zaltharuun-vaelzahara",
+        "zaltharuun-amazuul"
+      ]
+    }
+  ]
+}

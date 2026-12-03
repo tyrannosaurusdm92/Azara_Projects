@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON",
+  "records": [
+    {
+      "id": "ammo-reedknuckle-practice-arrow",
+      "name": "Reedknuckle Practice Arrow",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Training and harmless target-marking at near/reach",
+      "countermeasure": "A broad head cannot pierce armor",
+      "limitation": "Recoverable when intact",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-glassbank-survey-arrow",
+      "name": "Glassbank Survey Arrow",
+      "type": "arrow",
+      "impactModifier": 1,
+      "specialUse": "Carry a colored line to a distant visible stone for survey sighting",
+      "countermeasure": "Low strength against wind and cover",
+      "limitation": "Requires route confirmation",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-frillglass-signal-arrow",
+      "name": "Frillglass Signal Arrow",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Flash a pre-agreed colored symbol in visible air",
+      "countermeasure": "Does not reveal private thought",
+      "limitation": "Consumes one flare component",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-twine-carrier-arrow",
+      "name": "Twine-Carrier Arrow",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Carry a lightweight message string over a gap",
+      "countermeasure": "Needs secure anchor and safe empty landing",
+      "limitation": "Treat as setup, not damage",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-blunt-rescue-marker",
+      "name": "Blunt Rescue Marker",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Mark a safe footpath through low brush",
+      "countermeasure": "No effect on unwilling humanoids",
+      "limitation": "Nonlethal use only",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-silt-reading-shaft",
+      "name": "Silt-Reading Shaft",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Leave a measurable trail of disturbed silt for stream survey",
+      "countermeasure": "Water flow may erase trace",
+      "limitation": "One environmental clue",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-rope-spool-bolt",
+      "name": "Rope-Spool Bolt",
+      "type": "bolt",
+      "impactModifier": 0,
+      "specialUse": "Deliver a modest guide cord to an anchor",
+      "countermeasure": "Anchor must be tested; no bearing full passenger load",
+      "limitation": "Crossbow reload remains",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-glasswake-bolt",
+      "name": "Glasswake Bolt",
+      "type": "bolt",
+      "impactModifier": 1,
+      "specialUse": "Mark a visible conductive component for investigation",
+      "countermeasure": "Cannot disable engine or add electricity",
+      "limitation": "No automatic armor penetration",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-rivetseam-observation-bolt",
+      "name": "Rivetseam Observation Bolt",
+      "type": "bolt",
+      "impactModifier": 1,
+      "specialUse": "Expose a preexisting unsecured plate vibration on hit",
+      "countermeasure": "Fails against secured metal",
+      "limitation": "Use inquiry evidence",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-hollow-whistle-arrow",
+      "name": "Hollow-Whistle Arrow",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Send a single audible birdlike signal to known ally",
+      "countermeasure": "May alert everyone nearby",
+      "limitation": "No speech spoofing or identity impersonation",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-wake-skimming-arrow",
+      "name": "Wake-Skimming Arrow",
+      "type": "arrow",
+      "impactModifier": 0,
+      "specialUse": "Indicate water surface drift for boat navigation",
+      "countermeasure": "Requires calm visual line of sight",
+      "limitation": "Not power propulsion",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    },
+    {
+      "id": "ammo-tether-loom-bolt",
+      "name": "Tether-Loom Bolt",
+      "type": "bolt",
+      "impactModifier": 0,
+      "specialUse": "Place a non-load-bearing thread indicator across a narrow passage",
+      "countermeasure": "Cannot ensnare or trap a living target",
+      "limitation": "Repairable with real string",
+      "massUnits": 1,
+      "maxStack": 20,
+      "sourceStatus": "PROPOSED_ORIGINAL_RISE_2026_11_21_NOT_PREEXISTING_CANON"
+    }
+  ],
+  "sharedRules": {
+    "shot": "one arrow/bolt per declared firing tactic; used whether hit or miss",
+    "handling": "use existing bowcraft, intended ammunition and range",
+    "reload": "crossbows require one preparatory beat unless an existing exception says otherwise",
+    "archeryAndThundercoil": "An energized Skythread/Harbour-Latch shot separately spends Totoafi CU; these tools alone are not energy sources",
+    "recovery": "only intact reachable arrows can be recovered with a post-scene check",
+    "noInvention": "all newly proposed game-specific ammo, not historical canon names"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "status": "NEW_GAMEPLAY_DESIGN",
+  "loops": [
+    {
+      "id": "clock-and-schedules",
+      "name": "Clock and schedules",
+      "inputs": "The calendar uses 21-hour days, six-day weeks and 240-day years. NPC schedules are real input where provided, not artificial near-player teleportation.",
+      "tickRule": "Every 5-second beat advances only actors in the current locality; hourly roll-up updates distant NPCs deterministically. Source appointments override generic job templates.",
+      "exceptions": "Travel, sleep, meals, illness and household care can interrupt a schedule. Update the next event and save exact timestamp.",
+      "hardLimit": "Never apply 24-hour Earth-day math or make a business open solely because the player needs a quest."
+    },
+    {
+      "id": "work-and-livelihoods",
+      "name": "Work and livelihoods",
+      "inputs": "Employer, job site, wages, posted hours, supply inputs, health and family commitments.",
+      "tickRule": "Attendance plus required stock advances a job once per staffed shift; paid hours yield actual integer Tzorbania and documented service output.",
+      "exceptions": "Strike, tool damage, injury, weather and custody obligations change availability.",
+      "hardLimit": "A job does not earn money while unattended unless an authorized NPC actually works and stock exists."
+    },
+    {
+      "id": "markets-and-inventories",
+      "name": "Markets and inventories",
+      "inputs": "Source catalog goods, stock on hand, supplier arrival, customer demand, local dangers and source settlement size.",
+      "tickRule": "InventoryNext = max(0, stock + delivered - purchased - spoiled). Demand moves price modestly; compute base integer coins then display denominations.",
+      "exceptions": "Routes, weather, reputation and ownership can block incoming supply.",
+      "hardLimit": "Do not assign an entire 13,468-item global services catalog to every settlement."
+    },
+    {
+      "id": "households-and-care",
+      "name": "Households and care",
+      "inputs": "Legal guardians, dependent schedules, housing condition, member incomes, commitments and agreed boundaries.",
+      "tickRule": "At each day close, post care actions and food/housing consumption from real inventory and ledgers; children have individualized wellbeing.",
+      "exceptions": "Illness, travel and disputes trigger care planning; no default bad parent from time away while arrangements exist.",
+      "hardLimit": "Romance never grants guardianship and child welfare never serves as an adult romance meter."
+    },
+    {
+      "id": "personal-relationships",
+      "name": "Personal relationships",
+      "inputs": "NPC-specific memories, preferences, boundaries, motives, shared experiences and active agreements.",
+      "tickRule": "Meaningful witnessed actions adjust a bounded subset of dimensions; relationship proposals require explicit adult opt-in.",
+      "exceptions": "Boundary withdrawal, repair action and third-party impact each create dated events.",
+      "hardLimit": "No gift spam, telepathic compulsion, affection threshold or automatic polyamorous agreement."
+    },
+    {
+      "id": "rumor-and-public-information",
+      "name": "Rumor and public information",
+      "inputs": "Witness records with source tags, confidence, channel, timestamp, contradictions and privacy status.",
+      "tickRule": "Rumor spreads along actual work, family, transit and publication edges with bounded reach and decay.",
+      "exceptions": "Contradictory evidence creates an appended correction, not a rewrite.",
+      "hardLimit": "Never grant simultaneous knowledge to all 2,909 source NPCs or prove guilt by psychic inference."
+    },
+    {
+      "id": "law-and-civil-procedure",
+      "name": "Law and civil procedure",
+      "inputs": "Local government record, complaint, known legal authority, evidence, privacy rights and witness attendance.",
+      "tickRule": "Case passes allegation -> hearing -> corroboration -> ruling -> enforcement/appeal; lack of evidence may dismiss.",
+      "exceptions": "Jurisdiction and access change with faction and region.",
+      "hardLimit": "Intimidation is not valid consent; player skills cannot force a confession."
+    },
+    {
+      "id": "transportation-and-freight",
+      "name": "Transportation and freight",
+      "inputs": "Published routes, local departure clocks, fare, fuel, cargo, lift, heat, access, legal credentials.",
+      "tickRule": "Wait until a valid departure; deduct fare in integer Tzorbania; check fuel and capacity before actual trip.",
+      "exceptions": "Missed connection, quarantine, storms, fuel depletion and damaged route cause rebooking.",
+      "hardLimit": "High-ranking capital portal remains credential-gated even for wealthy civilians."
+    },
+    {
+      "id": "civic-infrastructure",
+      "name": "Civic infrastructure",
+      "inputs": "Water, public shelter, road, rail, clinic, school, power grid, repairs and annual budget.",
+      "tickRule": "Service reliability = bounded condition minus demand/storm/neglect with repairs from labor, stock and Totoafi power where relevant.",
+      "exceptions": "Bridge washout, public referendum, apprenticeship, sabotage and funding alter capacity.",
+      "hardLimit": "Any powered engine requires Totoafi, even if visually steampunk/steam driven."
+    },
+    {
+      "id": "ecology-and-resource-extraction",
+      "name": "Ecology and resource extraction",
+      "inputs": "Biome, season, population pressure, creature habitat, harvest practices, Totoafi deposits and Dothwebia springs.",
+      "tickRule": "Harvest subtracts finite stock; recovery depends on species and weather; resource extraction creates visible externalities.",
+      "exceptions": "Drought, migration, pollution and storm change routes and quest availability.",
+      "hardLimit": "Do not invent particular ore deposits or extinction as historical canon."
+    },
+    {
+      "id": "factions-and-governance",
+      "name": "Factions and governance",
+      "inputs": "Institution agenda, council rules, reputation per faction, public record, independent NPC views.",
+      "tickRule": "A faction can offer work but individual members update support from evidence and priorities; vote/contract has signed consequences.",
+      "exceptions": "Dominion service access, labor action, provincial authority and dissent alter outcomes.",
+      "hardLimit": "Faction affiliation is not a personality, a deity domain is not an alignment score."
+    },
+    {
+      "id": "historical-catastrophe-and-epilogue",
+      "name": "Historical catastrophe and epilogue",
+      "inputs": "Fixed 276 CE destruction of Belavados, character deaths/survivors, evacuation, archives and diaspora relationships.",
+      "tickRule": "Player choices determine who escapes, who remembers, what evidence survives and which bonds continue away from Belavados.",
+      "exceptions": "As the crisis approaches route availability and resources tighten by authored event chain.",
+      "hardLimit": "No player choice prevents continental destruction or permits physical return to a surviving Belavados in 289 CE."
+    }
+  ],
+  "eventTransaction": {
+    "eventId": "stable id",
+    "worldDay": 0,
+    "minuteOfDay": 0,
+    "actorIds": [],
+    "locationId": "canonical location id",
+    "beforeVersion": 0,
+    "updates": [],
+    "witnesses": [],
+    "sourceStatus": "PROPOSED",
+    "afterVersion": 1
+  },
+  "updateOrder": [
+    "time",
+    "local movement",
+    "transport and hazards",
+    "jobs and stock",
+    "services",
+    "witness and information",
+    "relationships",
+    "law and faction",
+    "quest outcomes",
+    "autosave"
+  ],
+  "simulationScale": {
+    "activeScene": "per beat",
+    "currentSettlement": "per 15 game minutes",
+    "distantSettlements": "hourly batch with aggregate determinism",
+    "globalAnnual": "never simulate future fixed historical events as mutable"
+  },
+  "formulasProposed": {
+    "availability": "sourceScheduleAllows && notInTransit && notIncapacitated && hasRequiredVenueAccess",
+    "trustDelta": "clamp(-1,1, witnessedWeightedEvent - repeatedEventPenalty) with NPC-specific value gating",
+    "rumorConfidence": "clamp(0,1, sourceEvidence*(1-distortionRate)^hops) retaining original source ID",
+    "marketStock": "max(0, stock + delivered - consumed - spoiled)",
+    "priceMinor": "max(1, round(baseMinor*(1 + clamp(-0.25,0.35, shortage + risk - competition))))",
+    "municipalBudget": "previousMinor + taxes + grants - wages - publicServices - repairs",
+    "engineEnergy": "massTotoafi * gradeDensity * purity * coherence * etaRelease * etaGovernor * etaOutput",
+    "worldTimeMinutes": "240*1260*yearIndex + 1260*dayOfYear + minuteOfDay"
+  },
+  "authorCanonGuards": [
+    "Totoafi physical energy required for all powered engines and Thundercoils",
+    "Dothwebia is separate coupler, not substitute energy",
+    "Focus and Aether never turn into free Totoafi",
+    "named historical Belavados destroyed in 276 CE",
+    "consent is separate and cannot be forced",
+    "children remain nonromantic and out of combat",
+    "npc knows only reasonably obtained information"
+  ]
+}
