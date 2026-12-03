@@ -1,0 +1,7 @@
+# Enemy intent, surrender and noncombat outcomes
+
+An opponent is a state machine, not a single aggression value. Each has `goal`, `knownFacts`, `fear`, `morale` (-3..3), `resourceNeeds`, `protectedOthers`, `escapeRoute` and `attitude`. On each beat: (1) update observations only from witnessed effects; (2) if an exit is open and morale < -1, prefer withdraw; (3) if a protected person is threatened, cover them; (4) if requested help is credible and their goal is achievable without harm, offer a bargain; (5) otherwise pick one intent from press/cover/reposition/cast/seek help. Use a seed-stable tie break among equally motivated intents. No unseen psychic knowledge is granted to an ordinary guard.
+
+**Example:** a rail foreperson who sees the player put a tool away and present a verified fault report may switch from cover to negotiation. If the player attacks unseen, the foreperson knows an attack occurred but not that the character did it until evidence appears. A storm serpent is territorial, not corrupt; creating a grounded exit can let it retreat. An echo has no surrender motive but can end when its incomplete memory is contextualized.
+
+Enemy pressure is authored from role and environment, ordinary 4–13. Match a novice against a threat with pressure 6–8, absorb 0–2, and a visible alternate route. Pressure 12–13 needs clues and a safe way to back off. Repeated victory never increases every enemy’s health; a difficult location retains its danger while time and world decisions may change its occupants.
