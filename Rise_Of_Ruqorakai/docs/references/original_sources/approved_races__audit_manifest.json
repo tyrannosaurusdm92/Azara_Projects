@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-11",
+  "files": [
+    {
+      "name": "Non_Azaaraan_Naming_Guide.docx",
+      "size_bytes": 113736
+    },
+    {
+      "name": "README.md",
+      "size_bytes": 828
+    },
+    {
+      "name": "other_peoples_naming_rules.json",
+      "size_bytes": 31482
+    },
+    {
+      "name": "TTRPG_24_Tab_Guidebook.docx",
+      "size_bytes": 48246
+    },
+    {
+      "name": "Aza_ra_All_Races_and_Mixed_Azaaraan_Heritages.txt",
+      "size_bytes": 26674
+    },
+    {
+      "name": "Non_Azaaraan_Naming_Atlas_18_Tabs.html",
+      "size_bytes": 29685
+    },
+    {
+      "name": "writer_helper_race_audit.json",
+      "size_bytes": 2496
+    },
+    {
+      "name": "Language_24_Tab_Guidebook.docx",
+      "size_bytes": 119956
+    },
+    {
+      "name": "species_physical_registry.json",
+      "size_bytes": 55017
+    },
+    {
+      "name": "Book_Series_24_Tab_Guidebook.docx",
+      "size_bytes": 46921
+    },
+    {
+      "name": "Aza_ra_All_Peoples_Approved_Appearances.docx",
+      "size_bytes": 44626
+    },
+    {
+      "name": "race_character_creator_reference.csv",
+      "size_bytes": 18360
+    },
+    {
+      "name": "MMORPG_24_Tab_Guidebook.docx",
+      "size_bytes": 47347
+    },
+    {
+      "name": "Aza_ra_Peoples_Interactive_Atlas.html",
+      "size_bytes": 45328
+    }
+  ],
+  "entry_count": 22,
+  "strict_count": 12,
+  "era_names": {
+    "Ancient": "Azh’raim",
+    "Modern": "Azrahai",
+    "exact_transition_year": "not established",
+    "species_continuity": "same people, same nine bloodlines"
+  },
+  "source_only": true,
+  "prior_integrated_builds_used_as_canon": false,
+  "physical_descriptions_approved": true,
+  "language_grammar_changed": false,
+  "file_count": 14
+}

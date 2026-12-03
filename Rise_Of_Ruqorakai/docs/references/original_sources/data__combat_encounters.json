@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "enc-dam-watch",
+      "scene": "Floodbank inspection",
+      "opponents": [
+        "creature-latchroot-colony"
+      ],
+      "hazardPressure": 6,
+      "safeAlternatives": [
+        "engineering isolate power",
+        "nature calm roots"
+      ],
+      "expectedResourceBand": "beginning: breath 8-15, aether 0-14"
+    },
+    {
+      "id": "enc-rail-yard",
+      "scene": "Rail-yard disagreement",
+      "opponents": [
+        "npc-sela-khor"
+      ],
+      "hazardPressure": 7,
+      "safeAlternatives": [
+        "negotiation with records",
+        "engineering demonstrate defect"
+      ],
+      "expectedResourceBand": "beginning or middle; no mandatory violence"
+    },
+    {
+      "id": "enc-watch-shade",
+      "scene": "Dock witness echo",
+      "opponents": [
+        "creature-night-harbor-shade"
+      ],
+      "hazardPressure": 8,
+      "safeAlternatives": [
+        "inquiry corroborate timetable",
+        "spirit quiet passage"
+      ],
+      "expectedResourceBand": "middle; weapon-only approach cannot solve testimony"
+    },
+    {
+      "id": "enc-storm-route",
+      "scene": "Sky-route hazard",
+      "opponents": [
+        "creature-stormwreath-serpent"
+      ],
+      "hazardPressure": 9,
+      "safeAlternatives": [
+        "navigation read wind",
+        "elemental grounding"
+      ],
+      "expectedResourceBand": "middle; retreat always available"
+    }
+  ]
+}
