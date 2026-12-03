@@ -1,0 +1,12 @@
+# Rituals, hybrid practice and consequence
+
+A ritual declares a bounded objective, involved consenting participants, materials, site, school ranks, estimated scenes, one specific failure consequence and an undo/repair option. Take one effort comparison only when outcome is materially uncertain; do not reroll each minute. For a two-school hybrid, use the lower focus tier of the two practiced schools, plus 1 preparation if the combination solves a real physical or social problem. Cost is the larger spell cost +2 Aether; never combine full damage from two schools. Examples: Spirit + Dream helps a willing witness compare a nightmare with a memory; Nature + Elemental builds a temporary wetland crossing but needs living roots and a safe water supply; Arcane + Holy measures the limits of a sanctuary seal. If either rank is below 4, a mentor or safe practice site is required for a joint trial, but no book unlocks it.
+
+Enchanting places one permanent etched effect on an item using one craft scene, Crafting rank 2, school rank 8, one rare reagent and a success comparison against pressure 9. On failure the item loses 2 durability and gains a repair clue; the player can safely back out beforehand. A soul-bound item or binding ritual is **not standard** because ownership and consent need author resolution. Blood and Necromancy paths can heal or protect, and their moral effects follow actual treatment of others. Unsafe coercive experiments add Exposure/Corruption condition based on observed harm; this is not a point award for simply learning mixed magic.
+
+The school matrix in `magic_interactions.json` is a complete 11×11 directional table derived from the supplied strong and weak lists; the original numerical percent modifiers are not carried into this game. Counterspell, reflection, ward, penetration and dispel procedures are specified in `Spellcasting_Rules.md`. An optional future pact or soul-imprint system must be separately approved; its absence cannot block any school’s rank advancement.
+
+
+## 23 November 2026 author revision — Pass 29
+
+Maximum two selected deity archetypes, unlimited role mixing inside that pair, all eleven independent schools. Contextual alignment friction applies only to an actual declared learning or authored renewal check: matching contested +1, defining +2, largest applicable once, never a blanket lock or instant-cast tax. See [revised disciplines integration](../magic/Pass_29_Revised_Disciplines_and_Archetypes.md) for executable scope and the exact retained source.

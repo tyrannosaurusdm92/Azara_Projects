@@ -1,0 +1,28 @@
+# Pass 26 — Applied psionic disciplines and provincial route work
+
+## Source authority
+
+The attached 21 November `psionic_abilities.json` catalogue (79 records) is preserved byte-for-byte. This pass implements bounded uses of four source records, using `Complete_Psionic_Technique_Expansion.md`, `Psionics_Telepathy_Telekinesis.md`, `Combat_Rules.md`, `Spellcasting_Rules.md`, `12_Biome_Classification_And_Fieldplay_2026-11-23.md`, the indexed settlements and the author-supplied Aza’ra historical introduction. Aza’raans retain innate subtle Uxrowo-descended capacity; other peoples use the existing introductory practice or trained Psionist eligibility. The three disciplines remain separate from the eleven schools and the five class paths. Focus is distinct from Aether, Breath and Totoafi; no psychic technique creates fuel or grants a school rank. No additional canon, unknown Hris'maa information, new actual surveyed geography, or post-276 physical travel is implied.
+
+## Main campaign — Classical Street Maps
+
+| Technique | Discipline | Required rank | Focus | Implemented effect and gate |
+|---|---|---:|---:|---|
+| Chalk-Carousel (`psi-chalk-carousel`) | Telekinetic | 0 | 1 | An indexed Navigation terrain exercise with loose mineral markers, before survey. On success, +1 preparation on that site's next Navigation survey. No damage or object creation. |
+| Memory Landmark (`psi-memory-landmark`) | Telepathic | 0 | 1 | After a personally successful local survey, records a recollection of the existing biome and check result as a sourced clue. This is not independent testimony or a historical discovery; no mind-reading. |
+| Cistern-Eddy (`psi-cistern-eddy`) | Telekinetic | 4 | 2 | After successful Wetland/Riverside survey, before the unresolved local hazard. Successful open-water exercise reduces the hazard's pressure by 1. Deep Ocean excluded; no water creation. |
+| Fracture-Premonition (`psi-fracture-premonition`) | Pattern psionics | 4 | 2 | Successfully investigate a selected mapped engineering structure before an unresolved local Navigation survey. On success, +1 preparation on that survey. No supernatural prophecy or invented structural failure. |
+
+Source range/geometry are constrained by the local exercise; the game does not simulate arbitrary metre-level targets or full combat AoE here. Proposed local marker, water and structure scenarios adapt source techniques to the existing map and fieldwork abstractions, not canon historical infrastructure. Preparation is consumed by its matching fieldwork, expires on changing zone, settlement, date or transport history, and is replaced when beginning another maintained preparation. It cannot resurrect on return. Existing preparation bonuses are capped at 2. Every technique spends Focus before the one Current draw, including failure; existing Exposure >=3 adds +1 pressure. Results use the source facet (Reason/Resolve/Awareness) + floor(discipline rank/4), pressure and signed Current. Failed casts add Exposure. The d6 visual encodes Current +3 via the existing transaction and equipped-dice bridge. Save records link consumed effects to their original source event. No free rerolls or arbitrary XP/alignment changes.
+
+## First applied milestone (proposed progression implementation)
+
+The source defines rank 0 (discovery), 4 (applied geometry), 8 (layered obstacles), 12 (regional teamwork), 16 (master), and 20 (refined reliability). It does not prescribe the exact number of witnessed exercises. Pass 26 implements the first applied milestone only: each discipline needs successful meaningful technique results at four **distinct settlements**, evidenced by a consumed preparation or recorded observation. At an indexed academy, arcane venue, guild or library, select the relevant applied challenge. Costs 2 Focus before one Current; effort = appropriate facet + floor(current rank/4) + one evidenced preparation, pressure 6 (+1 for high Exposure). On success unlocks rank 4; on failure Focus remains spent, Exposure rises and the same venue challenge cannot be repeated. This is a proposed game gate, not a canonical in-world statistic. The save records the four site IDs and committed arithmetic. Introductory practice remains unchanged, higher milestones are not automatically awarded. No book requirement, involuntary mind contact, automatic faith, class or alignment evidence.
+
+## Standalone province HTML
+
+All 28 previous HTML payloads are retained byte-for-byte as prefixes; each receives a self-contained new panel reading its own decoded source settlements and the Pass 25 biome ledger. The independent example practitioner has Reason/Resolve 6, telekinetic rank 4, telepathic rank 0, and 10 shared Focus. Choose a settlement; optionally prepare Chalk-Carousel in Navigation terrain, survey, recall successful evidence using Memory Landmark, optionally prepare Cistern-Eddy on wet terrain, and commit a hazard check. Each consumes one native Current; the deterministic local 12-token deck and results persist in browser storage. The standalone examples are not player-character saves or actual travel. They cannot grant campaign rank, XP, resources, NPC testimony, alignment, or rewards. Fracture-Premonition and mentor training are campaign-only because they rely on the selected mapped building and campaign fieldwork history.
+
+## Remaining gaps
+
+Eight of 79 technique records now have explicitly targeted campaign field effects. Advanced ranks above 4, full creature forms, multi-actor geometric psionics, consenting networks and psychic combat resistance, comprehensive reactive counterspell, and many catalogue spells are not yet fully playable. This is a controlled implementation pass, not full game acceptance.
