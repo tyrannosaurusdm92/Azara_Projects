@@ -127,7 +127,9 @@ function blankCreator(){
  return true;
 }
 function restrictCreatorClasses(doc){
- const deity=doc.getElementById('deity'),choices=doc.getElementById('characterClass');if(!deity||!choices)return;
+ const deity=doc.getElementById('deity'),choices=doc.getElementById('characterClass');if(!deity||!choices||deity.options.length<2)return;
+ if(doc.__rrPlayableClassesFiltered)return;
+ doc.__rrPlayableClassesFiltered=true;
  const allowedDeities=new Set(D.deity_classes.records.map(c=>c.deityId));
  const allowedPaths=new Set(D.class_paths.records.map(p=>p.id));
  for(const option of [...deity.options])if(option.value&&!allowedDeities.has(option.value))option.remove();
@@ -199,5 +201,5 @@ window.addEventListener('message',e=>{
  if(e.data?.type==='RR_ORIGINAL_SHEET_NEW')window.RR_BRIDGE?.toast?.('This sheet is linked to your campaign. Start a new journey from the title screen instead.');
 });
 window.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded&&container){expanded=false;const w=container.querySelector('#authored-sheet-wrap');w?.classList.remove('expanded');document.body.classList.remove('original-sheet-expanded');const btn=container.querySelector('#authored-sheet-expand');if(btn)btn.textContent='Expand the character sheet';}});
-window.RR_ORIGINAL_SHEET={mount,mountCreator,sync,payload,creatorSnapshot,resetCreator,setCreatorAxes,creatorDiceCollection,setCreatorDiceCollection,get iframe(){return frame;},get creatorIframe(){return draftFrame;}};
+window.RR_ORIGINAL_SHEET={mount,mountCreator,sync,payload,creatorSnapshot,resetCreator,setCreatorAxes,creatorDiceCollection,setCreatorDiceCollection,restrictCreatorClasses,get iframe(){return frame;},get creatorIframe(){return draftFrame;}};
 })();
