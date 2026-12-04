@@ -15,7 +15,17 @@ try{
  await page.evaluate(()=>window.RRQ_CLOUD.openDialog());await page.locator('#rrq-account-dialog[open]').waitFor();assert((await page.locator('#rrq-account-dialog').innerText()).includes('Sign in or create an account'));await page.evaluate(()=>document.getElementById('rrq-account-dialog').close());console.log('PASS account dialog in guest mode; no email sent');
  await page.evaluate(()=>document.getElementById('new-game').click());await page.waitForFunction(()=>{const e=document.getElementById('creator-screen');return e&&!e.hidden&&getComputedStyle(e).display!=='none'},{},{timeout:30000});console.log('PASS character creation opened');
  await page.goto(url+'assets/atlas/atlas.html',{waitUntil:'domcontentloaded',timeout:90000});await page.waitForFunction(()=>Array.isArray(window.PROVINCE_SETTLEMENT_ATLAS)&&window.PROVINCE_SETTLEMENT_ATLAS.length===28,{},{timeout:30000});console.log('PASS continental atlas 28 provinces');
- const links=await page.evaluate(()=>{const out=[];for(const pin of document.querySelectorAll('[data-province]')){pin.click();for(const a of document.querySelectorAll('#settlement-links a'))out.push(a.href);document.getElementById('close-dialog').click();}return [...new Set(out)];});assert.equal(links.length,189);assert(links.every(p=>p.startsWith(url+'assets/game/')));const checks=await Promise.all(links.map(x=>context.request.head(x)));assert(checks.every(r=>r.ok()));console.log('PASS all 189 settlement navigation URLs');
+
+ const links=[];
+ for(let n=1;n<=28;n++){
+   await page.evaluate(n=>{location.hash='province='+n},n);
+   await page.waitForFunction(n=>document.getElementById('province-picker')?.value===String(n),n,{timeout:15000});
+   links.push(...await page.locator('a[data-settlement-key]').evaluateAll(as=>as.map(a=>a.href)));
+ }
+ assert.equal(new Set(links).size,189);assert(links.every(p=>p.startsWith(url+'assets/game/')));
+ for(let i=0;i<links.length;i+=12){const checks=await Promise.all(links.slice(i,i+12).map(x=>context.request.head(x)));assert(checks.every(r=>r.ok()));}
+ console.log('PASS all 189 settlement navigation URLs from actual rendered atlas');
+
 
  await page.goto(url+'assets/game/Aelvanyr_Drakesylva.html',{waitUntil:'domcontentloaded',timeout:90000});await page.waitForFunction(()=>window.FixedProvince?.settlement,{},{timeout:90000});assert.equal(await page.evaluate(()=>window.FixedProvince.settlement.id),'aelvanyr-drakesylva');assert(await page.locator('#map svg').count());console.log('PASS settlement archive decoded and map initialized');
  await page.evaluate(()=>document.getElementById('openChronicle').click());await page.waitForFunction(()=>[...document.querySelectorAll('iframe')].some(f=>{try{return !!f.contentWindow.RuqorakaiChronicle}catch{return false}}),{},{timeout:30000});console.log('PASS standalone settlement Chronicle using WASM calendar');

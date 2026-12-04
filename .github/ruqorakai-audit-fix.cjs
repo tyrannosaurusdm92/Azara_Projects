@@ -25,6 +25,12 @@ for(const p of before){
  if(p==='docs/guides/project/MASTER_ARCHITECTURE_VALIDATION.txt')continue; // historical migration evidence, not a live manifest
  const old=read(p);let s=rewrite(old);
  if(moves.has(p))s=s.replace(/(\bhref=["'])atlas\.html(?=[?#"'])/g,'$1../atlas/atlas.html');
+ if(p==='assets/atlas/atlas.html'){
+  let count=0;
+  s=s.replace(/("(?:href|page)":")([^"]+\.html)"/g,(all,prefix,file)=>{const old='assets/atlas/'+file;if(!moves.has(old))return all;count++;return prefix+'../game/'+P.basename(moves.get(old))+'"';});
+  assert.equal(count,378,'active atlas inline page and href records');
+ }
+
  if(p==='script/js/atlas/atlas.js'){
   const anchor="a.href=encodeURI(s.page.split('/').pop())";assert(s.includes(anchor));s=s.replace(anchor,"a.href=encodeURI('../game/'+s.page.split('/').pop())");
  }
