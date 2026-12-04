@@ -243,7 +243,17 @@
    syncLineageOptions();renderCategory();drawAll();
  }
  // Native application integration: ownership and unlocks should be granted only by trusted gameplay code.
+
+ function studioMotion(){const m=S.motion||{};return {direction:['front','back','left','right'].includes(m.direction)?m.direction:'front',phase:Math.max(0,Math.min(3,Math.trunc(Number(m.phase)||0))),mode:['walk','flight','swim'].includes(m.mode)?m.mode:'walk'};}
+ function studioAppearance(p){if(!p||typeof p!=='object')return false;const next={...S.appearance};if(PRESENTATIONS.includes(p.presentation))next.presentation=p.presentation;for(const [k,max] of Object.entries({skinTone:2,hairStyle:4,hairColor:4,eyeColor:4,facialHair:3})){if(Number.isInteger(p[k])&&p[k]>=0&&p[k]<=max)next[k]=p[k];}if(JSON.stringify(next)!==JSON.stringify(S.appearance)){S.appearance=next;persist();}return true;}
+ function studioMotionSet(direction,phase,mode){if(!['front','back','left','right'].includes(direction)||!['walk','flight','swim'].includes(mode)||!Number.isInteger(phase)||phase<0||phase>3)return false;S.motion={direction,phase,mode};S.formFrame=phase;persist();return true;}
+ function studioRestore(v){if(!v||typeof v!=='object')return false;if(effectiveLineages().some(x=>x.id===v.lineage))S.lineage=v.lineage;for(const [k,max] of Object.entries({variant:7,pose:23,raceSpriteIndex:431,formFrame:23})){if(Number.isInteger(v[k])&&v[k]>=0&&v[k]<=max)S[k]=v[k];}if(typeof v.environment?.inWater==='boolean')S.environment.inWater=v.environment.inWater;studioAppearance(v.appearance);if(v.motion)studioMotionSet(v.motion.direction,v.motion.phase,v.motion.mode);persist();return true;}
+ function studioVisuals(chosen,soulForm,unlockedIds){const next={},before=JSON.stringify([S.equipped,S.soulForm,S.learned]);const known=Object.create(null);for(const id of Array.isArray(unlockedIds)?unlockedIds:[]){const it=ITEM.get(id);if(it&&isAbility(it)){known[id]=true;known[formId(id)]=true;}}S.learned=known;S.soulForm=innate()&&ITEM.get(formId(soulForm))?.form_eligible?formId(soulForm):'';for(const [slot,id] of Object.entries(chosen||{})){const it=ITEM.get(id)||ITEM.get(formId(id));if(!it)continue;if(isForm(it)){if(canEquipForm(it))next.form=formId(it.id);}else if(it.slot===slot||slot==='weapon'&&it.category==='weapons'){next[it.slot]=it.id;}}S.equipped=next;if(before!==JSON.stringify([S.equipped,S.soulForm,S.learned]))persist();return true;}
+ function studioContext(){const f=window.RuqorakaiCharacterSheet?.getSnapshot?.()?.fields||{};return {name:String(f.characterName||f.name||''),lineage:S.lineage,shapeshiftClass:classEligible(),presentation:S.appearance.presentation,appearance:{...S.appearance},motion:studioMotion(),inWater:S.environment.inWater};}
+ function studioRender(canvas){if(!canvas)return false;draw(canvas);return canvas.dataset.renderState==='ready';}
+
  window.RuqorakaiAvatar={
+   getCharacterContext:studioContext,applyStudioVisuals:studioVisuals,renderStudio:studioRender,setAppearancePatch:studioAppearance,setMotion:studioMotionSet,restoreCampaignAppearance:studioRestore,getLegacyState:()=>JSON.parse(JSON.stringify(S)),equippedContactSheet:()=>null,
    getState:()=>JSON.parse(JSON.stringify(S)),
    setOwnedItem,setLearnedAbility,equip,unequip,setPresentation,
    setLineage:id=>{if(!effectiveLineages().some(x=>x.id===id))return false;S.lineage=id;syncCharacterOptions();return true;},
