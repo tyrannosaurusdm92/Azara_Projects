@@ -3,7 +3,7 @@
 ## Authority and scope
 
 - `docs/references/School-Based Magic Disciplines - Revised(1).txt`, 23 November 2026, §8.3 REASSIGNMENT; the exact author text remains intact. Two concurrently selected archetypes, five independently available roles each, 11 independent schools.
-- `Class_Trials_and_Retirement.md`, `Character_Creation_Rules.md` (eight-facet ancestry budget), `json/racial_starting_profiles.json`, `json/attributes.json`, `json/spells.json`, `Spell_Catalogue.md`, and `Spellcasting_Rules.md` govern the mechanical adaptation. The dated author revision and the eight-facet ancestry rules supersede older incompatible creation numbers.
+- `Class_Trials_and_Retirement.md`, `Character_Creation_Rules.md` (eight-facet ancestry budget), `json/avatar/racial_starting_profiles.json`, `json/game/attributes.json`, `json/game/spells.json`, `Spell_Catalogue.md`, and `Spellcasting_Rules.md` govern the mechanical adaptation. The dated author revision and the eight-facet ancestry rules supersede older incompatible creation numbers.
 - The author’s 213 CE campaign start, fixed 276 CE destruction, 75 CE Dominion emergence, no book-gated progress, no compulsory faith, and fixed history remain unchanged. No new named historical location or creature is asserted.
 
 ## Reconsider Training

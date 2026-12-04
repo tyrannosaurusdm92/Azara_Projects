@@ -4,7 +4,7 @@ Active playable sprites combine separately generated front and turnaround source
 
 All 57 weapons and two shields have bodyless directional WebP sheets. Thundercoils use distinct generated designs; some ordinary weapon cutouts adapt catalog icon art. The runtime attaches the chosen grip to the selected hand and flattens the body, armor, weapon and offhand shield into the preview or downloadable contact sheet. Body armor selects one of four illustrated outfit silhouettes; item-specific trim is applied during composition.
 
-The 372 creature sheets use the 31 generated description-led bestiary turnaround source grids. A named creature has its own front/side/back source cells; flight and swim rows are populated by capability. Sparse descriptions required visual interpretation rather than new canon. `json/bestiary_gallery.json` maps every record to its current sheet. Source grids are authoring material; the distributed game needs only the compact runtime WebPs and their offline JS payloads.
+The 372 creature sheets use the 31 generated description-led bestiary turnaround source grids. A named creature has its own front/side/back source cells; flight and swim rows are populated by capability. Sparse descriptions required visual interpretation rather than new canon. `json/avatar/bestiary_gallery.json` maps every record to its current sheet. Source grids are authoring material; the distributed game needs only the compact runtime WebPs and their offline JS payloads.
 
 Spell, psionic and other ability effects use the existing `assets/images/avatar_fitted/` and `assets/images/effect_overlays/` art. The package's source notes recorded the following effects material:
 

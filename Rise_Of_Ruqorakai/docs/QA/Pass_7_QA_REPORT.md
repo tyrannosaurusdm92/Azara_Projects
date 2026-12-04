@@ -4,9 +4,9 @@ This report covers the new Field Operations slice added to the full user-provide
 
 | Area | Result | Verification |
 |---|---|---|
-| Existing Pass 5 regression | PASS | `node docs/QA/Pass_5_Regression.cjs` |
-| Existing Pass 6 regression | PASS | `node docs/QA/Pass_6_Regression.cjs` |
-| New faction operation regression | PASS | `node docs/QA/Pass_7_Regression.cjs`: 12 operations, 36 phases, 84 options, geographic and branch gates, one-time choices, diagnostic help/mistakes, saved evidence, origin/check and continuity |
+| Existing Pass 5 regression | PASS | `node script/js/game/qa__Pass_5_Regression.cjs` |
+| Existing Pass 6 regression | PASS | `node script/js/game/qa__Pass_6_Regression.cjs` |
+| New faction operation regression | PASS | `node script/js/game/qa__Pass_7_Regression.cjs`: 12 operations, 36 phases, 84 options, geographic and branch gates, one-time choices, diagnostic help/mistakes, saved evidence, origin/check and continuity |
 | GitHub code licenses | PASS | Existing MIT / ISC vendor notices present; no unlicensed GitHub code or media added; extra riddlebox repo separately verified MIT but no source copied |
 | Data and scripts | PASS | All JSON parsed; `node --check` for all game scripts and tests |
 | Source geography/canon | PASS | Every new case references an indexed site/province, source status marks fiction, no new schools or settlement IDs, 276 CE post-destruction travel remains barred |

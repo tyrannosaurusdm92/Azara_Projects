@@ -1,0 +1,133 @@
+{
+  "name": "Rise of Ruqorakai — The Living Chronicle",
+  "releaseDate": "2026-11-20",
+  "status": "NEW_GAME_DESIGN",
+  "authority": "Rise_of_Ruqorakai_Class_Integrated_Documentation_2026-11-20(2).zip",
+  "sourceProjects": [
+    {
+      "id": 1,
+      "name": "legacy strategy",
+      "retained": [
+        "schematic province index",
+        "local civic development",
+        "resource decisions"
+      ],
+      "excluded": [
+        "foreign kingdoms",
+        "army AI",
+        "React build"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "legacy pixel RPG",
+      "retained": [
+        "tilemap exploration",
+        "terrain collisions",
+        "selected sprite decorations"
+      ],
+      "excluded": [
+        "external PIXI/jQuery",
+        "independent monster statistics"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "legacy text RPG",
+      "retained": [
+        "merchant",
+        "goods and inventory interface"
+      ],
+      "excluded": [
+        "dragon boss",
+        "legacy weapon/XP formulas"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "legacy battle RPG",
+      "retained": [
+        "hero/opponent stage visual"
+      ],
+      "excluded": [
+        "alternate-turn combat engine",
+        "franchise audio and art"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "legacy visual novel combat",
+      "retained": [
+        "branching witness conversations",
+        "source memory"
+      ],
+      "excluded": [
+        "Gehenna pantheon",
+        "linear boss combat"
+      ]
+    }
+  ],
+  "systems": {
+    "localMap": {
+      "width": 17,
+      "height": 11,
+      "movement": "grid BFS or one adjacent step",
+      "breathPerSteps": 6,
+      "canonicalGeography": false
+    },
+    "commerce": {
+      "unit": "copper",
+      "catalogueSource": "json/game/weapons.json etc",
+      "proposedPrices": [
+        "starter-rations",
+        "item-riveted-patch",
+        "item-shelter-cord"
+      ],
+      "resaleFraction": 0.5
+    },
+    "civicProjects": [
+      {
+        "id": "crossing",
+        "priceCopper": 12,
+        "facet": "reason",
+        "skill": "engineering",
+        "pressure": 6
+      },
+      {
+        "id": "pantry",
+        "priceCopper": 8,
+        "facet": "awareness",
+        "skill": "fieldcraft",
+        "pressure": 5
+      },
+      {
+        "id": "records",
+        "priceCopper": 10,
+        "facet": "reason",
+        "skill": "inquiry",
+        "pressure": 6
+      }
+    ],
+    "dialogueActors": [
+      "scribe",
+      "trader",
+      "steward"
+    ],
+    "provinceBoard": {
+      "rows": 4,
+      "columns": 7,
+      "canonicalGeography": false
+    }
+  },
+  "saveExtension": "unified.version 1",
+  "historicalBoundaryCE": 276,
+  "uiAssets": [
+    "legacy_tree5.png",
+    "legacy_tree6.png",
+    "legacy_bush1.png",
+    "legacy_bush2.png",
+    "legacy_rock1.png",
+    "legacy_chest.png",
+    "legacy_flower1.png"
+  ]
+}

@@ -1,6 +1,6 @@
 # Psionic disciplines: second-pass technique dossiers
 
-**Source status:** All entries below are ORIGINAL PROPOSED GAME MECHANICS, not approved historic lore or a working runtime. The earlier 79 records remain intact. The complete machine-readable effects are in `docs/references/data/psionic_abilities.json` (short-path mapping in `docs/FILE_MAP.json`).
+**Source status:** All entries below are ORIGINAL PROPOSED GAME MECHANICS, not approved historic lore or a working runtime. The earlier 79 records remain intact. The complete machine-readable effects are in `json/game/reference__data__psionic_abilities.json` (short-path mapping in `json/game/guide__FILE_MAP.json`).
 
 ## Shared action and cost contract
 

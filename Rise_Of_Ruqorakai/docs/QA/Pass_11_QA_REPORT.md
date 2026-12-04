@@ -14,8 +14,8 @@
 
 ## What changed
 
-1. `script/js/appearance_catalog.js`, `json/approved_appearance_catalog.json`: 16 selectable founding species and six documented mixed ancestries with approved base descriptions, existing forms/bloodlines, parentage relationships, and source-derived appearance details. Mixed identities remain **heritages, not new species**. Do not promote unresolved race-approval statuses to new canon.
-2. `script/js/appearance_sheet.js`: attaches appearance form, feature and additional-detail dropdowns to the full author-designed character sheet. Changes update its existing large description field and its retained game snapshot. The script filters available mixed heritage to those that include the selected founding species in the official parental ancestry list. Changing the founding species clears incompatible mixed heritage and outdated appearance text.
+1. `script/js/app/appearance_catalog.js`, `json/avatar/approved_appearance_catalog.json`: 16 selectable founding species and six documented mixed ancestries with approved base descriptions, existing forms/bloodlines, parentage relationships, and source-derived appearance details. Mixed identities remain **heritages, not new species**. Do not promote unresolved race-approval statuses to new canon.
+2. `script/js/app/appearance_sheet.js`: attaches appearance form, feature and additional-detail dropdowns to the full author-designed character sheet. Changes update its existing large description field and its retained game snapshot. The script filters available mixed heritage to those that include the selected founding species in the official parental ancestry list. Changing the founding species clears incompatible mixed heritage and outdated appearance text.
 3. Race selection, when starting from an unallocated blank sheet, fills a rules-valid **20-point balanced eight-facet allocation** (3 on the first four facets and 2 on the remaining four). This is an **accessibility/default allocation, not racial aptitude or a species bonus**, and the player may redistribute it within the documented 1–4 creation caps. The neutral starting background `Independent investigator` and independent `Traveling or caravan household` upbringing are initial editable suggestions only, not ancestry-based occupational rules or historical population claims. The sheet's backstory/appearance fields update from selections.
 4. Character creation locks the campaign to **Rise of Ruqorakai** and the period to **Classical Era · 213 CE**. During play, the era field reflects the live in-world date but cannot be freely overwritten.
 5. Earned personal titles are not selectable during creation; no write-in path remains for high-status jobs/titles or campaign and era. The roleplay honorific/form-of-address menus filter royal, noble, academic/medical ranks and restricted offices. Starting background is limited to the eight pre-existing ordinary backgrounds. Validation also rejects forged/injected invalid mixed ancestry, campaign, era, or title data.
@@ -47,10 +47,10 @@
 From `Rise of Ruqorakai/`, with Node and Python+Playwright installed **for development only**:
 
 ```
-node docs/QA/Pass_5_Regression.cjs
-node docs/QA/Pass_6_Regression.cjs
-node docs/QA/Pass_7_Regression.cjs
-node docs/QA/Pass_8_Regression.cjs
+node script/js/game/qa__Pass_5_Regression.cjs
+node script/js/game/qa__Pass_6_Regression.cjs
+node script/js/game/qa__Pass_7_Regression.cjs
+node script/js/game/qa__Pass_8_Regression.cjs
 python docs/QA/Pass_9_Regression.py
 python docs/QA/Pass_10_Browser_Regression.py
 python docs/QA/Pass_11_Browser_Regression.py

@@ -18,7 +18,7 @@
 
 | Test | Status | Evidence |
 | --- | --- | --- |
-| Node Pass 13 deterministic source and creation contract test | **PASS** | `node docs/QA/Pass_13_Regression.cjs`: all 22 ancestry entries and all 40 forms; balanced grants; subtype overrides; valid parentage; Tideborn guard; legacy save compatibility |
+| Node Pass 13 deterministic source and creation contract test | **PASS** | `node script/js/game/qa__Pass_13_Regression.cjs`: all 22 ancestry entries and all 40 forms; balanced grants; subtype overrides; valid parentage; Tideborn guard; legacy save compatibility |
 | Chromium Pass 13 interactive browser regression | **PASS** | `python docs/QA/Pass_13_Browser_Regression.py`: original full sheet, actual changes and selectors, class/origin selection, creation, new save validation, tamper rejection, school practice +1 vs non-preferred +0, local telemetry, zero browser errors |
 | 390px mobile Chromium flow | **PASS** | Creation sheet and ancestry grant; zero horizontal document overflow |
 | Existing Node Pass 5, 6, 7, 8, 12 test suites | **PASS** | Existing test scripts unchanged |

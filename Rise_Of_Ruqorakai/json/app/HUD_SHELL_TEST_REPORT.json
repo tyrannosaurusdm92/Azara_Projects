@@ -1,0 +1,27 @@
+{
+  "status": "static-validation-passed",
+  "browserExecution": "Not completed: Chromium administrator policy denied navigation to both file:// and localhost HTTP in this environment.",
+  "physicalHtmlFiles": 1,
+  "logicalHudRoutes": 23,
+  "physicalHudPanels": 22,
+  "originalFilesRetained": 354,
+  "modifiedOriginalFiles": [
+    "index.html",
+    "script/js/game/chronicle.js",
+    "style/avatar/character-sheet-03.css",
+    "style/app/hud-integration.css",
+    "style/app/wallpaper.css"
+  ],
+  "newFiles": [
+    "assets/app/steampunk_wallpaper.jpg",
+    "docs/guides/technical/HUD_SHELL_INTEGRATION.md",
+    "json/app/hud-shell.json",
+    "script/js/app/hud-chronicle-host.js",
+    "script/js/app/hud-shell.js",
+    "style/app/hud-shell.css"
+  ],
+  "wallpaperBytes": 121267,
+  "allJsonParsed": true,
+  "entryScriptAndStylePathsVerified": true,
+  "pass32Integrated": false
+}

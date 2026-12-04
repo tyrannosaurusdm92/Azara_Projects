@@ -23,14 +23,14 @@
 | JSON syntax | **PASS** | 119 JSON source files parse. |
 | Province source preservation | **PASS** | 28 original HTMLs preserved as byte-identical prefixes to their appended Pass 24 panel. |
 | Dice asset preservation | **PASS** | 32/32 dice asset files SHA256-identical to the Pass 23 baseline. |
-| Credits preservation | **PASS** | `assets/code/Belavados_End_Credits.html` identical to the user-supplied 4,537,511-byte HTML. |
+| Credits preservation | **PASS** | `assets/game/Belavados_End_Credits.html` identical to the user-supplied 4,537,511-byte HTML. |
 | Real direct `file://` double-click launch | **UNVERIFIED** | Browser automation executes an in-memory offline harness because the sandbox forbids local file navigation. |
 | Entire 28-dossier dynamic browser pass | **PARTIAL** | One source-decoded Aelvanyr HTML checked dynamically; all 28 statically verified. |
 | Full RPG/66-spell/20-technique functionality | **INCOMPLETE** | Many source-defined systems still require implementation. |
 
 ## How to play / inspect
 
-Extract the Pass 24 TAR.GZ preserving `Rise of Ruqorakai/` and open `Rise of Ruqorakai/index.html` in a modern browser (or use a local offline file server if your browser blocks local-file loading). The original character sheet supports equipping the source 3D matte sets and every committed Current check uses the saved deck. In **Classical streets**, open a province dossier and export field notes; then use **Import independent dossier notes** there to archive those notes in the main campaign (read-only, no rewards). In `assets/code/locations/<province>.html`, the new two-location response study appears beneath the existing fieldwork and engine panels. The ending remains loose in `assets/code/Belavados_End_Credits.html`, invoked by the existing in-game 276 CE finale control.
+Extract the Pass 24 TAR.GZ preserving `Rise of Ruqorakai/` and open `Rise of Ruqorakai/index.html` in a modern browser (or use a local offline file server if your browser blocks local-file loading). The original character sheet supports equipping the source 3D matte sets and every committed Current check uses the saved deck. In **Classical streets**, open a province dossier and export field notes; then use **Import independent dossier notes** there to archive those notes in the main campaign (read-only, no rewards). In `assets/atlas/locations/<province>.html`, the new two-location response study appears beneath the existing fieldwork and engine panels. The ending remains loose in `assets/game/Belavados_End_Credits.html`, invoked by the existing in-game 276 CE finale control.
 
 ## Known limitations
 

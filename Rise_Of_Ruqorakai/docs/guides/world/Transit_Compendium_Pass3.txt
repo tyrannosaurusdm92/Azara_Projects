@@ -14,7 +14,7 @@ The latest author correction supersedes every incompatible older statement. Azaâ
 
 The supplied graph has capital portals only; no additional large-city designation has been supplied. Do not invent one. The 200 km screening value used to revise inherited caravan and ferry proposals is an editorial modeling assumption, not a canonical numerical boundary. Short rail legs may be stops on long-distance land services. All proposed routes require geography/corridor confirmation, especially islands and water crossings.
 
-Use `json/transport/pass3_transit_rules.json`, `json/routes.json.gz`, `json/transport/settlement_transit_nodes.json`, and the recalculated itinerary tables as current transport references. Older source extracts and historical QA may contain superseded assumptions.
+Use `json/atlas/transport__pass3_transit_rules.json`, `json/atlas/routes.json.gz`, `json/atlas/transport__settlement_transit_nodes.json`, and the recalculated itinerary tables as current transport references. Older source extracts and historical QA may contain superseded assumptions.
 
 The station clock is 21 hours per day, six days per week. Public path estimates use half the mean headway per leg. Preserve six-coin 10:1 conversion (Tzorbania through Mahovia), inventory, party, relationships and quest state. All powered engines use Totoafi. Cash-register backs face away from the player; ticketing cannot grant portal eligibility. The three moons supply natural light; there is no sun. Gods actively walk the world. No post-radiation infrastructure in the playable era.
 

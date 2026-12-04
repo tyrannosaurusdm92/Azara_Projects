@@ -2,7 +2,7 @@
 
 ## Authority and scope
 
-The binding rules come from `Advanced_Magic_and_Rituals.md`, `Spellcasting_Rules.md`, `Eleven_Schools.md`, `../combat/Damage_and_Mitigation.md`, `../items/Enchantments_and_Relics.md`, `json/enchantments.json`, `json/magic_interactions.json`, and the Silt Lance record in `json/spells.json`. The attached transport revision additionally contains the expanded 123-spell reference catalogue (including additional creature-form and supplemental records); its original reference is retained in the Library source overlay. This pass does not reduce that reference to the 66-record executable base. The source Silt Lance fields used here agree with the expanded record. The proposed training fixture, local rare-grit supply, prices, and site assignments are NEW_GAME_DESIGN, not established history or additions to any author-approved species.
+The binding rules come from `Advanced_Magic_and_Rituals.md`, `Spellcasting_Rules.md`, `Eleven_Schools.md`, `../combat/Damage_and_Mitigation.md`, `../items/Enchantments_and_Relics.md`, `json/game/enchantments.json`, `json/game/magic_interactions.json`, and the Silt Lance record in `json/game/spells.json`. The attached transport revision additionally contains the expanded 123-spell reference catalogue (including additional creature-form and supplemental records); its original reference is retained in the Library source overlay. This pass does not reduce that reference to the 66-record executable base. The source Silt Lance fields used here agree with the expanded record. The proposed training fixture, local rare-grit supply, prices, and site assignments are NEW_GAME_DESIGN, not established history or additions to any author-approved species.
 
 ## Guarded Margin — permanent body armor etching
 
@@ -25,4 +25,4 @@ Each of the 28 original standalone province HTML files retains its full previous
 
 ## Remaining scope
 
-The new counterspell resolver is tested for this specific single-target hostile spell encounter; general enemy spell AI, control-duration counters, explicit reflecting techniques, additional permanent enchantments and all higher-rank psionic and creature-form interactions are not complete. The final Belavadós destruction remains the fixed 276 CE conclusion; the authored credits HTML remains at `assets/code/Belavados_End_Credits.html` unchanged.
+The new counterspell resolver is tested for this specific single-target hostile spell encounter; general enemy spell AI, control-duration counters, explicit reflecting techniques, additional permanent enchantments and all higher-rank psionic and creature-form interactions are not complete. The final Belavadós destruction remains the fixed 276 CE conclusion; the authored credits HTML remains at `assets/game/Belavados_End_Credits.html` unchanged.

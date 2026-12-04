@@ -24,9 +24,9 @@ Second Line, Unseat, Untie Hand, Split Reach, Rider Line, Strain Cut. They need 
 
 ## File ownership and migration
 
-- Main game scripts: `script/js/combat.js`, `script/js/app.js`, `script/js/rules.js`, `script/js/validation.js`.
-- Equipped dice renderer: `script/js/dice_reliquary.js`; `assets/dice/**` **unchanged**.
-- Standalone provinces: `assets/code/locations/*.html` (28); reusable exact panel source: `script/js/province_study_pass21.js`.
-- Authored finale: `assets/code/Belavados_End_Credits.html` (linked from `script/js/dominion.js` **after** destruction, 276 CE).
+- Main game scripts: `script/js/game/combat.js`, `script/js/app/app.js`, `script/js/game/rules.js`, `script/js/app/validation.js`.
+- Equipped dice renderer: `script/js/game/dice_reliquary.js`; `assets/dice/**` **unchanged**.
+- Standalone provinces: `assets/atlas/locations/*.html` (28); reusable exact panel source: `script/js/atlas/province_study_pass21.js`.
+- Authored finale: `assets/game/Belavados_End_Credits.html` (linked from `script/js/game/dominion.js` **after** destruction, 276 CE).
 
 No stable source IDs changed. If updating an earlier Pass, copy changed scripts with their compatible entire game rather than blindly replacing unrelated older versions. The source transport archive contains these patches and original documentation, but does not by itself constitute the entire offline game; use the full Pass 21 TAR.GZ for the playable build.

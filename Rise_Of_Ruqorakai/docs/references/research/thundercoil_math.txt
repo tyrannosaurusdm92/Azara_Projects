@@ -1319,7 +1319,7 @@ PRIMARY ATTACHED SOURCES USED
 
 1. `Belavados_Ichor_Math_Compendium.docx.txt` (the uploaded legacy source to be rewritten). Supplied 1,174-line Ichor/Thundercoil/skyship framework, including cells, jets, heat, grid, and original engineering equations. Its theology and D&D compatibility are superseded here.
 2. `Rise_of_Ruqorakai_Documentation_Expanded_Psionics_Races_Families_2026-11-21(2).zip`:
-   • `docs/guides/resources/Resource_Guide.md` and `docs/references/game_data/resources.json` (Dothwebia entry).
+   • `docs/guides/project/resources__Resource_Guide.md` and `docs/references/game_data/resources.json` (Dothwebia entry).
    • `docs/guides/combat/Combat_Rules.md`, `Damage_and_Mitigation.md`, `Techniques_and_Conditions.md`.
    • `docs/guides/equipment/Weapon_Catalogue.md`, `Supplemental_Weapons_and_Armor.md`, `Upgrades_and_Equipment.md`.
    • `docs/guides/items/Alchemy_and_Potions.md`, `Inventory_and_Trade.md`.

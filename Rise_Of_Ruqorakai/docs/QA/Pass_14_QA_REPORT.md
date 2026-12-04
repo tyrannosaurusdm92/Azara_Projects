@@ -13,7 +13,7 @@
 5. **Older saves migrated explicitly.** Saves without `calendarVersion` are read under the previous 365-day prototype constraint, then converted by preserving the CE year and the **fractional position in the old year** (mapped to 1–240), recording the original value and migration method in `calendarMigration`. Historical event dates are not silently rewritten. Existing branch archive restoration and JSON imports use this path. Older saves should still be exported before conversion.
 6. **Jaspey canonical anatomy updated.** The 22 Nov author correction replaces the old unestablished-body-plan phrasing: Jaspeys are **very tiny, non-humanoid quadrupedal raccoon–fungus hybrid people**, with masked muzzles, rounded ears, grasping paws, ringed tails and living symbiotic fungi. Mosscap, Gloomtail and Rotcap all preserve this same body plan. Updated approved appearance catalogue, author-corrected race data, source-backed original-sheet text, runtime ancestry records and character-creation autofill. No humanoid depiction or generic mushroom-hatted human anatomy is permitted.
 7. **Bounded Jaspey innate spore actions (new mechanics).** Restorative spores spend two Breath and recover up to four Vitality; concealing spores spend two Breath, reduce Exposure by one and grant **+1 on one subsequent Stealth effort**. One use of each per civic day; no automatically granted spell/school rank, no XP, no alignment change, no forced behavior. The numerical effects are new game-balance proposals, not the text of the source race description.
-8. **Offline data.** `script/js/transport_data.js` is a local JavaScript mirror of the direct-service catalogue; no server/API call or runtime fetch is needed to plan a route. The complete source transport JSON/CSV and 28 provincial world-travel guides are retained alongside the editable application.
+8. **Offline data.** `script/js/atlas/transport_data.js` is a local JavaScript mirror of the direct-service catalogue; no server/API call or runtime fetch is needed to plan a route. The complete source transport JSON/CSV and 28 provincial world-travel guides are retained alongside the editable application.
 
 ## Provenance / conflicts
 
@@ -28,7 +28,7 @@
 | Feature | Status | Evidence |
 |---|---|---|
 | Core data integrity | PASS | 133 JSON files parsed, 210 JS files passed `node --check` |
-| 189-node connectivity | PASS | `node docs/QA/Pass_14_Transport_Regression.cjs`; all modeled stops have an eligible scheduled public route from reference origin |
+| 189-node connectivity | PASS | `node script/js/game/qa__Pass_14_Transport_Regression.cjs`; all modeled stops have an eligible scheduled public route from reference origin |
 | Exact source services | PASS | 948 source services, 189 nodes, 26 added underwater destinations and 163 original surface IDs; matching route IDs |
 | Scheduled arrival and transfer | PASS | Rail and rail→submarine itineraries calculate at 21h/day, include transfer waiting and fares |
 | Portal credentials | PASS | All ordinary public routes exclude the 378 high-ranking-only capital portal services |
@@ -53,7 +53,7 @@
 Open `Rise of Ruqorakai/index.html` from its extracted folder in a modern browser. All game scripts are embedded as local references and the transport data does not need online fetch. In a development shell at the game root:
 
 ```
-node docs/QA/Pass_14_Transport_Regression.cjs
+node script/js/game/qa__Pass_14_Transport_Regression.cjs
 python docs/QA/Pass_14_Browser_Regression.py
 ```
 

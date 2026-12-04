@@ -26,4 +26,4 @@ Store only the integer minor units. A payment may transfer from one wallet to an
 
 
 ## Passenger transport fares
-Published proposed schedules and tariffs store exact passenger fares as base-10 **integer Tzorbania minor units**, normalized to Eucolonia, Gargetia, Veneirosa, Isilvora and unlimited Mahovia. `json/transport/transport_fares_six_coin.json` documents route fare coefficients. Official-only portal transfers post security/energy expenses to an authorized treasury ledger, **not public ticket sales**.
+Published proposed schedules and tariffs store exact passenger fares as base-10 **integer Tzorbania minor units**, normalized to Eucolonia, Gargetia, Veneirosa, Isilvora and unlimited Mahovia. `json/atlas/transport__transport_fares_six_coin.json` documents route fare coefficients. Official-only portal transfers post security/energy expenses to an authorized treasury ledger, **not public ticket sales**.

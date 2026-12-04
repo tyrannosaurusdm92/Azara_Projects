@@ -1,0 +1,2206 @@
+{
+  "schema": "ruqorakai.visual_format_migration.v1",
+  "method": "Original illustration converted to WebP with original width/height; original source remains in the uploaded Pass 15 TAR.GZ; visual re-encoding is lossy, no map or subject omitted",
+  "totalReplacements": 169,
+  "sourceBytes": 85383776,
+  "webpBytes": 26689986,
+  "replacements": [
+    {
+      "original": "assets/classical/maps/elarvess.png",
+      "optimized": "assets/classical/maps/elarvess.webp",
+      "sourceBytes": 6605251,
+      "webpBytes": 279428,
+      "originalSha256": "09f6b02eafca9489e269e9eddf25d7b99083e598ffde19f648da8d6c5d9c35e1",
+      "webpSha256": "961c7304c698e90dab002a98f80d4bc543fad822b651c2fa878f543f4e0e6057",
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/classical/transit/skyship.png",
+      "optimized": "assets/classical/transit/skyship.webp",
+      "sourceBytes": 1621548,
+      "webpBytes": 75390,
+      "originalSha256": "86687b0d45170435fc3ca8229855342ff534d1e2c86fe81b5d18dec814ce6566",
+      "webpSha256": "0e91c4e2f6a87af4d5da9020bfa10abe42e36e0b934a97cb95dba4d7afaf79ea",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/classical/transit/steamship.png",
+      "optimized": "assets/classical/transit/steamship.webp",
+      "sourceBytes": 1494109,
+      "webpBytes": 71814,
+      "originalSha256": "69d911ae0cff33c4d3b6332dbd8f220368b3a9319475613087c8f01b18e63687",
+      "webpSha256": "faa243cc696855a6f579b261d557ac594efbf3a34bcf59c304c00d1f2ccf73e1",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/classical/transit/submarine.png",
+      "optimized": "assets/classical/transit/submarine.webp",
+      "sourceBytes": 1663708,
+      "webpBytes": 82096,
+      "originalSha256": "524bf20e95f321528c8c5985080e96d3957380b51cf4390b7e5237ea590982ca",
+      "webpSha256": "bfe0d8441176f114eff0c00049aa698d70bb7c60f514b30cb1bbeb9539134e91",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/classical/transit/train.png",
+      "optimized": "assets/classical/transit/train.webp",
+      "sourceBytes": 1603179,
+      "webpBytes": 96904,
+      "originalSha256": "d1ce1c477f581d9750fd1308aaab300459dad353e925ad527c98dcb499afd43b",
+      "webpSha256": "c41222284d6ba41a9ae7180852c91399f7cd67239e7d276bd16a476bf86fbb6c",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-drakesylva.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-drakesylva.webp",
+      "sourceBytes": 412977,
+      "webpBytes": 169748,
+      "originalSha256": "a471a1d9442d0d56ab23e2e236916adf42f91b07631d4b1a27f5f9a1776d5946",
+      "webpSha256": "d63c858b073784888dd5241204a44f657c1ba20a99468702b9c8948b5146b46d",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-elarvess.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-elarvess.webp",
+      "sourceBytes": 425218,
+      "webpBytes": 166502,
+      "originalSha256": "22d017ca1e5cf3e8e18239cf4b97504157418929b48875c6f77dbb8d6204aa51",
+      "webpSha256": "dad6c5e2b43e3751ab7c105923508b47254c41b2db1c8fd5235083c150d07702",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-everwake.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-everwake.webp",
+      "sourceBytes": 434548,
+      "webpBytes": 131724,
+      "originalSha256": "ab12f95ec9d232cef36438154207f52c5662e5e1fd8d115daf2822f41fa7a3d1",
+      "webpSha256": "5daa14fd9196b88da9f83883dc6e1964fe788ecbd55a08eaaa810c3cfdb31b00",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-faeloryn.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-faeloryn.webp",
+      "sourceBytes": 425081,
+      "webpBytes": 161390,
+      "originalSha256": "7dc71c324086080112eb489e2fcb60c8ea965722d39d4653c030f3775871c883",
+      "webpSha256": "b29e2426ddd1988066988dc88b671f530dba6713bd20211d451ab1ba629de9ba",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-lunawyn.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-lunawyn.webp",
+      "sourceBytes": 414564,
+      "webpBytes": 157538,
+      "originalSha256": "524fb443ab2721f5262f7d40ca673f730eba033376e27da09f447efb2e12a606",
+      "webpSha256": "fe5cc1f69278c681fb282f88ca82526644bda8617a089acdd5e7235f4d871482",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-mythraelyn.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-mythraelyn.webp",
+      "sourceBytes": 429876,
+      "webpBytes": 172884,
+      "originalSha256": "2047e260745abf1f06e47d2e837d64f273cff493ca74dc91807a9d0ef1babbed",
+      "webpSha256": "1f1a33a954c05aba5bb3116dbf015cb6e0a3e497a7d846afb6d07df185e70c78",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-rootmere.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-rootmere.webp",
+      "sourceBytes": 418001,
+      "webpBytes": 164506,
+      "originalSha256": "4b2e4a3d62b649ebac7f16ed5896c2426b191fae393654e1c9c3bd72c0851cd8",
+      "webpSha256": "d494694d6c91803b35c832d20b6de1fa40ee78621fe57355463efb65b6afe271",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-sylvarielle.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-sylvarielle.webp",
+      "sourceBytes": 414631,
+      "webpBytes": 158278,
+      "originalSha256": "cd8210392ffc19932f22d9d3126505b79c9b504e325c66345b8058ff865eb211",
+      "webpSha256": "ba563411d33c275046cc714955299adadf3c780751def03dcbe2d71a77702089",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-vaelithorne.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-vaelithorne.webp",
+      "sourceBytes": 419922,
+      "webpBytes": 152968,
+      "originalSha256": "45a8b82b1e80571b4b7fd2486d1f60dead98aaf2efc4801c47c4d197d0820083",
+      "webpSha256": "18f3d660be8ff144f0825a9ac92e3bd7949a4b2f68e065ef7041e92607b35c54",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelvanyr-wildbloom.png",
+      "optimized": "assets/atlas/atlas__classical__aelvanyr-wildbloom.webp",
+      "sourceBytes": 413832,
+      "webpBytes": 161414,
+      "originalSha256": "05e15671312f5c58525532ee7acf1c0d0bc211e52cd3bd0b66724350680f6a4d",
+      "webpSha256": "2c83cf22bab7cd6e1de6e0d0341f86588ccf2cb82c77d8d8829ddd21ff8dbe3c",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelwynora-elarithen.png",
+      "optimized": "assets/atlas/atlas__classical__aelwynora-elarithen.webp",
+      "sourceBytes": 415577,
+      "webpBytes": 150202,
+      "originalSha256": "f03cf5dc927e9258e27ca1dce022acc885ec9eeef902f351aafd2ad24618b75f",
+      "webpSha256": "0c6e67ed8534b5669b7e5d7d3f29354e50c1538d992438bc692e652747a33bb8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelwynora-ulwyn.png",
+      "optimized": "assets/atlas/atlas__classical__aelwynora-ulwyn.webp",
+      "sourceBytes": 420064,
+      "webpBytes": 142926,
+      "originalSha256": "d3b00d95c5f5d3cc0acc0ab655b59e8efdd30a814eca843b947f949609bae109",
+      "webpSha256": "c0f018f993e197b726f86d892f22ae5d77a301fffb27d646b0b2c228c95a6f08",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelwynora-wilsara.png",
+      "optimized": "assets/atlas/atlas__classical__aelwynora-wilsara.webp",
+      "sourceBytes": 427414,
+      "webpBytes": 155366,
+      "originalSha256": "7c9a6fde9b3bb0c6c96e54a66566d270b61c3a76e86e59be8d43e3a998f067dd",
+      "webpSha256": "5d663a2f2359814184d693246fa071c68dfe998367a97ed1573b64b5cdff68e0",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/aelwynora-yltharien.png",
+      "optimized": "assets/atlas/atlas__classical__aelwynora-yltharien.webp",
+      "sourceBytes": 423081,
+      "webpBytes": 150290,
+      "originalSha256": "b7e78297490edbe1ce92643927da74757311d29499388e31c3404a3bb0573f11",
+      "webpSha256": "e10f2943b55382f0f913ecc643ef998b50420d7dbab34bf2415e3c74355445b8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/astraevos-aelshoreth.png",
+      "optimized": "assets/atlas/atlas__classical__astraevos-aelshoreth.webp",
+      "sourceBytes": 429145,
+      "webpBytes": 127818,
+      "originalSha256": "74d24b70d14b72055e8dad75e7a73160a4345e105163eeea85e3baf09f479c16",
+      "webpSha256": "be680eb515c7a85384b990b48da9a705378dcbe76d1d604df4f9c79ff7b9e96a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/astraevos-caelmyros.png",
+      "optimized": "assets/atlas/atlas__classical__astraevos-caelmyros.webp",
+      "sourceBytes": 410642,
+      "webpBytes": 146534,
+      "originalSha256": "efcc24201e63f371fc7b346616e39d0e2d1187c083d4ac5ceb94b31278604f85",
+      "webpSha256": "6b8a6ffdf2f26e68fb69178bbe8f4203447a056b8003d2da3aff9c6057320b04",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/astraevos-cyralune.png",
+      "optimized": "assets/atlas/atlas__classical__astraevos-cyralune.webp",
+      "sourceBytes": 409327,
+      "webpBytes": 137248,
+      "originalSha256": "d0fa147cd04b756b83dd3e3ded61debe8bfca44ee4ace6cf41df50b7c43b97ba",
+      "webpSha256": "2229228aac12b621aa5d9aa476df681e95bc28e4a956cfa17bb1cd49ee7f5c77",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/astraevos-mythalora.png",
+      "optimized": "assets/atlas/atlas__classical__astraevos-mythalora.webp",
+      "sourceBytes": 448743,
+      "webpBytes": 150180,
+      "originalSha256": "2c0dcb3c851fcf749aa17ea91da0bac5fc6bf028131c84c0720f89eb46a31909",
+      "webpSha256": "4bb13c8e7be1985e46c991b6aed7ff4e347292c3b4315fa0047c48a62f2e4594",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/astraevos-orithalune.png",
+      "optimized": "assets/atlas/atlas__classical__astraevos-orithalune.webp",
+      "sourceBytes": 437350,
+      "webpBytes": 153184,
+      "originalSha256": "e0323ec716885e6b809496c04cfd76dc9e2bd91b14ed6459a63079acdd2b7723",
+      "webpSha256": "fc79b1585db5f5060b194d051154ce41894cc7223568e5e600ca3d9dc18c1ae8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/astraevos-vaelunthir.png",
+      "optimized": "assets/atlas/atlas__classical__astraevos-vaelunthir.webp",
+      "sourceBytes": 416076,
+      "webpBytes": 168614,
+      "originalSha256": "c302ef0cb436f9ffb93594b54cd60b49ea4632b77fc9260b9392974b26ad6256",
+      "webpSha256": "54bd6ecd99cdac0b7e8075fc66dd04c5568cc008b4aecab3d152244732754878",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/bravelyn-loxvire.png",
+      "optimized": "assets/atlas/atlas__classical__bravelyn-loxvire.webp",
+      "sourceBytes": 416624,
+      "webpBytes": 149370,
+      "originalSha256": "db184487e8d1cd0aa256643e4fb7c97c3159f6abd32b4d4342b0720724c94020",
+      "webpSha256": "6aa92eada474f804818a514d14a3c4dc4cccf28fc6baa216bc191f40e583694d",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/bravelyn-qasvire.png",
+      "optimized": "assets/atlas/atlas__classical__bravelyn-qasvire.webp",
+      "sourceBytes": 421391,
+      "webpBytes": 142284,
+      "originalSha256": "4ae049b5d7442eceab4a86922cccf5371f14f0c060c54c87ff8756181fc428ba",
+      "webpSha256": "8d8f4f388e5ea28bc0f424227bf8cd38dc98bba3df52954f5bd1a9dfa6527e97",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/bravelyn-qelvandra.png",
+      "optimized": "assets/atlas/atlas__classical__bravelyn-qelvandra.webp",
+      "sourceBytes": 419990,
+      "webpBytes": 150294,
+      "originalSha256": "114e29ffe08f1661ac137184c3a8689208a130b5207905b532f6d5c19482ae1b",
+      "webpSha256": "1a6d703ee674e308afd793040a429172603bef15464fd87cc56afa3eaefe3d75",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/bravelyn-solvaryn.png",
+      "optimized": "assets/atlas/atlas__classical__bravelyn-solvaryn.webp",
+      "sourceBytes": 431958,
+      "webpBytes": 155554,
+      "originalSha256": "6809d655d387c83d60e1629f0fc13f7d0c95213e077f2f6fdb8008345363d96e",
+      "webpSha256": "cadc559e10e28b78e5cf671b71babe6cbdd74eac2829ef06cc838a6271949ed2",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/bravelyn-sundervale.png",
+      "optimized": "assets/atlas/atlas__classical__bravelyn-sundervale.webp",
+      "sourceBytes": 426621,
+      "webpBytes": 158944,
+      "originalSha256": "9e9be9dcf5a4758f0c15a296d61bb46935c3fd1908c2ecad4084a287e120595b",
+      "webpSha256": "851b8d21a0baacb922207255bf0502bf3153e6d7c5c07c943b269bcd8d57a08c",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/bravelyn-xelvoryn.png",
+      "optimized": "assets/atlas/atlas__classical__bravelyn-xelvoryn.webp",
+      "sourceBytes": 426690,
+      "webpBytes": 165944,
+      "originalSha256": "4ee9a5d11177f1f882e9ce1357a9dea98ba03836851d6383cb4f34aa39b2f4b6",
+      "webpSha256": "efd841375bbbd8f903d92c1f0cfa17f02193c6f5f3d8afca0a9c4d2c40388103",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/ceulrithan-cindrau.png",
+      "optimized": "assets/atlas/atlas__classical__ceulrithan-cindrau.webp",
+      "sourceBytes": 428687,
+      "webpBytes": 168324,
+      "originalSha256": "1e51faa101109c28ecbd40758c3ed448dff1cac52cbb3f3c593d99d5057e3983",
+      "webpSha256": "65287bc388b2ce78dd8d7676b2bceed317b19032a991789bf46294c22fe3017c",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/ceulrithan-faelith.png",
+      "optimized": "assets/atlas/atlas__classical__ceulrithan-faelith.webp",
+      "sourceBytes": 419369,
+      "webpBytes": 139416,
+      "originalSha256": "1618b703ec4b5a263607edd1aff7dfc4bcfde7102ad432b24414942911de2657",
+      "webpSha256": "3fddffa3199085a0fd5f34897fd2d3420d6886639eec84fcd226b7a17da8f78d",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/ceulrithan-gildri.png",
+      "optimized": "assets/atlas/atlas__classical__ceulrithan-gildri.webp",
+      "sourceBytes": 422905,
+      "webpBytes": 168714,
+      "originalSha256": "96d19fe9e0ad69030f840f7eb43775b021376b816a31945a2d8bff329efbf955",
+      "webpSha256": "961504d0e7aa95bd34cdf85b8120f629e3a8700f0df0571cdd9f113744cb24a8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/ceulrithan-qovei.png",
+      "optimized": "assets/atlas/atlas__classical__ceulrithan-qovei.webp",
+      "sourceBytes": 422541,
+      "webpBytes": 145504,
+      "originalSha256": "e05d0ceb97e75f47776b09a2efe2533ad2c6539a4b4925147aadc096bfecaa4f",
+      "webpSha256": "eb722a7f171b350def8afb71c9b6dc4248d665b9678bf3eb8082b4e47899ce75",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/ceulrithan-rilvays.png",
+      "optimized": "assets/atlas/atlas__classical__ceulrithan-rilvays.webp",
+      "sourceBytes": 420467,
+      "webpBytes": 140114,
+      "originalSha256": "3d6fe62efcbe4640a81faf2e8e4702cd58a332f7fb7a74b93b26e144971ec368",
+      "webpSha256": "f897caee82e5b933fba35b3df2d4d0619c3553cf77c2211697169a40329297eb",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/ceulrithan-turyne.png",
+      "optimized": "assets/atlas/atlas__classical__ceulrithan-turyne.webp",
+      "sourceBytes": 423228,
+      "webpBytes": 148050,
+      "originalSha256": "dd6303ab45bdaee3d4c403235b24729172c55cb47e8b6a39a1763c9d3259f8ec",
+      "webpSha256": "42a19c86169433831ad6277e76d4500f421961d5d7213325b6de864c9dc3850e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/drakmorren-fenwyrd.png",
+      "optimized": "assets/atlas/atlas__classical__drakmorren-fenwyrd.webp",
+      "sourceBytes": 418118,
+      "webpBytes": 164020,
+      "originalSha256": "af3472b1384b46c95ae2b94a15db3f265fd1cdb5229e4f2594f18946f80dcce9",
+      "webpSha256": "4a691a805648743ba99bec19e0f5935edf3f011cf2971b84d65712ec079efd5f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/drakmorren-grimvald.png",
+      "optimized": "assets/atlas/atlas__classical__drakmorren-grimvald.webp",
+      "sourceBytes": 426821,
+      "webpBytes": 165102,
+      "originalSha256": "e4b04adeb8669791e8671a1801973acade50fe815973cde1c3015975368944ad",
+      "webpSha256": "23b303bf6d32b406461095b11ab3312c624ba47abbd00d693074730a13cbd672",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/drakmorren-kharrowfen.png",
+      "optimized": "assets/atlas/atlas__classical__drakmorren-kharrowfen.webp",
+      "sourceBytes": 419514,
+      "webpBytes": 161056,
+      "originalSha256": "c29e94f4a5fb1a74beb5901455a7b5b7866e7dcba5ce5980cf0e0ef68182dab7",
+      "webpSha256": "c75a2f2cf5ed42e10d6a9ff451f31224395bab9cc96160e1cc8ed55498b4c916",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/drakmorren-morvakar.png",
+      "optimized": "assets/atlas/atlas__classical__drakmorren-morvakar.webp",
+      "sourceBytes": 430333,
+      "webpBytes": 165912,
+      "originalSha256": "bd05aeadef20e48497264e9ed94445daac398cae508b7998bf4a158ce5ca2939",
+      "webpSha256": "912a053ce6320b821f503c3c6e342ab8d67612184057cb5a3264a110530090d2",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/drakmorren-vorakmar.png",
+      "optimized": "assets/atlas/atlas__classical__drakmorren-vorakmar.webp",
+      "sourceBytes": 433708,
+      "webpBytes": 167824,
+      "originalSha256": "8ad9fe2c4723d2ff55f1f990f76dd49f493c8b6a04c3cf6eeba7a03ee0b8c8f4",
+      "webpSha256": "412021bfd3f8d76b85ad97ed97dde82e54962b9751820a3a732a7d2802b39c04",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/earrorim-glattonica.png",
+      "optimized": "assets/atlas/atlas__classical__earrorim-glattonica.webp",
+      "sourceBytes": 420655,
+      "webpBytes": 147662,
+      "originalSha256": "971d2d7e9f26e5fb8244891bb93273d7c9226e35e96934cc604bb52c727aa3db",
+      "webpSha256": "5fb3467bd4fbc56d929e112ff4b4529280fd4fa21543b96a228f50d2b9901385",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/earrorim-iciarene.png",
+      "optimized": "assets/atlas/atlas__classical__earrorim-iciarene.webp",
+      "sourceBytes": 429586,
+      "webpBytes": 167562,
+      "originalSha256": "97156d04580f437b48abfb36fcf6fcf162a5dc918d38acd70b56068026a7bc96",
+      "webpSha256": "ce3404c0b8e222bdfabc1953ec9a74111db739fe463df7868e93a711d74b9437",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/earrorim-obriasos.png",
+      "optimized": "assets/atlas/atlas__classical__earrorim-obriasos.webp",
+      "sourceBytes": 428912,
+      "webpBytes": 162964,
+      "originalSha256": "79b9e7195efae64c27eabc12c0d422c1e8e1eeba31b1a732ff18bb8dc354c0d3",
+      "webpSha256": "91a79e148b8dac276f05cb2724fc65dc00caf9403577f87930403168113c3f5e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/earrorim-ullunor.png",
+      "optimized": "assets/atlas/atlas__classical__earrorim-ullunor.webp",
+      "sourceBytes": 415718,
+      "webpBytes": 148512,
+      "originalSha256": "8bd8a48f9731ce48c873f18d2d469a131e4ba99ee89e7f5283ce97422ccc016d",
+      "webpSha256": "086544799d60c65c2223bd1de48cb4967077d6bcc54f166032c01fab54667eb4",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/earrorim-wagriolyn.png",
+      "optimized": "assets/atlas/atlas__classical__earrorim-wagriolyn.webp",
+      "sourceBytes": 419209,
+      "webpBytes": 152786,
+      "originalSha256": "cc40a835faa8e948e221ca2254e20b3bc12eb13358a4b6ccc199e82c5c3c738f",
+      "webpSha256": "56ec5c21f03e5c85923158ed6fb5b5c0812a741843c3b6a5d4e93da434f26431",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/earrorim-wrasserah.png",
+      "optimized": "assets/atlas/atlas__classical__earrorim-wrasserah.webp",
+      "sourceBytes": 426304,
+      "webpBytes": 169444,
+      "originalSha256": "a800d86052e963de73e62b38dfbc55eb6b6bc33dd6b9b64875b61e8a6ced796c",
+      "webpSha256": "e0b96ef36cc0ff57c398844b93b1c0d6f0c6f8d4db413715cbffffe1040d9ce0",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/el-dravire-riverrealm-lorangriel.png",
+      "optimized": "assets/atlas/atlas__classical__el-dravire-riverrealm-lorangriel.webp",
+      "sourceBytes": 423732,
+      "webpBytes": 155710,
+      "originalSha256": "11a98bedb4adaea1f2eabab0308cb4cd3ba8aa30466cc4e112c99a1ccc764866",
+      "webpSha256": "4aeee276f933764e66a85a0d4a02095f9073e6d853d175f5a672095b7a58f418",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/el-dravire-riverrealm-merrinthal.png",
+      "optimized": "assets/atlas/atlas__classical__el-dravire-riverrealm-merrinthal.webp",
+      "sourceBytes": 450348,
+      "webpBytes": 151128,
+      "originalSha256": "2e21c563765a5408b1dffae18e070da27ed0ea5610ff490b06688b5e64b36f48",
+      "webpSha256": "4ddd186d4e44eece4957a5f72b8e79d61e6841319c5f471b03992070c1fdf986",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/el-dravire-riverrealm-murethash.png",
+      "optimized": "assets/atlas/atlas__classical__el-dravire-riverrealm-murethash.webp",
+      "sourceBytes": 423550,
+      "webpBytes": 154042,
+      "originalSha256": "0fd0b5af56088175960771cecd8b6a7c357e177f237638f93a99423104234ced",
+      "webpSha256": "26c0bb78231592c4fd0eb903cc1ed4a9502288540fd53d58b7d09ac4349c3881",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/el-dravire-riverrealm-veloraskkis.png",
+      "optimized": "assets/atlas/atlas__classical__el-dravire-riverrealm-veloraskkis.webp",
+      "sourceBytes": 416122,
+      "webpBytes": 151052,
+      "originalSha256": "956779c3b0db433740ee933f8c5d1d3bc655299fde14672bd203521a896c3231",
+      "webpSha256": "37433d8786b400966e7b6dd9f54429a8ef2345dd38b6241c34598a5df690c324",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/el-dravire-riverrealm-yivanyr.png",
+      "optimized": "assets/atlas/atlas__classical__el-dravire-riverrealm-yivanyr.webp",
+      "sourceBytes": 434719,
+      "webpBytes": 168240,
+      "originalSha256": "964d863c4d9789fb8e911b5570c9b61b06f2b6f86f9973f0a196459e31eb19a8",
+      "webpSha256": "8b000280aae4e063f90c6c6ea9d8e1d412083b8aab5865e52bff3ffd2e21fb7a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-aelgrove.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-aelgrove.webp",
+      "sourceBytes": 417021,
+      "webpBytes": 166662,
+      "originalSha256": "8bb24547b18d1390af324b04edcc46a0379c7a0bfb522b85f6945bb03dda39ed",
+      "webpSha256": "2c1a49d637d0ea54b1009900002779c6e43a6d94c6e379c4af13fd715da016e8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-cloverfen.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-cloverfen.webp",
+      "sourceBytes": 418457,
+      "webpBytes": 171694,
+      "originalSha256": "c5b7c3cf47a42f3bc052492fc98dc10647bdfc09613bc41b3d3e4e34dacb5b55",
+      "webpSha256": "0b0379a02b6f24eb5e7e58571f2bb588aac4a9a03d5dcf8f26f4d506fb6c7320",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-faelmere.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-faelmere.webp",
+      "sourceBytes": 430339,
+      "webpBytes": 161416,
+      "originalSha256": "15f93fa423878a59dcab6f7cbb34cc40658c50fce07172265a5dd19429ee7c78",
+      "webpSha256": "249b34332e6875515277f23278d7bc6fcf6bec0b33beeb89e5ab2df47c338206",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-lunebriar.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-lunebriar.webp",
+      "sourceBytes": 411268,
+      "webpBytes": 152026,
+      "originalSha256": "91a3ada140dd7c5a39bedbfe7e6654aa68f65d2e7e83c5170f5c2d73a7491028",
+      "webpSha256": "19de6f5d0dfc465e0e9d3dc8630a0d97d87226b78b123a4396f694932193e487",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-mossvale.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-mossvale.webp",
+      "sourceBytes": 426419,
+      "webpBytes": 143990,
+      "originalSha256": "784bbf4fb3a426ce78e223e61036ca6e8d676588f2dbfccd1543942e22599314",
+      "webpSha256": "0c04a0bab9cf754eafc36edf97fa19b8dea4aa9cae78a544f97b10ff468647eb",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-oakenshire.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-oakenshire.webp",
+      "sourceBytes": 412441,
+      "webpBytes": 150446,
+      "originalSha256": "af9aa2f2bec2e6858a7bf37411acf29662c202d14171950d904e837bf1484a64",
+      "webpSha256": "ac104da6df59e419d09918674a91f9f0a26bf8974518cfaee2a3612076792670",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-riverbloom.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-riverbloom.webp",
+      "sourceBytes": 413185,
+      "webpBytes": 145690,
+      "originalSha256": "27ab7131465dea19280052f1b4891586ac6cad27f3bd36eb6746d13820dfabc4",
+      "webpSha256": "6cc5467cdb796d0b40876c0485ec56078201103092fc63a2e748275b62ef8984",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/eldermere-sylvanreach.png",
+      "optimized": "assets/atlas/atlas__classical__eldermere-sylvanreach.webp",
+      "sourceBytes": 412829,
+      "webpBytes": 152536,
+      "originalSha256": "bec62f0f6fdb994c33b8c4e91028afee8ac645e9638859dfa87cf516809e569b",
+      "webpSha256": "29ccdceccaa828c5dc2e4d9394f6aa2480210b94346aefc2e61686fe6b5055fb",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/falthrakar-brokharn.png",
+      "optimized": "assets/atlas/atlas__classical__falthrakar-brokharn.webp",
+      "sourceBytes": 432595,
+      "webpBytes": 174914,
+      "originalSha256": "b60e14fe6a31652926863da136b10d7503b2bbe6b380d7a39223393597d42ed8",
+      "webpSha256": "b517ca1d8c9f26fa1d293d40e79e5f50384276f8c816f937110becd85e7214f6",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/falthrakar-gorathkar.png",
+      "optimized": "assets/atlas/atlas__classical__falthrakar-gorathkar.webp",
+      "sourceBytes": 422591,
+      "webpBytes": 152202,
+      "originalSha256": "edd3f33c7986140ed66bf8534404155b0da5b500f710aa53d625c28924775e0f",
+      "webpSha256": "e0622e53b5e91bb9fb1dfdcb8435de9493fc6520f392112f880b7573289a3f50",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/falthrakar-lithvar.png",
+      "optimized": "assets/atlas/atlas__classical__falthrakar-lithvar.webp",
+      "sourceBytes": 428977,
+      "webpBytes": 166186,
+      "originalSha256": "d6471f91cb90da6f23ad31d247804b748ad28e4b3a78bb165ed346ab05defafc",
+      "webpSha256": "cd3f2565562b43142c7ef9937a02e78cc02915e9563851434b3cd58fe7f0c163",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/falthrakar-nellvaris.png",
+      "optimized": "assets/atlas/atlas__classical__falthrakar-nellvaris.webp",
+      "sourceBytes": 415753,
+      "webpBytes": 150324,
+      "originalSha256": "0e7d9f4e27a05c1d8a6a53366f9cba700235b806f350dbdc15690d50fb5b6ec7",
+      "webpSha256": "65d25d325397ada69229f4697710602fbcb627dfb9702648cbf5be423df5d124",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/gruddirynn-bleosianys.png",
+      "optimized": "assets/atlas/atlas__classical__gruddirynn-bleosianys.webp",
+      "sourceBytes": 427728,
+      "webpBytes": 158932,
+      "originalSha256": "e4121c1c602e73268735b91a7093113f8622aae1f2bf386d021ec18ed3640553",
+      "webpSha256": "76cac611357d0f8e9c70f6bc861cfcfdb17ee776b3245de14c22b07ea5e90f08",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/gruddirynn-sleakitika.png",
+      "optimized": "assets/atlas/atlas__classical__gruddirynn-sleakitika.webp",
+      "sourceBytes": 416168,
+      "webpBytes": 149718,
+      "originalSha256": "4c01ae3eaa6e47068de423f4bf020af8b372265f5461506e4dac3f5d51f0379f",
+      "webpSha256": "1e9a1cfb1bdad0b60356da2efba12d22fe90e7ad23f59bf4e6e1e125381839a0",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/gruddirynn-umiotope.png",
+      "optimized": "assets/atlas/atlas__classical__gruddirynn-umiotope.webp",
+      "sourceBytes": 426769,
+      "webpBytes": 155554,
+      "originalSha256": "56b389c02c1da7617556b87d458d00db62b78743dc8a12c80899c3f8ac6c569f",
+      "webpSha256": "94720ae545f3c0204fc4c4e8e63a597365d1cb163f5107a9dba211531ecca97d",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/gruddirynn-wrobetopia.png",
+      "optimized": "assets/atlas/atlas__classical__gruddirynn-wrobetopia.webp",
+      "sourceBytes": 427117,
+      "webpBytes": 159654,
+      "originalSha256": "dd18e640eedcda7c524753718c2afaf188b1cb192c0ad5a8d695ca9a999483d2",
+      "webpSha256": "e39e9b16b97d15cdb51245aed8a3aa3b728ef41f0cdb739d52b77dce15a9a911",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/iazethas-bleasacia.png",
+      "optimized": "assets/atlas/atlas__classical__iazethas-bleasacia.webp",
+      "sourceBytes": 423657,
+      "webpBytes": 167962,
+      "originalSha256": "b650d52ff1e2bb7ebcd08d53ffe2c7559d8e2c955b32ce08216d99756b25c14f",
+      "webpSha256": "b348f39a8a652c92ffd973a8cd139a4b7ed1fc406ebf87ee257be8ec15c33eff",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/iazethas-leammipa.png",
+      "optimized": "assets/atlas/atlas__classical__iazethas-leammipa.webp",
+      "sourceBytes": 422367,
+      "webpBytes": 147108,
+      "originalSha256": "fd50aeb6b155f0fd0a2746145da8e7cea14bea875e8e9afb86e43f8a90a58a8a",
+      "webpSha256": "757422a1cef3d9af1f67dc7cbed81b3defac2aad06d2b993d282f3de63d8ea4c",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/iazethas-mostrerah.png",
+      "optimized": "assets/atlas/atlas__classical__iazethas-mostrerah.webp",
+      "sourceBytes": 425012,
+      "webpBytes": 172670,
+      "originalSha256": "95ad8c2cf4956b0b218c49fba13c347cb1ffb6466c7c17c7262c92fc0a571157",
+      "webpSha256": "56b842c98b551f0217525f70e551b3ed4517afd2eac70ddc468865cf230dddf7",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/iazethas-streccea.png",
+      "optimized": "assets/atlas/atlas__classical__iazethas-streccea.webp",
+      "sourceBytes": 432063,
+      "webpBytes": 168344,
+      "originalSha256": "db416701bc210e2ed8e66945a120028e3134bc89152eed12f7ff2d99fa8469b8",
+      "webpSha256": "bde34a9bf86cd396983388650ec4d0cdf2e6c1cae3d8acc33ee738e321d7d365",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/jormaelis-ishvoryk.png",
+      "optimized": "assets/atlas/atlas__classical__jormaelis-ishvoryk.webp",
+      "sourceBytes": 426628,
+      "webpBytes": 158314,
+      "originalSha256": "92bf127c96d76bb1a33bf9219c36b810c0ee1cd3e83c5fb805adc806d22ca34b",
+      "webpSha256": "84010227f9008d7b87bdbb61f10686ca4b768c3b940377c365b87d6a9f278bbd",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/jormaelis-limioreimn.png",
+      "optimized": "assets/atlas/atlas__classical__jormaelis-limioreimn.webp",
+      "sourceBytes": 421865,
+      "webpBytes": 156562,
+      "originalSha256": "6b4f0899951d5f130ac0937f86def22a7e02c6b887adb924a2df77cbd2db971d",
+      "webpSha256": "6d6ab142c688f9f0760a10320d5c82865e379d1fcfb303b735821c29ac278032",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/jormaelis-mossirueth.png",
+      "optimized": "assets/atlas/atlas__classical__jormaelis-mossirueth.webp",
+      "sourceBytes": 420690,
+      "webpBytes": 152020,
+      "originalSha256": "596d9337e223e58e1544a47a4aa51d650e103fab79e4b6a2142c44a145e83ea7",
+      "webpSha256": "8175082173c430bf5b62c713f48f193858c5ec9100fae27e2bb69ccfed70ed26",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/jormaelis-rnzeuluun.png",
+      "optimized": "assets/atlas/atlas__classical__jormaelis-rnzeuluun.webp",
+      "sourceBytes": 426547,
+      "webpBytes": 160422,
+      "originalSha256": "71e48a10735c1f0f7f72d33adb4ca8e396a6c1a1e97cbdbdc18b7acf17967f83",
+      "webpSha256": "c98d72c1428c93ca53af22d448eb30566cb0cb027671557d75f12d4fa690afd2",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/jormaelis-utchmyrith.png",
+      "optimized": "assets/atlas/atlas__classical__jormaelis-utchmyrith.webp",
+      "sourceBytes": 422394,
+      "webpBytes": 152374,
+      "originalSha256": "03131ec88a0c9f6afcaea49b78848a680e8498a5dd14b119352f9d49a97b836e",
+      "webpSha256": "85948af8f027007dbfc67eb905ca38cc47f0c8f90ede062ec3dabb3964a4e364",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/jormaelis-yirethaulor.png",
+      "optimized": "assets/atlas/atlas__classical__jormaelis-yirethaulor.webp",
+      "sourceBytes": 424906,
+      "webpBytes": 157428,
+      "originalSha256": "072453161687edc7973c7e36d6ded200fff638c5614381c9cc8a12abc68090a8",
+      "webpSha256": "91fbfb934d734784a4697e40cbda2f6e8aebf88f0ae490a1874f5a9c6eaa8df4",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kaelvorrin-dunvyr.png",
+      "optimized": "assets/atlas/atlas__classical__kaelvorrin-dunvyr.webp",
+      "sourceBytes": 417399,
+      "webpBytes": 152742,
+      "originalSha256": "a44151a8675649a0a749d3926150f5bc3135b0077e4d56efa1f9f89af07090a0",
+      "webpSha256": "6f7e42d1f2aeb1f6337f68a7a5883456a37ae931204bba326072671c6df60ca9",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kaelvorrin-mistval.png",
+      "optimized": "assets/atlas/atlas__classical__kaelvorrin-mistval.webp",
+      "sourceBytes": 421390,
+      "webpBytes": 145570,
+      "originalSha256": "5bdaf495c0749227a24e37f2ff49f7e424c189b6d85fbad220ff6017efa11483",
+      "webpSha256": "c4c7918101a2566540ab5a6165e3e226aeb159eed8406c3d70818283a6c0176e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kaelvorrin-silverwake.png",
+      "optimized": "assets/atlas/atlas__classical__kaelvorrin-silverwake.webp",
+      "sourceBytes": 423548,
+      "webpBytes": 127526,
+      "originalSha256": "dbe20cb5185b4b3ad3642c6df7024cd265ae39950b4cb8422064dec03a0671ae",
+      "webpSha256": "1682d4a9a96b08b5a2f1a38a43c88bfca2c8a9385223d130094d10bbb2cd706f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-bloodmire.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-bloodmire.webp",
+      "sourceBytes": 416703,
+      "webpBytes": 170860,
+      "originalSha256": "9ae08ec33d261150bf8e39f3812d890f4020cbb412dbb9ab60a27ed9c2923873",
+      "webpSha256": "7a8e4d60b74401380fdf49c5bec54acb63f109f87fe52364b8f94a092ebf1f90",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-dorghalun.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-dorghalun.webp",
+      "sourceBytes": 421027,
+      "webpBytes": 157238,
+      "originalSha256": "5314d29c82948e1cf8a009ac23477e9353b63fd8ddc42768b0f35a0a932154de",
+      "webpSha256": "2529b47553c324884e6bd491490a75a262286f80204524f3956acc82e5e5b90e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-draskminn.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-draskminn.webp",
+      "sourceBytes": 431742,
+      "webpBytes": 177930,
+      "originalSha256": "b033ac9f34c4c86e6786a742cf87bbc8407e868845222052f0ca5e5d203e7a6f",
+      "webpSha256": "2659dc6792a2898a646e13fc4f51c609c3e82e175dda541061238aa3bf9c8580",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-greybriar.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-greybriar.webp",
+      "sourceBytes": 429739,
+      "webpBytes": 176072,
+      "originalSha256": "1713707242738ccd1a7ce87facff314455d5073a2fbf4ab8cfa060016a9430d1",
+      "webpSha256": "427a260e562c2ef07d1e4ca7bc38e323bc62a78eef4d33fc534ebca03b7faec9",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-hethsther.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-hethsther.webp",
+      "sourceBytes": 423474,
+      "webpBytes": 158162,
+      "originalSha256": "cfeece4514de63a0ed3aa053c3c4db4c95621a22d1c63d848418371254baabf8",
+      "webpSha256": "a2d313dcdf4116f4502cd713077b246f59415874ee41faf3294459a16b04c795",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-ironwood.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-ironwood.webp",
+      "sourceBytes": 423153,
+      "webpBytes": 153786,
+      "originalSha256": "f2e8c6dfde64acc8287536e48f35997b051e292a9b189435f7e4383d765e2924",
+      "webpSha256": "6d47999dbea3741a9f76b3ccf0063ecca71879ed42159add551845129b42631f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-kharzund.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-kharzund.webp",
+      "sourceBytes": 419861,
+      "webpBytes": 157180,
+      "originalSha256": "a21dd2548c5ab4799161a21e832341f419a4c0dfc0b73fddc031cd5ce491b04d",
+      "webpSha256": "a3e2a383ec4afe076ba1edf8a209401f367c14a65d4198a1ca28705ed4e0a1ff",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-lorath.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-lorath.webp",
+      "sourceBytes": 424582,
+      "webpBytes": 148094,
+      "originalSha256": "75cfb9bcd857f8bff9e66ca1cbbb1f7cc3f2374c6ff55b268d566df395ced4cd",
+      "webpSha256": "ab3d9503f8044d36285da040b7ceab469064a34e0a5c12dc61a1c97fe1e61728",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-pokbith.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-pokbith.webp",
+      "sourceBytes": 426022,
+      "webpBytes": 151182,
+      "originalSha256": "001c0fe1badcd632eecd52ce8b887aec48dbff08138fa3e131222800f7935b64",
+      "webpSha256": "b54c997cc70b881de84009313eaad51175dd9415e5279f8928acbbe203aa0a0a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-rivenwild.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-rivenwild.webp",
+      "sourceBytes": 425206,
+      "webpBytes": 173842,
+      "originalSha256": "d21acf616b6dfdac378e46e72bc14e2f4648281a367186ef1f06032afc4f4f5e",
+      "webpSha256": "9de980856fed8ccf2719cea6f5591202e9da85f2b7562adcde7640b1eca7b10d",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-skarnfell.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-skarnfell.webp",
+      "sourceBytes": 425344,
+      "webpBytes": 176052,
+      "originalSha256": "b565653e2974af3be9f7eff8ba575942b94f909bb7547a037c2edb73b02fdc1b",
+      "webpSha256": "20bc91f725421823b08394e41ab5a954a63a4a2ffda82197d74c9ba1404620ad",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-thornbreak.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-thornbreak.webp",
+      "sourceBytes": 419562,
+      "webpBytes": 157374,
+      "originalSha256": "42a06a7016b850f21a9fa0ada803973b06e4ef3f6c0d9b1474dedb9e79d125d8",
+      "webpSha256": "ff2768b8c141445f9474d8fb464b5af3d6e928bdbea547746cf9c8d0a21ef50e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-thoyndor.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-thoyndor.webp",
+      "sourceBytes": 433212,
+      "webpBytes": 161386,
+      "originalSha256": "0d4a12b2b98d95d4cee9b1ed65cbee716b47d3f46a6b834b059e471caca16819",
+      "webpSha256": "60f3ec47cc68627a309db62c8e8f6365679014e91b715e67d2e27a45ad428cf9",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-wildsunder.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-wildsunder.webp",
+      "sourceBytes": 429330,
+      "webpBytes": 177594,
+      "originalSha256": "3c2b9d2f96acaa55a24fe53d6cd632da1c39f48d6feb6d27c5d9d2916a3b354b",
+      "webpSha256": "72c18dfa8c164a56b1411f4dca568328676e5c647a30a37945f6589ae2ad2caf",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/kharvathen-zarveng.png",
+      "optimized": "assets/atlas/atlas__classical__kharvathen-zarveng.webp",
+      "sourceBytes": 430038,
+      "webpBytes": 161186,
+      "originalSha256": "e1ddfc43d28318fd4835d05b3375a62abdf97e478d6ac8ce277521b45a0c0abc",
+      "webpSha256": "62aa11f61b2eafe1d617a3f71b2f8052c930eec7156bdf74065f843879dd7237",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/khorvaak-khazovar.png",
+      "optimized": "assets/atlas/atlas__classical__khorvaak-khazovar.webp",
+      "sourceBytes": 422383,
+      "webpBytes": 148282,
+      "originalSha256": "8717b6be5bc487c6ba4a6d07bdf1d3b571a7400ebe225e1ad8e8d92b422af09f",
+      "webpSha256": "5fd3b86770906b714dce8adef9de1c9a357c7b67c7ed69a9e6a782a8d16e947a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/khorvaak-vorathun.png",
+      "optimized": "assets/atlas/atlas__classical__khorvaak-vorathun.webp",
+      "sourceBytes": 426985,
+      "webpBytes": 172812,
+      "originalSha256": "f306809ff3d1151d190e5d75509ec5eadc1ed4c5eabf5c5127d633968561ee0c",
+      "webpSha256": "42ce8264ea12f4f245df3ca54b778e68e2532ab7c92a8546bbd3b12d7fd03dbb",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/luntharave-auralisthra.png",
+      "optimized": "assets/atlas/atlas__classical__luntharave-auralisthra.webp",
+      "sourceBytes": 412596,
+      "webpBytes": 155010,
+      "originalSha256": "ddf9f064d86fbe0c3dab5b24266c9c2241de642d1ea3fc375225d54958e8eea9",
+      "webpSha256": "18ccae8ab84be22984ba3b2f1d3311e46ce1bfda32262fa2292c73f43ab440a5",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/luntharave-neruvea.png",
+      "optimized": "assets/atlas/atlas__classical__luntharave-neruvea.webp",
+      "sourceBytes": 413506,
+      "webpBytes": 157936,
+      "originalSha256": "56e0dede17c2f2e07bd0960239d1a1a43e3d86a16ee02878de2d31a204439b50",
+      "webpSha256": "1203eb272253600d83af74ec0f44a748d2b575afd69157930833ba528580336c",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/luntharave-seralun.png",
+      "optimized": "assets/atlas/atlas__classical__luntharave-seralun.webp",
+      "sourceBytes": 407741,
+      "webpBytes": 135124,
+      "originalSha256": "2c37262a328c18dfae802d28241ab6d421119d723e0f3aac0a5d0769eb74948f",
+      "webpSha256": "984103dd2db0b51ec286e64cdb3480751b73f4115611e5f1975880640b7a7613",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/luntharave-sylmaris.png",
+      "optimized": "assets/atlas/atlas__classical__luntharave-sylmaris.webp",
+      "sourceBytes": 420015,
+      "webpBytes": 164406,
+      "originalSha256": "875af2a15d47f421301aff6e990e907a5ca95d1f8a70ec203d11df4fca7c51a3",
+      "webpSha256": "abfb2cff19575300e6af4e34f7e43a4b6e62f537f9da29a4ca983629b84a7017",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/luntharave-vireluna.png",
+      "optimized": "assets/atlas/atlas__classical__luntharave-vireluna.webp",
+      "sourceBytes": 416608,
+      "webpBytes": 162800,
+      "originalSha256": "8c2a22474a41fdf54043e3c0125754e6e79117bd3e03b3a3379985db49e0103d",
+      "webpSha256": "e88b3286e5d15804e48611dbf34efc4ba52df112bd9ddd8ba349b0a98cf8215a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-blacktide-reach.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-blacktide-reach.webp",
+      "sourceBytes": 439484,
+      "webpBytes": 156078,
+      "originalSha256": "e74dd2cd2e8c8a686f098afa9f8fb0d2ae021806021d35e2e5d8b6ba96b48488",
+      "webpSha256": "686e6dcf5041bff463412ab6f77d9064ff062958a8a7a59325970727495e58f8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-cindervale-coast.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-cindervale-coast.webp",
+      "sourceBytes": 419486,
+      "webpBytes": 148328,
+      "originalSha256": "e8bd0796d6ac339807fd4f65f77f4244be4696e4c6747083e72ad8bd7e6cdb9d",
+      "webpSha256": "ef17fd19a7c095e1d7279bd0522efbff77a6be2b98f51051eded5b3367674ee1",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-kharrowport.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-kharrowport.webp",
+      "sourceBytes": 448842,
+      "webpBytes": 138170,
+      "originalSha256": "0c37efabf4b1f8d17defea3e0dc0a2481ed53167ba38dd0783248675010df71b",
+      "webpSha256": "5870284b51f3ddb7d06240c6b1c090e9a8a64aaab36365c5c42e5de0691e0767",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-myrkwake.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-myrkwake.webp",
+      "sourceBytes": 437176,
+      "webpBytes": 138286,
+      "originalSha256": "9ce01a65162bc802472636fcf831e5c4c4f99308afd817a80669d406cfd66f8e",
+      "webpSha256": "fa91df209d0c9526a62ab58cbfe26f4607b15284fc7da4b635eace0240710196",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-seawynd-hollow.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-seawynd-hollow.webp",
+      "sourceBytes": 434360,
+      "webpBytes": 128256,
+      "originalSha256": "c5fc81f44cec22ca0e3e7a82f0620d24edd6d3d5ea32e6a1c6b90b416c397dea",
+      "webpSha256": "bd3f489af18fa17082624dea2ef1ead127497d9395833a78371615e172246963",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-stormharrow.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-stormharrow.webp",
+      "sourceBytes": 423164,
+      "webpBytes": 170900,
+      "originalSha256": "0be9d05ea448a34fc36b8e1967518028d61ccd1c767c2eefc6d2826bf5324082",
+      "webpSha256": "bc370b473e54818501523b965eccff7721d401d172bfe4a43723a652d827f27e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-thalmerrow.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-thalmerrow.webp",
+      "sourceBytes": 430177,
+      "webpBytes": 125880,
+      "originalSha256": "95a93a8e1cb0931c64c00153f950b46f523076a6c395828a39aa83c13c20b436",
+      "webpSha256": "3f623d31f68a564f752e47d477a496adedf25d1d83e8d9223f4a10dd82bdc474",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/marrowynd-vaelshore.png",
+      "optimized": "assets/atlas/atlas__classical__marrowynd-vaelshore.webp",
+      "sourceBytes": 438324,
+      "webpBytes": 135822,
+      "originalSha256": "a16358a8ffbe79aa3898c2f7797d277428c3be5d4547db297dde5a7c47048983",
+      "webpSha256": "3e220509efa34471672adcc1ecc039cacd7bfd9f1e4609747c6895c51170e671",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-balmire.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-balmire.webp",
+      "sourceBytes": 418317,
+      "webpBytes": 161674,
+      "originalSha256": "85661d791283d357f5e064f4ab6919fb587c4824e2a1aa4c4a28db579e6f2fe8",
+      "webpSha256": "c61956116600d0d158f5493d3177d65975ea11aa831a866134fa4737f30d2fa6",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-bentharys.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-bentharys.webp",
+      "sourceBytes": 422505,
+      "webpBytes": 168608,
+      "originalSha256": "21336bb843241badb91fbd917d3cea61b4a848949a934f4b9229d9fed391b04d",
+      "webpSha256": "1450906548f721b14d82f21a5917d9ff89836ad6aed3dfb216fe2a38f52ac595",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-briarwater.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-briarwater.webp",
+      "sourceBytes": 415204,
+      "webpBytes": 148638,
+      "originalSha256": "dd7f3f21f2c2dbd598a1bb2e97ec1542bf40c0286793c28e25411b8a13e93c76",
+      "webpSha256": "a38ec9e55b4a37c5ba254659b673467a3b3bf49b883a7226d65943912fa3cfe8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-frostfen.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-frostfen.webp",
+      "sourceBytes": 414215,
+      "webpBytes": 136648,
+      "originalSha256": "14d781a99f88fabe097af6fefb64592ad7d66b439ff9ed0e8b966f43dfbe1d20",
+      "webpSha256": "a90ff6bd5891801e3b809d48f503ad22617a823652fdacdb43b8684ccdb961b8",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-greenmire.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-greenmire.webp",
+      "sourceBytes": 419520,
+      "webpBytes": 170350,
+      "originalSha256": "c2c04f8c1fa8ba4e868bdf4b4a5576c44102ce234fed3b0c67b191794122a16d",
+      "webpSha256": "bd8282adbf7ff8824e6a17eb047b35be5ef0778bd430893176bc41c2078f7b6f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-palevanna.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-palevanna.webp",
+      "sourceBytes": 426001,
+      "webpBytes": 168260,
+      "originalSha256": "d8476017eceab9dfe69259996814b69dd6c409cb75e40834573d7edd7093bddb",
+      "webpSha256": "1e9662d75e90d59ba9e0807e376b580d74bcec92f2ad66d88d23c71e61d1460f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-pellavess.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-pellavess.webp",
+      "sourceBytes": 426711,
+      "webpBytes": 169914,
+      "originalSha256": "f6e74aff3774682196dede7702b10470257d0aa89a5ff6e4e1402b3234fb8198",
+      "webpSha256": "a847d4d5f170883694acfcf6a9f52127653f0134a8e288892a49878239de1178",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/nalvessir-porthelis.png",
+      "optimized": "assets/atlas/atlas__classical__nalvessir-porthelis.webp",
+      "sourceBytes": 429609,
+      "webpBytes": 148914,
+      "originalSha256": "d036e533b2ef238438ec8aa5096be1d7bfe532cc6488aa15df6b45fefefa60f4",
+      "webpSha256": "bc4823ae59dab71878ff0727060e046a1993b91929e67b688ccdb0045a789bac",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/pelvoryn-belynthar.png",
+      "optimized": "assets/atlas/atlas__classical__pelvoryn-belynthar.webp",
+      "sourceBytes": 425062,
+      "webpBytes": 160074,
+      "originalSha256": "f2a29671a54a3be0fd1e5dde5185c752573779d8fe11c6fed1fce9753e193705",
+      "webpSha256": "5730330c98c1c0c906bd06d240427c2c40e78727a6f7c61bb996bca2b3c73d6b",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/pelvoryn-fensylth.png",
+      "optimized": "assets/atlas/atlas__classical__pelvoryn-fensylth.webp",
+      "sourceBytes": 423267,
+      "webpBytes": 153862,
+      "originalSha256": "4cb27dbb94878010cb509c0954b9143bf91601431855fc0450063882be61d9c5",
+      "webpSha256": "c829f5d5c19e1c227a9da77476be190dd91f3c2314d3070b362ddab775f2bbe3",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/pelvoryn-gavaryn.png",
+      "optimized": "assets/atlas/atlas__classical__pelvoryn-gavaryn.webp",
+      "sourceBytes": 421971,
+      "webpBytes": 143412,
+      "originalSha256": "eeca569770fd2b5d88d7671ea80f2e2a97f3557a5369a95fbd0b93ffa5d5588f",
+      "webpSha256": "b8a5333fbec18fc4f619a34b74bec778aa650207e21783818629734ed75a2ad6",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/pelvoryn-lysvire.png",
+      "optimized": "assets/atlas/atlas__classical__pelvoryn-lysvire.webp",
+      "sourceBytes": 428531,
+      "webpBytes": 154462,
+      "originalSha256": "aaebb50101e85eddc06feea2af5836d896c1477a96ebb54fe980762e4ee7907b",
+      "webpSha256": "43791a02ae59ada26b02d5e65348c8d16f1795e93ddf48ef8c189c1d9ac4d887",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-aelmyrwald.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-aelmyrwald.webp",
+      "sourceBytes": 413185,
+      "webpBytes": 170458,
+      "originalSha256": "0fc2e7df41b37bdb35428dfb68d8c9f6dd8ac31b190d7be0ef1a8aca81395768",
+      "webpSha256": "e3245501215f08a5dddb0b2a5adb8bc38a64d8432adaf7c2ffb6f39dfde2a953",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-elaravosk.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-elaravosk.webp",
+      "sourceBytes": 416437,
+      "webpBytes": 175772,
+      "originalSha256": "bd6b7b3f757b2ac267b3fa6e405d519f28d7252f450b5a9b1b7943dfb3d3749e",
+      "webpSha256": "38d9616a51c7b490b35317eb2aab11735e20ba16e8447d90c236213c02722020",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-lethyrvos.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-lethyrvos.webp",
+      "sourceBytes": 407424,
+      "webpBytes": 148790,
+      "originalSha256": "0428e2651e330f1068065d81c806d9e8bef66d0b6c5592e9fdea24e49407ebc7",
+      "webpSha256": "69dc8fd9e93a6c7391e2a72814c2508a89dcff1275c3de3ed07ee7d2a9ab9da6",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-myrvaelun.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-myrvaelun.webp",
+      "sourceBytes": 414505,
+      "webpBytes": 152696,
+      "originalSha256": "5a1852da21c201c3597cca5d20c4ac47b44e8ebf26243d9317870d09d1b410f5",
+      "webpSha256": "3c15d84538739b936c44bcf0da17c04c3e81c5ae76b959d30708c320ddb03312",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-sylthados.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-sylthados.webp",
+      "sourceBytes": 413700,
+      "webpBytes": 172698,
+      "originalSha256": "12f85e3ff24b13338cd5cb5b3845a40ceeca5f7303e73af00a292899d18dcb60",
+      "webpSha256": "59ebfeabccad3a1a17e7d5404e278abee0f5f929c0f8fc13b2a1e70eb9d4ce4a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-thalavaryn.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-thalavaryn.webp",
+      "sourceBytes": 440707,
+      "webpBytes": 129964,
+      "originalSha256": "aabc50fe2760fd99dee1fd827ea2a21c773219241df58305a4028ae6126cfc1d",
+      "webpSha256": "1fb0a0438c7e7e9d92bbce411560d16bb9716f73b7c5efb239c405bebd9818e6",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-vaelthyros.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-vaelthyros.webp",
+      "sourceBytes": 415792,
+      "webpBytes": 171756,
+      "originalSha256": "3d93006df7ec1734e8081e82e22611825d96ce7d0c46d6219f07edf1ab593144",
+      "webpSha256": "49da37e8d2975d0c556aa0b3d7272c984dd1376c524ea76a4f24b6e41f1b0c59",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/sylvaveryn-vaerundell.png",
+      "optimized": "assets/atlas/atlas__classical__sylvaveryn-vaerundell.webp",
+      "sourceBytes": 415392,
+      "webpBytes": 176348,
+      "originalSha256": "29d92e7870a3d3f3c697fcbfabf540ba3b65f2ee93abc77ee9a0f51afe0abd4c",
+      "webpSha256": "078cfc0ba861f591227d90a99144a6a829e9abc96166df787d2fcf9a5ab72103",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-abyrros.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-abyrros.webp",
+      "sourceBytes": 448637,
+      "webpBytes": 143382,
+      "originalSha256": "6c845774f10f2c6c874566b40bb40f8b5b1550331f7eed4a8b941f35e0268600",
+      "webpSha256": "372bd807bc6ee379b0434827f8f3a0180de6e51f59946bf872a79a9c97bebdfb",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-blackwake-isles.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-blackwake-isles.webp",
+      "sourceBytes": 438839,
+      "webpBytes": 127440,
+      "originalSha256": "80e3a1ce1b521b32241c2540a50a0413fe801f9d8341031f7a02257c14fddc57",
+      "webpSha256": "fc01cf9c90fae01e10a7586d6a4ca1cec84069ed0057dfb03a91f36f0a794aa1",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-dreadcurrent.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-dreadcurrent.webp",
+      "sourceBytes": 448979,
+      "webpBytes": 152224,
+      "originalSha256": "03cc355030e3477e388cb3eeb8c6e4cb35a2fc5486f8c9158ae0bcc95d336c3a",
+      "webpSha256": "ffad1f2cec68b56215213af1ce65e88ce8e9e875d7ef7c0b17ee1fc582e5a028",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-grimwater-reach.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-grimwater-reach.webp",
+      "sourceBytes": 438440,
+      "webpBytes": 148228,
+      "originalSha256": "dc67496ff42804c79f2ab2a715f0f38fb27fde2f0d4b4d6fb48f2b5314f3b9d3",
+      "webpSha256": "a556ea06ec6eab13ae2df7940dd30db561170405960650bd898bf02d43ac3d08",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-leviamor.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-leviamor.webp",
+      "sourceBytes": 430373,
+      "webpBytes": 118936,
+      "originalSha256": "ef5c16d8da728b0cc2a0418837038a2863ff00d61e9a4ff5424b6590cff5be4f",
+      "webpSha256": "3c1ebe8dbc52e5ca37c06f97aa6a768336b21607dcd9e4983666a1f97ae7d915",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-ocevaruun.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-ocevaruun.webp",
+      "sourceBytes": 427635,
+      "webpBytes": 127360,
+      "originalSha256": "bd3984795f6ce859ed90f14820d993c9c9c4efd07ef00ee27b608a734bb09f85",
+      "webpSha256": "7f92a7c0d215a1e7f7ad0eab73672b12a731e480bcb38f6794284eced1e0dcc3",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-skulltide-expanse.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-skulltide-expanse.webp",
+      "sourceBytes": 422835,
+      "webpBytes": 128458,
+      "originalSha256": "791798b11c3de43a5c3c78a0ecda4db1f11f3df9589cb992dc247b9e659257a7",
+      "webpSha256": "ce2bc40a9dec3c986d576161b15082e6f219b4fd62ff2169941dfc1f8648ed04",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-thalkazuun.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-thalkazuun.webp",
+      "sourceBytes": 446531,
+      "webpBytes": 135634,
+      "originalSha256": "730c03f60fe32b80b0d8c4c41df0fcd3f1fe1904a5a3de4bc800733c679acd67",
+      "webpSha256": "cb3a1b7acf00b0e91519957911c80363a3b0dfe7dbced568029ff8f888eec27e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/thalryss-vorthalass.png",
+      "optimized": "assets/atlas/atlas__classical__thalryss-vorthalass.webp",
+      "sourceBytes": 422273,
+      "webpBytes": 127782,
+      "originalSha256": "0ebc6f5eafb2e587c2c39253699b17397828253c5ba5cf1f49e634ea20f37e03",
+      "webpSha256": "f438ae3cb12798775e056a3d475790556450ca9020945a54d184a6b46567698b",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vaelmyrith-eldryssar.png",
+      "optimized": "assets/atlas/atlas__classical__vaelmyrith-eldryssar.webp",
+      "sourceBytes": 424366,
+      "webpBytes": 163394,
+      "originalSha256": "860054636f3393c32012a65d478042f0bc2c144e8d5b98735c54ce087989ff3c",
+      "webpSha256": "d8ae38a0c9a84f27730a892135bc4acf63846f03ea93c2549ca45c144ecf0d12",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vaelmyrith-lunethryl.png",
+      "optimized": "assets/atlas/atlas__classical__vaelmyrith-lunethryl.webp",
+      "sourceBytes": 409627,
+      "webpBytes": 151342,
+      "originalSha256": "941111d9f014b7962e2a70dfef82e7714361c7f7ad1ac758a1f38e477c72ae13",
+      "webpSha256": "0308686ce3c18647fdd9abbd99ca471da5c1e62bbc929d320f403da8560181c2",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vaelmyrith-velkynwood.png",
+      "optimized": "assets/atlas/atlas__classical__vaelmyrith-velkynwood.webp",
+      "sourceBytes": 415340,
+      "webpBytes": 175664,
+      "originalSha256": "b0f4a6d30229f2e570afbcf7f7e62d31eaf3e89c1be25a1441f59a92c242aa63",
+      "webpSha256": "ace51a5994af92e101ef4a06bedfb59ab696f2100806e81142dc9d0979ae2843",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vaelmyrith-whispergrove.png",
+      "optimized": "assets/atlas/atlas__classical__vaelmyrith-whispergrove.webp",
+      "sourceBytes": 417886,
+      "webpBytes": 154340,
+      "originalSha256": "e346ddf893cb4b47632e737bc3fea835780fccda07fbf5468cdff1851cbe6f7f",
+      "webpSha256": "a0ff0cae8308a72cc5f23691d9d3dba420e8f2e961751caea79884fb108487bc",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/virelport-bronzewake.png",
+      "optimized": "assets/atlas/atlas__classical__virelport-bronzewake.webp",
+      "sourceBytes": 434401,
+      "webpBytes": 144078,
+      "originalSha256": "f38ab0f8f729afb245090e650a7e07430e48ef2483dac9788e7872ef257a695f",
+      "webpSha256": "87f7f2c6f70d5755eb473dca8535022b1817c72248bdac5fc870af5f91f8dce1",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/virelport-stormgullet.png",
+      "optimized": "assets/atlas/atlas__classical__virelport-stormgullet.webp",
+      "sourceBytes": 442708,
+      "webpBytes": 133594,
+      "originalSha256": "2b1edee82ed6f0b50f375f9cd8fffdcc1a5c7a5468a39357a48290c950a08cd4",
+      "webpSha256": "51b39cb90abdd7282f5c9b424182c6c19a95921a48a311fa9a1a77dc62966d3f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/virelport-straithaven.png",
+      "optimized": "assets/atlas/atlas__classical__virelport-straithaven.webp",
+      "sourceBytes": 437840,
+      "webpBytes": 136012,
+      "originalSha256": "c0ea21e93aefd134143d13c534a3b80860dba1809715545c655e99e11164d426",
+      "webpSha256": "05b0ef600542475ded39388a9dce47f811773d10bd5a4d8ef3e94495793c5f47",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/virelport-veilstrand.png",
+      "optimized": "assets/atlas/atlas__classical__virelport-veilstrand.webp",
+      "sourceBytes": 440317,
+      "webpBytes": 152352,
+      "originalSha256": "983ce0319beb8c5a6546d8564c183d3b3e49aaed765e105c2226483f4974193e",
+      "webpSha256": "6f300d62b83ae2e7822fec50358c595414538e2cd938bf9d53337cc525f08c2a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vuelmora-glysera.png",
+      "optimized": "assets/atlas/atlas__classical__vuelmora-glysera.webp",
+      "sourceBytes": 423261,
+      "webpBytes": 164608,
+      "originalSha256": "b3f636f1db268cc6bd824ecdf5a8ca7fccfd20cada73dc26354d60fe85fe242d",
+      "webpSha256": "d61c4138ff61e9afb4c5a85919687a8564e67337fee633f23859b64efe306f91",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vuelmora-hyselva.png",
+      "optimized": "assets/atlas/atlas__classical__vuelmora-hyselva.webp",
+      "sourceBytes": 418202,
+      "webpBytes": 150506,
+      "originalSha256": "f526224a3e888d27f98f078d6a87798e44298154098daf32c1eb9740492c35bd",
+      "webpSha256": "ea1d4e49ced2b1f41c7d61284465e99b9dba685c61faccea403b93a3d5801555",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vuelmora-ithmora.png",
+      "optimized": "assets/atlas/atlas__classical__vuelmora-ithmora.webp",
+      "sourceBytes": 421848,
+      "webpBytes": 135360,
+      "originalSha256": "61a20546ac7933055786efe4fb30f9bc4ef7753b7984bda492690c31ffadddd2",
+      "webpSha256": "f6e322ab16622c635b1d4f0270cc6ece5cf14ba041405a919b016f957dbad286",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vuelmora-mornelya.png",
+      "optimized": "assets/atlas/atlas__classical__vuelmora-mornelya.webp",
+      "sourceBytes": 429950,
+      "webpBytes": 168620,
+      "originalSha256": "1153acf0244bb70535ff752fe4a04f780b4663421295674b29a7bedd2eb701cc",
+      "webpSha256": "dbeb774d973a03080da903482969d1f2db41bf5c86f852fb60595c27d615ff0e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/vuelmora-oelnoreu.png",
+      "optimized": "assets/atlas/atlas__classical__vuelmora-oelnoreu.webp",
+      "sourceBytes": 420928,
+      "webpBytes": 145720,
+      "originalSha256": "f374bf72b46114b706ef3145f960e30648366831d59c6303c0277cac66466782",
+      "webpSha256": "f43f82ff17748da24718476a0292b712b3df011c757b63b6743d8c4353ac2a95",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-amazuul.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-amazuul.webp",
+      "sourceBytes": 428168,
+      "webpBytes": 153982,
+      "originalSha256": "62cc936211c546c735e2e6f83908b7058d24cbe00ed283e44317f8667dda887c",
+      "webpSha256": "d2208192ede147b92d001ceb1862f928689e381575ca0f9762b2028bfd202106",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-ithkazuun.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-ithkazuun.webp",
+      "sourceBytes": 427328,
+      "webpBytes": 174088,
+      "originalSha256": "49142aef2b64f6df82c3e2f5a8cec25882fa4e9306b016ad2c3862886f623d29",
+      "webpSha256": "a63bfdaf87b037725122a5f265d48f7f865f99d314756c13adc0df1a0921ad19",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-kethmora.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-kethmora.webp",
+      "sourceBytes": 429630,
+      "webpBytes": 174890,
+      "originalSha256": "d82fb8db05a7e43d58e2fdf8a08261d2551ad451ff405024928f9e66c5ddb6cf",
+      "webpSha256": "ad99f47c4d2ebb0aa98d59114f8c0e909a90f5e8e38b17cf19ed9f033c4f9e8f",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-sszaruun.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-sszaruun.webp",
+      "sourceBytes": 422985,
+      "webpBytes": 153740,
+      "originalSha256": "f0f9645c0edd0e2623d300b1033f954f105f58c459b66eea0f96ca07cdd36d90",
+      "webpSha256": "720f7f2abcf17374c5a466a297f106dcea615e96a7e5647f211877baea70e758",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-thalzuroth.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-thalzuroth.webp",
+      "sourceBytes": 437880,
+      "webpBytes": 133800,
+      "originalSha256": "a39494b3c01a0b6b0b9f2640bb7a3f3167f0c7c7d4852035ec13f95df5a887e8",
+      "webpSha256": "7b9fed58c3de8736b649d98bb751b9588e2d9235d5a077cb827426aada22d619",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-vaelzahara.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-vaelzahara.webp",
+      "sourceBytes": 428049,
+      "webpBytes": 173084,
+      "originalSha256": "884d2fdc05919bd74582188c0a6f563d3a134a03c78857f53521970b049cda23",
+      "webpSha256": "a245e3ac459a5c0658ec58c8a75a3a2ff62c81ebc12d722c7dc3dc72281c7a72",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-varesh-ka.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-varesh-ka.webp",
+      "sourceBytes": 418854,
+      "webpBytes": 147984,
+      "originalSha256": "c85af8ded2aa9d15697bb78b60bef2247ae86807a8cb506f433b780130d3213a",
+      "webpSha256": "f01b53b3ee068e76b43a2ec0fcceedc95fcb29e4cc533e562fae7267e44b4240",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-xalvoroq.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-xalvoroq.webp",
+      "sourceBytes": 417810,
+      "webpBytes": 148944,
+      "originalSha256": "96cbdfce0123fea638649b43f102d0f1d1664093e0a87159427712523b90d7dd",
+      "webpSha256": "30d3d29a8a23f6a838474e9e6d9b8e6c608eaed6d0818627af3cb4b89a07a302",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zaltharuun-zhurakthel.png",
+      "optimized": "assets/atlas/atlas__classical__zaltharuun-zhurakthel.webp",
+      "sourceBytes": 420376,
+      "webpBytes": 168188,
+      "originalSha256": "81858647a83b8d97f248c5d9df1cc9f6c7593dfe319952bd5f93334c66372993",
+      "webpSha256": "f51599b2fee13e6de11ac74872b86bcfab34478416f38711e5763626c12c3a32",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zharvokh-drakzhul.png",
+      "optimized": "assets/atlas/atlas__classical__zharvokh-drakzhul.webp",
+      "sourceBytes": 433206,
+      "webpBytes": 160552,
+      "originalSha256": "80c99b20e847db980147cc6143977b3caf49a17b61add68ac373580cf5170c9e",
+      "webpSha256": "ceec797f7a8066f564788236db27f68b1b559780054336d5b77f8cbe4175c983",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zharvokh-karag-thul.png",
+      "optimized": "assets/atlas/atlas__classical__zharvokh-karag-thul.webp",
+      "sourceBytes": 424648,
+      "webpBytes": 158434,
+      "originalSha256": "07a603a1fb4ded49bad2bba6780408e10f8b562d854ef641ce7be9183ac15ba2",
+      "webpSha256": "7faea9d64a8898339bd8eca2a9b928daaba485d3e0facc639e697251091dfc7a",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zharvokh-moltharok.png",
+      "optimized": "assets/atlas/atlas__classical__zharvokh-moltharok.webp",
+      "sourceBytes": 424982,
+      "webpBytes": 176240,
+      "originalSha256": "afedb88f6309cfce17b4de676f008caa2b5199044b228195afd16555c5a07091",
+      "webpSha256": "2cf66b450cc088a704fa9ecf0f526214e3b3c27fc0611bacd63c936eeee690b7",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zharvokh-tharvokar.png",
+      "optimized": "assets/atlas/atlas__classical__zharvokh-tharvokar.webp",
+      "sourceBytes": 431844,
+      "webpBytes": 177616,
+      "originalSha256": "b73f9a5d45a0df8e7c1924680c33e07b1992043755467230e59bbb63397c5e49",
+      "webpSha256": "a43142ad3e5fb204bc6299af7ffcc4ae8ee96a7809aacd0bd1306aa81fbb1c0e",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/atlas/classical/zharvokh-vulkradun.png",
+      "optimized": "assets/atlas/atlas__classical__zharvokh-vulkradun.webp",
+      "sourceBytes": 424364,
+      "webpBytes": 176030,
+      "originalSha256": "21623ec57fde1999493ea182f15f674efc7f7c655b071dc215fe42f916ad5fe4",
+      "webpSha256": "72d44033646ca66a530bf0def76d2f66800c092f4fa4027d80861735e8ed9d2b",
+      "dimensions": [
+        1056,
+        1056
+      ],
+      "quality": 67
+    },
+    {
+      "original": "assets/images/app/Rise of Ruqorakai_ Game-Logo.png",
+      "optimized": "assets/app/app__Rise of Ruqorakai_ Game-Logo.webp",
+      "sourceBytes": 3194732,
+      "webpBytes": 746594,
+      "originalSha256": "08a50f5f0cc5db180d1e72a2500d62daa8813f579df1b025689cef73e7e40d6d",
+      "webpSha256": "16502b9dafe837730058bd2c928b763ca44dcc3edf7f5c87a0365e5e9522117e",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "quality": 95
+    }
+  ]
+}

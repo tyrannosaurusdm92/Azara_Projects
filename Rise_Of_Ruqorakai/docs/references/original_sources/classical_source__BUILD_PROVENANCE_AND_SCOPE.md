@@ -18,7 +18,7 @@ The current eight-axis catalog and user-supplied specification, the Classical di
 
 ## Player versus engineering material
 
-Only `ttrpg.html` and `assets/code/index.html` are HTML entry points. The player-facing interface hides old administrative generator and import screens. Developer source references, backup templates and canonical data remain on disk for subsequent engineering without exposing secret production instructions in the player codex.
+Only `ttrpg.html` and `assets/atlas/index.html` are HTML entry points. The player-facing interface hides old administrative generator and import screens. Developer source references, backup templates and canonical data remain on disk for subsequent engineering without exposing secret production instructions in the player codex.
 
 ## Licensing / packaging
 

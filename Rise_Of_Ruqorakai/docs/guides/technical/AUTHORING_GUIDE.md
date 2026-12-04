@@ -4,11 +4,11 @@ The sole entry is `index.html`. HTML menus reference scripts under `script/js/` 
 
 ### Content sources
 
-- `script/js/data.js` is the currently bundled runtime catalogue; `json/*.json` is the readable reference. If authoring a new release, update both sources together or prepare an audited compiler from trusted JSON. Do not rely on runtime `fetch()` for local file access.
-- `script/js/rules.js` controls deterministic current/deck, facets, fixed alignment/profile checks, practice, wounds and resources.
-- `script/js/app.js` controls creation, travel, the original expedition, quest scenes, trials, game UI, save/export/import.
-- `script/js/sheet.js` renders the complete in-game character sheet. It remains an automatic view of the shared state.
-- `script/js/unified.js` is one plain JavaScript module extending the existing screen and transaction interface, not an embedded second application. It uses `window.RR_BRIDGE`, exposed at the end of `app.js`.
+- `script/js/game/data.js` is the currently bundled runtime catalogue; `json/*.json` is the readable reference. If authoring a new release, update both sources together or prepare an audited compiler from trusted JSON. Do not rely on runtime `fetch()` for local file access.
+- `script/js/game/rules.js` controls deterministic current/deck, facets, fixed alignment/profile checks, practice, wounds and resources.
+- `script/js/app/app.js` controls creation, travel, the original expedition, quest scenes, trials, game UI, save/export/import.
+- `script/js/avatar/sheet.js` renders the complete in-game character sheet. It remains an automatic view of the shared state.
+- `script/js/game/unified.js` is one plain JavaScript module extending the existing screen and transaction interface, not an embedded second application. It uses `window.RR_BRIDGE`, exposed at the end of `app.js`.
 
 ### Save extension
 

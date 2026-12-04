@@ -1,6 +1,6 @@
 # Pass 19 · Equipment slots, wear, conditions and source-limited care
 
-**Normative source:** `docs/guides/combat/Damage_and_Mitigation.md`, `docs/guides/combat/Techniques_and_Conditions.md`, `docs/guides/equipment/Armor_Catalogue.md`, `json/armor.json`, `json/weapons.json`, `json/conditions.json`, `json/spells.json`. The rules below are **implemented game mechanics**; proposed paid services are labeled separately. No replacement of the 12-token Current deck or the 11 magic schools.
+**Normative source:** `docs/guides/combat/Damage_and_Mitigation.md`, `docs/guides/combat/Techniques_and_Conditions.md`, `docs/guides/equipment/Armor_Catalogue.md`, `json/game/armor.json`, `json/game/weapons.json`, `json/game/conditions.json`, `json/game/spells.json`. The rules below are **implemented game mechanics**; proposed paid services are labeled separately. No replacement of the 12-token Current deck or the 11 magic schools.
 
 ## Equipped items and protected contact
 
@@ -19,7 +19,7 @@
 
 ## Provincial dossiers and source distinctions
 
-All 28 `assets/code/locations/*.html` retain their compressed living maps and include an **offline care and maintenance field guide**. The guide identifies real *indexed* candidate venues using their existing names, types and purposes, offers four source condition/gear checks (bandage, douse, gear maintenance, warmth), and stores one local **study-note** per chosen venue/method. If there is no matching venue, its action is disabled. It does not forge an NPC, create a service where no matching location is indexed, consume campaign money, or modify campaign conditions. Authoritative character state and equipped dice remain in `index.html`. This limitation is deliberately explicit.
+All 28 `assets/atlas/locations/*.html` retain their compressed living maps and include an **offline care and maintenance field guide**. The guide identifies real *indexed* candidate venues using their existing names, types and purposes, offers four source condition/gear checks (bandage, douse, gear maintenance, warmth), and stores one local **study-note** per chosen venue/method. If there is no matching venue, its action is disabled. It does not forge an NPC, create a service where no matching location is indexed, consume campaign money, or modify campaign conditions. Authoritative character state and equipped dice remain in `index.html`. This limitation is deliberately explicit.
 
 ## Remaining rules not yet executed
 

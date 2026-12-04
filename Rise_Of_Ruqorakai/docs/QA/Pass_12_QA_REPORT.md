@@ -17,13 +17,13 @@ The 14 domain trial names and dilemmas are original referenced source strings; n
 
 ## Added/changed executable files
 
-- `script/js/trial_journeys.js` — source-driven staged solo trials, evidence, seeded attempt and remediation.
-- `script/js/scenes.js` — authentic Mixtures skill, 26-recipe listing, 20 bounded target types, discovery/training, fictional ingredient consumption, effects and stacking restrictions.
-- `script/js/inventory.js` — material stack limits and unique instance IDs preserved (weapons/armor never stack).
-- `script/js/app.js` — active trial connection, contextual one-use heat/wet protections, progress and history.
-- `script/js/validation.js` — optional additive v2-save field checks; rejects forged trial IDs, histories, reagent familiarity and condition IDs.
+- `script/js/game/trial_journeys.js` — source-driven staged solo trials, evidence, seeded attempt and remediation.
+- `script/js/game/scenes.js` — authentic Mixtures skill, 26-recipe listing, 20 bounded target types, discovery/training, fictional ingredient consumption, effects and stacking restrictions.
+- `script/js/game/inventory.js` — material stack limits and unique instance IDs preserved (weapons/armor never stack).
+- `script/js/app/app.js` — active trial connection, contextual one-use heat/wet protections, progress and history.
+- `script/js/app/validation.js` — optional additive v2-save field checks; rejects forged trial IDs, histories, reagent familiarity and condition IDs.
 - `index.html` — load new module, still the only gameplay HTML entry point.
-- `json/game_config.json` and `json/game_manifest.json` — truthful Pass 12 counts and module metadata.
+- `json/app/game_config.json` and `json/app/game_manifest.json` — truthful Pass 12 counts and module metadata.
 
 ## Automated acceptance
 

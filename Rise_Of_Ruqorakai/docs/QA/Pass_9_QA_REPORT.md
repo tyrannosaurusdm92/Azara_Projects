@@ -26,10 +26,10 @@
 From the extracted `Rise of Ruqorakai/` directory, where Node/Python are installed for development only:
 
 ```text
-node docs/QA/Pass_5_Regression.cjs
-node docs/QA/Pass_6_Regression.cjs
-node docs/QA/Pass_7_Regression.cjs
-node docs/QA/Pass_8_Regression.cjs
+node script/js/game/qa__Pass_5_Regression.cjs
+node script/js/game/qa__Pass_6_Regression.cjs
+node script/js/game/qa__Pass_7_Regression.cjs
+node script/js/game/qa__Pass_8_Regression.cjs
 python docs/QA/Pass_9_Regression.py
 ```
 

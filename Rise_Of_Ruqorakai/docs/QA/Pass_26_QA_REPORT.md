@@ -10,7 +10,7 @@ Base: attached playable Pass 25 archive. Source authority: 21 November transport
 | Standalone province | PASS: actual decoded Aelvanyr at 390px; source settlement selection, finite Focus, one committed check per step. Other 27 updated and statically inspected; not individually browser-played. |
 | Province preservation | PASS: all 28 Pass 25 files remain exact prefixes, with new embedded executable module. |
 | Dice assets | PASS: all 32 byte-identical to Pass 25; prior game-integration bridge in original dice app retained. |
-| Original ending | PASS: supplied HTML byte-identical and located loose at `assets/code/Belavados_End_Credits.html`; existing ending regression passes. |
+| Original ending | PASS: supplied HTML byte-identical and located loose at `assets/game/Belavados_End_Credits.html`; existing ending regression passes. |
 | Syntax | PASS: 63 game JavaScript scripts and 119 JSON files parsed; embedded Pass 26 script identical in all 28 dossiers. |
 | Source catalogue | PASS: 79 source technique records byte-identical to attached transport revision. |
 | Direct file:// launch | Not independently tested; Chromium in-memory offline harness. |
