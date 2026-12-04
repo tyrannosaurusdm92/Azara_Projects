@@ -1,0 +1,28 @@
+name: Ruqorakai architecture smoke validation
+on:
+  push:
+    branches: [ruqorakai-master-architecture]
+    paths: ['.github/ruqorakai-smoke.cjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/ruqorakai-master-architecture'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify current game regression tests
+        working-directory: Rise_Of_Ruqorakai
+        run: |
+          node script/js/game/qa__PASS37_runtime_test.cjs
+          node script/js/game/qa__PASS37_quest_gate_test.cjs
+          node script/js/game/qa__PASS37_inscription_test.cjs
+      - name: Install test-only Playwright dependency
+        run: npm install --no-save --prefix "$RUNNER_TEMP/rrq-smoke" playwright
+      - name: Browser smoke test under Pages-style subpath
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/rrq-smoke/node_modules"
+          export CHROME_BIN="$(command -v google-chrome)"
+          node .github/ruqorakai-smoke.cjs Rise_Of_Ruqorakai
