@@ -8,3 +8,5 @@ Optional single-file offline wrapper: node script/js/game/qa__architecture_wasm.
 
 Rebuild with a clang toolchain supporting wasm32, using the source text as C:
 clang --target=wasm32 -O2 -fno-builtin -nostdlib -x c docs/guides/technical/architecture_qa_source.txt -Wl,--no-entry -Wl,--export-all -Wl,--initial-memory=262144 -o script/wasm/architecture_qa.wasm
+
+Original source fidelity exception: 1,103 logical directional sheet references map to 995 distinct physical files (108 shared paths inherited from the original archive). The zero-byte Kelpies directional WebP is restored from its original base64 wrapper, Git blob dba8014a65c7bf530258d791058dbcbe93cee940. No new artwork is synthesized.

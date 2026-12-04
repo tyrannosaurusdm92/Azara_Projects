@@ -21,13 +21,13 @@ async function main(){
  for(const r of gallery.records){assert.equal(resolve(r.sprite.sheet),resolve(bestiary.creatures[r.id].sheet));sheets.push(bestiary.creatures[r.id].sheet);}
  for(const r of Object.values(weapons))sheets.push(r.sheet);
  for(const it of avatars.items.filter(x=>x.category==='weapons'||x.category==='armor'&&x.slot==='offhand'))assert(weapons[it.id],it.id);
- assert.equal(new Set(sheets.map(resolve)).size,1103);assert.equal(sheets.length,1103);
- let bytes=0,crcXor=0;for(const p of sheets){const b=read(resolve(p));const [w,h]=dimensions(b);assert.equal(w,240,p);assert.equal(h,360,p);crcXor=(crcXor^crc(b))>>>0;bytes+=b.length;}
+ assert.equal(sheets.length,1103);const uniqueSheets=[...new Set(sheets.map(resolve))];assert.equal(uniqueSheets.length,995,'Original flattened asset alias deduplication');
+ let bytes=0,crcXor=0;for(const p of uniqueSheets){const b=read(p);const [w,h]=dimensions(b);assert.equal(w,240,p);assert.equal(h,360,p);crcXor=(crcXor^crc(b))>>>0;bytes+=b.length;}
  const r=json('json/app/resource-manifest.json');assert.deepEqual(r,JSON.parse(read('script/js/app/resource-map.js').toString().replace(/^window\.RRQ_RESOURCE_MAP=/,'').trim().replace(/;$/,'')));
  let packed=0;for(const v of Object.values(r.packed)){const b=read(v.path),expanded=b[0]===31&&b[1]===139?zlib.gunzipSync(b):b;assert.equal(expanded.length,v.size,v.path);if(v.sha256)assert.equal(crypto.createHash('sha256').update(expanded).digest('hex'),v.sha256,v.path);packed++;}
  for(const n of [0,9,10,99,100,99999,100000,123456,4294967295]){let sum=0;for(let k=0;k<6;k++)sum+=e.coin_digit(n,k)*10**k;assert.equal(sum,n);}
  for(let rank=0;rank<=16;rank+=4)for(let cost=1;cost<=5;cost++)assert(e.valid_rank_cost(rank,cost));
  assert(!e.valid_rank_cost(3,2));assert(!e.valid_rank_cost(16,6));assert(e.valid_power_cost(3,4));assert(!e.valid_power_cost(5,4));
- console.log('PASS WASM: directional sheet dimensions and CRC32',sheets.length,'bytes',bytes,'CRC XOR',crcXor,'expanded resources',packed,'base64 and numeric fixtures');
+ console.log('PASS WASM: directional sheet dimensions and CRC32',sheets.length,'logical sheets;',uniqueSheets.length,'physical sheets; bytes',bytes,'CRC XOR',crcXor,'expanded resources',packed,'base64 and numeric fixtures');
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
