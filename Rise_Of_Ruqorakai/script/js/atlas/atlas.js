@@ -32,7 +32,7 @@
     document.getElementById('province-number').textContent = `Province ${String(p.number).padStart(2, '0')} of 28`;
     document.getElementById('province-title').textContent = p.province;
     document.getElementById('province-question').textContent = `Choose a settlement in ${p.province}.`;
-    list.replaceChildren(...p.settlements.map((s,i)=>{const a=document.createElement('a');a.className='primary settlement-choice';a.href=encodeURI(s.page.split('/').pop());a.textContent=`${i+1}. ${s.name} · ${s.type} · ${s.biome}`;return a;}));
+    list.replaceChildren(...p.settlements.map((s,i)=>{const a=document.createElement('a');a.className='primary settlement-choice';a.href=encodeURI('../game/'+s.page.split('/').pop());a.textContent=`${i+1}. ${s.name} · ${s.type} · ${s.biome}`;return a;}));
     if (!dialog.open) dialog.showModal();
   }
   document.querySelectorAll('[data-province]').forEach(button => button.addEventListener('click', () => openProvince(button)));

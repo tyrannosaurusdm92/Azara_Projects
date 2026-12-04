@@ -1,5 +1,5 @@
 /* Public-only lightweight launcher. Game files remain on the Pages host. */
-const CACHE='ruqorakai-pass37-architecture-v4';
+const CACHE='ruqorakai-pass37-architecture-v5';
 const SHELL=['./manifest.webmanifest','./assets/app/rrq-icon-192.png','./assets/app/rrq-icon-512.png','./assets/app/rrq-icon-180.png','./assets/app/rrq-icon-maskable-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ruqorakai-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
