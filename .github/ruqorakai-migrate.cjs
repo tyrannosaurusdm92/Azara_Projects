@@ -8,7 +8,7 @@ const original=walk();if(!original.includes('assets/code/atlas.html'))throw Erro
 const app=/^(?:accessibility|app|archive91|flat-paths|hud-(?:layout|shell|chronicle-host)|resource-(?:map|mount)|ruqorakai-account|vendor__howler|campaign-hud|catalog|validation|project_tool)/i;
 const atlas=/^(?:atlas|province(?:[-_]|$)|fixed-atlas|azara-|biome_catalog|transport_data|settlement-inscriptions|continental-atlas|chronicle-frame|canonical-registries|world-art|world_reference_index|geography__|transport__|routes|settlements|settlement_|fixed-province|map-pin|Belavados|terrain_manifest|province_dossier|classical__places|classical__transit|classical__world__provinces|chronicle-provinces|biome_)/i;
 const avatar=/^(?:avatar|appearance|approved_appearance|ancestry|character(?:[-_.]|$)|current-sheet|original_sheet|sheet(?:[-_.]|$)|complete_sprite|complete_bestiary|bestiary_gallery|effect_overlay|weapon_directional|weapon_grips|races_and_heritages|racial_starting|classical__people|classical__sheet|jaspey|pass10_creator|studio|race_sources__|approved_races__)/i;
-const images=/^(?:artpack_|art-bundle|art-index|bestiary-portraits)/i;
+const images=/^(?:artpack_|art-bundle|art-index|bestiary-portraits|bestiary_directional__)/i;
 const appData=/^(?:HUD_|hud-shell|game_config|game_manifest|classical__game_manifest|classical__original_|example_save|save_template|schemas|resource-manifest|canon_manifest|visual_asset_format_migration|relocation-audit|integration-audit|consolidation_audit|release-summary|projected_playtime|pass\d+[-_](?:validation|fixed-atlas-integration))/i;
 const appStyle=/^(?:accessibility|campaign-hud|components|hud-|main\.|responsive|ruqorakai-account|ruqorakai-theme|wallpaper)/i;
 function category(name,type){if(type==='js'&&images.test(name))return 'images';if(type==='json'&&appData.test(name)||type==='css'&&appStyle.test(name)||type==='js'&&app.test(name))return 'app';if(atlas.test(name))return 'atlas';if(avatar.test(name))return 'avatar';return 'game';}
@@ -47,21 +47,22 @@ const aliases=Object.fromEntries([...map].filter(([p,q])=>p!==q));
 const oldFlat=read('script/js/flat-paths.js'),start=oldFlat.indexOf('alias=window.RRQ_FLAT_PATHS=')+'alias=window.RRQ_FLAT_PATHS='.length,end=oldFlat.indexOf(';\nfunction rewrite',start);if(end<start)throw Error('Could not locate original flat-path manifest');
 const oldAlias=JSON.parse(oldFlat.slice(start,end));
 function canonical(p){let guard=0;while(oldAlias[p]&&guard++<20)p=oldAlias[p];return map.get(p)||p;}
-const physicalAliases={...Object.fromEntries(Object.keys(oldAlias).map(k=>[k,canonical(k)])),...aliases};
+const physicalAliases={...Object.fromEntries(Object.keys(oldAlias).map(k=>[k,canonical(k)])),...aliases};delete physicalAliases['index.html'];delete physicalAliases['ruqorakai-sw.js'];
 const packed=JSON.parse(read('script/js/resource-map.js').replace(/^window\.RRQ_RESOURCE_MAP=/,'').trim().replace(/;$/,''));
 const originalPackedKeys=new Set([...Object.keys(packed.packed||{}),...Object.keys(packed.svg||{}),...Object.keys(packed.virtual||{}),...Object.keys(packed.aliases||{})]);
 // Preserve archive member names and their checksums. Relocate only the physical container pointers.
-for(const row of Object.values(packed.packed||{})){row.path=map.get(row.path)||row.path;if(!used.has(row.path))throw Error('Missing packed file '+row.path);}
-for(const row of Object.values(packed.svg||{})){row[0]=map.get(row[0])||row[0];if(!used.has(row[0]))throw Error('Missing SVG archive '+row[0]);}
+for(const row of Object.values(packed.packed||{})){row.path=canonical(row.path);if(!used.has(row.path))throw Error('Missing packed file '+row.path);}
+for(const row of Object.values(packed.svg||{})){row[0]=canonical(row[0]);if(!used.has(row[0]))throw Error('Missing SVG archive '+row[0]);}
+for(const [key,row] of Object.entries(packed.packed||{})){const logical=row.path.replace(/\.gz$/,'');if(logical!==key&&!originalPackedKeys.has(logical))packed.aliases[logical]=key;}
 for(const k of originalPackedKeys){if(k.startsWith('json/')){const newKey='json/'+category(P.basename(k),'json')+'/'+P.basename(k);if(newKey!==k&&!originalPackedKeys.has(newKey))packed.aliases[newKey]=k;}}
 const mapEntries=new Map();
-for(const [p,q] of map){if(p===q)continue;mapEntries.set(p,q);const e=encodeURI(p),f=encodeURI(q);if(e!==p)mapEntries.set(e,f);}
+for(const [p,q] of Object.entries(physicalAliases)){if(p===q||!p.includes('/')||!used.has(q))continue;mapEntries.set(p,q);const e=encodeURI(p),f=encodeURI(q);if(e!==p)mapEntries.set(e,f);}
 const esc=s=>s.replace(/[.*+?^\${}()|[\]\\]/g,'\\$&');
 const re=new RegExp([...mapEntries.keys()].sort((a,b)=>b.length-a.length).map(esc).join('|'),'g');
 function rewrite(s){return s.replace(re,m=>mapEntries.get(m)).replace(/assets\/code\//g,'assets/atlas/').replace(/assets\/images\/artpack_/g,'script/js/images/artpack_').replace(/\.\.\/code\//g,'../atlas/');}
 function relRewrite(s,p,q){const from=P.dirname(p),to=P.dirname(q);
   // File-relative HTML and CSS resource attributes; preserve queries and fragments.
-  const resolve=(v)=>{if(!v||/^(?:[a-z]+:|\/\/|#|\/|\$|\{)/i.test(v)||v.includes('\${'))return v;const m=v.match(/^([^?#]+)(.*)$/);if(!m)return v;let f;try{f=decodeURI(m[1]);}catch{f=m[1];}const old=P.normalize(P.join(from,f));const next=map.get(old)||canonical(old);if(!used.has(next))return v;const relative=P.relative(to,next)||P.basename(next);return (v.includes('%')?encodeURI(relative):relative)+m[2];};
+  const resolve=(v)=>{if(!v||/^(?:[a-z]+:|\/\/|#|\/|\$|\{)/i.test(v)||v.includes('\${'))return v;const m=v.match(/^([^?#]+)(.*)$/);if(!m)return v;let f;try{f=decodeURI(m[1]);}catch{f=m[1];}const old=P.normalize(P.join(from,f));const next=map.get(old)||canonical(old);if(!used.has(next))return v;const relative=P.relative(to,old==='index.html'?'index.html':next)||P.basename(next);return (v.includes('%')?encodeURI(relative):relative)+m[2];};
   if(/\.html$/i.test(p)&&p!=='index.html')s=s.replace(/(\b(?:src|href|poster|data)\s*=\s*)(["'])([^"'<>]+)\2/gi,(a,b,c,v)=>b+c+resolve(v)+c);
   if(/\.css$/i.test(p))s=s.replace(/(url\(\s*)(["']?)([^)'"]+)\2(\s*\))/gi,(a,b,c,v,d)=>b+c+resolve(v.trim())+c+d);
   return s;
@@ -85,7 +86,7 @@ for(const [p,q] of map){let bytes=fs.readFileSync(path.join(root,p)),s=null;
    s=s.replace("for(const [ctor,attr] of [[HTMLImageElement,'src'],[HTMLScriptElement,'src'],[HTMLLinkElement,'href'],[HTMLMediaElement,'src']])","for(const [ctor,attr] of [[HTMLImageElement,'src'],[HTMLScriptElement,'src'],[HTMLLinkElement,'href'],[HTMLMediaElement,'src'],[HTMLIFrameElement,'src'],[HTMLAnchorElement,'href'],[HTMLSourceElement,'src']])");
    s=s.replace("const originalFetch=", "window.RRQ_PATH_RESOLVE=rewrite;\nconst set=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){return set.call(this,n,/^(?:src|href|poster|data)$/i.test(n)?rewrite(v):v)};\nconst fix=n=>{if(n.nodeType!==1)return;for(const el of [n,...n.querySelectorAll('[src],[href],[poster]')])for(const k of ['src','href','poster']){const v=el.getAttribute(k);if(v){const r=rewrite(v);if(r!==v)set.call(el,k,r)}}};new MutationObserver(rs=>{for(const r of rs){if(r.type==='attributes')fix(r.target);else for(const n of r.addedNodes)fix(n)}}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster']});\nconst originalFetch=");
   }else if(p==='script/js/resource-map.js'){s='window.RRQ_RESOURCE_MAP='+JSON.stringify(packed)+';\n';}
-  else if(p==='index.html'){s=rewrite(s).replace(/<head([^>]*)>/i,'<head$1><base href="../../">');}
+  else if(p==='index.html'){s=rewrite(s).replace(/<head([^>]*)>/i,'<head$1><base href="../../">').replace(/(["'])rrq-icon-/g,'$1assets/app/rrq-icon-').replace('href="#main"','href="assets/app/index.html#main"');}
   else if(p==='manifest.webmanifest'){const j=JSON.parse(s);for(const icon of j.icons||[])icon.src=map.get(icon.src)||icon.src;s=JSON.stringify(j,null,2)+'\n';}
   else if(p==='ruqorakai-sw.js'){s=rewrite(s).replace(/\.\/rrq-icon-/g,'./assets/app/rrq-icon-').replace('ruqorakai-pass37-launcher-v3','ruqorakai-pass37-architecture-v4').replace("/^rrq-icon-.*\\.png$/","/^assets\\/app\\/rrq-icon-.*\\.png$/").replace("relative==='index.html'","relative==='index.html'||relative==='assets/app/index.html'");}
   else{
@@ -103,7 +104,7 @@ for(const [p,q] of map){let bytes=fs.readFileSync(path.join(root,p)),s=null;
 stage('index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rise of Ruqorakai</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/app/rrq-icon-192.png"><script>location.replace("assets/app/index.html"+location.search+location.hash);</script></head><body><a href="assets/app/index.html">Launch Rise of Ruqorakai</a></body></html>\n');
 stage('ruqorakai-sw.js',"/* GitHub Pages root-scope bootstrap; implementation lives in script/js/app. */\nimportScripts('./script/js/app/ruqorakai-sw.js');\n");
 const note='# Master architecture migration\n\nThe application uses the categorized file tree. Root index.html and ruqorakai-sw.js are minimal GitHub Pages/PWA scope bootstraps; the manifest and .nojekyll remain at the root. Runtime JS, CSS, JSON, and WASM are categorized. Immutable ZIP/gzip payloads retain logical archive IDs; flat-paths resolves legacy identifiers to canonical physical locations. Original DOCX body text was extracted; original rich formatting and binary files remain available in Git history. Retired Python build/QA scripts were not gameplay dependencies; WebAssembly runtime modules are retained unchanged. Historical reports and hashes are not a certification of this migration. No full browser gameplay or cloud authentication is implied by static validation.\n\nRetired files:\n'+removed.map(x=>'- '+x).join('\n')+'\n';
-stage('docs/guides/project/MASTER_ARCHITECTURE.md',note);
+stage('docs/guides/project/MASTER_ARCHITECTURE.md',note);stage('assets/ttf/.gitkeep','');for(const d of dirs.filter(d=>d.startsWith('docs/'))){if(!fs.existsSync(path.join(temp,d)))stage(d+'/README.md','# '+P.basename(d)+'\n\nReserved for documentation in this category.\n');}
 const inTemp=p=>fs.existsSync(path.join(temp,p));
 function allTemp(d=''){return fs.readdirSync(path.join(temp,d),{withFileTypes:true}).flatMap(e=>e.isDirectory()?allTemp(P.join(d,e.name)):[P.join(d,e.name)]);}
 const files=allTemp(),set=new Set(files);const violations=files.filter(p=>p.startsWith('assets/code/')||/\.py$/i.test(p)||p.startsWith('docs/')&&!/\.(md|txt)$/i.test(p)||/\.(?:js|cjs|mjs)$/i.test(p)&&!p.startsWith('script/js/')&&p!=='ruqorakai-sw.js'||/\.css$/i.test(p)&&!/^style\/(?:app|game|avatar|atlas)\//.test(p)||/\.json(?:\.gz)?$/i.test(p)&&!/^json\/(?:app|game|avatar|atlas)\//.test(p)||/^assets\/(?:app|game|avatar|atlas)\/[^/]+\//.test(p));
