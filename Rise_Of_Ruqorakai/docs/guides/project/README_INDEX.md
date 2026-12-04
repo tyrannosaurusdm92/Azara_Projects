@@ -1,4 +1,6 @@
-> **Documentation Pass 3:** begin at the package root `README.md` and `docs/PASS3_SOURCE_PRIORITY.md`. The current seven-mode transit policy is `docs/guides/world/Pass3_Transit_Canon.md`. Existing module and historical references below are retained for integration/provenance.
+MASTER ARCHITECTURE UPDATE — The following earlier documentation is retained for historical reference. Its former folder layout and Python commands are superseded by docs/guides/project/MASTER_ARCHITECTURE.md. Current regression tests use the categorized JS files; the shipped game has no Python runtime or scripts.
+
+> **Documentation Pass 3:** begin at the package root `README.md` and `docs/guides/project/PASS3_SOURCE_PRIORITY.md`. The current seven-mode transit policy is `docs/guides/world/Pass3_Transit_Canon.md`. Existing module and historical references below are retained for integration/provenance.
 
 # Documentation index — ancestry and duration pass
 
@@ -175,5 +177,5 @@ Start with [00_Project_Overview/CHANGELOG_Class_Integration_2026-11-20.md](00_Pr
 ## Province dossiers and consolidated sources
 
 - [Consolidated source and authority index](../CONSOLIDATED_SOURCE_INDEX.md)
-- The 28 standalone HTML province dossiers are in `assets/code/locations/`, with a complete index at `json/province_dossier_manifest.json`.
+- The 28 standalone HTML province dossiers are in `assets/atlas/locations/`, with a complete index at `json/atlas/province_dossier_manifest.json`.
 - [Province dossier QA](../QA/Province_Dossier_Validation_Report.md)

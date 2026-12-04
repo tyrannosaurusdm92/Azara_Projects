@@ -2,11 +2,11 @@
 
 **Implementation authority and boundaries**
 
-This is a **gameplay map classification**, not a retroactive assertion about historic geography. The canonical province and settlement identities are preserved. The atlas `Belavados_28_Provinces_Annotated_Atlas.png` explicitly labels provincial placements conceptual, non-surveyed proposals. The transport source `settlement_transit_nodes.json` is used as the per-settlement authority for the existing biome, water access, and province; `new_underwater_settlements.json` provides marine region and estimated depths for the proposed submerged settlements. We also inspected the supplied Classical Belavadós `map_asset_biome_profiles.json` (17 visual profiles) and kept all its original content in `json/biome_original_visual_profiles.json`.
+This is a **gameplay map classification**, not a retroactive assertion about historic geography. The canonical province and settlement identities are preserved. The atlas `Belavados_28_Provinces_Annotated_Atlas.png` explicitly labels provincial placements conceptual, non-surveyed proposals. The transport source `settlement_transit_nodes.json` is used as the per-settlement authority for the existing biome, water access, and province; `new_underwater_settlements.json` provides marine region and estimated depths for the proposed submerged settlements. We also inspected the supplied Classical Belavadós `map_asset_biome_profiles.json` (17 visual profiles) and kept all its original content in `json/atlas/biome_original_visual_profiles.json`.
 
 **Requested categories**: Valley, Grassland, Deep Ocean, Ocean Surface, Coastal, Mountainside, Cavern, Hills, Riverside, Wetland, Forest, Jungle.
 
-The complete, machine-readable 189-row ledger is `json/settlement_biomes.json`; its `sourceBiome` remains identical to the transport archive. Each record has a `classificationStatus`, `evidence`, `atlasProvincePlacement`, and `sourceStatus`. Surface assets are unchanged, and all detailed settlement data blocks inside the 28 province HTML files remain byte-identical.
+The complete, machine-readable 189-row ledger is `json/atlas/settlement_biomes.json`; its `sourceBiome` remains identical to the transport archive. Each record has a `classificationStatus`, `evidence`, `atlasProvincePlacement`, and `sourceStatus`. Surface assets are unchanged, and all detailed settlement data blocks inside the 28 province HTML files remain byte-identical.
 
 ## Implementation and game rules
 
@@ -40,6 +40,6 @@ The original profiles offer 17 categories, not an exact one-to-one 12-category m
 
 ## Provenance and preservation
 
-The original detailed provincial map payloads remain embedded in `assets/code/locations/*.html`. Tests compare every compressed block byte-for-byte with Pass 16. No original NPC, family, schedule, quest, building, or route is changed by the biome overlays. The original 3D dice files also remain byte-identical to Pass 16, and 31 of 32 assets match the separate source dice ZIP exactly; the one previously adapted file is its JS application, which contains the required game communication bridge.
+The original detailed provincial map payloads remain embedded in `assets/atlas/locations/*.html`. Tests compare every compressed block byte-for-byte with Pass 16. No original NPC, family, schedule, quest, building, or route is changed by the biome overlays. The original 3D dice files also remain byte-identical to Pass 16, and 31 of 32 assets match the separate source dice ZIP exactly; the one previously adapted file is its JS application, which contains the required game communication bridge.
 
 The full 12-biome rules are available in the game without an internet connection. Provenance: `Rise_of_Ruqorakai_Transport_Province_Settlement_Revision_2026-11-21(1).zip`, `Rise_of_Ruqorakai_Classical_Belavados_2026-11-21_0115_EST.zip`, and the player's revised game-creation instructions.

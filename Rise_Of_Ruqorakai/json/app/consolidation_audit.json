@@ -1,0 +1,283 @@
+{
+  "schema": "ruqorakai.documentation_consolidation.v1",
+  "method": "Exact-hash duplicate removal; archive differing historic snapshots; preserve all runtime canonical source data and media",
+  "exactDuplicateCount": 35,
+  "movedLegacySnapshots": 5,
+  "exactDuplicates": [
+    {
+      "removed": "docs/references/game_data/alignment_81_types.json",
+      "canonical": "json/game/alignment_81_types.json",
+      "sha256": "0eaf1f63fc17250febc8d1ccb3e839f91efa5459ff722ce0ee1afb09d609501c",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/alignment_quiz.json",
+      "canonical": "json/game/alignment_quiz.json",
+      "sha256": "1b7583fad7937f8fa98552be34a9af74ce257e48523e37c22ec4a743eeb3a777",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/alignment_scoring.json",
+      "canonical": "json/game/alignment_scoring.json",
+      "sha256": "dc79586b22707ac1315a2197da1a0a0f9584685f467c1b5905b96479c06a66ac",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/armor.json",
+      "canonical": "json/game/armor.json",
+      "sha256": "f0c6c92f370f169f3b58dbfdd39ce74a15f9d6a3c4914bd3b3de753a9d4a6c5d",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/class_abilities.json",
+      "canonical": "json/class_abilities.json",
+      "sha256": "0f9fbaae6f175ef2a88e00d56f1dc564313bda2d56d05486749c700899a4e7cd",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/class_features.json",
+      "canonical": "json/game/class_features.json",
+      "sha256": "23cdffa09765ad3809f810f06b51923986836ba539a78ad44fd6c36a8a9df11d",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/class_paths.json",
+      "canonical": "json/class_paths.json",
+      "sha256": "996d3f6faa881c03eedfbd897a2d6a93eba651f4c0c6ea6b1e55972ba0251e91",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/class_rules.json",
+      "canonical": "json/game/class_rules.json",
+      "sha256": "04230ffb12958f263362020d2cce346ca8d8782492bf9f9a1f6577d22500154a",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/class_trials.json",
+      "canonical": "json/game/class_trials.json",
+      "sha256": "bfc84479263d0a21b0331db3c03770adc6e60372bd26b70c8fbf8b9288b48d28",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/conditions.json",
+      "canonical": "json/game/conditions.json",
+      "sha256": "9d6f36312630413b2bea983d8735cf48fb8e32ff3a77b9665a7d888d704da98a",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/creatures.json",
+      "canonical": "json/game/creatures.json",
+      "sha256": "6dede63d3ccc6a011442e835259b54a8eac7102e27643a479f50563e9192428d",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/deity_classes.json",
+      "canonical": "json/game/deity_classes.json",
+      "sha256": "dc7858e4716c63257a2e6756ed7227040a53513ffa02fb4aafc6be5a6775f48b",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/enchantments.json",
+      "canonical": "json/game/enchantments.json",
+      "sha256": "3153c4c9ab19163b8de33664aa622802cf9e2eb0f4d12339e1edb8ce7d52a6ec",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/factions.json",
+      "canonical": "json/game/chronicle-factions.json",
+      "sha256": "ddd7f79e2b48299581e2cc48d10b52f084678fd0917f764ca659e547207452d9",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/ingredients.json",
+      "canonical": "json/game/ingredients.json",
+      "sha256": "e27060fd7c1560efad0ac9ce913a219d7100dbb3ad1b7a2a8d6a0486770b15f1",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/items.json",
+      "canonical": "json/game/items.json",
+      "sha256": "d16fffbf3524cff7017350aa43b3b37aa932e0fae3f4d3da521d1d3274a7a63a",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/loot_tables.json",
+      "canonical": "json/game/loot_tables.json",
+      "sha256": "c34201cf51f275bbad44f031a4ea781a3a9eea7ba4ea04dd5d6b8aeeda43da35",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/magic_interactions.json",
+      "canonical": "json/game/magic_interactions.json",
+      "sha256": "f574fb18d1ba21476278629a26f1a14515fa8e364e58c20a95b4df421fc65e54",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/magic_schools.json",
+      "canonical": "json/game/magic_schools.json",
+      "sha256": "d8e0b3d307be62683935122199141ee47b91fbad282788aaf18899d3e1d44bc8",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/npcs.json",
+      "canonical": "json/game/npcs.json",
+      "sha256": "108912862c38295e0778a0a3d3ebe8891a7c389235806e5d37427259b00b6902",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/potions.json",
+      "canonical": "json/game/potions.json",
+      "sha256": "7f886c0c4b62e038b5586c0d66a5f570adef669b8614d459477a397888aea71d",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/projected_playtime_targets.json",
+      "canonical": "json/app/projected_playtime_targets.json",
+      "sha256": "e28336f126ddbd7b3763613bc03f6d18e9326ad0690829aec88cd4fbefc5d5a9",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/quests.json",
+      "canonical": "json/game/quests.json",
+      "sha256": "8662c6750a7edea05b9d42ba83643896c6ab9bcf140435dedc21f267807f527c",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/spells.json",
+      "canonical": "json/game/spells.json",
+      "sha256": "84a66c5caaa061a205b5f9256a1ee7d7180d8bedb46dcf7606420b201c9baa93",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/techniques.json",
+      "canonical": "json/game/techniques.json",
+      "sha256": "39a8e98d1c09568f48feed3da9c61cc6481dbd88b4670832793b22d210594ba4",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/game_data/weapons.json",
+      "canonical": "json/game/weapons.json",
+      "sha256": "0aab17b8f3d3aaf1b92712a024b0af98f31abc9506398fff58dc58183b831756",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/QA_UNIFIED.md",
+      "canonical": "docs/QA/QA_UNIFIED.md",
+      "sha256": "445fa40f583bbe28607fed2356ece0950015b6f5384ff1f1c2aaa20360c9bbb2",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/Source_Hierarchy.md",
+      "canonical": "docs/guides/project/Source_Hierarchy.md",
+      "sha256": "7971a27a3879175cc81172a0d549893f2684a19253a1227c4b43424f03a342ec",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/Transport_Revision/Azara_World_Overview.md",
+      "canonical": "docs/guides/world/Azara_World_Overview.md",
+      "sha256": "405865ddf390b17e4880d54d3c0341b101ace6f657d340636fbbd004c2898abe",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/Transport_Revision/Belavados_Historical_Reference.md",
+      "canonical": "docs/guides/world/Belavados_Historical_Reference.md",
+      "sha256": "17df66f7b0fdef6a3ca3a9656cbbec0d83ad1a3b23f5e347fb0744ac6bd673b6",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/Transport_Revision/Peoples_and_Heritages.md",
+      "canonical": "docs/guides/world/Peoples_and_Heritages.md",
+      "sha256": "1102cf08748c322e5f4364a79f4dc9d5769aee52727552bd6ff5acbd9e10478f",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/Transport_Revision/Historical_Timeline.md",
+      "canonical": "docs/guides/world/Historical_Timeline.md",
+      "sha256": "f11c9a359d4e2d325969d6022b16c0103552bea82fc1ba9d3a7067f20285b09b",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/Transport_Revision/Deities_and_Religious_Traditions.md",
+      "canonical": "docs/guides/world/Deities_and_Religious_Traditions.md",
+      "sha256": "9a9f3c5dc011fc54e0a21ec1e8ab0669cc3ec2bfbd053c815ea508cb5395fe7f",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "docs/references/original_sources/Source_Magic_Disciplines_2026-11-20.txt",
+      "canonical": "docs/references/original_sources/School_Based_Magic_Disciplines_2026-11-21.txt",
+      "sha256": "9b7cf83c483a807f64495d3a76fdbe8ed7207691763573587c249ec1e47de7d7",
+      "reason": "Exact duplicate"
+    },
+    {
+      "removed": "json/classical/alignment/81_canonical_alignment_types.json",
+      "canonical": "json/game/alignment_81_types.json",
+      "sha256": "0eaf1f63fc17250febc8d1ccb3e839f91efa5459ff722ce0ee1afb09d609501c",
+      "reason": "Exact duplicate"
+    }
+  ],
+  "archivedSnapshots": [
+    {
+      "movedFrom": "docs/references/game_data/attributes.json",
+      "archivedTo": "docs/archive/legacy_game_data/attributes.json",
+      "activeFile": "json/game/attributes.json",
+      "sourceStatus": "Historical reference snapshot differing from current game JSON; retained, not overwritten",
+      "activeSha256": "1ce1e160e9797f733abd2dae20aebd72cbe3974a68e96d495778721ce64eb75e",
+      "archivedSha256": "115d55baa7164bb5fc959abfb3cd0139e758837e23088aa93b854dfea435b5f9"
+    },
+    {
+      "movedFrom": "docs/references/game_data/combat_encounters.json",
+      "archivedTo": "docs/archive/legacy_game_data/combat_encounters.json",
+      "activeFile": "json/game/combat_encounters.json",
+      "sourceStatus": "Historical reference snapshot differing from current game JSON; retained, not overwritten",
+      "activeSha256": "0cb4356b1de49e6650404aa847c2ae2569e8243a20dd9870a01065470199bf66",
+      "archivedSha256": "fcf630ae9ef80773091fba7852975c900ec91f8d8aa320a66aff3e85230ea0bf"
+    },
+    {
+      "movedFrom": "docs/references/game_data/racial_starting_profiles.json",
+      "archivedTo": "docs/archive/legacy_game_data/racial_starting_profiles.json",
+      "activeFile": "json/avatar/racial_starting_profiles.json",
+      "sourceStatus": "Historical reference snapshot differing from current game JSON; retained, not overwritten",
+      "activeSha256": "cb959610d578777d674742688a467554a6714e39c369f64fc0f34ed6a449c58a",
+      "archivedSha256": "707c731e0a9efa4582e8cc05984ba2b87d6d1a738da2a4583881853899e05bf6"
+    },
+    {
+      "movedFrom": "docs/references/game_data/skills.json",
+      "archivedTo": "docs/archive/legacy_game_data/skills.json",
+      "activeFile": "json/game/skills.json",
+      "sourceStatus": "Historical reference snapshot differing from current game JSON; retained, not overwritten",
+      "activeSha256": "c8b6bc7b8ac84468c8563e5a8c607524b56d5a822694c97e20c97265b0dc3c02",
+      "archivedSha256": "f9da7061b3360549dd089e79087e982fff526e43ce52d5dacf09b0334231e0c0"
+    },
+    {
+      "movedFrom": "docs/references/game_data/world_reference_index.json",
+      "archivedTo": "docs/archive/legacy_game_data/world_reference_index.json",
+      "activeFile": "json/atlas/world_reference_index.json",
+      "sourceStatus": "Historical reference snapshot differing from current game JSON; retained, not overwritten",
+      "activeSha256": "92b5ee76616197aecf33151b9ce1ff1de05857c62643fa8ca02cf3fef9701713",
+      "archivedSha256": "3cd0f7b6e86b1fcb2eb104f47f494573bbffb383642fc12183391ea786609ffa"
+    }
+  ],
+  "untouched": "All other documentation and JSON, including non-identical sources or historical notes, retained because provenance or authority cannot be safely inferred from filenames alone.",
+  "provincialDistributionConsolidation": {
+    "purpose": "Keep identical logical gameplay records and images while distributing one optimized compressed dossier per province and eliminating duplicate old encoding formats from the release ZIP.",
+    "replacedOriginalRepresentations": {
+      "livingMapJavaScriptWrappers": 162,
+      "elarvessSeparatePopulationAndBuildingsJavaScript": 2,
+      "originalAtlasPNG": 163,
+      "originalElarvessPNG": 1,
+      "originalTransportPNG": 4,
+      "originalLogoPNG": 1
+    },
+    "replacementSources": {
+      "livingStreetMaps": "assets/atlas/locations/<province>.html",
+      "allDetailedRecordValues": "verified exactly equal, 163/163",
+      "atlasImages": "assets/images/atlas/classical/<site>.webp",
+      "elarvess": "assets/classical/maps/elarvess.webp",
+      "transportIllustrations": "assets/classical/transit/*.webp",
+      "logo": "assets/app/app__Rise of Ruqorakai_ Game-Logo.webp"
+    },
+    "mapping": "json/app/visual_asset_format_migration.json",
+    "noContentPruning": true,
+    "note": "Original PNG and JS wrapper file bytes remain available in the original user-supplied Pass 15 TAR.GZ; this release distributes their replacement representation. WebP images use lossy transcoding while keeping dimensions and image subjects."
+  }
+}

@@ -4,9 +4,9 @@ The runnable package preserves the following existing **vendored and offline** t
 
 | Bundled code | Original repository | License | In-game use |
 |---|---|---|---|
-| `script/js/vendor/howler.core.min.js` | https://github.com/goldfire/howler.js | MIT | Local, opt-in audio playback; Pass 7 adds quieter context-aware looping ambience from sound files already provided in the base package. |
-| `script/js/vendor/canvas-confetti.js` | https://github.com/catdad/canvas-confetti | ISC | Reduced-motion-respecting modest celebration on operation resolution or diagnostic insight. |
-| `script/js/vendor/maze_random.js` | https://github.com/codebox/maze.js | MIT | Reproducible, presentation-only shuffle of puzzle answer positions; the answer is stable and not rerolled by reload. |
+| `script/js/app/vendor__howler.core.min.js` | https://github.com/goldfire/howler.js | MIT | Local, opt-in audio playback; Pass 7 adds quieter context-aware looping ambience from sound files already provided in the base package. |
+| `script/js/game/vendor__canvas-confetti.js` | https://github.com/catdad/canvas-confetti | ISC | Reduced-motion-respecting modest celebration on operation resolution or diagnostic insight. |
+| `script/js/game/vendor__maze_random.js` | https://github.com/codebox/maze.js | MIT | Reproducible, presentation-only shuffle of puzzle answer positions; the answer is stable and not rerolled by reload. |
 
 **Additional reference reviewed, not bundled:** https://github.com/skyflyt/riddlebox — MIT license, copyright © 2026 Skylar Pearce. Its accessible browser logic-puzzle approach was considered in designing untimed, optional inference prompts. No file or implementation from that project was copied into this package. The four new diagnostics, story situations and text are separately authored game fiction fitted to the existing Dominion rules.
 

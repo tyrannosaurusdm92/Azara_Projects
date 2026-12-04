@@ -17,7 +17,7 @@ This is a **revised copy** of the supplied full-systems documentation package, w
 - `docs/guides/world/province_travel_tables/` (28 provincial chapters)
 - `json/transport/all_pairs_settlement_distances_and_connections.csv`
 - `json/transport/direct_services_with_timetables.json`
-- `json/geography/settlements_character_sheet_authoritative.json`
+- `json/atlas/geography__settlements_character_sheet_authoritative.json`
 - `assets/maps/Belavados_28_Provinces_Map_Only.png`
 
 ### Important provenance warning

@@ -36,10 +36,10 @@
 Run these from the extracted `Rise of Ruqorakai` directory (Node and Python are **test-only** requirements, not needed to play):
 
 ```text
-node docs/QA/Pass_5_Regression.cjs
-node docs/QA/Pass_6_Regression.cjs
-node docs/QA/Pass_7_Regression.cjs
-node docs/QA/Pass_8_Regression.cjs
+node script/js/game/qa__Pass_5_Regression.cjs
+node script/js/game/qa__Pass_6_Regression.cjs
+node script/js/game/qa__Pass_7_Regression.cjs
+node script/js/game/qa__Pass_8_Regression.cjs
 python docs/QA/Pass_9_Regression.py
 python docs/QA/Pass_10_Browser_Regression.py
 ```

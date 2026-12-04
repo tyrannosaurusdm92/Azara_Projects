@@ -13,13 +13,13 @@ This is a **revised copy** of the supplied full-systems documentation package, w
 - Timetables obey the 21-hour, 6-day Aza’ra civic calendar. Six-coin transport fares are applied and always normalized.
 
 ### Key paths
-- `docs/guides/world/travel_schedules.md`
-- `docs/guides/world/submarine_access.md`
+- `docs/guides/world/Scheduled_Transport_Routes_and_Six_Coin_Fares.md`
+- `docs/guides/world/Underwater_Settlements_and_Submarine_Access.md`
 - `docs/guides/world/28_Province_Capital_Distances.md`
 - `docs/guides/world/prov_travel/` (28 provincial chapters)
-- `json/transport/settlement_distances.csv`
-- `json/transport/direct_timetables.json`
-- `json/geography/settlements_authority.json`
+- `json/atlas/transport__settlement_distances.csv`
+- `json/atlas/transport__direct_timetables.json`
+- `json/atlas/geography__settlements_authority.json`
 - `assets/maps/province_map.png`
 
 ### Important provenance warning

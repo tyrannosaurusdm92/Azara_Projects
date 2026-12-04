@@ -2,7 +2,7 @@
 
 ## Source authority
 
-`docs/references/School-Based Magic Disciplines - Revised(1).txt` §2A, `Spellcasting_Rules.md`, `Advanced_Magic_and_Rituals.md`, and the original `json/spells.json` records `spell-mark-of-closure` and `spell-glass-equation`. The current supplied revised disciplines text matches the retained source byte-for-byte. The author-supplied historical orientation remains binding: 213 CE campaign, inevitable 276 CE catastrophe, no post-catastrophe physical Belavadós. Both spell effects and the encounter adaptations below are proposed game mechanics, not attested historical events.
+`docs/references/School-Based Magic Disciplines - Revised(1).txt` §2A, `Spellcasting_Rules.md`, `Advanced_Magic_and_Rituals.md`, and the original `json/game/spells.json` records `spell-mark-of-closure` and `spell-glass-equation`. The current supplied revised disciplines text matches the retained source byte-for-byte. The author-supplied historical orientation remains binding: 213 CE campaign, inevitable 276 CE catastrophe, no post-catastrophe physical Belavadós. Both spell effects and the encounter adaptations below are proposed game mechanics, not attested historical events.
 
 ## Mark of Closure — actual campaign
 

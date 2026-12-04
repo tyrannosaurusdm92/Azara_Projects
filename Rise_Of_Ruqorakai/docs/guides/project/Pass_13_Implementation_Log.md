@@ -3,11 +3,11 @@
 This is an actual, incremental update to the playable application, not a new game concept. It integrates the source docs' 22 ancestry starting profiles and 40 documented forms, and adds measured local playtime; refer to `../../QA/Pass_13_QA_REPORT.md` for full test status.
 
 ## Added
-- `json/racial_starting_profiles.json` and `json/projected_playtime_targets.json`, copied without edits from the new integrated docs archive.
-- `script/js/ancestry_source.js`: offline mirror of source data.
-- `script/js/ancestry_rules.js`: race/mixed parent validation, normalized creation grants, selected form and school affinity, save compatibility.
-- `script/js/playtime.js`: client-only engaged/idle accounting and event counters, plus Chronicle reporting.
-- `docs/QA/Pass_13_Regression.cjs`, `Pass_13_Browser_Regression.py`, `Pass_13_QA_REPORT.md`.
+- `json/avatar/racial_starting_profiles.json` and `json/app/projected_playtime_targets.json`, copied without edits from the new integrated docs archive.
+- `script/js/avatar/ancestry_source.js`: offline mirror of source data.
+- `script/js/avatar/ancestry_rules.js`: race/mixed parent validation, normalized creation grants, selected form and school affinity, save compatibility.
+- `script/js/game/playtime.js`: client-only engaged/idle accounting and event counters, plus Chronicle reporting.
+- `script/js/game/qa__Pass_13_Regression.cjs`, `Pass_13_Browser_Regression.py`, `Pass_13_QA_REPORT.md`.
 
 ## Updated
 - Original sheet game bridge, character creation confirmation, magic practice, save validation, and the main HTML script order.

@@ -2,7 +2,7 @@
 
 ## Source authority
 
-The original game and the supplied transport revision are retained. This addition uses `json/spells.json` (Rootbridge, Stonewake Route, Pressure-Sheath), `docs/guides/magic/Spellcasting_Rules.md`, `docs/guides/combat/Combat_Rules.md`, `docs/guides/world/12_Biome_Classification_And_Fieldplay_2026-11-23.md`, `docs/guides/world/Geography_Travel_and_Ecology.md`, and the source-indexed 189-node biome ledger. The author's historical introduction and creation instructions remain controlling: no sun, no physical Belavadós after 276 CE, no revelation of Hris'maa, no invented surveyed coordinates. The localized obstacles are expressly proposed game scenes, not attestations of historic crossings.
+The original game and the supplied transport revision are retained. This addition uses `json/game/spells.json` (Rootbridge, Stonewake Route, Pressure-Sheath), `docs/guides/magic/Spellcasting_Rules.md`, `docs/guides/combat/Combat_Rules.md`, `docs/guides/world/12_Biome_Classification_And_Fieldplay_2026-11-23.md`, `docs/guides/world/Geography_Travel_and_Ecology.md`, and the source-indexed 189-node biome ledger. The author's historical introduction and creation instructions remain controlling: no sun, no physical Belavadós after 276 CE, no revelation of Hris'maa, no invented surveyed coordinates. The localized obstacles are expressly proposed game scenes, not attestations of historic crossings.
 
 ## Main campaign
 

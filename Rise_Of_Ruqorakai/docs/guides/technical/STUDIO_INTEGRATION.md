@@ -1,5 +1,5 @@
 # Integrated equipment studio
-The edited standalone HTML is absorbed into index.html as a template; style/studio.css and script/js/studio.js contain the extracted styles and logic. The shadow root isolates IDs and styles from the rest of the HUD. The existing Character Sheet markup, forms, scripts, CSS and canvas are unchanged except that the old avatar dialog is removed and the existing Equip & Customize button opens the replacement studio.
+The edited standalone HTML is absorbed into index.html as a template; style/avatar/studio.css and script/js/avatar/studio.js contain the extracted styles and logic. The shadow root isolates IDs and styles from the rest of the HUD. The existing Character Sheet markup, forms, scripts, CSS and canvas are unchanged except that the old avatar dialog is removed and the existing Equip & Customize button opens the replacement studio.
 
 The Directional Integrated package supersedes the older Forms and Gender atlases. Both contain the same 54 lineages and 372 bestiary creatures; retain directional sprites, exact presentation variants, aquatic variants and canonical bestiary forms. No duplicate older artwork is loaded.
 

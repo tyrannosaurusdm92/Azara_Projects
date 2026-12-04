@@ -37,14 +37,14 @@ Compact design pass: Chronicle tabs use the original wrapping navigation strip, 
 ## Path migration
 
 - root `avatar_app.js` and `avatar_data.js` -> `script/js/`
-- original `data/*.json` -> `json/`; `data/lineage_index.tsv` -> `docs/lineage_index.tsv`
+- original `data/*.json` -> `json/`; `data/lineage_index.tsv` -> `docs/guides/project/lineage_index__151258d10.tsv.txt`
 - all original images -> `assets/images/`, preserving subdirectory structure to avoid collisions
 - asset licenses and text metadata -> `docs/asset-provenance/`, preserving subdirectory structure
-- root README -> `docs/AVATAR_README.md`
+- root README -> `docs/guides/project/AVATAR_README__48b32f025.md`
 - authoring-only Python contact-sheet generator -> `docs/render_contact_sheets_source.txt` (historical non-executable source, not a runtime dependency; no Python runtime or additional executable shipped)
-- `style/character-sheet-01.css` through `06.css`: original embedded sheet CSS, extracted in order
-- `style/character-sheet-hud.css` and `style/hud-integration.css`: resizing overrides
-- `script/js/hud-layout.js`: sizing, drag, resize, bridge, and persistence
+- `style/avatar/character-sheet-01.css` through `06.css`: original embedded sheet CSS, extracted in order
+- `style/avatar/character-sheet-hud.css` and `style/app/hud-integration.css`: resizing overrides
+- `script/js/app/hud-layout.js`: sizing, drag, resize, bridge, and persistence
 
 The original remote wallpaper URL and gradient fallback are unchanged. No additional game mechanics or data have been invented. The standalone geometry is not the final game HUD itself.
 

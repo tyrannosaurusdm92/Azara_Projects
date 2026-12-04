@@ -1,6 +1,6 @@
 # Pass 20 — Source-grounded combat techniques and ward countermeasure
 
-**Authority and precedence:** `Combat_Rules.md`, `Techniques_and_Conditions.md`, `Damage_and_Mitigation.md`, `Spellcasting_Rules.md`, `Advanced_Magic_and_Rituals.md`, plus the canonical `json/techniques.json`, `json/conditions.json`, `json/magic_schools.json`. The implementation builds on Pass 19; it does not change the original technique names, eleven schools, 14 deity-domain classes/70 paths, or Eight-Axis Covenant.
+**Authority and precedence:** `Combat_Rules.md`, `Techniques_and_Conditions.md`, `Damage_and_Mitigation.md`, `Spellcasting_Rules.md`, `Advanced_Magic_and_Rituals.md`, plus the canonical `json/game/techniques.json`, `json/game/conditions.json`, `json/game/magic_schools.json`. The implementation builds on Pass 19; it does not change the original technique names, eleven schools, 14 deity-domain classes/70 paths, or Eight-Axis Covenant.
 
 ## One coherent action per simultaneous exchange
 
@@ -29,7 +29,7 @@ This does not claim to implement **reactive Counterspell** against a named hosti
 
 ## Provincial source-indexed martial practice
 
-Every file under `assets/code/locations/` now embeds a self-contained martial assessment panel. It reads the *actual* local settlement's indexed locations and exposes only qualifying venues. It presents ten named techniques and the source Breath/weapon requirements, then allows a single local practice assessment per technique and venue using an illustrative twelve-token Current deck. The results are stored in a **standalone browser journal**, **not the main character save**. Such assessments never deal damage, award XP, invent witnesses, spend campaign currency or change faction/religious/Covenant state. The actual main-game combat engine, trained skills, equipment and equipped 3D dice remain authoritative.
+Every file under `assets/atlas/locations/` now embeds a self-contained martial assessment panel. It reads the *actual* local settlement's indexed locations and exposes only qualifying venues. It presents ten named techniques and the source Breath/weapon requirements, then allows a single local practice assessment per technique and venue using an illustrative twelve-token Current deck. The results are stored in a **standalone browser journal**, **not the main character save**. Such assessments never deal damage, award XP, invent witnesses, spend campaign currency or change faction/religious/Covenant state. The actual main-game combat engine, trained skills, equipment and equipped 3D dice remain authoritative.
 
 ## Continuing gaps
 

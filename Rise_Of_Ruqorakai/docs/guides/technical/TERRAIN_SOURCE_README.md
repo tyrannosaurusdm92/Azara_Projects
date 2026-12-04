@@ -6,7 +6,7 @@
 - `script/wasm/`: 41 binary modules.
 - `script/js/terrain-assets.js`: browser ES module, catalog, texture and instance classes.
 - `assets/images/`: 41 corresponding 250×250 PNGs.
-- `json/terrain_manifest.json`: IDs, categories, paths, original source names, alpha information and hashes.
+- `json/atlas/terrain_manifest.json`: IDs, categories, paths, original source names, alpha information and hashes.
 - `index.html`: optional browser preview, including direct WASM file selection when opened from disk.
 
 ## Integration

@@ -38,8 +38,8 @@ See [Pass_7_QA_REPORT.md](Pass_7_QA_REPORT.md) for current results and known lim
 Run the retained regressions from the **extracted game root**:
 
 ```sh
-node docs/QA/Pass_5_Regression.cjs
-node docs/QA/Pass_6_Regression.cjs
+node script/js/game/qa__Pass_5_Regression.cjs
+node script/js/game/qa__Pass_6_Regression.cjs
 ```
 
 The game itself does not require Node, any server, or internet: open `index.html` in a modern browser with JavaScript enabled. Its local assets, source, JSON and licenses must remain in the extracted folders. An empty `script/wasm` directory is deliberate.

@@ -23,12 +23,12 @@ Two distinct school marks advance a non-gated school rank through the **existing
 ## Source changes
 
 - `index.html`: adds the Branch Archive entry and dialog; loads two small new JavaScript modules and one stylesheet.
-- `script/js/branches.js` (new): four local slots, checksums, validation, restores and controls.
-- `script/js/practica.js` (new): school-specific study, once-only commitment, existing school rank advancement.
-- `script/js/app.js`: preserves the existing render/snapshot ownership and adds a validated bridge for user-initiated restore and two panel render hooks.
-- `script/js/validation.js`: checks optional school practicum state; Pass 5–7 saves without this field remain valid.
-- `style/pass8.css` (new): desktop/mobile controls, reduced-motion-compatible layout.
-- `docs/QA/Pass_8_Regression.cjs` (new): actual game-state regression suite.
+- `script/js/game/branches.js` (new): four local slots, checksums, validation, restores and controls.
+- `script/js/game/practica.js` (new): school-specific study, once-only commitment, existing school rank advancement.
+- `script/js/app/app.js`: preserves the existing render/snapshot ownership and adds a validated bridge for user-initiated restore and two panel render hooks.
+- `script/js/app/validation.js`: checks optional school practicum state; Pass 5–7 saves without this field remain valid.
+- `style/game/pass8.css` (new): desktop/mobile controls, reduced-motion-compatible layout.
+- `script/js/game/qa__Pass_8_Regression.cjs` (new): actual game-state regression suite.
 
 ## Continuing work (not implemented here)
 

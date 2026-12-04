@@ -1,6 +1,2 @@
-/* Public-only lightweight launcher. Game files remain on the Pages host. */
-const CACHE='ruqorakai-pass37-launcher-v3';
-const SHELL=['./manifest.webmanifest','./rrq-icon-192.png','./rrq-icon-512.png','./rrq-icon-180.png','./rrq-icon-maskable-512.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ruqorakai-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope)||e.request.headers.has('range'))return;const relative=u.href.slice(self.registration.scope.length);if(u.search||!(relative===''||relative==='index.html'||relative==='manifest.webmanifest'||/^rrq-icon-.*\.png$/.test(relative)||relative.startsWith('style/')||relative.startsWith('script/js/')))return;e.respondWith((async()=>{const c=await caches.open(CACHE);try{const res=await fetch(e.request);if(res.ok&&res.type==='basic'){const size=Number(res.headers.get('content-length'));if(size>0&&size<=1048576){try{await c.put(e.request,res.clone());const keys=await c.keys();while(keys.length>24)await c.delete(keys.shift());}catch{}}}return res;}catch(err){const cached=await c.match(e.request);if(cached)return cached;throw err;}})());});
+/* GitHub Pages root-scope bootstrap; implementation lives in script/js/app. */
+importScripts('./script/js/app/ruqorakai-sw.js');

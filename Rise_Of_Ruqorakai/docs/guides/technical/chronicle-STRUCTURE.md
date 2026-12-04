@@ -1,12 +1,12 @@
 # Package layout
 
 - `index.html`: only HTML entry point, native semantic shell and dialogs.
-- `script/js/chronicle.js`: unified record state, views, local save, interaction and game bridge.
-- `script/js/catalog.js`: generated local JSON data mirror for direct browser opening.
-- `script/js/calendar.js`: WebAssembly loader with exact embedded module mirror.
+- `script/js/game/chronicle.js`: unified record state, views, local save, interaction and game bridge.
+- `script/js/app/catalog.js`: generated local JSON data mirror for direct browser opening.
+- `script/js/game/calendar.js`: WebAssembly loader with exact embedded module mirror.
 - `script/wasm/chronicle.wasm`: compiled calendar, progress and deadline-class calculations.
-- `style/chronicle.css`: responsive steampunk character-sheet inspired visual system.
-- `style/wallpaper.css`: source character-sheet wallpaper reference and fallback.
+- `style/game/chronicle.css`: responsive steampunk character-sheet inspired visual system.
+- `style/app/wallpaper.css`: source character-sheet wallpaper reference and fallback.
 - `json/*.json`: player-oriented reference projections; no writable player saves shipped.
 - `docs/`: usage, integration, provenance, selected source guide documents.
 - `assets/images/`: optional exact offline wallpaper location.

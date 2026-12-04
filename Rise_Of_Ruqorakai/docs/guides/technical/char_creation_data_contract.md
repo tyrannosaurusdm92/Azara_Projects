@@ -1,6 +1,6 @@
 # Character creator data contract — new proposed ancestry grants
 
-**Source of truth:** `docs/references/data/racial_starting_profiles.json` (22 records) and companion `attributes.json` / `skills.json`. The 16 base species and six mixed heritages must be joined to the historical world reference by stable ID, never by display-name approximation.
+**Source of truth:** `json/game/reference__data__racial_starting_profiles.json` (22 records) and companion `attributes.json` / `skills.json`. The 16 base species and six mixed heritages must be joined to the historical world reference by stable ID, never by display-name approximation.
 
 Creation state fields: `speciesId`, `heritageId|null`, `parentSpeciesIds`, `subtypeName|null`, `appearanceSelections` (only approved options), `appearanceTextGenerated`, `baseFacets`, `raceBonusFacets`, `allocatedFacets`, `effectiveFacets`, `racialSkillRanks`, `chosenRank1Skills`, `chosenRank2Skill`, `allUniversalSkillRanks`, `primarySchoolAffinity`, `secondarySchoolAffinity`, `learnedSchoolRanks`, `classPath`, `CovenantAxes`, `gameYear`, `originProvinceId`, `originSettlementId`, `legalStatus`. Alignment, social legal title, learned school rank and deity standing **cannot** be inferred from race.
 

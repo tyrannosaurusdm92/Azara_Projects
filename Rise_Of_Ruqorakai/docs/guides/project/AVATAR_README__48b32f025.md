@@ -31,11 +31,11 @@ All 372 named bestiary records have individual transparent 240×360 WebP sheets 
 
 | Purpose | Path |
 | --- | --- |
-| Sprite paths and motion layout | `json/complete_sprite_index.json`, `script/js/complete_sprite_data.js` |
-| Creature paths and capabilities | `json/complete_bestiary_index.json`, `script/js/complete_bestiary_data.js` |
-| Weapon/shield paths and grips | `json/weapon_directional_index.json`, `script/js/weapon_directional_data.js` |
-| Item catalog and lineages | `json/avatar_manifest.json`, `script/js/avatar_data.js` |
-| Compositor and Studio | `script/js/avatar_fit.js`, `script/js/avatar_app.js` |
+| Sprite paths and motion layout | `json/avatar/complete_sprite_index.json`, `script/js/avatar/complete_sprite_data.js` |
+| Creature paths and capabilities | `json/avatar/complete_bestiary_index.json`, `script/js/avatar/complete_bestiary_data.js` |
+| Weapon/shield paths and grips | `json/avatar/weapon_directional_index.json`, `script/js/avatar/weapon_directional_data.js` |
+| Item catalog and lineages | `json/avatar/avatar_manifest.json`, `script/js/avatar/avatar_data.js` |
+| Compositor and Studio | `script/js/avatar/avatar_fit.js`, `script/js/avatar/avatar_app.js` |
 
 `RuqorakaiAvatar.setMotion(direction, phase, mode)` accepts `front`, `back`, `left`, or `right`; phase `0`–`3`; and `walk`, `flight`, or `swim`. `RuqorakaiAvatar.equippedContactSheet()` returns the selected 240×360 canvas once its assets load. `RuqorakaiAvatar.setInWater(true/false)` selects aquatic bodies where available. The existing save key and item IDs are preserved.
 

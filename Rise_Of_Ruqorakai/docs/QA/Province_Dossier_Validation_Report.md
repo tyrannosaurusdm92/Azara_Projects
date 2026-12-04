@@ -23,8 +23,8 @@
 
 - The previous consolidation audit records **35 exact-hash duplicate copies removed** and **5 differing historical JSON snapshots moved to an archive** rather than deleted.
 - This pass consolidates 162 obsolete map JS wrappers, two separate Elarvess JS data representations, and redundant PNG originals in favor of compressed HTML map records and matching optimized WebP artwork in the **distribution ZIP**. The original uploaded Pass 15 TAR.GZ remains the baseline for recovering raw source representations. No unique data records or media subjects were intentionally dropped.
-- New one-to-one asset migration manifest: `json/visual_asset_format_migration.json`.
-- The game launcher remains `index.html`, with separate independently readable province HTMLs in `assets/code/locations/`. These are exploration/data viewers, not 28 separate campaign save engines.
+- New one-to-one asset migration manifest: `json/app/visual_asset_format_migration.json`.
+- The game launcher remains `index.html`, with separate independently readable province HTMLs in `assets/atlas/locations/`. These are exploration/data viewers, not 28 separate campaign save engines.
 
 ## Limitations / Not verified
 

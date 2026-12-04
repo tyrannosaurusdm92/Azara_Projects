@@ -1,0 +1,1357 @@
+{
+  "edition": "2026-11-21_second_pass",
+  "root": "RiseDocs",
+  "constraints": "All basename lengths <=32, portable ASCII, no Windows reserved characters; historical content unchanged",
+  "files": [
+    {
+      "old": "README.md",
+      "new": "README.md",
+      "changed": false
+    },
+    {
+      "old": "README_Transport_Revised.md",
+      "new": "README_Transport_Revised.md",
+      "changed": false
+    },
+    {
+      "old": "assets/maps/Belavados_28_Provinces_Annotated_Atlas.png",
+      "new": "assets/maps/province_atlas.png",
+      "changed": true
+    },
+    {
+      "old": "assets/maps/Belavados_28_Provinces_Map_Only.png",
+      "new": "assets/maps/province_map.png",
+      "changed": true
+    },
+    {
+      "old": "assets/maps/Belavados_28_Provinces_Placement_Proposal.json",
+      "new": "assets/maps/map_proposal.json",
+      "changed": true
+    },
+    {
+      "old": "docs/CHANGELOG_2026-11-21_Full_Systems_Integration.md",
+      "new": "docs/guides/project/changes_systems.md",
+      "changed": true
+    },
+    {
+      "old": "docs/CHANGELOG_2026-11-21_Psionics_Family_Bestiary.md",
+      "new": "docs/guides/project/changes_psi_family.md",
+      "changed": true
+    },
+    {
+      "old": "docs/CHANGELOG_2026-11-21_Transport_Routes_Settlements.md",
+      "new": "docs/guides/project/Canonical_README_Transport_Revised.md",
+      "changed": true
+    },
+    {
+      "old": "docs/MANIFEST_2026-11-21_TRANSPORT_REVISED.sha256",
+      "new": "docs/guides/project/old_manifest.sha256.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/QA/HISTORICAL_2026-11-21_expansion_validator_pre_new_pass.py",
+      "new": "docs/QA/old_validator.py",
+      "changed": true
+    },
+    {
+      "old": "docs/QA/HISTORICAL_MANIFEST_Pre_2026-11-21_Full_Systems.sha256",
+      "new": "docs/QA/old_manifest_systems.sha256.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/QA/HISTORICAL_MANIFEST_Pre_Transport_Revision.sha256",
+      "new": "docs/QA/old_manifest_transport.sha256.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/QA/Original_Class_Integration_QA_REPORT.md",
+      "new": "docs/QA/Original_Class_Integration_QA_REPORT.md",
+      "changed": true
+    },
+    {
+      "old": "docs/QA/QA_2026-11-21_Systems_Expansion.json",
+      "new": "json/app/qa__qa_sys_expand.json",
+      "changed": true
+    },
+    {
+      "old": "json/app/qa__QA_Ancestry_Duration_Pass_2026-11-21.json",
+      "new": "json/app/qa__QA_Ancestry_Duration_Pass_2026-11-21.json",
+      "changed": true
+    },
+    {
+      "old": "json/app/qa__QA_Expansion_2026-11-21.json",
+      "new": "json/app/qa__QA_Expansion_2026-11-21.json",
+      "changed": false
+    },
+    {
+      "old": "docs/QA/QA_Transport_Provincial_Routes_2026_11_21.json",
+      "new": "json/app/qa__qa_transport_province_route.json",
+      "changed": true
+    },
+    {
+      "old": "docs/QA/README_Systems_QA.md",
+      "new": "docs/QA/README_Systems_QA.md",
+      "changed": false
+    },
+    {
+      "old": "docs/QA/Racial_and_Playtime_Regression.md",
+      "new": "docs/QA/Racial_and_Playtime_Regression.md",
+      "changed": true
+    },
+    {
+      "old": "json/app/qa__npc_source_audit.json",
+      "new": "json/app/qa__npc_source_audit.json",
+      "changed": false
+    },
+    {
+      "old": "docs/QA/source_tests/validate_package.py",
+      "new": "docs/QA/source_tests/validate_package.py",
+      "changed": false
+    },
+    {
+      "old": "docs/QA/validate_2026_11_21_full.py",
+      "new": "docs/QA/validate_2026_11_21_full.py",
+      "changed": false
+    },
+    {
+      "old": "docs/QA/validate_expansion.py",
+      "new": "docs/QA/validate_expansion.py",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/project/README__0b5ca119d.md",
+      "new": "docs/guides/project/README__0b5ca119d.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/project/README_INDEX.md",
+      "new": "docs/guides/project/README_INDEX.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/alignment/Canonical_81_Reference.md",
+      "new": "docs/guides/alignment/Canonical_81_Reference.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/alignment/Eight_Axis_Covenant_Rules.md",
+      "new": "docs/guides/alignment/Eight_Axis_Covenant_Rules.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/alignment/Events_and_Consequences.md",
+      "new": "docs/guides/alignment/Events_and_Consequences.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/alignment/Quiz_and_Scoring.md",
+      "new": "docs/guides/alignment/Quiz_and_Scoring.md",
+      "changed": false
+    },
+    {
+      "old": "json/game/fixtures_81_paths.json",
+      "new": "json/game/fixtures_81_paths.json",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/bestiary/Bestiary.md",
+      "new": "docs/guides/bestiary/Bestiary.md",
+      "changed": false
+    },
+    {
+      "old": "json/game/guide__Deduplication_Audit.json",
+      "new": "json/game/guide__Deduplication_Audit.json",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/bestiary/Encounter_Templates.md",
+      "new": "docs/guides/bestiary/Encounter_Templates.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/bestiary/Folklore_Reference_Notes.md",
+      "new": "docs/guides/bestiary/Folklore_Reference_Notes.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/bestiary/Mythology_Research_Connection.md",
+      "new": "docs/guides/bestiary/Mythology_Research_Connection.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/bestiary/Original_Creature_Catalogue.md",
+      "new": "docs/guides/bestiary/Original_Creature_Catalogue.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/bestiary/Supplemental_Creatures.md",
+      "new": "docs/guides/bestiary/Supplemental_Creatures.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/All_Ancestries_and_Bloodlines_Expanded.md",
+      "new": "docs/guides/character/All_Ancestries_and_Bloodlines_Expanded.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/character/Attributes_and_Progression.md",
+      "new": "docs/guides/character/Attributes_and_Progression.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/Character_Creation_Rules.md",
+      "new": "docs/guides/character/Character_Creation_Rules.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/Class_Trials_and_Retirement.md",
+      "new": "docs/guides/character/Class_Trials_and_Retirement.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/Deity_Class_Profiles.md",
+      "new": "docs/guides/character/Deity_Class_Profiles.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/Health_and_Survival.md",
+      "new": "docs/guides/character/Health_and_Survival.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/Heritage_Mastery_Pass2.md",
+      "new": "docs/guides/character/heritage_pass2.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/character/Innate_Racial_and_Bloodline_Abilities.md",
+      "new": "docs/guides/character/innate_traits.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/character/Mixed_Heritage_Rules.md",
+      "new": "docs/guides/character/Mixed_Heritage_Rules.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/character/Racial_Starting_Profiles.md",
+      "new": "docs/guides/character/Racial_Starting_Profiles.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/combat/Archery_Weapons_and_80_Skill_Masteries.md",
+      "new": "docs/guides/combat/Archery_Weapons_and_80_Skill_Masteries.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/combat/Combat_Rules.md",
+      "new": "docs/guides/combat/Combat_Rules.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/combat/Damage_and_Mitigation.md",
+      "new": "docs/guides/combat/Damage_and_Mitigation.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/combat/Enemy_Behavior.md",
+      "new": "docs/guides/combat/Enemy_Behavior.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/combat/Techniques_and_Conditions.md",
+      "new": "docs/guides/combat/Techniques_and_Conditions.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/equipment/Armor_Catalogue.md",
+      "new": "docs/guides/equipment/Armor_Catalogue.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/equipment/Supplemental_Weapons_and_Armor.md",
+      "new": "docs/guides/equipment/Supplemental_Weapons_and_Armor.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/equipment/Upgrades_and_Equipment.md",
+      "new": "docs/guides/equipment/Upgrades_and_Equipment.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/equipment/Weapon_Catalogue.md",
+      "new": "docs/guides/equipment/Weapon_Catalogue.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/items/Alchemy_Formulae_and_Progression_Expansion.md",
+      "new": "docs/guides/items/Alchemy_Formulae_and_Progression_Expansion.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/items/Alchemy_and_Potions.md",
+      "new": "docs/guides/items/Alchemy_and_Potions.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/items/Enchantments_and_Relics.md",
+      "new": "docs/guides/items/Enchantments_and_Relics.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/items/Inventory_and_Trade.md",
+      "new": "docs/guides/items/Inventory_and_Trade.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/items/Six_Coin_Currency_and_Trading.md",
+      "new": "docs/guides/items/Six_Coin_Currency_and_Trading.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/items/Supplemental_Consumables_and_Gear.md",
+      "new": "docs/guides/items/Supplemental_Consumables_and_Gear.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/items/Treasure_and_Loot.md",
+      "new": "docs/guides/items/Treasure_and_Loot.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Advanced_Magic_and_Rituals.md",
+      "new": "docs/guides/magic/Advanced_Magic_and_Rituals.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Creature_Form_Shapeshifting.md",
+      "new": "docs/guides/magic/Creature_Form_Shapeshifting.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Deity_Classes_and_School_Affinity.md",
+      "new": "docs/guides/magic/deity_classes_and_school_affi.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/magic/Eleven_Schools.md",
+      "new": "docs/guides/magic/Eleven_Schools.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Form_Dossiers_Pass2.md",
+      "new": "docs/guides/magic/forms_pass2.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/magic/Individual_School_Profiles.md",
+      "new": "docs/guides/magic/Individual_School_Profiles.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Magic_School_Affinity_by_Ancestry.md",
+      "new": "docs/guides/magic/Magic_School_Affinity_by_Ancestry.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/magic/Spell_Catalogue.md",
+      "new": "docs/guides/magic/Spell_Catalogue.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Spellbook_and_Creature_Form_Full_Expansion.md",
+      "new": "docs/guides/magic/spell_forms.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/magic/Spellcasting_Rules.md",
+      "new": "docs/guides/magic/Spellcasting_Rules.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/magic/Supplemental_School_Spells.md",
+      "new": "docs/guides/magic/Supplemental_School_Spells.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/progression/Advancement_and_Builds.md",
+      "new": "docs/guides/progression/Advancement_and_Builds.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/progression/Balance_Calculations.md",
+      "new": "docs/guides/progression/Balance_Calculations.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/progression/Class_Progression_Worked_Examples.md",
+      "new": "docs/guides/progression/class_progress_worked_example.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/progression/Projected_Game_Length_and_Content_Budget.md",
+      "new": "docs/guides/progression/playtime_targets.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/progression/Test_Encounters.md",
+      "new": "docs/guides/progression/Test_Encounters.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/project/ARCHIVED_2026-11-20_Index_With_PreMigration_Paths.md",
+      "new": "docs/guides/project/archived_20_index_with_premig.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/project/CHANGELOG_Class_Integration_2026-11-20.md",
+      "new": "docs/guides/project/CHANGELOG_Class_Integration_2026-11-20.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/project/Game_Vision.md",
+      "new": "docs/guides/project/Game_Vision.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/project/Master_Game_Specification.md",
+      "new": "docs/guides/project/Master_Game_Specification.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/project/Source_Hierarchy.md",
+      "new": "docs/guides/project/Source_Hierarchy.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/project/Terminology_Glossary.md",
+      "new": "docs/guides/project/Terminology_Glossary.md",
+      "changed": false
+    },
+    {
+      "old": "json/app/canon_manifest.json",
+      "new": "json/app/canon_manifest.json",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/psionics/Complete_Psionic_Technique_Expansion.md",
+      "new": "docs/guides/magic/Complete_Psionic_Technique_Expansion.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/psionics/Psionics_Telepathy_Telekinesis.md",
+      "new": "docs/guides/project/psionics__psi_rules.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/psionics/Second_Pass_Field_Dossiers.md",
+      "new": "docs/guides/project/psionics__psi_pass2.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/quests/Branching_Content_Production_Plan.md",
+      "new": "docs/guides/quests/Branching_Content_Production_Plan.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/quests/Branching_Content_and_24_Systems_Quest_Seeds.md",
+      "new": "docs/guides/quests/quest_seeds.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/quests/Main_Story_and_Continuity.md",
+      "new": "docs/guides/quests/Main_Story_and_Continuity.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/quests/NPCs_Factions_and_Reputation.md",
+      "new": "docs/guides/quests/NPCs_Factions_and_Reputation.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/quests/Quest_Framework_and_Examples.md",
+      "new": "docs/guides/quests/Quest_Framework_and_Examples.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/quests/Solo_Adventure_Engine.md",
+      "new": "docs/guides/quests/Solo_Adventure_Engine.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/relationships/NPC_Memory_Housing_and_Consent_Deep_System.md",
+      "new": "docs/guides/project/relationships__npc_memory.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/relationships/Relationships_Families_and_Consent.md",
+      "new": "docs/guides/project/relationships__families_consent.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/relationships/Social_Scene_Atlas.md",
+      "new": "docs/guides/project/relationships__social_scenes.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/relationships/World_NPC_Reducer.md",
+      "new": "docs/guides/project/relationships__npc_reducer.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/project/resources__Resource_Guide.md",
+      "new": "docs/guides/project/resources__Resource_Guide.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/technical/Character_Creation_Data_Contract.md",
+      "new": "docs/guides/technical/char_creation_data_contract.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/technical/Data_Dictionary.md",
+      "new": "docs/guides/technical/Data_Dictionary.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/technical/Desktop_Mobile_Accessibility.md",
+      "new": "docs/guides/technical/Desktop_Mobile_Accessibility.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/technical/Expansion_Implementation_and_Test_Plan.md",
+      "new": "docs/guides/technical/expand_impl_and_test_plan.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/technical/Game_Architecture.md",
+      "new": "docs/guides/technical/Game_Architecture.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/technical/QA_Method.md",
+      "new": "docs/guides/technical/QA_Method.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/technical/Save_System.md",
+      "new": "docs/guides/technical/Save_System.md",
+      "changed": false
+    },
+    {
+      "old": "json/game/class_integration_contract.json",
+      "new": "json/game/class_integration_contract.json",
+      "changed": false
+    },
+    {
+      "old": "json/app/example_save.json",
+      "new": "json/app/example_save.json",
+      "changed": false
+    },
+    {
+      "old": "json/app/schemas.json",
+      "new": "json/app/schemas.json",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/technology/Totoafi_Thundercoil_Engineering.md",
+      "new": "docs/guides/project/technology__thundercoil.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/28_Province_Capital_Distances.md",
+      "new": "docs/guides/world/28_Province_Capital_Distances.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/world/Azara_World_Overview.md",
+      "new": "docs/guides/world/Azara_World_Overview.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/world/Belavados_Historical_Reference.md",
+      "new": "docs/guides/world/Belavados_Historical_Reference.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/Deities_and_Religious_Traditions.md",
+      "new": "docs/guides/world/Deities_and_Religious_Traditions.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/Geography_Travel_and_Ecology.md",
+      "new": "docs/guides/world/Geography_Travel_and_Ecology.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/world/Historical_Timeline.md",
+      "new": "docs/guides/world/Historical_Timeline.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/world/Living_World_Systems.md",
+      "new": "docs/guides/world/living_world.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/Peoples_and_Heritages.md",
+      "new": "docs/guides/world/Peoples_and_Heritages.md",
+      "changed": false
+    },
+    {
+      "old": "docs/guides/world/Scheduled_Transport_Routes_and_Six_Coin_Fares.md",
+      "new": "docs/guides/world/Scheduled_Transport_Routes_and_Six_Coin_Fares.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/Settlement_Life_Atlas.md",
+      "new": "docs/guides/world/settlement_life.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/Transportation_Mathematics_and_Public_Services.md",
+      "new": "docs/guides/world/transport_math.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/Underwater_Settlements_and_Submarine_Access.md",
+      "new": "docs/guides/world/Underwater_Settlements_and_Submarine_Access.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__aelvanyr.md",
+      "new": "docs/guides/world/prov_travel__aelvanyr.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__aelwynora.md",
+      "new": "docs/guides/world/prov_travel__aelwynora.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__astraevos.md",
+      "new": "docs/guides/world/prov_travel__astraevos.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__bravelyn.md",
+      "new": "docs/guides/world/prov_travel__bravelyn.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__ceulrithan.md",
+      "new": "docs/guides/world/prov_travel__ceulrithan.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__drakmorren.md",
+      "new": "docs/guides/world/prov_travel__drakmorren.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__earrorim.md",
+      "new": "docs/guides/world/prov_travel__earrorim.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__el-dravire-riverrealm.md",
+      "new": "docs/guides/world/prov_travel__el-dravire-riverrealm.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__eldermere.md",
+      "new": "docs/guides/world/prov_travel__eldermere.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__falthrakar.md",
+      "new": "docs/guides/world/prov_travel__falthrakar.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__gruddirynn.md",
+      "new": "docs/guides/world/prov_travel__gruddirynn.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__iazethas.md",
+      "new": "docs/guides/world/prov_travel__iazethas.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__jor-maelis.md",
+      "new": "docs/guides/world/prov_travel__jor-maelis.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__kaelvorrin.md",
+      "new": "docs/guides/world/prov_travel__kaelvorrin.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__kharvathen.md",
+      "new": "docs/guides/world/prov_travel__kharvathen.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__khorvaak.md",
+      "new": "docs/guides/world/prov_travel__khorvaak.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__lun-tharav.md",
+      "new": "docs/guides/world/prov_travel__lun-tharav.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__marrowynd.md",
+      "new": "docs/guides/world/prov_travel__marrowynd.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__nalvessir.md",
+      "new": "docs/guides/world/prov_travel__nalvessir.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__pelvoryn.md",
+      "new": "docs/guides/world/prov_travel__pelvoryn.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__sylvav-ryn.md",
+      "new": "docs/guides/world/prov_travel__sylvav-ryn.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__thalryss.md",
+      "new": "docs/guides/world/prov_travel__thalryss.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__vaelmyrith.md",
+      "new": "docs/guides/world/prov_travel__vaelmyrith.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__valerune.md",
+      "new": "docs/guides/world/prov_travel__valerune.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__virelport.md",
+      "new": "docs/guides/world/prov_travel__virelport.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__vuelmora.md",
+      "new": "docs/guides/world/prov_travel__vuelmora.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__zal-tharuun.md",
+      "new": "docs/guides/world/prov_travel__zal-tharuun.md",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/world/prov_travel__zharvokh.md",
+      "new": "docs/guides/world/prov_travel__zharvokh.md",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Aza_ra_All_Peoples_Approved_Appearances.docx",
+      "new": "docs/references/original_sources/approved_races__Aza_ra_All_Peoples_Approved_Appearances.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Aza_ra_All_Races_and_Mixed_Azaaraan_Heritages.txt",
+      "new": "docs/references/original_sources/approved_races__Aza_ra_All_Races_and_Mixed_Azaaraan_Heritages.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Aza_ra_Peoples_Interactive_Atlas.html",
+      "new": "assets/avatar/race_sources__peoples_atlas.html",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Book_Series_24_Tab_Guidebook.docx",
+      "new": "docs/references/original_sources/race_sources__book_series_24_tab_guideboo.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Language_24_Tab_Guidebook.docx",
+      "new": "docs/references/original_sources/race_sources__Language_24_Tab_Guidebook.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/MMORPG_24_Tab_Guidebook.docx",
+      "new": "docs/references/original_sources/race_sources__MMORPG_24_Tab_Guidebook.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Non_Azaaraan_Naming_Atlas_18_Tabs.html",
+      "new": "assets/avatar/race_sources__names_atlas.html",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/Non_Azaaraan_Naming_Guide.docx",
+      "new": "docs/references/original_sources/race_sources__Non_Azaaraan_Naming_Guide.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/README.md",
+      "new": "docs/references/original_sources/approved_races__README.md",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/TTRPG_24_Tab_Guidebook.docx",
+      "new": "docs/references/original_sources/race_sources__TTRPG_24_Tab_Guidebook.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/audit_manifest.json",
+      "new": "json/avatar/reference__approved_races__audit_manifest.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/other_peoples_naming_rules.json",
+      "new": "json/avatar/reference__approved_races__other_peoples_naming_rules.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/race_character_creator_reference.csv",
+      "new": "json/avatar/reference__race_sources__race_char_ref.csv",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/species_physical_registry.json",
+      "new": "json/avatar/reference__approved_races__species_physical_registry.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/Aza_ra_Approved_Races_And_Mixed_Heritages_2026_10_11/writer_helper_race_audit.json",
+      "new": "json/avatar/reference__race_sources__writer_helper_race_audit.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/MANIFEST_2026-11-21.sha256",
+      "new": "docs/references/original_sources/old_ref_manifest.sha256.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/ORIGINAL_MANIFEST_2026-11-20.sha256",
+      "new": "docs/references/original_sources/orig_manifest.sha256.txt",
+      "changed": true
+    },
+    {
+      "old": "json/game/reference__canon__calendar.json",
+      "new": "json/game/reference__canon__calendar.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__chronology.json",
+      "new": "json/game/reference__canon__chronology.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__elarvess_npcs.json",
+      "new": "json/game/reference__canon__elarvess_npcs.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__geography.json",
+      "new": "json/game/reference__canon__geography.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__npc_source.json",
+      "new": "json/game/reference__canon__npc_source.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__provinces.json",
+      "new": "json/game/reference__canon__provinces.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__services.json",
+      "new": "json/game/reference__canon__services.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__settlements.json",
+      "new": "json/game/reference__canon__settlements.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__species.json",
+      "new": "json/game/reference__canon__species.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__transit.json",
+      "new": "json/game/reference__canon__transit.json",
+      "changed": false
+    },
+    {
+      "old": "docs/references/game_data/alchemy_mastery.json",
+      "new": "json/game/reference__data__alchemy_mastery.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/alignment_81_types.json",
+      "new": "json/game/alignment_81_types.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/alignment_quiz.json",
+      "new": "json/game/reference__data__alignment_quiz.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/alignment_scoring.json",
+      "new": "json/game/alignment_scoring.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/archery_ammunition.json",
+      "new": "json/game/reference__data__archery_ammunition.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/armor.json",
+      "new": "json/game/reference__data__armor.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/attributes.json",
+      "new": "json/game/reference__data__attributes.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/campaign_content_depth_blueprints.json",
+      "new": "json/game/reference__data__campaign_content_depth_blue.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/class_abilities.json",
+      "new": "json/game/reference__data__class_abilities.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/class_features.json",
+      "new": "json/game/reference__data__class_features.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/class_paths.json",
+      "new": "json/game/reference__data__class_paths.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/class_rules.json",
+      "new": "json/game/reference__data__class_rules.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/class_trials.json",
+      "new": "json/game/class_trials.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/combat_encounters.json",
+      "new": "json/game/reference__data__combat_encounters.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/conditions.json",
+      "new": "json/game/reference__data__conditions.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/creature_registry.json",
+      "new": "json/game/reference__data__creature_registry.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/creatures.json",
+      "new": "json/game/reference__data__creatures.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/currency.json",
+      "new": "json/game/reference__data__currency.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/deity_classes.json",
+      "new": "json/game/deity_classes.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/enchantments.json",
+      "new": "json/game/enchantments.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/factions.json",
+      "new": "json/game/reference__data__factions.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/housing_and_households.json",
+      "new": "json/game/reference__data__housing_and_households.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/ingredients.json",
+      "new": "json/game/ingredients.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/items.json",
+      "new": "json/game/reference__data__items.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/loot_tables.json",
+      "new": "json/game/loot_tables.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/magic_interactions.json",
+      "new": "json/game/magic_interactions.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/magic_schools.json",
+      "new": "json/game/reference__data__magic_schools.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/npc_memory_and_society.json",
+      "new": "json/game/reference__data__npc_memory_and_society.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/npc_relation_edges.json",
+      "new": "json/game/reference__data__npc_bonds.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/npc_simulation_seeds.json",
+      "new": "json/game/reference__data__npc_seeds.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/npcs.json",
+      "new": "json/game/npcs.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/potions.json",
+      "new": "json/game/reference__data__potions.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/projected_playtime_targets.json",
+      "new": "json/app/projected_playtime_targets.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/psionic_abilities.json",
+      "new": "json/game/reference__data__psionic_abilities.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/quests.json",
+      "new": "json/game/quests.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/racial_abilities.json",
+      "new": "json/game/reference__data__racial_abilities.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/racial_starting_profiles.json",
+      "new": "json/game/reference__data__racial_starting_profiles.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/relationships_and_families.json",
+      "new": "json/game/reference__data__relationships_and_families.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/resources.json",
+      "new": "json/game/reference__data__resources.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/shapeshift_forms.json",
+      "new": "json/game/reference__data__shapeshift_forms.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/skill_mastery_paths.json",
+      "new": "json/game/reference__data__skill_mastery_paths.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/skills.json",
+      "new": "json/game/reference__data__skills.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/social_scene_catalogue.json",
+      "new": "json/game/reference__data__social_scenes.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/spells.json",
+      "new": "json/game/reference__data__spells.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/techniques.json",
+      "new": "json/game/reference__data__techniques.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/totoafi_power_system.json",
+      "new": "json/game/reference__data__totoafi_power_system.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/transport_power_and_routes.json",
+      "new": "json/game/reference__data__transport_power_and_routes.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/transport_schedule_calculator.mjs",
+      "new": "script/js/game/reference__data__route_calculator.mjs",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/weapons.json",
+      "new": "json/game/reference__data__weapons.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/world_reference_index.json",
+      "new": "json/game/reference__data__world_reference_index.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/world_rules.json",
+      "new": "json/game/reference__data__world_rules.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/game_data/world_simulation.json",
+      "new": "json/game/reference__data__world_state.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/original_sources/Azara_Introduction_Ruqorakai_Hrismaa_Canon_Revised_2026-11-21.txt",
+      "new": "docs/references/original_sources/Azara_Introduction_Ruqorakai_Hrismaa_Canon_Revised_2026-11-21.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/original_sources/School_Based_Magic_Disciplines_2026-11-21.txt",
+      "new": "docs/references/original_sources/School_Based_Magic_Disciplines_2026-11-21.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/original_sources/Source_Belavados_Compendium_2026-11-20.txt",
+      "new": "docs/references/original_sources/Source_Belavados_Compendium_2026-11-20.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/original_sources/Source_Bestiary_and_Resources_PreSplit.txt",
+      "new": "docs/references/original_sources/sources__bestiary_source.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/guides/project/classical__alignment__eight_axis_covenant_game_spec.txt",
+      "new": "docs/guides/project/classical__alignment__eight_axis_covenant_game_spec.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/original_sources/Source_Magic_Disciplines_2026-11-20.txt",
+      "new": "docs/references/original_sources/School_Based_Magic_Disciplines_2026-11-21.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/original_sources/Source_Skyrim_Research_Reference_Only.txt",
+      "new": "docs/references/original_sources/Source_Skyrim_Research_Reference_Only.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/Card_Compendium_Filtering_and_Provenance.md",
+      "new": "docs/references/research/card_compendium_filtering_and.md",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/Fable_II_Social_Systems_Research_Reference_2026-11-21.txt",
+      "new": "docs/references/research/fable2_full.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/Fantasy_Archetype_Research.md",
+      "new": "docs/references/research/Fantasy_Archetype_Research.md",
+      "changed": false
+    },
+    {
+      "old": "docs/references/research/Folklore_and_Supernatural_Beings.md",
+      "new": "docs/references/research/Folklore_and_Supernatural_Beings.md",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/Global_Mythology_Research.md",
+      "new": "docs/references/research/Global_Mythology_Research.md",
+      "changed": false
+    },
+    {
+      "old": "docs/references/research/Historical_Weapons_and_Armor.md",
+      "new": "docs/references/research/Historical_Weapons_and_Armor.md",
+      "changed": false
+    },
+    {
+      "old": "docs/references/research/Research_Sources_and_Originality.md",
+      "new": "docs/references/research/Research_Sources_and_Originality.md",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/Skyrim_Systems_Design_Research_Reference_2026-11-21.txt",
+      "new": "docs/references/original_sources/Source_Skyrim_Research_Reference_Only.txt",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/Thundercoil_Comprehensive_Math_Source_2026-11-21.txt",
+      "new": "docs/references/research/thundercoil_math.txt",
+      "changed": true
+    },
+    {
+      "old": "json/game/card_content_transfer_ledger.json",
+      "new": "json/game/card_content_transfer_ledger.json",
+      "changed": true
+    },
+    {
+      "old": "docs/references/research/fable2_full.txt",
+      "new": "docs/references/research/fable2_full.txt",
+      "changed": false
+    },
+    {
+      "old": "json/game/folklore_comparative_index.json",
+      "new": "json/game/folklore_comparative_index.json",
+      "changed": false
+    },
+    {
+      "old": "json/game/research_sources.json",
+      "new": "json/game/research_sources.json",
+      "changed": false
+    },
+    {
+      "old": "docs/references/original_sources/Source_Skyrim_Research_Reference_Only.txt",
+      "new": "docs/references/original_sources/Source_Skyrim_Research_Reference_Only.txt",
+      "changed": false
+    },
+    {
+      "old": "docs/references/research/thundercoil_math.txt",
+      "new": "docs/references/research/thundercoil_math.txt",
+      "changed": false
+    },
+    {
+      "old": "json/game/reference__canon__transit.json",
+      "new": "json/game/reference__canon__transit.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/geography__province_map_proposal.json",
+      "new": "json/atlas/geography__province_map_proposal.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/geography__provinces_character_sheet_authoritative.json",
+      "new": "json/atlas/geography__provinces_authority.json",
+      "changed": true
+    },
+    {
+      "old": "json/atlas/geography__provinces_with_coast_access.json",
+      "new": "json/atlas/geography__provinces_with_coast_access.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/geography__settlements_character_sheet_authoritative.json",
+      "new": "json/atlas/geography__settlements_authority.json",
+      "changed": true
+    },
+    {
+      "old": "json/transport/all_pairs_settlement_distances_and_connections.csv",
+      "new": "json/atlas/transport__settlement_distances.csv",
+      "changed": true
+    },
+    {
+      "old": "json/atlas/transport__all_province_to_province_distances.csv",
+      "new": "json/atlas/transport__province_distances.csv",
+      "changed": true
+    },
+    {
+      "old": "json/transport/all_settlement_pairs_public_itineraries.json",
+      "new": "json/atlas/transport__all_itineraries.json",
+      "changed": true
+    },
+    {
+      "old": "json/atlas/transport__direct_services_timetables.csv",
+      "new": "json/atlas/transport__direct_services_timetables.csv",
+      "changed": false
+    },
+    {
+      "old": "json/transport/direct_services_with_timetables.json",
+      "new": "json/atlas/transport__direct_timetables.json",
+      "changed": true
+    },
+    {
+      "old": "json/atlas/transport__new_underwater_settlements.json",
+      "new": "json/atlas/transport__new_underwater_settlements.json",
+      "changed": false
+    },
+    {
+      "old": "json/transport/province_capital_pair_itineraries.json",
+      "new": "json/atlas/transport__capital_itineraries.json",
+      "changed": true
+    },
+    {
+      "old": "json/atlas/transport__route_distance_calibration.json",
+      "new": "json/atlas/transport__route_distance_calibration.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/transport__settlement_transit_nodes.json",
+      "new": "json/atlas/transport__settlement_transit_nodes.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/transport__transport_fares_six_coin.json",
+      "new": "json/atlas/transport__transport_fares_six_coin.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/transport__transport_modes.json",
+      "new": "json/atlas/transport__transport_modes.json",
+      "changed": false
+    },
+    {
+      "old": "json/atlas/transport__transport_schedules_21h.json",
+      "new": "json/atlas/transport__transport_schedules_21h.json",
+      "changed": false
+    }
+  ],
+  "sourceDirectTexts": [
+    "thundercoil_math.txt",
+    "skyrim_full.txt",
+    "fable2_full.txt"
+  ]
+}

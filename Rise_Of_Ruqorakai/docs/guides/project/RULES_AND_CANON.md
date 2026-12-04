@@ -1,6 +1,6 @@
 # Rules integration and canon guardrails
 
-**Authoritative reference:** the user-supplied *Rise_of_Ruqorakai_Class_Integrated_Documentation_2026-11-20(2).zip*. Its text and catalogues are retained in `docs/reference/` and `json/`; the integrated data bundle in `script/js/data.js` is the offline in-browser runtime source.
+**Authoritative reference:** the user-supplied *Rise_of_Ruqorakai_Class_Integrated_Documentation_2026-11-20(2).zip*. Its text and catalogues are retained in `docs/reference/` and `json/`; the integrated data bundle in `script/js/game/data.js` is the offline in-browser runtime source.
 
 1. Character creation: 14 deity-linked classes, each with five independently learnable paths, for 70 total; eight independent facets and class-independent character identity.
 2. Alignment: 81 exact named profiles; eight axes, five exact phase bands, Pivot exactly 1500. No automatic alignment changes from class, ancestry, trade or settlement contribution.

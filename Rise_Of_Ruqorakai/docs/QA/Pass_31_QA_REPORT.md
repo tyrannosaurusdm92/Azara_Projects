@@ -13,7 +13,7 @@ Baseline: supplied Pass 30 complete build. Source inputs inspected: author's rev
 
 ## Asset and syntax checks
 
-28/28 province HTMLs preserve prior bytes; 32/32 integrated dice files unchanged from Pass 30; supplied cinematic matches exact bytes at `assets/code/Belavados_End_Credits.html`. Node syntax: 79 JavaScript files. JSON parse: 120 files. No changes to the source spell catalogue or 11-school matchup chart. All original cumulative overlay entries preserved unless explicitly replaced by an updated runtime/guide file. Archive integrity checked by packaging script.
+28/28 province HTMLs preserve prior bytes; 32/32 integrated dice files unchanged from Pass 30; supplied cinematic matches exact bytes at `assets/game/Belavados_End_Credits.html`. Node syntax: 79 JavaScript files. JSON parse: 120 files. No changes to the source spell catalogue or 11-school matchup chart. All original cumulative overlay entries preserved unless explicitly replaced by an updated runtime/guide file. Archive integrity checked by packaging script.
 
 ## Limitations
 

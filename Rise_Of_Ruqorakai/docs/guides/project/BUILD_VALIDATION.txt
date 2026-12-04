@@ -1,3 +1,5 @@
+MASTER ARCHITECTURE UPDATE — The following earlier documentation is retained for historical reference. Its former folder layout and Python commands are superseded by docs/guides/project/MASTER_ARCHITECTURE.md. Current regression tests use the categorized JS files; the shipped game has no Python runtime or scripts.
+
 Rise of Ruqorakai — directional art validation
 
 Run python tools/validate_complete_art.py from the extracted package root.

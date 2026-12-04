@@ -21,7 +21,7 @@ This report documents the **actual** implemented slice. It is not a certificatio
 
 ## Test commands
 
-From the game root, run `node docs/QA/Pass_5_Regression.cjs`, then `Pass_6_Regression.cjs`, `Pass_7_Regression.cjs`, and `Pass_8_Regression.cjs` with the same command prefix. Node is only a development test prerequisite, not necessary to play.
+From the game root, run `node script/js/game/qa__Pass_5_Regression.cjs`, then `Pass_6_Regression.cjs`, `Pass_7_Regression.cjs`, and `Pass_8_Regression.cjs` with the same command prefix. Node is only a development test prerequisite, not necessary to play.
 
 ## Third-party resources
 

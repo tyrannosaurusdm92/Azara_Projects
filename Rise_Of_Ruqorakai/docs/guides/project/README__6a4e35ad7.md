@@ -25,7 +25,7 @@ This docs folder preserves the full class-integrated foundation and adds source-
 ## Province dossiers and consolidated sources
 
 - [Consolidated source and authority index](CONSOLIDATED_SOURCE_INDEX.md)
-- The 28 standalone HTML province dossiers are in `assets/code/locations/`, with a complete index at `json/province_dossier_manifest.json`.
+- The 28 standalone HTML province dossiers are in `assets/atlas/locations/`, with a complete index at `json/atlas/province_dossier_manifest.json`.
 - [Province dossier QA](QA/Province_Dossier_Validation_Report.md)
 
 
