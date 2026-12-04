@@ -1,3 +1,5 @@
+MASTER ARCHITECTURE UPDATE — The following earlier documentation is retained for historical reference. Its former folder layout and Python commands are superseded by docs/guides/project/MASTER_ARCHITECTURE.md. Current regression tests use the categorized JS files; the shipped game has no Python runtime or scripts.
+
 > **Documentation Pass 3:** begin at the package root `README.md` and `docs/guides/project/PASS3_SOURCE_PRIORITY.md`. The current seven-mode transit policy is `docs/guides/world/Pass3_Transit_Canon.md`. Existing module and historical references below are retained for integration/provenance.
 
 # Documentation index — ancestry and duration pass

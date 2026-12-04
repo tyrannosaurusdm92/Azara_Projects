@@ -1,6 +1,68 @@
-# Master architecture migration
+# Rise of Ruqorakai — master architecture
 
-The application uses the categorized file tree. Root index.html and ruqorakai-sw.js are minimal GitHub Pages/PWA scope bootstraps; the manifest and .nojekyll remain at the root. Runtime JS, CSS, JSON, and WASM are categorized. Immutable ZIP/gzip payloads retain logical archive IDs; flat-paths resolves legacy identifiers to canonical physical locations. Original DOCX body text was extracted; original rich formatting and binary files remain available in Git history. Retired Python build/QA scripts were not gameplay dependencies; WebAssembly runtime modules are retained unchanged. Historical reports and hashes are not a certification of this migration. No full browser gameplay or cloud authentication is implied by static validation.
+This is the current mandatory layout for all development. Historical guides and source references may contain older paths; their commands are archival and must not supersede this file.
+
+```
+Rise_Of_Ruqorakai/
+  script/
+    js/
+      images/
+      atlas/
+      app/
+      avatar/
+      game/
+    wasm/
+  style/
+    atlas/
+    app/
+    avatar/
+    game/
+  assets/
+    app/
+    avatar/
+    game/
+    atlas/
+    images/
+    audio/
+    ttf/
+  json/
+    atlas/
+    app/
+    avatar/
+    game/
+  docs/
+    guides/
+      project/
+      world/
+      character/
+      alignment/
+      magic/
+      combat/
+      equipment/
+      items/
+      bestiary/
+      quests/
+      progression/
+      technical/
+    QA/
+    references/
+      research/
+      original_sources/
+```
+
+Root exceptions necessary for static GitHub Pages hosting: index.html (redirect to assets/app/index.html), .nojekyll, manifest.webmanifest, ruqorakai-sw.js (root-scope bootstrap; worker implementation is script/js/app/ruqorakai-sw.js). All other executable JavaScript belongs in the five JS categories; styles, JSON and interface assets are categorized. No assets/code directory, no nested directories in assets/app, assets/avatar, assets/game or assets/atlas, and no Python scripts or Python runtime. Fonts belong in assets/ttf; the original package contained none. Keep runtime data compressed where the existing resource loader expects it; immutable embedded archive member names may remain logical identifiers and are resolved to their categorized physical URLs by script/js/app/flat-paths.js and resource-map.js. Do not recreate old physical paths.
+
+## Current testing
+
+Serve the project over HTTP(S), not file://, to allow data fetching and PWA registration. The game uses browser JavaScript, WebAssembly and compressed resources. From the project root, the current regression suites are:
+
+```sh
+node script/js/game/qa__PASS37_runtime_test.cjs
+node script/js/game/qa__PASS37_quest_gate_test.cjs
+node script/js/game/qa__PASS37_inscription_test.cjs
+```
+
+Node is only a developer/test tool; not a game runtime. Earlier Python authoring and QA scripts have been retired from the game tree, not silently represented as new compiled WASM equivalents. Existing 29 WASM binaries remain unchanged. Historical DOCX originals remain in Git history; their body text is preserved as .txt. The migration validation report records original paths and transformations.
 
 Retired files:
 - assets/audio/ambiance/hello

@@ -1,3 +1,5 @@
+MASTER ARCHITECTURE UPDATE — The following earlier documentation is retained for historical reference. Its former folder layout and Python commands are superseded by docs/guides/project/MASTER_ARCHITECTURE.md. Current regression tests use the categorized JS files; the shipped game has no Python runtime or scripts.
+
 # Current and historical QA scripts
 
 Run `python QA/validate_2026_11_21_full.py` from inside the `docs` folder. `validate_expansion.py` is a compatibility shim to the same current suite.

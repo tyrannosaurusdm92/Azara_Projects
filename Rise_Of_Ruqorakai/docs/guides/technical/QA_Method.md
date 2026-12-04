@@ -1,3 +1,5 @@
+MASTER ARCHITECTURE UPDATE — The following earlier documentation is retained for historical reference. Its former folder layout and Python commands are superseded by docs/guides/project/MASTER_ARCHITECTURE.md. Current regression tests use the categorized JS files; the shipped game has no Python runtime or scripts.
+
 # Validation methodology and release gates
 
 Run `python3 tests/validate_package.py` from this folder. It loads **every JSON** and checks schema basics, exact 81-entry source identity, key coverage, eight-axis quiz independence, all 81 fixtures and mixed/pivot paths, spell school/condition cross references, 11×11 directional chart, rank/cost/cap ranges, armor/weapon data, ingredient/mixture references, NPC and quest faction IDs, encounter references, historically blocked travel, 28/163/16+6/32 source indexes and all internal Markdown file links. It prints a count report and exits nonzero on failure. The calculated test report is generated after running this script and is stored in `QA_REPORT.md`.

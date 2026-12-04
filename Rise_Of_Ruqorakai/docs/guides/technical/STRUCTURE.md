@@ -1,3 +1,5 @@
+MASTER ARCHITECTURE UPDATE — The following earlier documentation is retained for historical reference. Its former folder layout and Python commands are superseded by docs/guides/project/MASTER_ARCHITECTURE.md. Current regression tests use the categorized JS files; the shipped game has no Python runtime or scripts.
+
 # Package layout
 
 - `index.html`: only HTML entry point, native semantic shell and dialogs.
