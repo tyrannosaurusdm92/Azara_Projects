@@ -33,6 +33,13 @@ ctx.window.RR_ORIGINAL_SHEET_HTML='<html></html>';
 load('script/js/avatar/original_sheet_bridge.js');
 const sheet=ctx.window.RR_ORIGINAL_SHEET.payload(state);
 assert(sheet.tables.reputation.some(x=>x.who==='Floodbank Assembly'));
+const chooser={options:[]},traditions={options:[]},help={textContent:''};
+function option(value,list){const x={value,remove(){list.options.splice(list.options.indexOf(x),1)}};list.options.push(x)}
+for(const value of ['',...D.deity_classes.records.map(x=>x.deityId),'unimplemented-deity'])option(value,traditions);
+for(const value of ['',cl.id,...D.class_paths.records.filter(x=>x.classId===cl.id).map(x=>x.id),'__custom__'])option(value,chooser);
+const creatorDoc={getElementById:id=>({deity:traditions,characterClass:chooser,classSourceHelp:help})[id]};
+ctx.window.RR_ORIGINAL_SHEET.restrictCreatorClasses(creatorDoc);
+assert.equal(traditions.options.length,15);assert.equal(chooser.options.length,6);assert.match(help.textContent,/five starting roles/);
 // A tracked person must pass a complete registry row to the interior portrait helper.
 ctx.FixedArchive={open:()=>({text:async()=>JSON.stringify({people:{kael:['Kael','Kaluseban','Arcane','site','Clerk',null,[[1,[[0,21,'home','Rest']]]],null,'home']},locations:{home:['site','Home']}})})};
 load('script/js/atlas/world-art-data.js');load('script/js/game/npc-world.js');
