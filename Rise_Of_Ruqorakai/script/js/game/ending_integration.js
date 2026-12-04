@@ -7,7 +7,7 @@ window.RR_ENDING=(()=>{'use strict';
  const closed=()=>{window.RRQ_CAMPAIGN?.closeEnding?.();frame.removeAttribute('src');if(dialog.open)dialog.close();};
  dialog.querySelector('button').addEventListener('click',closed);dialog.addEventListener('cancel',e=>{e.preventDefault();closed();});
  function open(){const s=window.RR_BRIDGE?.state;if(!s?.gameOver||s.dominion?.ending!=='belavados-276-destruction')return false;
- window.RR_RECOVERY?.buttons(dialog.querySelector('.rr22-film-controls'));if(window.RRQ_CAMPAIGN){window.RRQ_CAMPAIGN.ending(dialog.querySelector('.rr22-film-controls'));return true;}if(!dialog.open)dialog.showModal();frame.src='assets/code/Belavados_End_Credits.html';return true;}
- document.addEventListener('click',e=>{const a=e.target.closest('a[href="assets/code/Belavados_End_Credits.html"]');if(!a)return;e.preventDefault();open();});
+ window.RR_RECOVERY?.buttons(dialog.querySelector('.rr22-film-controls'));if(window.RRQ_CAMPAIGN){window.RRQ_CAMPAIGN.ending(dialog.querySelector('.rr22-film-controls'));return true;}if(!dialog.open)dialog.showModal();frame.src='assets/game/Belavados_End_Credits.html';return true;}
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href="assets/game/Belavados_End_Credits.html"]');if(!a)return;e.preventDefault();open();});
  return Object.freeze({open,close:closed});
 })();
