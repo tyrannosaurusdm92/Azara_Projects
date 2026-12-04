@@ -65,7 +65,7 @@ function openQuest(id){if(!save()||save().battle||save().gameOver||!S.quests.som
 const activeStatus=x=>['courting','partners','engaged','married','cohabiting','coparents'].includes(x);
 function romanceInfo(id){let p=profile(id);if(!p)return null;let src=p.source?.romance,generated=p.romanceProfile,style=src?.styles?.join(', ')||generated?.[1]||'not specified';let partners=src?src.currentPartnerIds||[]:bonds(id).filter(x=>x.category==='romantic'&&x.resolved&&!/^ex-|former/.test(x.relation)).map(x=>x.target);let status=src?.currentStatus||generated?.[0]||'single';let open=/polyam|relationship anarchy|polyandry|polygyny|plural marriage/.test(style)&&!/polyfidel/.test(style);let willingness=p.age>=18&&hash(id+'romance-boundary')%5!==0;return {status,style,partners,open,willing:willingness,adult:p.age>=18}}
 function relation(id,l=readLedger()){return l.relationships[id]||{status:'none',consent:'not_asked',history:[]}}
-function pcAdult(s=save()){let age=Number(s?.character?.sheetExtras?.age||s?.character?.age);return Number.isFinite(age)&&age>=18}
+function pcAdult(s=save()){let value=s?.character?.sheetExtras?.age||s?.character?.age;let age=Number(value);return Number.isFinite(age)&&age>=18||/^(young adult|adult|middle-aged adult|elder)$/i.test(String(value||'').trim())}
 function inPerson(id,loc){return W.has(id)&&W.position(id)?.place===loc&&!!save()&&!save().battle&&!save().gameOver&&save().year<276}
 function rapport(id,l=readLedger()){let m=memory(id,l).opinions;return m.personalFamiliarity>=3&&m.respectForAutonomy>=1&&m.mutualCare>=1&&m.reliability>=0}
 function affected(id,l){return unique([...romanceInfo(id).partners,...Object.entries(l.relationships).filter(([n,r])=>n!==id&&activeStatus(r.status)).map(([n])=>n)]).filter(n=>n!==id)}

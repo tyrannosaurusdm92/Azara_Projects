@@ -2,7 +2,7 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert'),crypto=require('crypto').webcrypto,path=require('path');
 const root=path.resolve(__dirname,'../../..')+'/';
 const win={crypto};const ctx={window:win,TextEncoder,structuredClone,crypto,Uint8Array,console,Date,Math};win.RR_DICE={valid:s=>['wyrmfang','moonspire','mixed'].includes(s),showCurrents(){}};vm.createContext(ctx);
-for(const f of ['data','transport_data','biome_catalog','rules','travel','psionic_catalog','psionic_fieldplay','provincial_fieldplay','validation'])vm.runInContext(fs.readFileSync(root+'script/js/'+f+'.js','utf8'),ctx,{filename:f+'.js'});
+for(const f of ['game/data','atlas/transport_data','atlas/biome_catalog','game/rules','game/travel','game/psionic_catalog','game/psionic_fieldplay','game/provincial_fieldplay','app/validation'])vm.runInContext(fs.readFileSync(root+'script/js/'+f+'.js','utf8'),ctx,{filename:f+'.js'});
 const D=win.RR_DATA,R=win.RR_RULES,P=win.RR_PSIONICS,F=win.RR_FIELDPLAY,V=win.RR_VALIDATION;
 assert.strictEqual(P.catalogue.records.length,79,'all source-defined psionic techniques preserved');
 const facets=Object.fromEntries(D.attributes.facets.map(x=>[x.id,6]));const skills=Object.fromEntries(D.skills.records.map(x=>[x.id,3]));const site=D.sheet_world.settlements.find(x=>x.id==='aelvanyr-drakesylva')||D.sheet_world.settlements[0];

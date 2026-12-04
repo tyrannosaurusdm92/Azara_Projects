@@ -6,7 +6,7 @@ window.RR_DOMINION=(()=>{'use strict';
  const esc=B.esc,STAGES=book.stages;
  const init=()=>({schemaVersion:'1.0',step:0,stance:'undecided',legacy:'unselected',decisions:{},mistakes:[],evidence:[],responses:[],witnessMemory:{},ending:null,endingYear:null});
  function viewState(s){return s.dominion||init();}
- const factionName=id=>D.factions.records.find(f=>f.id===id)?.name||id;
+ const factionName=id=>(Array.isArray(D.factions)?D.factions:D.factions?.records||[]).find(f=>f.id===id)?.name||id;
  function recordInfo(s,step){const d=viewState(s);return d.responses.filter(r=>r.step===step);}
  function endingText(d){const pos=d.stance;
   const main=pos==='join'?'You entered the Dominion’s machinery hoping to change the decisions being made within it. You gained access, but access never made the institution innocent.':pos==='oppose'?'You stood against the Dominion’s coercive reach. Your opposition altered who had support, evidence and a place to shelter, without granting the power to rewrite history.':'You declined to give any faction an unlimited mandate. Your petitions demanded revocable consent, public records and restraint; whether power listened is another question.';

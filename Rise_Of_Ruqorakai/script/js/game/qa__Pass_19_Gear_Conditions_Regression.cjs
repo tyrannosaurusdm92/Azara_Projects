@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('fs'),path=require('path'),assert=require('assert'),vm=require('vm');
 const root=path.resolve(__dirname,'../../..');global.window=global;
-for(const src of ['data','rules','gear_conditions','equipment','magic','validation'])vm.runInThisContext(fs.readFileSync(path.join(root,'script/js',src+'.js'),'utf8'),{filename:src});
+for(const src of ['game/data','game/rules','game/gear_conditions','game/equipment','game/magic','app/validation'])vm.runInThisContext(fs.readFileSync(path.join(root,'script/js',src+'.js'),'utf8'),{filename:src});
 const D=RR_DATA,R=RR_RULES,G=RR_GEAR_CARE;const place=D.sheet_world.settlements[0],pathRec=D.class_paths.records[0];
 let s=R.create({name:'Armor Test',speciesId:'azaraan',provinceId:place.provinceId,settlementId:place.id,classId:pathRec.classId,pathId:pathRec.id,facets:Object.fromEntries(D.attributes.facets.map(x=>[x.id,6])),skills:Object.fromEntries(D.skills.records.map(x=>[x.id,4])),axes:Object.fromEntries(D.alignment_scoring.axes.map(x=>[x,1500]))});
 const high=D.armor.records.find(x=>x.slot==='body'&&x.physicalAbsorb>=2),shield=D.armor.records.find(x=>x.slot==='shield');assert(high&&shield);

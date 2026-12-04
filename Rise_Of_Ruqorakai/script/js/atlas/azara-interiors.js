@@ -73,7 +73,7 @@ function presentNpcRecords(){let t=track(),c=clock();if(!t?.visible)return[];ret
 function refreshNPCs(){if(!current)return;let present=presentNpcRecords(),ids=new Set(present.map(n=>n.id));for(let [id,a] of actors)if(id!=='player'&&!ids.has(id)){a.node.remove();actors.delete(id)}
  for(let [i,match] of present.entries()){if(actors.has(match.id))continue;let original=(current.world.npcs||[]).find(n=>n.id===match.id)||window.FixedProvince?.find(match.id)||{};
  let p=nav.route(current.model.entrance.x+40+i*18,current.model.entrance.y-95,nav.start).at(-1)||nav.start;
- let image=track()?.marker?.(match.id,match.n);let a=actor(match.id,original.name||match.n?.[0]||'Local resident',p,false,image);a.data=window.RRQ_SOCiETY?.record(match.id)||original;a.random=i+1;cue(a,`Welcome to ${current.location.name}.`,3)}
+ let image=track()?.marker?.(document,match.id,match.n);let a=actor(match.id,original.name||match.n?.[0]||'Local resident',p,false,image);a.data=window.RRQ_SOCiETY?.record(match.id)||original;a.random=i+1;cue(a,`Welcome to ${current.location.name}.`,3)}
  controls();}
 function stepAlong(a,speed){if(!a?.way?.length)return;let p=a.way[0],dx=p.x-a.pos.x,dy=p.y-a.pos.y,dist=Math.hypot(dx,dy);if(dist<speed){position(a,p);a.way.shift()}else position(a,{x:a.pos.x+dx/dist*speed,y:a.pos.y+dy/dist*speed})}
 function tick(ms){if(!current)return;let dt=Math.min(45,ms-(last||ms));last=ms;stepAlong(player,Math.max(1,dt*.16));for(let a of actors.values())if(a!==player)stepAlong(a,Math.max(.5,dt*.04));

@@ -7,11 +7,12 @@ assert(ledger.allowedBiomes.every(x=>ledger.settlements.some(s=>s.biome===x)), '
 assert(ledger.settlements.filter(x=>x.isUnderwater).length===26);
 const win={};win.crypto=webcrypto;win.RR_DICE={valid:()=>true,showCurrents(){}};
 const ctx={window:win,crypto:webcrypto,TextEncoder,Uint8Array,structuredClone,console,Date,Math};vm.createContext(ctx);
-for(const f of ['data','transport_data','biome_catalog','rng','rules','travel','provincial_fieldplay','validation']){const rel='script/js/'+f+'.js';vm.runInContext(R(rel),ctx,{filename:f});}
+for(const f of ['game/data','atlas/transport_data','atlas/biome_catalog','game/rng','game/rules','game/travel','game/provincial_fieldplay','app/validation']){const rel='script/js/'+f+'.js';vm.runInContext(R(rel),ctx,{filename:f});}
 const D=win.RR_DATA,T=win.RR_TRAVEL,B=win.RR_BIOMES,Rules=win.RR_RULES,Field=win.RR_FIELDPLAY,V=win.RR_VALIDATION;
 assert.equal(T.NODES.size,189);assert.equal(D.sheet_world.settlements.length,189);
 for(const x of T.NODES.values()){
- const row=B.get(x.id);assert(row,`Biome missing ${x.id}`);if(x.biome!==undefined)assert.equal(row.sourceBiome,x.biome);
+ const row=B.get(x.id);assert(row,`Biome missing ${x.id}`);if(x.biome!==undefined)assert.equal(row.biome,x.biome);
+ assert.equal(row.sourceBiome,ledger.settlements.find(s=>s.id===x.id).sourceBiome);
  assert.equal(D.sheet_world.settlements.find(n=>n.id===x.id)?.gameBiome,row.biome);
 }
 const pathRow=D.class_paths.records[0],first=T.NODES.get('aelvanyr-drakesylva');
@@ -30,13 +31,9 @@ let older=JSON.parse(JSON.stringify(s));delete older.provincialFieldwork[Field.k
 const ocean=T.NODES.get('underwater-nalvessir');assert(ocean?.isUnderwater);s.location={provinceId:ocean.provinceId,settlementId:ocean.id,zone:'market'};
 assert(Field.perform({siteId:ocean.id,kind:'site',targetId:ocean.id,method:'survey'}));let deep=s.provincialFieldwork[Field.key(ocean.id,'site',ocean.id,'survey')];assert.equal(deep.biome,'Deep Ocean');assert.equal(deep.pressure,8);assert.equal(V.check(s),null);
 assert.equal(s.alignmentLedger.length,0,'survey creates no alignment evidence');
-const provinceFiles=fs.readdirSync(path.join(root,'assets/atlas/locations')).filter(x=>x.endsWith('.html'));
-assert.equal(provinceFiles.length,28);
-let total=0;
-for(const f of provinceFiles){const content=R('assets/atlas/locations/'+f);assert(content.includes('id="rr-biome-pass17"'));
- const a=content.match(/const data=(\[.*?\]);\s*const rules=/s);assert(a,`Missing provincial biome registry ${f}`);
- const local=JSON.parse(a[1]);assert(local.length>0);total+=local.length;
- assert(local.every(x=>x.provinceId));assert(content.includes('id="rr-biome-study"'));
-}
-assert.equal(total,189);
-console.log('PASS Pass17 · 189 biomes / 28 province HTML files / 12 categories / 26 underwater / original source terrain retained / one-use Current survey / hazard preparation / legacy save compatible / invalid labels rejected / 3D dice preference retained');
+const atlas=R('assets/atlas/atlas.html'),provinces=JSON.parse(R('json/atlas/atlas_provinces.json'));
+assert.equal(provinces.provinces.length,28);
+assert.equal((atlas.match(/class="map-pin"/g)||[]).length,28);
+assert.equal(new Set(ledger.settlements.map(x=>x.provinceId)).size,28);
+assert.equal(ledger.settlements.length,189);
+console.log('PASS Pass17 · 189 biomes / 28 atlas provinces / 12 categories / 26 underwater / original source terrain retained / one-use Current survey / hazard preparation / legacy save compatible / invalid labels rejected / 3D dice preference retained');
