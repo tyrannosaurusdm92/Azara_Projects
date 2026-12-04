@@ -157,5 +157,26 @@
    const sheets=presentations?.[config.state.appearance?.presentation]?.sheets||rec.sheets;
    return tile(ctx,config.imageFor(sheets[v.page]),18,24,v.cell);
  }
- window.RuqorakaiFitted={draw,drawEquipmentOnly,itemFrame:fitted};
+
+ function directional(ctx,config){
+   const {state,line,chosen,imageFor,itemsById}=config,art=window.RRQ_DIRECTIONAL_ART;if(!art)return false;
+   const m=state.motion||{},dirs=['front','back','left','right'],mode=m.mode||'walk',phase=Math.max(0,Math.min(3,Number(m.phase)||0)),face=Math.max(0,dirs.indexOf(m.direction)),active=itemsById.get(chosen.form);
+   const record=active?art.beasts.creatures[active.bestiary_id]:art.sprites.lineages[line?.id];if(!record)return false;
+   const presentation=state.appearance?.presentation||'androgynous',book=!active?(state.environment?.inWater&&record.aquaticPresentations||record.presentations)?.[presentation]:record;
+   if(!book)return false;
+   const index=mode==='flight'&&book.flight?16+phase:mode==='swim'&&book.swim?20+phase:face*4+phase;
+   const family=art.sprites.armorFamilies[chosen.body]??0,path=active?record.sheet:book.sheets?.[family];if(!path)return false;
+   const body=stage(),b=body.getContext('2d',{willReadFrequently:true});if(!tile(b,imageFor(path),4,6,index))return false;
+   const bounds=analyze(body);if(!bounds)return false;
+   if(!active){appearance(b,state,bounds,line);const extras={...chosen};delete extras.weapon;
+     const weapon=art.weapons[chosen.weapon],shield=art.weapons[chosen.offhand];
+     if(shield)delete extras.offhand;
+     fittedExtras(b,extras,itemsById,line,imageFor,state);
+     for(const rec of [weapon,shield]){if(!rec)continue;const im=imageFor(rec.sheet);if(!im?.complete||!im.naturalWidth)return false;const [sw,sh]=rec.size||[24,24],hands=anatomy(line,state).hands,hand=rec.offhand?hands.at(-1):hands[0],grip=rec.grip||[.5,.5];b.drawImage(im,...frame(im,4,6,index),Math.round(hand[0]-sw*grip[0]),Math.round(hand[1]-sh*grip[1]),sw,sh);}
+   }
+   const aura=['relic','psionic','spell','racial','class','technique'];for(const k of aura){const it=itemsById.get(chosen[k]);if(it)effect(ctx,bounds,it,imageFor,true);}ctx.drawImage(body,0,0);for(const k of aura){const it=itemsById.get(chosen[k]);if(it)effect(ctx,bounds,it,imageFor,false);}
+   ctx.canvas.dataset.loadout=JSON.stringify({lineage:line?.id,presentation,armor:chosen.body||null,weapon:chosen.weapon||null,frame:index});return true;
+ }
+
+ window.RuqorakaiFitted={draw,drawDirectional:directional,drawEquipmentOnly,itemFrame:fitted};
 })();

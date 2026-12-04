@@ -16,7 +16,7 @@
     if(val.faces&&typeof val.faces==='object')Object.assign(d.faces,val.faces);
     if(typeof val.environment?.inWater==='boolean')d.environment.inWater=val.environment.inWater;
     if(val.appearance&&typeof val.appearance==='object')Object.assign(d.appearance,val.appearance);
-    for(const k of ['lineage','variant','pose','raceSpriteIndex','formFrame','soulForm'])if(val[k]!==undefined)d[k]=val[k];
+    for(const k of ['lineage','variant','pose','raceSpriteIndex','formFrame','soulForm','motion'])if(val[k]!==undefined)d[k]=val[k];
     for(const k of ['owned','learned','equipped'])if(val[k]&&typeof val[k]==='object')d[k]=val[k];
  }return d;}
  let S=stateInit(),previewId='',category='armor',searchTerm='',page=0,dialogOpen=false;
@@ -48,7 +48,7 @@
  const atlasCache=new Map();
  const pendingAtlases=new Map();
  let redrawQueued=false,renderError='';
- function queueDraw(){if(redrawQueued)return;redrawQueued=true;requestAnimationFrame(()=>{redrawQueued=false;drawAll();});}
+ function queueDraw(){if(redrawQueued)return;redrawQueued=true;requestAnimationFrame(()=>{redrawQueued=false;drawAll();if(studioCanvas?.isConnected)studioRender(studioCanvas);});}
  window.RUQ_REGISTER_ATLAS=(path,uri)=>{const im=pendingAtlases.get(path);if(im){pendingAtlases.delete(path);im.src=uri;}};
  function imageFor(path){
    if(!path)return null;
@@ -250,10 +250,14 @@
  function studioRestore(v){if(!v||typeof v!=='object')return false;if(effectiveLineages().some(x=>x.id===v.lineage))S.lineage=v.lineage;for(const [k,max] of Object.entries({variant:7,pose:23,raceSpriteIndex:431,formFrame:23})){if(Number.isInteger(v[k])&&v[k]>=0&&v[k]<=max)S[k]=v[k];}if(typeof v.environment?.inWater==='boolean')S.environment.inWater=v.environment.inWater;studioAppearance(v.appearance);if(v.motion)studioMotionSet(v.motion.direction,v.motion.phase,v.motion.mode);persist();return true;}
  function studioVisuals(chosen,soulForm,unlockedIds){const next={},before=JSON.stringify([S.equipped,S.soulForm,S.learned]);const known=Object.create(null);for(const id of Array.isArray(unlockedIds)?unlockedIds:[]){const it=ITEM.get(id);if(it&&isAbility(it)){known[id]=true;known[formId(id)]=true;}}S.learned=known;S.soulForm=innate()&&ITEM.get(formId(soulForm))?.form_eligible?formId(soulForm):'';for(const [slot,id] of Object.entries(chosen||{})){const it=ITEM.get(id)||ITEM.get(formId(id));if(!it)continue;if(isForm(it)){if(canEquipForm(it))next.form=formId(it.id);}else if(it.slot===slot||slot==='weapon'&&it.category==='weapons'){next[it.slot]=it.id;}}S.equipped=next;if(before!==JSON.stringify([S.equipped,S.soulForm,S.learned]))persist();return true;}
  function studioContext(){const f=window.RuqorakaiCharacterSheet?.getSnapshot?.()?.fields||{};return {name:String(f.characterName||f.name||''),lineage:S.lineage,shapeshiftClass:classEligible(),presentation:S.appearance.presentation,appearance:{...S.appearance},motion:studioMotion(),inWater:S.environment.inWater};}
- function studioRender(canvas){if(!canvas)return false;draw(canvas);return canvas.dataset.renderState==='ready';}
+ let studioCanvas=null;
+ function directionalFrame(canvas,motion){if(!canvas)return false;const layer=document.createElement('canvas');layer.width=64;layer.height=80;const ctx=layer.getContext('2d',{willReadFrequently:true}),line=LINEAGE.get(S.lineage)||DATA.lineages[0],chosen={...S.equipped};if(chosen.form&&!canEquipForm(ITEM.get(chosen.form)))delete chosen.form;const ok=window.RuqorakaiFitted.drawDirectional?.(ctx,{state:{...S,motion},line,chosen,imageFor,itemsById:ITEM});if(!ok)return false;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;c.clearRect(0,0,canvas.width,canvas.height);c.drawImage(layer,0,0,canvas.width,canvas.height);canvas.dataset.renderState='ready';return true;}
+ function studioRender(canvas){if(!canvas)return false;studioCanvas=canvas;if(directionalFrame(canvas,studioMotion()))return true;draw(canvas);return canvas.dataset.renderState==='ready';}
+ function studioContactSheet(){const canvas=document.createElement('canvas');canvas.width=256;canvas.height=480;const ctx=canvas.getContext('2d'),tile=document.createElement('canvas');tile.width=64;tile.height=80;for(let n=0;n<24;n++){const row=Math.floor(n/4),phase=n%4;if(!directionalFrame(tile,{direction:['front','back','left','right'][row]||'front',phase,mode:row===4?'flight':row===5?'swim':'walk'}))return null;ctx.drawImage(tile,phase*64,row*80);}return canvas;}
+
 
  window.RuqorakaiAvatar={
-   getCharacterContext:studioContext,applyStudioVisuals:studioVisuals,renderStudio:studioRender,setAppearancePatch:studioAppearance,setMotion:studioMotionSet,restoreCampaignAppearance:studioRestore,getLegacyState:()=>JSON.parse(JSON.stringify(S)),equippedContactSheet:()=>null,
+   getCharacterContext:studioContext,applyStudioVisuals:studioVisuals,renderStudio:studioRender,setAppearancePatch:studioAppearance,setMotion:studioMotionSet,restoreCampaignAppearance:studioRestore,getLegacyState:()=>JSON.parse(JSON.stringify(S)),equippedContactSheet:studioContactSheet,
    getState:()=>JSON.parse(JSON.stringify(S)),
    setOwnedItem,setLearnedAbility,equip,unequip,setPresentation,
    setLineage:id=>{if(!effectiveLineages().some(x=>x.id===id))return false;S.lineage=id;syncCharacterOptions();return true;},
