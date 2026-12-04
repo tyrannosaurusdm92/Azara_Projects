@@ -19,7 +19,7 @@ let state=R.create({name:'Playability Tester',speciesId:'azaraan',provinceId:sit
 state.reputation['faction-floodbank-assembly']=1;
 assert.match(ctx.window.RR_SHEET.render(state),/Floodbank Assembly/);
 let pending=null,ending=false;
-ctx.window.RR_BRIDGE={get state(){return state},D,R,esc:x=>String(x??''),toast(){},playSound(){},event(s,id,text){s.events.push({id,text,year:s.year,day:s.day})},transact(id,work){const next=structuredClone(state),result=work(next);if(!result)return false;next.revision++;state=next;return result},confirmAction(title,message,fn){pending=fn}};
+ctx.window.RR_BRIDGE={get state(){return state},D,R,esc:x=>String(x??''),toast(){},playSound(){},persistTelemetry(){},event(s,id,text){s.events.push({id,text,year:s.year,day:s.day})},transact(id,work){const next=structuredClone(state),result=work(next);if(!result)return false;next.revision++;state=next;return result},confirmAction(title,message,fn){pending=fn}};
 ctx.window.RR_ENDING={open(){ending=true}};
 load('script/js/game/dominion.js');
 ctx.window.RR_DOMINION.render();assert.match(nodes.get('tab-dominion').innerHTML,/The Iron Commission/);assert.match(nodes.get('tab-dominion').innerHTML,/Floodbank Assembly/);
@@ -46,6 +46,14 @@ load('script/js/atlas/world-art-data.js');load('script/js/game/npc-world.js');
 ctx.window.RRQ_NPC_WORLD.ready.then(()=>{
  const W=ctx.window.RRQ_NPC_WORLD;
  assert.match(W.marker(doc,'kael',W.person('kael')),/kaluseban-arcane/);
+ // Residents without a matching sprite must remain trackable and visible on the map.
+ const art=ctx.window.RRQ_WORLD_ART;
+ ctx.window.RRQ_WORLD_ART={lineages:{}};
+ assert.equal(W.marker(doc,'kael',W.person('kael')),null);
+ assert.equal(W.track('kael','QA resident'),true);
+ assert.equal(W.has('kael'),true);
+ assert.equal(W.visible(480)[0].place,'home');
+ ctx.window.RRQ_WORLD_ART=art;
  assert.match(read('script/js/atlas/azara-interiors.js'),/marker\?\.\(document,match\.id,match\.n\)/);
  console.log('PASS: all 70 creator paths, faction standings in both sheets, eight Dominion chapters and 276 ending, tracked resident art contract');
 }).catch(e=>{console.error(e);process.exitCode=1});
