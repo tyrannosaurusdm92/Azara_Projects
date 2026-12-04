@@ -1,0 +1,40 @@
+name: Ruqorakai architecture corrective audit
+on:
+  push:
+    branches: [ruqorakai-architecture-audit-fixes]
+    paths: ['.github/ruqorakai-audit-fix.cjs']
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/ruqorakai-architecture-audit-fixes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Correct categorized paths and verify retained archives
+        run: node .github/ruqorakai-audit-fix.cjs Rise_Of_Ruqorakai
+      - name: Compile real freestanding WASM validation core
+        working-directory: Rise_Of_Ruqorakai
+        run: clang --target=wasm32 -O2 -fno-builtin -nostdlib -x c docs/guides/technical/architecture_qa_source.txt -Wl,--no-entry -Wl,--export-all -Wl,--initial-memory=262144 -o script/wasm/architecture_qa.wasm
+      - name: Verify WASM and regression tests
+        working-directory: Rise_Of_Ruqorakai
+        run: |
+          node script/js/game/qa__architecture_wasm.cjs
+          node script/js/game/qa__PASS37_runtime_test.cjs
+          node script/js/game/qa__PASS37_quest_gate_test.cjs
+          node script/js/game/qa__PASS37_inscription_test.cjs
+      - name: Install test-only browser tooling
+        run: npm install --no-save --prefix "$RUNNER_TEMP/rrq-smoke" playwright
+      - name: Test in browser
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/rrq-smoke/node_modules"
+          export CHROME_BIN="$(command -v google-chrome)"
+          node .github/ruqorakai-audit-smoke.cjs Rise_Of_Ruqorakai
+      - name: Commit validated game tree
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- Rise_Of_Ruqorakai
+          git commit -m 'Ruqorakai: corrective path audit and WASM tooling'
+          git push origin HEAD:ruqorakai-architecture-audit-fixes
