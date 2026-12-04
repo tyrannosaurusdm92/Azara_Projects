@@ -59,7 +59,8 @@ function payload(s){
  const spellRows=knownSpell.map(sp=>({name:sp.name,school:sp.schoolId,rank:String(sp.rankRequired||0),cost:String(sp.aetherCost??''),notes:sp.description||''}));
  const weaponRows=(s.inventory||[]).filter(x=>x.category==='weapon').map(x=>({name:x.name,skill:'',edge:'',impact:by(D.weapons.records,x.catalogId)?.impact??'',notes:x.equipped?'Equipped':'Carried'}));
  const gearRows=(s.inventory||[]).filter(x=>x.category!=='weapon').map(x=>{const G=window.RR_GEAR_CARE,known=G?.catalog(x);return {name:x.name,quantity:String(x.qty||1),mass:String(x.mass||0),notes:(x.equipped?'Equipped':'In pack')+(known?' · '+G.slot(x)+' · Durability '+G.remaining(x)+'/'+G.max(x):''),equipped:x.equipped?'Equipped':'Carried'};});
- const repRows=Object.entries(s.reputation||{}).map(([id,value])=>({who:by(D.factions.records,id)?.name||id,standing:String(value),basis:'Known faction standing'}));
+ const factions=Array.isArray(D.factions)?D.factions:D.factions?.records||[];
+ const repRows=Object.entries(s.reputation||{}).map(([id,value])=>({who:by(factions,id)?.name||id,standing:String(value),basis:'Known faction standing'}));
  const decisionRows=(s.alignmentLedger||[]).map(a=>({scene:a.why||'',context:Object.entries(a.delta||{}).map(([k,v])=>`${k}: ${v}`).join(', '),outcome:`${a.witness||'Private'} · ${a.year||s.year} CE` }));
  const withExtras=(key,canonical)=>{const ids=new Set(canonical.map(x=>x.name||x.who||x.scene));return [...canonical,...(own[key]||[]).filter(row=>!ids.has(row.name||row.who||row.scene)).slice(0,50)];};
  return {fields:field,facets:s.facets,axes:s.axes,skills,schools:schoolRows(s),tables:{spells:withExtras('spells',spellRows),weapons:withExtras('weapons',weaponRows),gear:withExtras('gear',gearRows),reputation:withExtras('reputation',repRows),decisions:withExtras('decisions',decisionRows)}};
@@ -125,11 +126,22 @@ function blankCreator(){
  api.applyGameplayUpdate({fields,facets:Object.fromEntries(D.attributes.facets.map(x=>[x.id,1])),axes:Object.fromEntries(D.alignment_scoring.axes.map(x=>[x,1500])),skills,schools,tables});
  return true;
 }
+function restrictCreatorClasses(doc){
+ const deity=doc.getElementById('deity'),choices=doc.getElementById('characterClass');if(!deity||!choices)return;
+ const allowedDeities=new Set(D.deity_classes.records.map(c=>c.deityId));
+ const allowedPaths=new Set(D.class_paths.records.map(p=>p.id));
+ for(const option of [...deity.options])if(option.value&&!allowedDeities.has(option.value))option.remove();
+ const filter=()=>{for(const option of [...choices.options])if(option.value&&!allowedPaths.has(option.value))option.remove();};
+ filter();
+ doc.defaultView?.MutationObserver&&new doc.defaultView.MutationObserver(filter).observe(choices,{childList:true});
+ const note=doc.getElementById('classSourceHelp');if(note)note.textContent='Rise of Ruqorakai has fourteen playable deity traditions, each with five starting roles. Other deities remain part of the wider world.';
+}
 function initializeCreator(){
  const doc=draftFrame?.contentDocument,api=draftFrame?.contentWindow?.RuqorakaiCharacterSheet;
  if(!doc||!api||doc.__rrCreatorInitialized)return;
  doc.__rrCreatorInitialized=true;
  blankCreator(); // Dice collection is equipped in the in-game Studio after character creation.
+ restrictCreatorClasses(doc);
  window.RR_APPEARANCE_ENHANCE?.init(draftFrame,'creator');
  window.RR_ANCESTRY?.initCreator(draftFrame);
  watchFrame(draftFrame,info=>window.dispatchEvent(new CustomEvent('rr:creator:sheet-change',{detail:info})));
