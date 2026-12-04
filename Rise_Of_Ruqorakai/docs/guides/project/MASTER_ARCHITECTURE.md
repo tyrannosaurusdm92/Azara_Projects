@@ -103,3 +103,7 @@ Retired files:
 - docs/references/research/hello
 - script/js/project_tool__build_offline_wrappers.py
 - script/js/project_tool__validate_complete_art.py
+
+## Audit correction
+
+Interactive settlement HTML belongs in assets/game/. Continental atlas navigation and map artwork remain in assets/atlas/. Both runtime and standalone resource manifests use the same physical paths. Historical archive member IDs remain unchanged. See the audit report for outstanding historical Python test parity.

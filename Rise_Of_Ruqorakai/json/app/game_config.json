@@ -59,7 +59,7 @@
   },
   "dicePresentation": {
     "type": "local-iframe-threejs-physics",
-    "entry": "assets/dice/index.html",
+    "entry": "assets/game/dice.html",
     "sets": 20,
     "sizes": 7,
     "requiresWebGL": true,
