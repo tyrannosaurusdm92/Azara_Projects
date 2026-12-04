@@ -9,6 +9,10 @@ const cssSet=CSSStyleDeclaration.prototype.setProperty;CSSStyleDeclaration.proto
 
 const set=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){return set.call(this,n,/^style$/i.test(n)?rewriteCSS(v):/^(?:src|href|poster|data)$/i.test(n)?rewrite(v):v)};
 const fix=(n,children)=>{if(n.nodeType!==1)return;for(const el of [n,...(children?n.querySelectorAll('[src],[href],[poster],[style]'):[])])for(const k of ['src','href','poster','style']){const v=el.getAttribute(k);if(v){const r=k==='style'?rewriteCSS(v):rewrite(v);if(r!==v)set.call(el,k,r)}}};new MutationObserver(rs=>{for(const r of rs){if(r.type==='attributes')fix(r.target,false);else for(const n of r.addedNodes)fix(n,true)}}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','style']});
+// Static inline CSS is not rewritten by property setters; repair legacy URLs in style blocks as well.
+function migrateStyleBlock(n){if(n.nodeType!==1||n.tagName!=='STYLE')return;const before=n.textContent,after=rewriteCSS(before);if(after!==before)n.textContent=after;}
+new MutationObserver(records=>{for(const r of records){migrateStyleBlock(r.target);for(const n of r.addedNodes){migrateStyleBlock(n);if(n.nodeType===1)for(const style of n.querySelectorAll('style'))migrateStyleBlock(style)}}}).observe(document.documentElement,{subtree:true,childList:true});
+document.addEventListener('DOMContentLoaded',()=>{for(const style of document.querySelectorAll('style'))migrateStyleBlock(style)},{once:true});
 const originalFetch=window.fetch?.bind(window);if(originalFetch)window.fetch=(input,init)=>{if(typeof input==='string'||input instanceof URL)return originalFetch(rewrite(String(input)),init);if(input instanceof Request){const target=rewrite(input.url);return originalFetch(target===input.url?input:new Request(target,input),init)}return originalFetch(input,init)};
 const origOpen=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(method,url,...rest){return origOpen.call(this,method,rewrite(String(url)),...rest)};
 })();
