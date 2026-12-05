@@ -55,5 +55,6 @@ ctx.window.RRQ_NPC_WORLD.ready.then(()=>{
  assert.equal(W.visible(480)[0].place,'home');
  ctx.window.RRQ_WORLD_ART=art;
  assert.match(read('script/js/atlas/azara-interiors.js'),/marker\?\.\(document,match\.id,match\.n\)/);
+ assert.match(read('script/js/atlas/province-fixed.js'),/tracker\.marker\(document,st\.id,st\.n\)/);
  console.log('PASS: all 70 creator paths, faction standings in both sheets, eight Dominion chapters and 276 ending, tracked resident art contract');
 }).catch(e=>{console.error(e);process.exitCode=1});
