@@ -1,0 +1,146 @@
+/* Landscape touch layouts retain the desktop HUD's two bars, world viewport and floating panels. */
+@media (orientation:landscape) and (max-height:900px) and (any-pointer:coarse),
+       (orientation:landscape) and (max-height:500px) and (max-width:1000px) {
+  :root { --topbar-height:38px; --subbar-height:64px; }
+
+  #gameShell .hud-topbar {
+    height:var(--topbar-height);
+    gap:4px;
+    padding:3px max(6px,env(safe-area-inset-right)) 3px max(6px,env(safe-area-inset-left));
+    scroll-padding-inline:8px;
+  }
+  #gameShell .hud-tab {
+    height:31px;
+    min-height:31px;
+    padding:0 8px;
+    font-size:11px;
+  }
+  #gameShell .hud-subbar {
+    display:grid;
+    grid-template-columns:max-content minmax(0,1fr) max-content;
+    grid-template-rows:27px 27px;
+    height:var(--subbar-height);
+    gap:3px 6px;
+    overflow:hidden;
+    padding:3px max(6px,env(safe-area-inset-right)) 3px max(6px,env(safe-area-inset-left));
+  }
+  #gameShell.hud-hidden .hud-subbar { display:none; }
+  #gameShell .sound-controls { grid-column:1; grid-row:1; }
+  #gameShell .quickbar {
+    grid-column:2; grid-row:1;
+    justify-self:stretch;
+    justify-content:flex-start;
+    overflow-x:auto;
+    touch-action:pan-x;
+    scrollbar-width:thin;
+  }
+  #gameShell .pause-button { grid-column:3; grid-row:1; justify-self:end; }
+  #gameShell .display-controls {
+    grid-column:1 / 3; grid-row:2;
+    justify-self:stretch;
+    overflow-x:auto;
+    touch-action:pan-x;
+    scrollbar-width:thin;
+  }
+  #gameShell .resource-counters {
+    grid-column:3; grid-row:2;
+    justify-self:end;
+    max-width:min(45vw,280px);
+    overflow-x:auto;
+    touch-action:pan-x;
+  }
+  #gameShell .hud-subbar :is(.game-slot,.hud-sound,.hud-control-toggle,.pause-button) {
+    width:27px;
+    height:27px;
+    min-height:27px;
+    font-size:14px;
+  }
+  #gameShell .resource-counter { font-size:10px; }
+
+  #gameShell .viewport-frame {
+    left:max(5px,env(safe-area-inset-left));
+    right:max(5px,env(safe-area-inset-right));
+    width:auto;
+    top:calc(var(--hud-height) + 3px);
+    bottom:max(4px,env(safe-area-inset-bottom));
+    padding:3px;
+    border-radius:8px;
+  }
+  #gameShell .game-viewport { border-radius:5px; }
+  #gameShell .rrViewportBar {
+    flex-wrap:nowrap;
+    min-height:37px;
+    padding:4px;
+    overflow-x:auto;
+    touch-action:pan-x;
+    scrollbar-width:thin;
+  }
+  #gameShell .rrViewportBar button { flex:0 0 auto; padding:5px 7px; font-size:11px; }
+  #gameShell .rrViewportBar span { flex:0 0 auto; }
+  #gameShell #rrViewportNative { padding:7px; }
+
+  #gameShell .hud-panel:not([hidden]) {
+    left:max(6px,env(safe-area-inset-left)) !important;
+    top:calc(var(--hud-height) + 4px) !important;
+    width:clamp(280px,45vw,520px) !important;
+    height:calc(100dvh - var(--hud-height) - max(8px,env(safe-area-inset-bottom))) !important;
+    max-height:none;
+    min-height:0;
+    overflow:hidden;
+  }
+  #gameShell .hud-panel-head { min-height:35px; padding:3px 6px; touch-action:auto; cursor:default; }
+  #gameShell .hud-panel-head strong { font-size:13px; }
+  #gameShell .hud-panel-body { padding:6px; }
+  #gameShell .resize-handle { display:none; }
+  #gameShell #chronicleHostFrame { height:100%; }
+  #gameShell .rrPanelNative { margin-top:5px; padding:6px; }
+
+  #gameShell #steeringOverlay {
+    width:126px;
+    height:126px;
+    right:max(7px,env(safe-area-inset-right));
+    bottom:max(7px,env(safe-area-inset-bottom));
+  }
+  #gameShell #steeringOverlay[data-mode=arrows] .steering-arrows { gap:3px; }
+  #gameShell .steering-direction { width:39px; height:39px; font-size:18px; }
+  #gameShell .steering-joystick { width:112px; height:112px; }
+  #gameShell .steering-joystick-thumb { width:43px; height:43px; }
+
+  #rrCampaignBar:not([hidden]) {
+    left:auto;
+    right:max(6px,env(safe-area-inset-right));
+    bottom:max(6px,env(safe-area-inset-bottom));
+    transform:none;
+    width:calc(100vw - clamp(280px,45vw,520px) - max(18px,env(safe-area-inset-left)) - max(12px,env(safe-area-inset-right)));
+    max-height:calc(100dvh - var(--hud-height) - 12px);
+    overflow:auto;
+    padding:6px;
+    gap:4px;
+  }
+  #rrCampaignBar button { flex:1 1 120px; min-height:33px; }
+  #rrNative>#start-screen { padding-bottom:max(8px,env(safe-area-inset-bottom)); }
+  .rrq-account-dialog { max-height:calc(100dvh - 12px); width:min(720px,94vw); }
+}
+
+/* Large landscape tablets can keep all five desktop subbar groups on one row. */
+@media (orientation:landscape) and (min-width:1024px) and (max-height:900px) and (any-pointer:coarse) {
+  :root { --topbar-height:42px; --subbar-height:42px; }
+  #gameShell .hud-topbar { height:42px; }
+  #gameShell .hud-tab { height:35px; min-height:35px; font-size:12px; }
+  #gameShell .hud-subbar {
+    grid-template-columns:max-content minmax(0,1fr) max-content max-content max-content;
+    grid-template-rows:32px;
+    height:42px;
+    overflow-x:auto;
+  }
+  #gameShell .sound-controls { grid-column:1; grid-row:1; }
+  #gameShell .quickbar { grid-column:2; grid-row:1; }
+  #gameShell .display-controls { grid-column:3; grid-row:1; }
+  #gameShell .pause-button { grid-column:4; grid-row:1; }
+  #gameShell .resource-counters { grid-column:5; grid-row:1; max-width:220px; }
+  #gameShell .hud-subbar :is(.game-slot,.hud-sound,.hud-control-toggle,.pause-button) {
+    width:30px;
+    height:30px;
+    min-height:30px;
+  }
+}

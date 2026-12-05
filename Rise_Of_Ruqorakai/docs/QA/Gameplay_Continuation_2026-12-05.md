@@ -1,0 +1,30 @@
+# Gameplay continuation and landscape HUD — 2026-12-05
+
+## Scope and evidence
+
+This continuation follows the completed Mira Live QA run in `Full_Gameplay_Playthrough_2026-12-04.md`. The public GitHub Pages game was played in Chrome with a second, separate guest character. This run investigated fresh character setup, an optional field fight, inventory and a merchant round trip. The landscape layout changes were checked in source and by static integrity checks; a rotated physical or emulated touch viewport was unavailable, so the mobile and tablet visual result is **not yet confirmed**.
+
+## Live playthrough observations
+
+| System | Action and observed result | Status |
+| --- | --- | --- |
+| New journey | Cleared the creator sheet for a fresh character, then created Tarek Systems QA, an adult Kaluseban Storm Magistrate · Spellsword in Bronzewake, Virelport. Earlier completed guest saves remained separate. | Confirmed on the public build. The separate creator reset in PR #9 had not yet reached Pages at the start of this run. |
+| Starting resources | Facet choices raised the Breath cap to 13, while the public build entered play at 11/13. The creator had retained an older automatically filled current value. | Reproduced; code correction pending live deployment and retest. |
+| Field encounter | Opened Countercurrent practice yard, confronted a Ward Practice Simulacrum, made one unarmed strike, saw a Current and Effort result, took magical damage and a slowed condition, then retreated safely to the assignment. Vitality went from 28 to 24. | Confirmed on the public build. Optional 3D dice visualization could not create a WebGL context in this browser environment; the result text worked. |
+| Inventory | Starter cord, blanket, food and Road Linen appeared; no weapon was equipped. Carried mass was 7/18. | Confirmed on the public build. |
+| Trade | At the Living World Trading Post, bought one day of food for 4 Tzorbania (20 → 16; mass 7 → 8), then sold one for 2 (16 → 18; mass 8 → 7). | Confirmed on the public build. |
+| Shell Trading panel | The separate shell form showed “No goods connected” and “No merchant connected” even while the native Trading Post worked. The form’s confirm action only routed to the native tab. | Reproduced; redundant form replaced with a direct entry to the working merchant UI, pending live retest. |
+
+## Corrections in this checkpoint
+
+- `script/js/avatar/character-sheet.js`: recompute auto-filled current resource values when a creator facet changes. A manually lowered current value remains manually set.
+- `script/js/app/app.js`: when forging, treat a current value equal to the previously auto-filled cap as full at the newly calculated cap. Correct the field board count from four to five and label an unarmed strike honestly when no weapon is equipped.
+- `index.html`: load `style/app/landscape-hud.css`; replace the inert merchant quantity form with a direct Trading Post action and truthful explanation of the native transaction controls.
+- `style/app/landscape-hud.css`: compact two-bar landscape phone HUD, scrollable navigation groups, full-height docked panel, viewport and steering space, safe area padding, and a one-row subbar for large landscape tablets. The hide-subbar setting remains effective.
+- `script/js/app/hud-shell.js`: skip dragging and resizing while a responsive dock is active so a touch gesture cannot overwrite saved desktop geometry.
+
+## Verification and open work
+
+JavaScript syntax and `git diff --check` passed. The playability smoke and release integrity scripts passed locally after these edits. The automated checks do not render a landscape viewport. The execution environment's Chromium wrapper has no browser binary and its download endpoint returned 403, while the cloud browser cannot access the local server or set a device viewport with its available controls. Therefore the layout, resource initialization and merchant shell corrections require a deployed browser retest; they are not marked confirmed here.
+
+The previous full run reached the intended ending and survived a reload, but this second character has not yet completed a second story path. Other settlements, NPCs, branches, transit modes and cloud account sync remain outside this continuation's live coverage. Keep those distinctions when assessing overall completion.
