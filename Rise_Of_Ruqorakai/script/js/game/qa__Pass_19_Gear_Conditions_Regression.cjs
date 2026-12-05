@@ -21,6 +21,13 @@ const same=G.add(s,'bleeding','creature:source-A',1,4);assert.equal(same.severit
 G.add(s,'bleeding','creature:source-A',1,4);assert.equal(G.severity(s,'bleeding'),1,'same source refreshes');
 G.add(s,'bleeding','creature:source-B',1,4);assert.equal(G.severity(s,'bleeding'),2,'distinct sources increase severity');
 const hp=s.resources.vitality;assert(G.endBeat(s).length);assert.equal(s.resources.vitality,hp-2);
+G.add(s,'slowed','spell-silt-lance:ward-practice',1,3);
+G.add(s,'poisoned','creature:toxin',1,4);
+assert.deepEqual(G.recoverShelter(s),['slowed'],'a safe full rest waits out a bounded slow');
+assert.equal(G.severity(s,'slowed'),0);
+assert.equal(G.severity(s,'bleeding'),2,'a full rest does not bypass bandaging');
+assert.equal(G.severity(s,'poisoned'),1,'a full rest does not bypass antidote care');
+G.reduce(s,'poisoned');
 const counted=s.deck?.cursor||0;const result=G.care(s,'bleeding',R);assert(!result.error);assert(result.record.success);assert.equal(G.severity(s,'bleeding'),1);assert.equal((s.deck.cursor-counted),1);assert(G.care(s,'bleeding',R).error,'no repeated identical treatment');assert.equal(G.validate(s),null);
 s.conditionCare[Object.keys(s.conditionCare)[0]].current=100;assert(/condition care/i.test(G.validate(s)));delete s.conditionCare[Object.keys(s.conditionCare)[0]];
 G.reduce(s,'bleeding',1);s.location.zone='forest';s.schools.nature=12;s.spells.push('spell-thornward','spell-mendleaf');
