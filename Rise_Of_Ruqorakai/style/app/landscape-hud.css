@@ -1,7 +1,11 @@
 /* Landscape touch layouts retain the desktop HUD's two bars, world viewport and floating panels. */
 @media (orientation:landscape) and (max-height:900px) and (any-pointer:coarse),
        (orientation:landscape) and (max-height:500px) and (max-width:1000px) {
-  :root { --topbar-height:38px; --subbar-height:64px; }
+  :root {
+    --topbar-height:38px;
+    --subbar-height:74px;
+    --hud-height:calc(var(--topbar-height) + var(--subbar-height) + env(safe-area-inset-top, 0px));
+  }
 
   #gameShell .hud-topbar {
     height:var(--topbar-height);
@@ -18,9 +22,9 @@
   #gameShell .hud-subbar {
     display:grid;
     grid-template-columns:max-content minmax(0,1fr) max-content;
-    grid-template-rows:27px 27px;
+    grid-template-rows:32px 32px;
     height:var(--subbar-height);
-    gap:3px 6px;
+    gap:2px 6px;
     overflow:hidden;
     padding:3px max(6px,env(safe-area-inset-right)) 3px max(6px,env(safe-area-inset-left));
   }
@@ -50,12 +54,20 @@
     touch-action:pan-x;
   }
   #gameShell .hud-subbar :is(.game-slot,.hud-sound,.hud-control-toggle,.pause-button) {
-    width:27px;
-    height:27px;
-    min-height:27px;
+    width:32px;
+    height:32px;
+    min-height:32px;
     font-size:14px;
   }
   #gameShell .resource-counter { font-size:10px; }
+  #gameShell .hud-topbar,
+  #gameShell .quickbar,
+  #gameShell .display-controls,
+  #gameShell .resource-counters,
+  #gameShell .rrViewportBar {
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+  }
 
   #gameShell .viewport-frame {
     left:max(5px,env(safe-area-inset-left));
@@ -124,12 +136,16 @@
 
 /* Large landscape tablets can keep all five desktop subbar groups on one row. */
 @media (orientation:landscape) and (min-width:1024px) and (max-height:900px) and (any-pointer:coarse) {
-  :root { --topbar-height:42px; --subbar-height:42px; }
+  :root {
+    --topbar-height:42px;
+    --subbar-height:42px;
+    --hud-height:calc(var(--topbar-height) + var(--subbar-height) + env(safe-area-inset-top, 0px));
+  }
   #gameShell .hud-topbar { height:42px; }
   #gameShell .hud-tab { height:35px; min-height:35px; font-size:12px; }
   #gameShell .hud-subbar {
     grid-template-columns:max-content minmax(0,1fr) max-content max-content max-content;
-    grid-template-rows:32px;
+    grid-template-rows:34px;
     height:42px;
     overflow-x:auto;
   }
@@ -139,8 +155,8 @@
   #gameShell .pause-button { grid-column:4; grid-row:1; }
   #gameShell .resource-counters { grid-column:5; grid-row:1; max-width:220px; }
   #gameShell .hud-subbar :is(.game-slot,.hud-sound,.hud-control-toggle,.pause-button) {
-    width:30px;
-    height:30px;
-    min-height:30px;
+    width:34px;
+    height:34px;
+    min-height:34px;
   }
 }
