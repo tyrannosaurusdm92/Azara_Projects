@@ -40,6 +40,23 @@ for(const value of ['',cl.id,...D.class_paths.records.filter(x=>x.classId===cl.i
 const creatorDoc={getElementById:id=>({deity:traditions,characterClass:chooser,classSourceHelp:help})[id]};
 ctx.window.RR_ORIGINAL_SHEET.restrictCreatorClasses(creatorDoc);
 assert.equal(traditions.options.length,15);assert.equal(chooser.options.length,6);assert.match(help.textContent,/five starting roles/);
+// A new journey clears the shared sheet display without changing the saved campaign.
+const priorCampaign=structuredClone(state),priorSheet=ctx.window.RR_ORIGINAL_SHEET;
+let displayed={fields:{characterName:priorCampaign.character.name},tables:{decisions:[{scene:'old choice'}]}},locked=true;
+ctx.window.RRQ_HUD={getCharacterSheet:()=>({
+ importSnapshot(value){displayed=structuredClone(value);return true},
+ getSnapshot(){return displayed},
+ applyGameplayUpdate(value){displayed=structuredClone(value);return true},
+ setCampaignLock(value){locked=value}
+})};
+load('script/js/avatar/current-sheet-bridge.js');
+assert.equal(ctx.window.RR_ORIGINAL_SHEET.resetCampaignDraft(),true);
+assert.deepEqual(displayed,{});
+assert.equal(state.character.name,priorCampaign.character.name);
+ctx.window.RR_ORIGINAL_SHEET.sync(state);
+assert.equal(displayed.fields.characterName,priorCampaign.character.name);
+assert.equal(locked,true);
+ctx.window.RR_ORIGINAL_SHEET=priorSheet;
 // A tracked person must pass a complete registry row to the interior portrait helper.
 ctx.FixedArchive={open:()=>({text:async()=>JSON.stringify({people:{kael:['Kael','Kaluseban','Arcane','site','Clerk',null,[[1,[[0,21,'home','Rest']]]],null,'home']},locations:{home:['site','Home']}})})};
 load('script/js/atlas/world-art-data.js');load('script/js/game/npc-world.js');
