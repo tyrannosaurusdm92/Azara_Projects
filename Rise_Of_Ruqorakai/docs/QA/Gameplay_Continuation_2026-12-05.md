@@ -14,6 +14,7 @@ This continuation follows the completed Mira Live QA run in `Full_Gameplay_Playt
 | Inventory | Starter cord, blanket, food and Road Linen appeared; no weapon was equipped. Carried mass was 7/18. | Confirmed on the public build. |
 | Trade | At the Living World Trading Post, bought one day of food for 4 Tzorbania (20 → 16; mass 7 → 8), then sold one for 2 (16 → 18; mass 8 → 7). | Confirmed on the public build. |
 | Shell Trading panel | The separate shell form showed “No goods connected” and “No merchant connected” even while the native Trading Post worked. The form’s confirm action only routed to the native tab. | Reproduced; redundant form replaced with a direct entry to the working merchant UI, pending live retest. |
+| Safe rest and condition | Reloaded Tarek's guest save, referred an unresolved practice yard after two failed checks, and took a safe full rest at the shelter. Vitality and Breath refilled on Day 2, but the bounded two-beat `slowed` effect still appeared. | Reproduced; recovery correction pending deployed retest. |
 
 ## Corrections in this checkpoint
 
@@ -22,9 +23,10 @@ This continuation follows the completed Mira Live QA run in `Full_Gameplay_Playt
 - `index.html`: load `style/app/landscape-hud.css`; replace the inert merchant quantity form with a direct Trading Post action and truthful explanation of the native transaction controls.
 - `style/app/landscape-hud.css`: compact two-bar landscape phone HUD, scrollable navigation groups, full-height docked panel, viewport and steering space, safe area padding, and a one-row subbar for large landscape tablets. The hide-subbar setting remains effective.
 - `script/js/app/hud-shell.js`: skip dragging and resizing while a responsive dock is active so a touch gesture cannot overwrite saved desktop geometry.
+- `script/js/game/gear_conditions.js` and `script/js/app/app.js`: allow a safe full rest to wait out a bounded `slowed` effect. Bleeding and poison still require their own care routes. Added coverage to `qa__Pass_19_Gear_Conditions_Regression.cjs`.
 
 ## Verification and open work
 
-JavaScript syntax and `git diff --check` passed. The playability smoke and release integrity scripts passed locally after these edits. The automated checks do not render a landscape viewport. The execution environment's Chromium wrapper has no browser binary and its download endpoint returned 403, while the cloud browser cannot access the local server or set a device viewport with its available controls. Therefore the layout, resource initialization and merchant shell corrections require a deployed browser retest; they are not marked confirmed here.
+JavaScript syntax and `git diff --check` passed for the first published checkpoint. The playability smoke and release integrity scripts passed locally after those edits. The automated checks do not render a landscape viewport. The execution environment's Chromium wrapper has no browser binary and its download endpoint returned 403, while the cloud browser cannot access the local server or set a device viewport with its available controls. Therefore the layout, resource initialization, merchant shell and condition recovery corrections require a deployed browser retest; they are not marked confirmed here.
 
 The previous full run reached the intended ending and survived a reload, but this second character has not yet completed a second story path. Other settlements, NPCs, branches, transit modes and cloud account sync remain outside this continuation's live coverage. Keep those distinctions when assessing overall completion.

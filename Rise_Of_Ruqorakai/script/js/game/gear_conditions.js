@@ -30,6 +30,12 @@ function add(s,id,source,sev=1,beats=1){if(!CONDITION_IDS.has(id)||!source||!Num
  const next={id,severity:Math.min(3,prev+(old&&prevSrc!==source?sev:old?0:sev)),source,remainingBeats:Math.max(1,Math.min(12,beats)),sourceStatus:'NEW_GAME_MECHANIC_FROM_CONDITION_CATALOGUE'};
  if(old&&typeof old==='object')Object.assign(old,next);else s.conditions.push(next);return next;}
 function reduce(s,id,n=1){const c=get(s,id);if(!c)return false;if(typeof c==='string')s.conditions=s.conditions.filter(x=>x!==c);else{c.severity=Math.max(0,c.severity-n);if(c.severity===0)s.conditions=s.conditions.filter(x=>x!==c);}return true;}
+function recoverShelter(s){const removed=[];
+ // A bounded slowing effect permits waiting out its remaining beats in safety.
+ // Bleeding, poison, curses and other effects keep their authored care routes.
+ s.conditions=(s.conditions||[]).filter(c=>{if(typeof c==='object'&&c.id==='slowed'&&Number.isInteger(c.remainingBeats)){removed.push(c.id);return false;}return true;});
+ return removed;
+}
 function endBeat(s){let damage=severity(s,'bleeding')+severity(s,'burning');let entries=[];
  if(damage){s.resources.vitality=Math.max(0,s.resources.vitality-damage);entries.push(`Bleeding/burning: ${damage} end-beat Vitality`);}
  for(const c of s.conditions||[]){if(typeof c!=='object'||!Number.isInteger(c.remainingBeats))continue;c.remainingBeats=Math.max(0,c.remainingBeats-1);}
@@ -55,4 +61,4 @@ function validate(s){if(!Array.isArray(s.inventory))return null;
  if(s.conditions!==undefined){if(!Array.isArray(s.conditions)||s.conditions.length>33)return 'Condition list is invalid.';for(const c of s.conditions){if(typeof c==='string'){if(!CONDITION_IDS.has(c))return 'Unknown condition.';continue;}if(!c||!CONDITION_IDS.has(c.id)||!Number.isInteger(c.severity)||c.severity<1||c.severity>3||typeof c.source!=='string'||!c.source||c.source.length>180||(c.remainingBeats!==undefined&&(!Number.isInteger(c.remainingBeats)||c.remainingBeats<1||c.remainingBeats>12)))return 'Condition entry is invalid.';}}
  if(s.conditionCare!==undefined){if(!s.conditionCare||typeof s.conditionCare!=='object'||Array.isArray(s.conditionCare)||Object.keys(s.conditionCare).length>5000)return 'Condition care ledger is invalid.';for(const [key,x] of Object.entries(s.conditionCare)){if(!x||!careMap[x.id]||key!==[x.siteId,x.year,x.day,x.id].join(':')||!D().sheet_world.settlements.some(y=>y.id===x.siteId)||!Number.isInteger(x.current)||x.current<-2||x.current>2||!Number.isInteger(x.margin)||x.margin<-50||x.margin>50||!Number.isInteger(x.before)||x.before<1||x.before>3||!Number.isInteger(x.after)||x.after<0||x.after>3||typeof x.success!=='boolean')return 'Condition care ledger entry is invalid.';}}
  return null;}
-return Object.freeze({catalog,max,remaining,slot,equipped,rating,protection,absorb,get,severity,add,reduce,endBeat,careMap,canCare,care,repairQuote,repair,validate});})();
+return Object.freeze({catalog,max,remaining,slot,equipped,rating,protection,absorb,get,severity,add,reduce,recoverShelter,endBeat,careMap,canCare,care,repairQuote,repair,validate});})();
