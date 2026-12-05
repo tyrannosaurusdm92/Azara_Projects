@@ -15,10 +15,12 @@ This continuation follows the completed Mira Live QA run in `Full_Gameplay_Playt
 | Trade | At the Living World Trading Post, bought one day of food for 4 Tzorbania (20 → 16; mass 7 → 8), then sold one for 2 (16 → 18; mass 8 → 7). | Confirmed on the public build. |
 | Shell Trading panel | The separate shell form showed “No goods connected” and “No merchant connected” even while the native Trading Post worked. The form’s confirm action only routed to the native tab. | Reproduced; redundant form replaced with a direct entry to the working merchant UI, pending live retest. |
 | Safe rest and condition | Reloaded Tarek's guest save, referred an unresolved practice yard after two failed checks, and took a safe full rest at the shelter. Vitality and Breath refilled on Day 2, but the bounded two-beat `slowed` effect still appeared. | Reproduced; recovery correction pending deployed retest. |
+| Fresh creator resource retest | After the landscape build reached Pages, a new journey opened with a blank name. Changing Vigor from 1 to 2 raised the displayed maxima, but current Breath stayed 8 and current Vitality stayed 23. | Creator reset confirmed; first resource correction insufficient. A follow-up initialization and facet update correction requires live retest. |
 
 ## Corrections in this checkpoint
 
 - `script/js/avatar/character-sheet.js`: recompute auto-filled current resource values when a creator facet changes. A manually lowered current value remains manually set.
+- Follow-up in `script/js/avatar/character-sheet.js`: remember each old cap before changing facets, initialize the cap tracker for a blank/imported sheet, and update auto-filled current resources after ancestry grants. Engine-supplied gameplay current values remain authoritative.
 - `script/js/app/app.js`: when forging, treat a current value equal to the previously auto-filled cap as full at the newly calculated cap. Correct the field board count from four to five and label an unarmed strike honestly when no weapon is equipped.
 - `index.html`: load `style/app/landscape-hud.css`; replace the inert merchant quantity form with a direct Trading Post action and truthful explanation of the native transaction controls.
 - `style/app/landscape-hud.css`: compact two-bar landscape phone HUD, scrollable navigation groups, full-height docked panel, viewport and steering space, safe area padding, and a one-row subbar for large landscape tablets. The hide-subbar setting remains effective.
