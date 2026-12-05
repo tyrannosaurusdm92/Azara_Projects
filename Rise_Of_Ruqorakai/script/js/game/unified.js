@@ -95,11 +95,12 @@ function handleAction(name){if(!s())return;const [verb,arg,third]=name.split(':'
  if(verb==='talk'){speak(arg,third);return;}
  if(verb==='selectprovince'){renderRegionDetail(arg);return;}
  if(verb==='open'){B.showTab(arg);return;}}
+function selectMode(next){if(!modes.some(([id])=>id===next))return false;mode=next;render();return true;}
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('[data-living-mode]');if(b){mode=b.dataset.livingMode;B.render();return;}
  const a=ev.target.closest('[data-living-action]');if(a){handleAction(a.dataset.livingAction);return;}
  if(ev.target.id==='living-map'){const rect=ev.target.getBoundingClientRect();const x=Math.floor((ev.clientX-rect.left)/rect.width*W),y=Math.floor((ev.clientY-rect.top)/rect.height*H);walk({x,y},true);}
 });
 document.addEventListener('keydown',ev=>{if(!s()||!$('tab-frontier')||$('tab-frontier').hidden||mode!=='walk')return;if(['INPUT','SELECT','TEXTAREA','BUTTON'].includes(document.activeElement?.tagName))return;if(ev.ctrlKey||ev.metaKey||ev.altKey)return;const dirs={ArrowUp:[0,-1],ArrowLeft:[-1,0],ArrowDown:[0,1],ArrowRight:[1,0],w:[0,-1],a:[-1,0],s:[0,1],d:[1,0]};const v=dirs[ev.key];if(v){ev.preventDefault();handleAction('step:'+v[0]+':'+v[1]);}});
-window.RR_UNIFIED={render,handleAction,version:'1.0.0',projectSources:['kingdom map planning','top-down pixel exploration','merchant and loot loop','battle-stage presentation','branching witness dialogue']};loadTiles();
+window.RR_UNIFIED={render,handleAction,selectMode,version:'1.0.0',projectSources:['kingdom map planning','top-down pixel exploration','merchant and loot loop','battle-stage presentation','branching witness dialogue']};loadTiles();
 })();
