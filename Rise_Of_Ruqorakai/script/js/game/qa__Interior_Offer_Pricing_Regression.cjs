@@ -1,0 +1,40 @@
+/* Run from any directory: node script/js/game/qa__Interior_Offer_Pricing_Regression.cjs */
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const source=fs.readFileSync(path.join(__dirname,'../atlas/azara-interiors.js'),'utf8');
+const match=source.match(/function establishedFee\(item\)\{[^}]*\}/);
+assert(match,'Interior commerce exposes a single explicit-price rule');
+const establishedFee=vm.runInNewContext(`${match[0]}; establishedFee`);
+
+assert.equal(establishedFee({minorUnits:0,price:'variable fare'}),null,'An unpriced variable-fare ticket cannot silently become free');
+assert.equal(establishedFee({minorUnits:0,price:'Price unspecified'}),null,'An unspecified zero cannot be charged or recorded');
+assert.equal(establishedFee({minorUnits:0,price:'free'}),0,'A visibly free service remains available');
+assert.equal(establishedFee({minorUnits:0,free:true}),0,'An explicitly free offering remains available');
+assert.equal(establishedFee({minorUnits:66,price:'66 Tzorbania'}),66,'An established fare remains available');
+assert.equal(establishedFee({minorUnits:'66',price:'66 Tzorbania'}),66,'Serialized whole-unit fares remain compatible');
+assert.equal(establishedFee({minorUnits:-1,price:'-1 Tzorbania'}),null,'Negative fares are rejected');
+assert.equal(establishedFee({minorUnits:'',price:'free'}),null,'An empty fare is not treated as a free one');
+
+const commerceStart=source.indexOf('function commerce(item){'),offersStart=source.indexOf('\nfunction showOffers()',commerceStart);
+assert(commerceStart>=0&&offersStart>commerceStart,'Interior offer transaction handler exists');
+let state={copper:80,revision:0,events:[],inventory:[]},transactions=0;
+const messages=[];
+const testWindow={parent:{RR_BRIDGE:{transact:(id,work)=>{transactions++;const draft=structuredClone(state);if(work(draft)===false)return false;draft.revision++;state=draft;return true;}}}};
+const context=vm.createContext({current:{model:{family:'transport_terminal'},location:{id:'qa-terminal',name:'QA Terminal',sourceStatus:'proposal'}},
+  player:{},playerState:()=>state,status:message=>messages.push(message),cue:()=>{},showOffers:()=>{},window:testWindow,Date});
+vm.runInContext(`${match[0]}\n${source.slice(commerceStart,offersStart)}`,context);
+context.commerce({id:'passenger-ticket',name:'Passenger ticket, local',category:'ticket',price:'variable fare',minorUnits:0});
+assert.equal(transactions,0,'A live attempt cannot record an unknown fare');
+assert.equal(state.copper,80,'An unknown fare cannot change the wallet');
+assert.match(messages.at(-1),/price for this offering is not established/i,'The live handler explains why purchase was rejected');
+context.commerce({id:'departure-register',name:'Departure register',category:'service',price:'free',minorUnits:0});
+assert.equal(state.copper,80,'An explicitly free service remains free');
+assert.equal(state.events.length,1,'The explicitly free service can still be recorded');
+context.commerce({id:'fixed-ticket',name:'Passenger ticket',category:'ticket',price:'5 Tzorbania',minorUnits:5});
+assert.equal(state.copper,75,'An established fare is deducted once');
+assert.equal(state.events.length,2,'A priced service is recorded once');
+
+assert.match(source,/function commerce\(item\)[\s\S]*?let fee=establishedFee\(item\);if\(fee===null\)/,'The transaction handler enforces the price rule independently of its button');
+assert.match(source,/b\.disabled=[^;]*establishedFee\(item\)===null/,'Unpriced offer buttons are disabled in the UI');
+assert.match(source,/if\(establishedFee\(item\)===null\)b\.title=/,'Disabled unpriced offers explain why they cannot be purchased');
+console.log('PASS: unknown transit/service prices cannot be recorded as free; explicitly free and priced offers remain available');
