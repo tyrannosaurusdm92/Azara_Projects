@@ -5,6 +5,32 @@ assert.equal(T.NODES.size,189);assert.ok(T.SERVICES.size>=948);assert.equal(win.
 const p=test(s,'aelvanyr-elarvess','fastest');console.log('direct',p.fare,p.legs.map(x=>x.mode),p.elapsedMinutes);
 const q=test(s,'underwater-aelvanyr','fastest');assert.equal(q.legs.at(-1).mode,'submarine');console.log('undersea',q.fare,q.legs.map(x=>x.mode),q.elapsedMinutes);
 const cheap=test(s,'underwater-aelvanyr','cheapest');assert.ok(cheap.fare<=q.fare);assert.ok(cheap.legs.length>=1);
+const airStart={...s,location:{...s.location,provinceId:'province-virelport',settlementId:'virelport-bronzewake'}};
+const skyship=test(airStart,'virelport-veilstrand','fastest:skyship');assert.equal(skyship.requiredMode,'skyship');assert.ok(skyship.legs.some(x=>x.mode==='skyship'));assert.equal(skyship.strategy,'fastest:skyship');
+const bookedSkyship=JSON.parse(JSON.stringify(airStart)),airBalance=bookedSkyship.copper;T.apply(bookedSkyship,skyship);assert.equal(bookedSkyship.location.settlementId,'virelport-veilstrand');assert.equal(bookedSkyship.copper,airBalance-skyship.fare);assert.equal(bookedSkyship.transportHistory.length,1);assert.equal(T.validateSave(bookedSkyship),null);
+assert.equal(T.plan(airStart,'virelport-veilstrand','fastest:portal').allowed,false);
+const app=fs.readFileSync(root+'script/js/app/app.js','utf8');assert.match(app,/id="atlas-mode"/);assert.match(app,/e\.target\.id==='atlas-mode'/);assert.match(app,/TR\.plan\(s,settlementId,strategy\)/);
+console.log('mode choice',skyship.legs.map(x=>x.mode),skyship.fare,skyship.elapsedMinutes);
+// Exercise an affordable, scheduled itinerary requiring each public mode. Some
+// routes require a transfer; every booked route must still include the chosen
+// mode and charge the sum of the displayed leg fares.
+const modePairs={
+ caravan:['aelvanyr-drakesylva','aelvanyr-elarvess'],
+ ferry:['aelvanyr-lunawyn','vaelmyrith-eldryssar'],
+ submarine:['aelvanyr-everwake','underwater-aelvanyr'],
+ train:['aelvanyr-drakesylva','aelvanyr-elarvess'],
+ skyship:['aelvanyr-drakesylva','aelvanyr-vaelithorne'],
+ steamship:['aelvanyr-everwake','el-dravire-riverrealm-merrinthal']
+};
+for(const [mode,[from,to]] of Object.entries(modePairs)){
+ const node=T.NODES.get(from),start={...s,year:215,day:1,clockMinutes:0,copper:900000000,location:{provinceId:node.provinceId,settlementId:from,zone:'market'},transportHistory:[]};
+ const route=test(start,to,'fastest:'+mode);assert.equal(route.requiredMode,mode);assert.ok(route.legs.some(x=>x.mode===mode),mode+' missing from itinerary');
+ const fare=start.copper,booked=JSON.parse(JSON.stringify(start));T.apply(booked,route);
+ assert.equal(booked.location.settlementId,to,mode+' arrival');assert.equal(booked.copper,fare-route.fare,mode+' fare');
+ assert.equal(booked.transportHistory.at(-1).serviceIds.length,route.legs.length,mode+' service history');assert.equal(T.validateSave(booked),null,mode+' save validation');
+ console.log('public mode',mode,route.legs.map(x=>x.mode).join(' → '),route.fare,route.elapsedMinutes);
+}
+assert.equal(T.plan(airStart,'virelport-veilstrand','fastest:bogus').allowed,false);
 const prev=s.copper;T.apply(s,q);assert.equal(s.location.settlementId,'underwater-aelvanyr');assert.equal(s.copper,prev-q.fare);assert.equal(s.transportHistory.length,1);assert.equal(T.validateSave(s),null);console.log('arrival',s.year,s.day,s.clockMinutes,'purse',T.coins(s.copper));
 const old={year:273,day:365,location:s.location};T.migrate(old);assert.equal(old.year,273);assert.equal(old.day,240);assert.equal(old.calendarVersion,'classical-21h-240d-v1');assert.equal(old.calendarMigration.priorDay,365);
 const dest=test({...s,year:275,day:239},'aelvanyr-drakesylva','fastest');console.log('late',dest.reason||dest.elapsedMinutes);

@@ -23,21 +23,28 @@ function plan(state,destinationId,strategy='fastest'){
  if(state.battle)return {allowed:false,reason:'Leave the active encounter before travelling.'};
  const from=state.location?.settlementId,to=destinationId;if(!NODES.has(from)||!NODES.has(to))return {allowed:false,reason:'This endpoint is not in the modeled transit network.'};
  if(from===to)return {allowed:false,reason:'You are already at this settlement.'};
- const byFare=strategy==='cheapest',initial=timestamp(state),dist=new Map([[from,{cost:0,time:initial,legs:[]}]]),todo=new Set([from]);
+ const [objective,requestedMode='']=String(strategy||'fastest').split(':');
+ const byFare=objective==='cheapest',modeRequired=requestedMode&&C.modes[requestedMode]?requestedMode:'';
+ if(requestedMode&&(!modeRequired||modeRequired==='portal'))return {allowed:false,reason:'That is not an available public transit mode.'};
+ // Keep one best label for each (settlement, required-mode-seen) state. This lets
+ // a player request a skyship, submarine or other public service without
+ // accidentally discarding a valid multi-leg itinerary before it reaches it.
+ const key=(id,seen)=>`${id}|${seen?'1':'0'}`,startSeen=!modeRequired,startKey=key(from,startSeen);
+ const initial=timestamp(state),dist=new Map([[startKey,{id:from,seen:startSeen,cost:0,time:initial,legs:[]}]]),todo=new Set([startKey]);
  let count=0;
- while(todo.size&&count++<NODES.size*5){let at=null,best=null;
-  for(const id of todo){const entry=dist.get(id);if(!best||(byFare?(entry.cost<best.cost||entry.cost===best.cost&&entry.time<best.time):(entry.time<best.time||entry.time===best.time&&entry.cost<best.cost))){at=id;best=entry;}}
-  todo.delete(at);if(at===to)break;
-  for(const {service:s,to:next} of GRAPH.get(at)){
+ while(todo.size&&count++<NODES.size*10){let atKey=null,best=null;
+  for(const candidate of todo){const entry=dist.get(candidate);if(!best||(byFare?(entry.cost<best.cost||entry.cost===best.cost&&entry.time<best.time):(entry.time<best.time||entry.time===best.time&&entry.cost<best.cost))){atKey=candidate;best=entry;}}
+  todo.delete(atKey);if(best.id===to&&best.seen)break;
+  for(const {service:s,to:next} of GRAPH.get(best.id)){
    if(!validPublic(s))continue;const depart=departure(s,best.time);if(depart===null)continue;
    const arrival=depart+s.journeyMinutes,fee=Number(s.fareMinorUnits),score=best.cost+fee;
    if(fromTimestamp(arrival).year>=276)continue;
-   const old=dist.get(next),better=!old||(byFare?(score<old.cost||score===old.cost&&arrival<old.time):(arrival<old.time||arrival===old.time&&score<old.cost));
-   if(better){dist.set(next,{cost:score,time:arrival,legs:[...best.legs,{id:s.id,mode:s.mode,fromId:at,toId:next,depart,arrive:arrival,fare:fee,travelMinutes:s.journeyMinutes,straightLineKm:s.straightLineKm,poweredBy:s.poweredBy}]});todo.add(next);}
+   const seen=best.seen||s.mode===modeRequired,nextKey=key(next,seen),old=dist.get(nextKey),better=!old||(byFare?(score<old.cost||score===old.cost&&arrival<old.time):(arrival<old.time||arrival===old.time&&score<old.cost));
+   if(better){dist.set(nextKey,{id:next,seen,cost:score,time:arrival,legs:[...best.legs,{id:s.id,mode:s.mode,fromId:best.id,toId:next,depart,arrive:arrival,fare:fee,travelMinutes:s.journeyMinutes,straightLineKm:s.straightLineKm,poweredBy:s.poweredBy}]});todo.add(nextKey);}
   }
  }
- const value=dist.get(to);if(!value)return {allowed:false,reason:'No scheduled public route connects the selected stops before the 276 CE cutoff.'};
- return {allowed:true,fromId:from,toId:to,strategy:byFare?'cheapest':'fastest',fare:value.cost,depart:value.legs[0].depart,arrive:value.time,elapsedMinutes:value.time-initial,transfers:value.legs.length-1,legs:value.legs,affordable:state.copper>=value.cost,sourceStatus:'ESTIMATED_FROM_UNSURVEYED_PROPOSAL'};
+ const value=dist.get(key(to,true));if(!value)return {allowed:false,reason:modeRequired?`No scheduled public itinerary using ${C.modes[modeRequired].name} connects these stops before the 276 CE cutoff.`:'No scheduled public route connects the selected stops before the 276 CE cutoff.'};
+ return {allowed:true,fromId:from,toId:to,strategy:modeRequired?`${byFare?'cheapest':'fastest'}:${modeRequired}`:byFare?'cheapest':'fastest',requiredMode:modeRequired||null,fare:value.cost,depart:value.legs[0].depart,arrive:value.time,elapsedMinutes:value.time-initial,transfers:value.legs.length-1,legs:value.legs,affordable:state.copper>=value.cost,sourceStatus:'ESTIMATED_FROM_UNSURVEYED_PROPOSAL'};
 }
 function apply(state,route){if(!route||!route.allowed)throw Error('No supported itinerary.');const live=plan(state,route.toId,route.strategy);if(!live.allowed||live.fare!==route.fare||live.legs.map(x=>x.id).join('|')!==route.legs.map(x=>x.id).join('|'))throw Error('Transit schedule or price changed; recheck the itinerary.');if(state.copper<live.fare)throw Error('Insufficient Tzorbania. Earn a station wage or choose a cheaper route.');if(state.year>=276||state.battle)throw Error('Cannot board while in battle or after destruction.');const before={year:state.year,day:state.day,clockMinutes:state.clockMinutes||0},after=fromTimestamp(live.arrive);if(after.year>=276)throw Error('The route crosses the fixed 276 CE ending.');
  const crossing=state.crossingCasts?.[state.location.settlementId];if(crossing?.success&&!crossing.consumed)crossing.expired=true;state.copper-=live.fare;state.year=after.year;state.day=after.day;state.clockMinutes=after.clockMinutes;const node=NODES.get(live.toId);state.location={provinceId:node.provinceId,settlementId:node.id,zone:'market'};state.scene={};for(const k of ['fieldWard','fieldDefense','fieldPrep','fieldHazardWard'])delete state.flags[k];state.resources.breath=Math.max(0,state.resources.breath-1);state.transportHistory??=[];state.transportHistory.push({arrivalBiome:window.RR_BIOMES?.get(live.toId)?.biome||null,id:'journey-'+(state.revision+1),fromId:live.fromId,toId:live.toId,serviceIds:live.legs.map(x=>x.id),fareMinor:live.fare,before,after,sourceStatus:'PROPOSED_ROUTE_NOT_HISTORICALLY_ATTESTED'});return live;
