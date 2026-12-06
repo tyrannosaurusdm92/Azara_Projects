@@ -175,7 +175,30 @@ Continued the completed Mira Live QA journey (partners with Syla Moonward; compl
 - Rotated phone and tablet rendering is still unverified at a true device viewport. The live browser is fixed at 1363 × 936, and the local Chromium launcher is missing its binary.
 - Authenticated email-code login and cloud save/load remain untested; no email address or one-time code was provided.
 - Consuming provisions remains unsupported by any documented eating or hunger mechanic; the live Use action left the food item intact.
-- A second fresh full story run has not been completed. The alternate final-duty ending was exercised from a checkpoint, and the Mira run completed the main story and adoption path.
 - Property storage and durable item transfer are not implemented despite the Storage & Property controls and inventory-guide model. No storage behavior is claimed as working.
 
-The household relationships, child record, campaign ending, and portability were verified in live UI after refresh. After recording these results, `qa__playability_smoke.cjs`, `qa__release_integrity.cjs`, and `git diff --check` passed again. This does not close the remaining viewport, authenticated-cloud, fresh-run, or property-storage gaps.
+The household relationships, child record, campaign ending, and portability were verified in live UI after refresh. After recording these results, `qa__playability_smoke.cjs`, `qa__release_integrity.cjs`, and `git diff --check` passed again. At that checkpoint, the second fresh run had not yet occurred; it is now covered below. The device-viewport, authenticated-cloud, provision-use and property-storage gaps remain.
+
+## Second fresh character, story path, and reload — 2026-12-06
+
+Started a separate browser journey from the completed Mira save after the game explicitly confirmed that the earlier journey would remain archived. Created **Ruqorakai QA Two** as an Aza’raan / Trans-Male adult from Aelvanyr (Drakesylva), with the Ruqore Storm Magistrate — Steelborn (Shield Verdict) path. The character sheet showed the selected identity and origin, 20/20 facet points, and the required four Rank 1 skills plus one Rank 2 skill. The first entry attempt correctly surfaced the ancestry-trained-skill constraint; applying the ancestry starting grants satisfied the gate, after which character entry completed.
+
+Played the new character through all eight Dominion chapters. The route opposed the Dominion and recorded these decisions: refuse the charter; organize a local repair without surrendering toll rights; require independent consent and a halt protocol; record only Hris’maa and the unanswered question; ask workers to isolate the conduit; redact hazardous procedures while distributing testimony; join the opposition; and stay with the engineers for a final safety review. The finale presented the fixed 276 CE destruction. Its Chronicle recorded **Allegiance: oppose**, **Final duty: machine**, **Neutral Harmonizer**, and **8 choices**.
+
+Reloaded the page, continued the journey, and verified that the same 276 CE ending, stance, final duty, alignment and eight decisions returned. Account → Browser journeys then showed Ruqorakai QA Two as a completed active save alongside the completed Mira save and the existing Tarek copies; creating the second campaign had not overwritten those guest journeys.
+
+| System | Action and observed result | Status |
+| --- | --- | --- |
+| Fresh character creation | Created the named Aza’raan character, selected gender identity/presentation, age, upbringing, background, origin, deity/class path, all 20 facet points, and the required starting skill distribution. The ancestry grant action resolved the creator’s stated trained-skill constraint. | Confirmed live on the public build. |
+| New journey isolation | Confirmed the start prompt said the prior journey would remain in the archive, then verified Mira and Tarek copies remained listed after starting and finishing the new game. | Confirmed live in browser journeys. |
+| Second full story path | Completed all eight Dominion chapters and reached the ending with a different opposition/final-duty branch. | Confirmed live. |
+| Completed save reload | Reloaded, chose Continue Journey, and verified the exact ending summary and eight retained decisions. | Confirmed live after reload. |
+
+### Remaining unverified or unavailable after this pass
+
+- Rotated phone and tablet rendering remains unverified at a true device viewport; the cloud browser stayed at 1363 × 936 and the local Chromium binary is unavailable.
+- Authenticated email-code login and cloud save/load remain untested because no email address or one-time code was supplied.
+- Provisions still have no documented eating or hunger action; the live Use action left the food item unchanged.
+- Property storage and durable item transfer remain unimplemented despite the Storage & Property controls and item-guide model.
+
+The second fresh full story run, its alternate ending, and reload persistence are now confirmed. This pass changed QA documentation only; it did not change gameplay code. The earlier viewport, authenticated-cloud, provision-use and storage limitations are still open.
