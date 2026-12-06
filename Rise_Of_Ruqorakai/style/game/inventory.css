@@ -1,1 +1,5 @@
 .workshop-item .btn{flex:none}.data-card img.atlas-art{max-width:100%}
+.inventory-select{display:inline-flex;align-items:center;gap:.45rem;margin:0 0 .65rem;color:#cddadd;font-size:.9rem;cursor:pointer;touch-action:manipulation}
+.inventory-select input{width:1.15rem;height:1.15rem;margin:0;accent-color:#e0b85e}
+.data-card[data-inventory-card][hidden]{display:none!important}
+.inventory-filter-empty{padding:.8rem;border:1px dashed #50676d;border-radius:.5rem}

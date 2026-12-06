@@ -1,0 +1,22 @@
+/* Run from any directory: node script/js/game/qa__Inventory_HUD_Regression.cjs */
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'../../..');
+const read=file=>fs.readFileSync(path.join(root,file),'utf8');
+const html=read('index.html'),shell=read('script/js/app/hud-shell.js'),campaign=read('script/js/app/campaign-hud.js'),gear=read('script/js/game/gear_conditions.js'),css=read('style/game/inventory.css');
+const start=html.indexOf('<section aria-label="Inventory"'),end=html.indexOf('</section>',start);
+assert(start>=0&&end>start,'The inventory HUD panel exists');
+const panel=html.slice(start,end);
+assert.match(panel,/id="inventory-category"/,'Category filter remains available');
+assert.match(panel,/id="inventory-search"/,'Item search remains available');
+for(const action of ['equip-selected','unequip-selected','use-selected','inspect-item'])assert(panel.includes('intent:'+action),`The ${action} control remains available`);
+assert.doesNotMatch(panel,/data-region="inventory"|Ready · integration pending/,'Inventory panel has no disconnected list placeholder or pending integration status');
+assert.match(campaign,/function applyInventoryFilters\(/,'Category and search filters have an implementation');
+assert.match(campaign,/data-inventory-select/,'Carried item cards can be selected');
+assert.match(campaign,/ruqorakai-hud:field-change/,'HUD filter changes reach the live inventory filter');
+assert.match(campaign,/fields\['inventory-selected'\]/,'Selected-item HUD actions resolve the selected save item');
+assert.match(campaign,/RR_SCENES\.use\(item\.instanceId\)/,'Supported consumables route to their contextual use system');
+assert.match(shell,/root\.addEventListener\('input'.*inventory-search/,'Search updates while the player types');
+assert.match(gear,/const catalog=i=>weapon\(i\)\|\|armor\(i\)/,'Legacy subtype-tagged gear is resolved by catalog identity');
+assert.match(css,/\.data-card\[data-inventory-card\]\[hidden\]\{display:none!important\}/,'Filtered cards are hidden despite author display rules');
+console.log('PASS: live inventory search/category contract, item selection/actions, consumable routing, and legacy gear lookup');

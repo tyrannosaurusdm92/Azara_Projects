@@ -3,10 +3,15 @@
    Existing saves may omit durability and condition ledgers. */
 window.RR_GEAR_CARE=(()=>{'use strict';
 const D=()=>window.RR_DATA;
-const catalog=i=>i?.category==='armor'?D().armor.records.find(x=>x.id===i.catalogId):i?.category==='weapon'?D().weapons.records.find(x=>x.id===i.catalogId):null;
+// Catalog ID is authoritative for gear. A previous unified-trading build wrote
+// weapon subtypes (for example "shortsword") into inventory.category, which
+// prevented those already-saved purchases from being recognized as equipment.
+const weapon=i=>i?.catalogId?D().weapons.records.find(x=>x.id===i.catalogId)||null:null;
+const armor=i=>i?.catalogId?D().armor.records.find(x=>x.id===i.catalogId)||null:null;
+const catalog=i=>weapon(i)||armor(i);
 const max=i=>catalog(i)?.durabilityMax||0;
 const remaining=i=>i?.durability===undefined?max(i):i.durability;
-const slot=i=>i?.category==='weapon'?'weapon':i?.category==='armor'?(catalog(i)?.slot||'body'):null;
+const slot=i=>weapon(i)?'weapon':armor(i)?(armor(i).slot||'body'):null;
 const equipped=(s,where)=>s.inventory.find(i=>i.equipped&&slot(i)===where);
 function rating(i,kind){const r=catalog(i);if(!r||!i||remaining(i)<=0)return 0;const base=Math.max(0,kind==='magical'?(r.magicWard||0):(r.physicalAbsorb||0));return Math.max(0,base-(remaining(i)*2<max(i)?1:0));}
 function protection(s,{magical=false,front=true}={}){
@@ -56,7 +61,7 @@ function repairQuote(s,i){if(!i||!catalog(i)||!max(i))return {allowed:false,reas
  const ward=catalog(i).magicWard||0,fee=2+Math.min(2,ward);return {allowed:s.copper>=fee,fee,reason:s.copper>=fee?'Paid local maintenance, restores up to 2 durability. Price is proposed gameplay data.':`Need ${fee} Tzorbania for a qualified repairer.`};}
 function repair(s,instanceId){const i=s.inventory.find(x=>x.instanceId===instanceId),q=repairQuote(s,i);if(!q.allowed)return false;s.copper-=q.fee;i.durability=Math.min(max(i),remaining(i)+2);return {name:i.name,fee:q.fee,after:i.durability,maximum:max(i)};}
 function validate(s){if(!Array.isArray(s.inventory))return null;
- for(const i of s.inventory){if(!i||!['weapon','armor'].includes(i.category))continue;const m=max(i);if(i.durability!==undefined&&(!Number.isInteger(i.durability)||i.durability<0||!m||i.durability>m))return 'Equipment durability record is invalid.';}
+ for(const i of s.inventory){if(!i||!catalog(i))continue;const m=max(i);if(i.durability!==undefined&&(!Number.isInteger(i.durability)||i.durability<0||!m||i.durability>m))return 'Equipment durability record is invalid.';}
  const used=new Set();for(const i of s.inventory){if(i.equipped&&slot(i)){const k=slot(i);if(used.has(k))return 'Two items occupy the same equipment slot.';used.add(k);}}
  if(s.conditions!==undefined){if(!Array.isArray(s.conditions)||s.conditions.length>33)return 'Condition list is invalid.';for(const c of s.conditions){if(typeof c==='string'){if(!CONDITION_IDS.has(c))return 'Unknown condition.';continue;}if(!c||!CONDITION_IDS.has(c.id)||!Number.isInteger(c.severity)||c.severity<1||c.severity>3||typeof c.source!=='string'||!c.source||c.source.length>180||(c.remainingBeats!==undefined&&(!Number.isInteger(c.remainingBeats)||c.remainingBeats<1||c.remainingBeats>12)))return 'Condition entry is invalid.';}}
  if(s.conditionCare!==undefined){if(!s.conditionCare||typeof s.conditionCare!=='object'||Array.isArray(s.conditionCare)||Object.keys(s.conditionCare).length>5000)return 'Condition care ledger is invalid.';for(const [key,x] of Object.entries(s.conditionCare)){if(!x||!careMap[x.id]||key!==[x.siteId,x.year,x.day,x.id].join(':')||!D().sheet_world.settlements.some(y=>y.id===x.siteId)||!Number.isInteger(x.current)||x.current<-2||x.current>2||!Number.isInteger(x.margin)||x.margin<-50||x.margin>50||!Number.isInteger(x.before)||x.before<1||x.before>3||!Number.isInteger(x.after)||x.after<0||x.after>3||typeof x.success!=='boolean')return 'Condition care ledger entry is invalid.';}}
