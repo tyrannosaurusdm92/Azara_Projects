@@ -24,13 +24,16 @@ const testWindow={parent:{RR_BRIDGE:{transact:(id,work)=>{transactions++;const d
 const context=vm.createContext({current:{model:{family:'transport_terminal'},location:{id:'qa-terminal',name:'QA Terminal',sourceStatus:'proposal'}},
   player:{},playerState:()=>state,status:message=>messages.push(message),cue:()=>{},showOffers:()=>{},window:testWindow,Date});
 vm.runInContext(`${match[0]}\n${source.slice(serviceStart,offersStart)}`,context);
+assert.equal(vm.runInContext("isServiceOffer({name:'Departure register'})",context),true,'A named register is a service even without category metadata');
 context.commerce({id:'passenger-ticket',name:'Passenger ticket, local',category:'ticket',price:'variable fare',minorUnits:0});
 assert.equal(transactions,0,'A live attempt cannot record an unknown fare');
 assert.equal(state.copper,80,'An unknown fare cannot change the wallet');
 assert.match(messages.at(-1),/price for this offering is not established/i,'The live handler explains why purchase was rejected');
-context.commerce({id:'departure-register',name:'Departure register',category:'service',price:'free'});
+context.commerce({id:'departure-register',name:'Departure register',price:'free'});
 assert.equal(state.copper,80,'An explicitly free service remains free');
 assert.equal(state.events.length,1,'The explicitly free service can still be recorded');
+assert.equal(state.inventory.length,0,'A free register request is not misrecorded as merchandise');
+assert.match(state.events.at(-1).text,/Requested Departure register/,'The journal identifies the departure register as a service request');
 context.commerce({id:'baggage-transfer',name:'Baggage transfer',category:'baggage',price:'2 Eucolonia',minorUnits:20});
 assert.equal(state.copper,60,'A priced baggage service charges the displayed fee');
 assert.equal(state.inventory.length,0,'Baggage transfer is recorded as a service, not a fake carried item');
