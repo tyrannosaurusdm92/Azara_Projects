@@ -15,3 +15,11 @@
 #azaraRoomMenu .azara-offer{display:flex;align-items:center;gap:9px;justify-content:space-between;padding:8px 0;border-bottom:1px solid #546068}
 #azaraRoomMenu .azara-offer span{min-width:0;overflow-wrap:anywhere}
 @media(max-width:700px){.azara-room-head small{order:3;width:100%;margin:0}#azaraRoomMenu{max-height:50%;left:2%;right:2%;bottom:80px;width:auto}.azara-room-foot{font-size:13px}}
+/* The parent HUD's steering pad sits above the settlement iframe. Reserve its
+   right-hand column in landscape so service buttons remain unobstructed. */
+@media (orientation:landscape) and (max-height:900px){
+  #azaraRoomMenu{top:calc(53px + env(safe-area-inset-top,0px));bottom:auto;left:auto;right:calc(220px + env(safe-area-inset-right,0px));width:min(490px,calc(100vw - 236px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)));max-height:min(70%,calc(100dvh - 73px - env(safe-area-inset-bottom,0px)))}
+}
+@media (orientation:landscape) and (max-width:700px){
+  #azaraRoomMenu{top:calc(53px + env(safe-area-inset-top,0px));bottom:max(8px,env(safe-area-inset-bottom,0px));left:max(8px,env(safe-area-inset-left,0px));right:calc(168px + env(safe-area-inset-right,0px));width:auto;max-height:calc(100dvh - 73px - env(safe-area-inset-bottom,0px));padding:clamp(8px,2.5vw,14px)}
+}
