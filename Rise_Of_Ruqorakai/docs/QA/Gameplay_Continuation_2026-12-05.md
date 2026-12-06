@@ -130,9 +130,75 @@ PR #22 (`4b0fc79c461d552e78e2766a04a5ed8d473f8f47`) was merged, and the GitHub P
 | Departure register | With the steering controls visible, opened the Passenger Pier service panel. The free register was labeled “Request.” Clicking it recorded “Requested Departure register … for 0 Tzorbania units.” The purse remained 6 Tzorbania and carried mass remained 11.5, including the older test-save artifact created before the fix. | Confirmed live on the deployed build; no new inventory item or charge. |
 | Landscape offer panel | At the available 1363 × 936 browser viewport, the settlement iframe rendered the panel to the left of the steering pad; the panel ended about 40 px before the pad began, and all three offer actions were visible. | Confirmed live for this landscape viewport. This is not a direct phone/tablet viewport test. |
 | Account service health | Opened the configured Apps Script endpoint with a read-only GET. It returned `{ok:true, game:"Rise of Ruqorakai", api:"ruqorakai-v1", build:"pass37", login:"email-code", browserAutosave:true, cloudSave:true}`. The game account dialog also displayed the email and one-time-code fields and local browser journeys. | Endpoint/configuration confirmed. No email or one-time code was entered, so authenticated cloud save/load is still untested. |
-| Portable save export | In Account → Browser journeys, exported the active Tarek browser copy. Chrome emitted a download event and returned a completed save-file path. | Export download confirmed. Re-import of the downloaded file was not tested. |
+| Portable save export | In Account → Browser journeys, exported the active Tarek browser copy. Chrome emitted a download event and returned a completed save-file path. | Export download confirmed. Re-import was tested in the follow-up below. |
 | Browser console | Sampled the active game tab’s error/warning log after the deployed interaction. The returned errors came from a browser extension’s metadata content script; no game-origin exception or warning appeared in the sample. | Confirmed for the captured console sample only. |
 
 The repository’s 25 `qa__*.cjs` scripts were run. Twenty-one current suites passed: landscape layout, offer pricing, inventory HUD, Pass 36/37 runtime, inscription, quest gates, Pass 12–20, six-mode transport, equipment purchase, trading mode, architecture paths/WASM, playability smoke and release integrity. Four older Pass 5–8 scripts did not reach meaningful assertions: their import paths refer to the pre-migration flat module layout, and after a local path-only probe their creator harness still assumed the retired single-page creator instead of the iframe character sheet. Those files were restored unchanged; they remain legacy harnesses, not evidence of a current gameplay failure.
 
-Remaining unverified: direct rotated phone/tablet rendering (the cloud browser cannot set a device viewport and local Chromium is unavailable), authenticated email-code/cloud CRUD (requires an email and one-time code), food consumption (no documented eating/hunger mechanic found), full import round-trip from the downloaded JSON, and a second fresh campaign. The Mira run completed the full story and adoption path; Tarek’s second final-duty choice was tested from a pre-finale checkpoint, not a new character run.
+Remaining unverified: direct rotated phone/tablet rendering (the cloud browser cannot set a device viewport and local Chromium is unavailable), authenticated email-code/cloud CRUD (requires an email and one-time code), food consumption (no documented eating/hunger mechanic found), and a second fresh campaign. The Mira run completed the full story and adoption path; Tarek’s second final-duty choice was tested from a pre-finale checkpoint, not a new character run.
+
+## Portable save import and refresh regression — 2026-12-06
+
+On the deployed GitHub Pages game, exported the active Tarek Systems QA browser journey (215 CE, revision 139) from Account → Browser journeys, then imported that JSON with the title-screen Import Save control. The game displayed a confirmation that the save would open as a separate journey while preserving the current browser journey. After confirmation, it displayed “Save imported with the preserved deck, journal and evidence.” The account list then showed two separate Tarek revision-139 browser copies, plus the earlier revisions.
+
+Reloaded the page and chose Continue Journey. Tarek returned at Straithaven on Day 9 with the expected Neutral Harmonizer profile, 6 Tzorbania / 3 Eucolonia / 4 Gargetia, 11.5/18 carried mass, 3 quest leads, 21 clues, and the revision-139 Chronicle events. The imported save’s character, location, wallet, alignment, inventory summary and event history survived the round trip and page reload. The captured console still showed only browser-extension metadata errors; no game-origin exception appeared in that sample.
+
+| System | Action and observed result | Status |
+| --- | --- | --- |
+| Portable save import | Exported the current browser copy, selected that completed download through the title screen import control, and confirmed the separate-journey prompt from the in-game Chronicle. | Confirmed live on the deployed build. |
+| Save isolation | Account → Browser journeys displayed the original and imported Tarek revision-139 copies as separate rows. | Confirmed live; the original copy remained listed. |
+| Imported save persistence | Refreshed the page, continued the journey, and checked character, location, wallet, alignment, inventory load, quest/clue counts and recent Chronicle entries. | Confirmed live after reload. |
+
+## Incomplete save rejection — 2026-12-06
+
+Tested the deployed Chronicle import with a deliberately incomplete JSON save wrapper. The import UI rejected it with “Unsupported or incomplete save version.” It did not open the restore confirmation or replace the active journey. Tarek Systems QA remained visible at Straithaven with the existing Neutral Harmonizer profile and wallet entry, and the post-action console sample had no game-origin errors or warnings. The temporary fixture was removed after the test.
+
+| System | Action and observed result | Status |
+| --- | --- | --- |
+| Incomplete save validation | Opened Game Chronicle → Import Another Branch and selected a valid JSON wrapper with an empty state. | Confirmed live rejection with a clear validation message. |
+| Active journey preservation | Checked the current character, location, alignment and wallet display after rejection. | Confirmed live; no restore prompt or game state replacement occurred. |
+
+After recording these live results, the playability smoke suite and release-integrity suite passed again, and `git diff --check` reported no whitespace errors. These checks do not replace the still-unavailable rotated phone/tablet viewport or authenticated cloud-sync tests.
+
+## Household save portability and storage panel — 2026-12-06
+
+Continued the completed Mira Live QA journey (partners with Syla Moonward; completed adoption plan and shared-care child). The existing local household chronicle was inspected before export, after import as a separate journey, and again after a browser refresh and Continue Journey. The imported journey retained the partners relationship with accepted consent, completed adoption plan, and the child record. Account → Browser journeys showed the imported Mira save separately while the original Mira copy and earlier Tarek journeys remained listed.
+
+| System | Action and observed result | Status |
+| --- | --- | --- |
+| Household autosave | Loaded Mira Live QA from its browser copy and opened Player Chronicle → Society & family. It showed partners, accepted consent, monogamy agreement, completed adoption plan, and the child with shared care. Refreshed and resumed; the same household record remained. | Confirmed live after reload. |
+| Household portable backup | Exported Mira revision 39 as JSON, imported it through the title-screen Import Save control, and confirmed opening it as a separate journey. Refreshed and resumed the imported copy; the same partner, adoption plan and child record remained. The original copy and other guest journeys were still listed. | Confirmed live through export, import, isolation and reload. |
+| Storage / property transfer | In Tarek's inventory, selected Shelter Cord and used Store selected. The HUD replied “Use the live inventory actions below”; the cord and pack load did not change. Selecting Property storage returned “Pass 32 carries owned items in inventory; property storage is not implemented.” The item guide describes permissioned storage locations with maximum mass and a durable place ledger, but the deployed game has no such storage transaction. | Confirmed as not implemented; storage transfer remains unavailable. A pre-test branch checkpoint preserved the Tarek save. |
+
+### Remaining unverified or unavailable
+
+- Rotated phone and tablet rendering is still unverified at a true device viewport. The live browser is fixed at 1363 × 936, and the local Chromium launcher is missing its binary.
+- Authenticated email-code login and cloud save/load remain untested; no email address or one-time code was provided.
+- Consuming provisions remains unsupported by any documented eating or hunger mechanic; the live Use action left the food item intact.
+- Property storage and durable item transfer are not implemented despite the Storage & Property controls and inventory-guide model. No storage behavior is claimed as working.
+
+The household relationships, child record, campaign ending, and portability were verified in live UI after refresh. After recording these results, `qa__playability_smoke.cjs`, `qa__release_integrity.cjs`, and `git diff --check` passed again. At that checkpoint, the second fresh run had not yet occurred; it is now covered below. The device-viewport, authenticated-cloud, provision-use and property-storage gaps remain.
+
+## Second fresh character, story path, and reload — 2026-12-06
+
+Started a separate browser journey from the completed Mira save after the game explicitly confirmed that the earlier journey would remain archived. Created **Ruqorakai QA Two** as an Aza’raan / Trans-Male adult from Aelvanyr (Drakesylva), with the Ruqore Storm Magistrate — Steelborn (Shield Verdict) path. The character sheet showed the selected identity and origin, 20/20 facet points, and the required four Rank 1 skills plus one Rank 2 skill. The first entry attempt correctly surfaced the ancestry-trained-skill constraint; applying the ancestry starting grants satisfied the gate, after which character entry completed.
+
+Played the new character through all eight Dominion chapters. The route opposed the Dominion and recorded these decisions: refuse the charter; organize a local repair without surrendering toll rights; require independent consent and a halt protocol; record only Hris’maa and the unanswered question; ask workers to isolate the conduit; redact hazardous procedures while distributing testimony; join the opposition; and stay with the engineers for a final safety review. The finale presented the fixed 276 CE destruction. Its Chronicle recorded **Allegiance: oppose**, **Final duty: machine**, **Neutral Harmonizer**, and **8 choices**.
+
+Reloaded the page, continued the journey, and verified that the same 276 CE ending, stance, final duty, alignment and eight decisions returned. Account → Browser journeys then showed Ruqorakai QA Two as a completed active save alongside the completed Mira save and the existing Tarek copies; creating the second campaign had not overwritten those guest journeys.
+
+| System | Action and observed result | Status |
+| --- | --- | --- |
+| Fresh character creation | Created the named Aza’raan character, selected gender identity/presentation, age, upbringing, background, origin, deity/class path, all 20 facet points, and the required starting skill distribution. The ancestry grant action resolved the creator’s stated trained-skill constraint. | Confirmed live on the public build. |
+| New journey isolation | Confirmed the start prompt said the prior journey would remain in the archive, then verified Mira and Tarek copies remained listed after starting and finishing the new game. | Confirmed live in browser journeys. |
+| Second full story path | Completed all eight Dominion chapters and reached the ending with a different opposition/final-duty branch. | Confirmed live. |
+| Completed save reload | Reloaded, chose Continue Journey, and verified the exact ending summary and eight retained decisions. | Confirmed live after reload. |
+
+### Remaining unverified or unavailable after this pass
+
+- Rotated phone and tablet rendering remains unverified at a true device viewport; the cloud browser stayed at 1363 × 936 and the local Chromium binary is unavailable.
+- Authenticated email-code login and cloud save/load remain untested because no email address or one-time code was supplied.
+- Provisions still have no documented eating or hunger action; the live Use action left the food item unchanged.
+- Property storage and durable item transfer remain unimplemented despite the Storage & Property controls and item-guide model.
+
+The second fresh full story run, its alternate ending, and reload persistence are now confirmed. This pass changed QA documentation only; it did not change gameplay code. The earlier viewport, authenticated-cloud, provision-use and storage limitations are still open.

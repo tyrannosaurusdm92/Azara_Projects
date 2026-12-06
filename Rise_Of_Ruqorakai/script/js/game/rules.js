@@ -56,11 +56,13 @@ function advanceDay(s,days=1){s.day+=days;while(s.day>240){s.day-=240;s.year++;}
 function rest(s,type){const p=pools(s.facets);if(type==='short'){s.resources.breath=CLAMP(s.resources.breath+4,0,p.breath);s.resources.aether=CLAMP(s.resources.aether+2,0,p.aether);s.resources.focus=CLAMP(s.resources.focus+3,0,p.focus);}else{Object.assign(s.resources,{breath:p.breath,aether:p.aether,focus:p.focus,vitality:CLAMP(s.resources.vitality+4+s.facets.vigor,0,p.vitality)});advanceDay(s,1);}}
 function axisEvent(s,params){const {id,axes,why,witness}=params;if(s.alignmentLedger.some(e=>e.id===id))return;const before=structuredClone(s.axes);for(const [a,n] of Object.entries(axes))s.axes[a]=CLAMP(s.axes[a]+n,0,3000);s.alignmentLedger.push({id,why,witness,delta:axes,before,after:structuredClone(s.axes),year:s.year,day:s.day});}
 function awardPractice(s,{eventId,track,kind='skill',support=false}){
+ if(!s||!['path','school','skill'].includes(kind)||!track||!eventId)return null;
+ const marks=kind==='path'?s.paths:kind==='school'?s.schoolMarks:s.skillMarks;
+ let rank=0,count=0;
+ if(kind==='path'){if(!s.paths[track]||s.paths[track].retired||(window.RR_ARCHETYPES&&!window.RR_ARCHETYPES.active(s,track)))return null;rank=s.paths[track].rank;count=s.paths[track].marks;}else{const ranks=kind==='school'?s.schools:s.skills;if(!ranks||!Object.prototype.hasOwnProperty.call(ranks,track))return null;rank=ranks[track]||0;count=marks[track]||0;}
+ const max=kind==='skill'?5:20;if(rank>=max)return null;
  const flag='practice:'+kind+':'+track+':'+eventId;
  if(s.flags[flag])return null;s.flags[flag]=true;
- const marks=kind==='path'?s.paths:kind==='school'?s.schoolMarks:s.skillMarks;
- let rank=0, count=0;
- if(kind==='path'){if(!s.paths[track]||s.paths[track].retired||(window.RR_ARCHETYPES&&!window.RR_ARCHETYPES.active(s,track)))return null;rank=s.paths[track].rank;count=s.paths[track].marks;}else{rank=(kind==='school'?s.schools:s.skills)[track]||0;count=marks[track]||0;}
  const need=kind==='skill'?2+rank:2;
  count++;
  if(kind==='path')s.paths[track].marks=count;else marks[track]=count;
