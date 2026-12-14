@@ -1,0 +1,83 @@
+{
+  "title": "Reader-facing Latin orthography of Ăzã’ȑã",
+  "scope": "Reader-facing Latin spelling, separate from native glyphs and IPA; preserve machine IDs, paths, URLs, legacy aliases and Aza’raan as the established derivative.",
+  "atlas": {
+    "source": "Rise_Of_Ruqorakai_Docs_Pass7.zip / json/atlas/atlas_provinces.json and canon__settlements.json",
+    "province_count": 28,
+    "settlement_count": 163,
+    "examples": [
+      "Belavadós",
+      "Lun’tharavé",
+      "Sylvavéryn",
+      "Neruvéa",
+      "Vorathûn",
+      "Karag-Thûl",
+      "Myrvaelûn",
+      "Vulkradûn",
+      "Sylthadös",
+      "Li’mioreimn"
+    ]
+  },
+  "entries": [
+    {
+      "legacy": "Aza’ra",
+      "display": "Ăzã’ȑã",
+      "pronunciation": "/æz/ʌ/ʔr͡rʌ/",
+      "authority": "author confirmed"
+    },
+    {
+      "legacy": "Belavados",
+      "display": "Belavadós",
+      "pronunciation": "bell-ah-vuh-doe-s",
+      "authority": "author confirmed"
+    },
+    {
+      "legacy": "Duvaen",
+      "display": "Dûvaen",
+      "pronunciation": "doo-vay-ehn",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    },
+    {
+      "legacy": "Arvalla",
+      "display": "Aȑvalla",
+      "pronunciation": "ar͡re-vah-luh",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    },
+    {
+      "legacy": "W’iosamn",
+      "display": "W’iosam̃n",
+      "pronunciation": "wee-oh-sahmn (nasalized mn as in column)",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    },
+    {
+      "legacy": "N’zra",
+      "display": "N’zȑa",
+      "pronunciation": "Nihz-r͡ruh",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    },
+    {
+      "legacy": "Vahkohr",
+      "display": "Vahkohȑ",
+      "pronunciation": "vuh-cor͡re",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    },
+    {
+      "legacy": "Lohkahna",
+      "display": "Lohkāhna",
+      "pronunciation": "Low-kahh-nuh (held ahh)",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    },
+    {
+      "legacy": "Clarahmizah",
+      "display": "Claȑahmizah",
+      "pronunciation": "clair͡re-uh-my-zuh",
+      "authority": "proposed editorial romanization based on author pronunciation"
+    }
+  ],
+  "rules": [
+    "Use accents sparingly. Existing atlas spellings are preserved. Only ó has an explicit atlas sound assignment in continents.json.",
+    "Ă and ã follow the author's world spelling, not a general nasalization rule.",
+    "ȑ marks rolled r; û long oo and ā held ah are provisional Latin conventions; m̃ marks the nasal cluster.",
+    "Do not alter native script or historical source records."
+  ]
+}
