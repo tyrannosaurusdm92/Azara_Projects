@@ -1,6 +1,6 @@
 # Game vision and development boundaries
 
-**Rise of Ruqorakai** is a solo, text-first, offline-capable adventure in the living Classical world of Aza’ra. One human player makes choices; the rules engine supplies scene framing, risk disclosure, uncertainty, NPC actions and an append-only account of consequences. A typical session lasts 15–45 minutes on phone or computer; a long session may cross settlements and story arcs. The intended campaign starts in 213 CE. A distinct historical sandbox may open in 115 CE using the older prototype’s calendar anchor. Both dates are **proposed play starts**, not changes to historical canon. The destruction of Belavadós in 276 CE remains absolute.
+**Rise of Ruqorakai** is a solo, text-first, offline-capable adventure in the living Classical world of Ăzã’ȑã. One human player makes choices; the rules engine supplies scene framing, risk disclosure, uncertainty, NPC actions and an append-only account of consequences. A typical session lasts 15–45 minutes on phone or computer; a long session may cross settlements and story arcs. The intended campaign starts in 213 CE. A distinct historical sandbox may open in 115 CE using the older prototype’s calendar anchor. Both dates are **proposed play starts**, not changes to historical canon. The destruction of Belavadós in 276 CE remains absolute.
 
 ## Core promise
 
